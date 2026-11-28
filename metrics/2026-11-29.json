@@ -1,0 +1,65 @@
+{
+ "date": "2026-11-29",
+ "run_started": "2026-11-29T08:04:17+09:00",
+ "run_finished": "2026-11-29T09:40:00+09:00",
+ "run_minutes": 96,
+ "articles": 5,
+ "by_region": {
+  "overseas": 2,
+  "domestic": 3
+ },
+ "by_importance": {
+  "3": 1,
+  "2": 4,
+  "1": 0
+ },
+ "detection_lag_hours": {
+  "median": 47.1,
+  "max": 95.1,
+  "n": 5
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS + 홈페이지)",
+  "NucNet (RSS)",
+  "IAEA Top News (RSS)",
+  "POWER Magazine (RSS)",
+  "UK DESNZ gov.uk (Atom)",
+  "더구루 (RSS)",
+  "더트래커 (RSS, 리다이렉트 재취득)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "TED 검색 API (발주처명 67개 + FT~ 20개 용어)",
+  "UK Find a Tender OCDS API",
+  "CanadaBuys 개방공고 CSV",
+  "Neutron Bytes",
+  "전기신문",
+  "투데이에너지",
+  "뉴스핌",
+  "한국경제",
+  "에너지데일리"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — 1차 시도 0바이트, User-Agent 변경 재시도에서 응답했으나 2026-06-16·17자 기사를 반환해 게재일 정본으로 사용 불가"
+  },
+  {
+   "name": "외교부 보도자료 (mofa.go.kr)",
+   "reason": "503 — 정책브리핑 목록의 '유럽국장 튀르키예 방문 결과'(11-26) 본문 확인 불가, 대체 검색에서도 해당 보도 미확인으로 미수록"
+  },
+  {
+   "name": "ANS Nuclear Newswire 목록 페이지",
+   "reason": "캐시 지연 — 최신 항목이 11-25자로 11-27~29자 미반영"
+  },
+  {
+   "name": "더트래커 RSS 원 주소",
+   "reason": "302 Object moved — thetracker.co.kr/RSS/RSS.aspx 로 재취득해 복구"
+  }
+ ],
+ "languages": {
+  "ko": 4,
+  "en": 1
+ },
+ "notes": "주말 축소 수집 회차. 11-28·11-29 양일 신규 공표 0건(WNN·NucNet 최신 11-27자, TED 주말 미공표, UK FTS 신규 원자력 0건, CanadaBuys 0건, 한수원·한전·정책브리핑 0건)으로 수집 기간을 11-25까지 넓혀 직전 회차 누락분 3건을 메웠다. 기사 5건 중 [지난 회차 누락 보완] 2건·[새 사실] 1건. detection_lag 중간값이 큰 이유는 신규 공표가 없어 보완분(11-25~11-27자)만 담겼기 때문이며, 수집 지연이 아니라 공표 공백이다."
+}

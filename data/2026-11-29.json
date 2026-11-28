@@ -1,0 +1,142 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T09:40:00+09:00",
+ "period": {
+  "from": "2026-11-25",
+  "to": "2026-11-29"
+ },
+ "overview_ko": "주말 축소 수집 회차다 — 11월 28일(토)·29일(일) 사이 해외 원자력 전문지·규제기관·공고 포털에서 신규 공표가 하나도 없었다(World Nuclear News·NucNet 최신 기사 모두 11월 27일자, TED는 주말 미공표로 최신 공고가 11월 27일자 23건에 머물렀고 전량 기존 처리분 또는 비원자력, UK Find a Tender 신규 원자력 0건, CanadaBuys 0건). Nuclear Engineering International 피드는 응답하되 2026년 6월 기사를 반환해 게재일 정본으로 쓸 수 없었다. 그래서 수집 기간을 11월 25일까지 넓혀 직전 회차에서 빠진 건을 메우는 방식으로 돌렸다. 해외에서 확인된 변화는 두 건이다 — 도쿄전력이 AI 인프라 명목의 9년 10조 2,000억엔 투자계획에서 2035년도까지 원전 보강 2조 5,000억엔·송전망 4조 9,000억엔을 배정하고 외부 증자(소프트뱅크·JIP·KKR 등 5곳 실사)로 조달하려 한다는 니혼게이자이 보도, 그리고 9월 상원을 통과한 이탈리아 원자력 법안이 안전기준·인허가·폐기물·부지 선정 시행령을 1년 안에 마련하는 단계로 넘어가며 뉴워드(EDF)·에디슨·안살도·마이레가 2035년 첫 SMR을 목표로 한다는 정리다. 영업 관점: 두 건 모두 당장 응찰할 공고가 아니라 경합 상대의 물량과 자리를 읽는 자료다 — 일본은 자국 공급망(히타치·MHI·IHI)의 국내 물량이 늘어 폴란드·영국 신규 건설에서의 가격·납기 여력이 바뀔 수 있고, 이탈리아는 노형·사업자 자리가 EDF 뉴워드와 현지 3사 조합으로 먼저 닫히는 중이어서 당사 진입 구간은 시행령이 만들어지는 1년간의 타당성·개념설계·규제 대응 선행 역무로 좁혀진다.",
+ "overview_en": "This is a reduced-collection weekend run: between Saturday 28 and Sunday 29 November nothing new was published across the overseas trade press, regulators or tender portals. The newest articles on World Nuclear News and NucNet are both dated 27 November; TED does not publish at weekends, so its latest batch remains the 23 notices of 27 November, all of them either already processed or non-nuclear; UK Find a Tender returned no new nuclear notices and CanadaBuys none. The Nuclear Engineering International feed responded but served articles from June 2026, so it could not be used as a date of record. The collection window was therefore widened back to 25 November to fill items missed in the previous run. Two overseas developments were confirmed. Nikkei reported that Tokyo Electric Power Holdings, in a nine-year JPY 10.2 trillion plan framed around AI infrastructure, earmarks JPY 2.5 trillion for reinforcing its nuclear plants and JPY 4.9 trillion for transmission through fiscal 2035, to be funded by an external equity raise with five parties including SoftBank, Japan Industrial Partners and KKR in due diligence. And Italy's nuclear law, passed by the Senate in September, has moved to the stage of drafting implementing decrees on safety standards, licensing, waste and site selection within a year, with Nuward (EDF), Edison, Ansaldo and Maire targeting a first SMR in 2035. Sales angle: neither is a tender to bid on but both read the workload and the seats of our competitors - a rising domestic workload for Japan's supply chain (Hitachi, MHI, IHI) can change its pricing and delivery headroom on new build in Poland and the UK, while in Italy the reactor and developer seats are closing early around EDF's Nuward and three local firms, narrowing our entry to the upstream feasibility, conceptual design and regulatory work available during the year of decree-making.",
+ "domestic_overview_ko": "국내에서 확인된 가장 무거운 건은 제12차 전력수급기본계획으로 가는 원전 공론화위원회가 11월 25일 첫 공개토론회를 열었으나 확대 측 전문위원 3명(정범진·정용훈·최성열)이 참여 중단을 선언해 토론회가 양측 자료 발표식 설명회로 바뀐 것이다 — 위원회는 2040년까지의 발전원 구성만 다루고 신규 원전 기수·부지·계속운전은 제외하며, 12월 11~13일 시민참여단 숙의 뒤 12월 중 정부에 최종 권고를 낸다. 규제에서는 직전 회차에 대상·결과가 미공개였던 제2026-19회 원안위 안건이 신월성 2호기 건으로 확인됐다 — 1차 원자로압력용기 감시시험 결과를 반영해 RTPTS와 압력-온도 제한곡선을 변경하는 운영변경허가가 수정·의결되고 평가값이 모두 허용기준 내로 수명 말기 건전성이 유지된다고 확인됐다(구체 수치 미공개). 산업에서는 오리온이엔씨가 공개입찰로 수행기관이 된 '소형원자로 해외 수출 경쟁력 확보' 연구용역을 11월 18일 착수하고 포스코이앤씨와 SMR·MMR 공동개발, 2027년 말 미국 합작사·2029년 MMR 건설허가 신청 단계를 목표로 제시했으며, 올해 5월 인도 ONGC SMR 타당성조사 입찰 결과를 기다리고 있다고 밝혔다. 한편 한수원·한전 보도자료 게시판과 정책브리핑에서 11월 28~29일 신규 원전 관련 공표는 없었다. 영업 관점: 12월 권고가 정하는 2040년 원자력 비중은 해외 제안서에 쓰는 국내 레퍼런스(수주잔량·연속 건설 실적)의 근거라서 12월 11~13일 숙의와 권고 제출을 체코·폴란드 제안서 확정 전 확인 시점으로 잡아야 하고, 신월성 2호기 압력용기 수명평가 승인 이력은 올킬루오토 1·2호기 설비개선이나 체르나보다 개보수처럼 수명평가가 쟁점인 개보수 입찰에 바로 쓸 수 있는 실적이다.",
+ "domestic_overview_en": "The heaviest domestic item is that the nuclear public deliberation committee feeding Korea's 12th basic plan on electricity held its first public forum on 25 November, but three expert panellists from the pro-expansion side - Jung Beom-jin, Jung Yong-hun and Choi Sung-yeol - withdrew, turning the debate into a one-way presentation of each side's material. The committee covers only the generation mix to 2040, excluding the number and siting of new reactors and continued operation, and will submit its final recommendation to the government in December after a citizen deliberation forum on 11-13 December. On regulation, the item whose subject and outcome were undisclosed at the previous briefing - the 19th Nuclear Safety and Security Commission meeting of 2026 - is confirmed as Shin-Wolsong unit 2: an operating change permit reflecting the first reactor pressure vessel surveillance test was revised and approved, changing the RTPTS and the pressure-temperature limit curve, with all assessed values within allowable limits so that vessel integrity holds through end of life (no figures published). In industry, Orion E&C, selected through open tender, began a research service on export competitiveness for small reactors on 18 November, naming Posco E&C as co-developer for domestic SMRs and MMRs and setting out a US joint venture by end-2027 and the construction licence application stage for a first MMR in 2029, and said it is awaiting the result of an SMR feasibility tender from India's ONGC that it bid for in May. Separately, the KHNP and KEPCO press boards and the government policy briefing carried no new nuclear items on 28-29 November. Sales angle: the nuclear share to 2040 set by December's recommendation underpins the domestic references - order book and continuous construction record - that we cite in overseas proposals, so the 11-13 December deliberation and the submission of the recommendation should be a checkpoint before the Czech and Polish proposals are finalised; and the approved pressure vessel lifetime assessment at Shin-Wolsong 2 is a record usable straight away in refurbishment bids where lifetime assessment is the contested point, such as Olkiluoto 1 and 2 plant improvement or Cernavoda refurbishment.",
+ "countries_pulse": [
+  {
+   "country": "IT",
+   "name_ko": "이탈리아",
+   "name_en": "Italy",
+   "stance": "expanding",
+   "signal": "기조 변화 — 그간 해체 발주로만 잡히던 이탈리아가 재도입 축으로 올라섰다. 9월 통과한 원자력 법안의 시행령(안전기준·인허가·폐기물·부지 선정)을 1년 안에 마련하는 단계이고, 뉴워드(EDF)·에디슨·안살도·마이레가 2035년 첫 SMR을 목표로 한다 — 다만 법 통과가 건설 승인은 아니어서 승인된 호기는 아직 없다.",
+   "signal_en": "Stance change - Italy, until now visible to us only through decommissioning tenders, moves onto the re-entry track. It is in the phase of drafting implementing decrees on safety standards, licensing, waste and site selection within a year of the September law, and Nuward (EDF) with Edison, Ansaldo and Maire is targeting a first SMR in 2035 - though the law authorises no plant and no unit is yet approved.",
+   "article_ids": [
+    "2026-11-29-02"
+   ]
+  },
+  {
+   "country": "JP",
+   "name_ko": "일본",
+   "name_en": "Japan",
+   "stance": "steady",
+   "signal": "기조 유지 — 정책 변경은 없고, 도쿄전력이 2035년도까지 원전 보강에 2조 5,000억엔을 배정한 10조 2,000억엔 투자계획을 자본 제휴 후보에게 제시했다. 재가동 일정은 제시되지 않았고 기사도 재가동 지연을 최대 변수로 들었다.",
+   "signal_en": "Stance unchanged - no policy shift, but TEPCO has presented prospective capital partners with a JPY 10.2 trillion investment plan that earmarks JPY 2.5 trillion for reinforcing its nuclear plants through fiscal 2035. No restart schedule was given, and the report itself names delayed restarts as the main variable.",
+   "article_ids": [
+    "2026-11-29-01"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-11-29-01",
+   "region": "overseas",
+   "category": "policy",
+   "importance": 2,
+   "language": "ko",
+   "title": "도쿄전력 전력망에 10조엔 투자…美 데이터센터 유치",
+   "title_ko": "도쿄전력, 9년간 10조 2,000억엔 AI 인프라 투자 계획 — 2035년도까지 송전망 4조 9,000억엔·원전 보강 2조 5,000억엔, 재가동 지연이 최대 변수",
+   "title_en": "TEPCO plans JPY 10.2 trillion over nine years for AI-driven infrastructure, with JPY 2.5 trillion to reinforce its nuclear plants",
+   "source": "한국경제 (니혼게이자이 인용)",
+   "url": "https://hankyung.com/article/2026112753541",
+   "published": "2026-11-27",
+   "countries": [
+    "JP"
+   ],
+   "summary_ko": "도쿄전력홀딩스가 AI 관련 인프라에 9년간 10조 2,000억엔(약 85조원)을 투자하는 계획을 자본 제휴 후보에게 제시했다고 니혼게이자이가 보도했다. 2035년도까지 송전망 확충에 4조 9,000억엔, 원전 보강에 2조 5,000억엔을 배정하고 2040년도까지 누적 15조엔을 넘길 전망이며, 데이터센터용 전력 판매량을 2027년도 43억kWh에서 2035년도 약 8배·2040년도 약 16배로 늘리는 것이 수익 축이다. 자체 자금이 부족해 외부 증자를 추진하며 소프트뱅크·일본산업파트너즈(JIP)·KKR 등 5곳이 실사 중이고, 수익은 연 약 5,000억엔이 드는 후쿠시마 제1원전 폐로·배상 재원에 쓰인다. 기사는 원전 재가동이 늦어지면 저렴한 전원으로 데이터센터 전력을 공급하는 구상이 어긋난다고 지적했으나 대상 호기나 재가동 일정은 밝히지 않았다.",
+   "summary_en": "Nikkei reported that Tokyo Electric Power Holdings has presented prospective capital partners with a plan to invest JPY 10.2 trillion (about KRW 85 trillion) over nine years in AI-related infrastructure. Through fiscal 2035 it would put JPY 4.9 trillion into transmission expansion and JPY 2.5 trillion into reinforcing its nuclear plants, with cumulative investment expected to pass JPY 15 trillion by fiscal 2040; the revenue case rests on lifting data-centre electricity sales from 4.3 billion kWh in fiscal 2027 to roughly eight times that by fiscal 2035 and sixteen times by fiscal 2040. Lacking internal funds, TEPCO is pursuing an external equity raise, with SoftBank, Japan Industrial Partners and KKR among five parties conducting due diligence, and the earnings are meant to fund Fukushima Daiichi decommissioning and compensation, which run at about JPY 500 billion a year. The report flags delayed restarts as the risk to supplying data centres from cheaper generation, but names no specific unit or restart date.",
+   "sales_note": "발주로 바로 이어지는 건은 아니지만, 일본 최대 전력사가 원전 보강에 2조 5,000억엔을 명시한 것은 가동원전 개보수·계측제어·안전설비 보강 시장이 일본 내에서 열린다는 뜻이다. 일본은 자국 공급망(히타치·MHI·IHI)이 두터워 당사 직접 진입 여지는 작으나, 같은 업체들이 폴란드·영국 신규 건설에서 경합·협력 상대로 동시에 움직이는 만큼 이들의 국내 물량 증가는 해외 입찰에서의 가격·납기 여력 변화로 읽어야 한다.",
+   "sales_note_en": "This is not a tender in itself, but Japan's largest utility putting a figure of JPY 2.5 trillion on nuclear reinforcement means a domestic market for refurbishment, I&C and safety upgrades on the operating fleet. Japan's own supply chain - Hitachi, MHI, IHI - leaves little direct room for us, yet those same firms are simultaneously competitors and partners on new build in Poland and the UK, so a rising domestic workload for them should be read as a change in their pricing and delivery headroom on overseas bids."
+  },
+  {
+   "id": "2026-11-29-02",
+   "region": "overseas",
+   "category": "policy",
+   "importance": 2,
+   "language": "en",
+   "title": "Italy Taking Steps to Revive Use of Nuclear Power",
+   "title_ko": "이탈리아, 원전 재도입 시행령 준비 단계 — 뉴워드(EDF)·에디슨·안살도·마이레가 2035년 첫 SMR 목표, 미국과 원자력·핵심광물 협의",
+   "title_en": "Italy Taking Steps to Revive Use of Nuclear Power",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/italy-taking-steps-to-revive-use-of-nuclear-power/",
+   "published": "2026-11-27",
+   "countries": [
+    "IT",
+    "FR",
+    "US"
+   ],
+   "summary_ko": "지난 9월 상원을 통과한 이탈리아 원자력 법안의 후속 단계가 정리됐다 — 정부는 향후 1년간 안전기준·원자로 인허가·폐기물 관리 지침·부지 선정 기준을 담은 시행령을 마련하며, 법 통과 자체가 건설을 승인한 것은 아니어서 신규 건설은 아직 수년 뒤로 본다. 사업자 구도로는 EDF 자회사 뉴워드(Nuward)가 에디슨·안살도·마이레와 함께 2035년 이탈리아 첫 SMR 가동을 목표로 하고, 뉴워드는 EU 5개국 10기 선단을 2030년 착공 개시로 구상한다. 납냉각로 개발사 뉴클레오는 이탈리아 시멘트협회(페데르베톤)와 양해각서를 맺은 상태이며, 테라 이노바툼은 마이크로모듈로 'SOLO'로 미 NRC 인허가 절차에 들어가 약 40억 달러 선상용 약정을 제시했다. 바냐 가바 환경에너지안보부 차관은 워싱턴에서 백악관 국가에너지지배위원회 자로드 에이건 사무총장을 만나 원자력과 핵심원자재 공급망을 논의했다.",
+   "summary_en": "The follow-on steps to Italy's nuclear bill, approved by the Senate in September, are now set out: the government has a year to issue implementing decrees covering safety standards, reactor licensing, waste management guidance and site selection criteria, and because the law itself authorises no plant, officials put new construction several years away. On the industrial side, EDF subsidiary Nuward is working with Edison, Ansaldo and Maire towards a first Italian SMR in 2035, and Nuward envisages a fleet of ten units across five EU countries with construction starting from 2030. Lead-cooled developer Newcleo holds a memorandum of understanding with Italian cement association Federbeton, while Terra Innovatum has entered US NRC licensing for its SOLO micro-modular reactor, citing about USD 4 billion of pre-commercial commitments. Deputy Minister Vannia Gava met Jarrod Agen, executive director of the White House National Energy Dominance Council, in Washington to discuss nuclear power and critical raw material supply chains.",
+   "sales_note": "이탈리아는 발주 단계가 아니라 제도 설계 단계이고, 노형·사업자 자리는 EDF 뉴워드와 현지 안살도·마이레·에디슨 조합이 선점하는 구도여서 당사가 노형·EPC로 들어갈 창구는 좁다. 다만 시행령에 부지 선정 기준과 인허가 절차가 들어가는 1년이 사전 역무(타당성·개념설계·규제 대응)의 유일한 진입 구간이고, 안살도 누클레아레는 이미 유럽 다른 사업에서 경쟁 진영에 동시 참여하는 업체이므로 이탈리아 선단이 그들의 수주 우선순위를 어디로 돌리는지 추적 대상이다.",
+   "sales_note_en": "Italy is at the stage of designing a framework, not placing orders, and the reactor and developer slots are being taken early by EDF's Nuward together with local Ansaldo, Maire and Edison, so the opening for us as a reactor vendor or EPC is narrow. The one entry window is the coming year of decree-making, which fixes site selection criteria and licensing procedure and therefore creates upstream work - feasibility, conceptual design, regulatory support. Ansaldo Nucleare already sits on competing camps in other European projects, so where an Italian fleet moves its order priorities is worth tracking."
+  },
+  {
+   "id": "2026-11-29-03",
+   "region": "domestic",
+   "category": "policy",
+   "importance": 3,
+   "language": "ko",
+   "title": "원전 공론화 첫 공개토론회…전력수급 해법 놓고 확대·감축 측 시각차",
+   "title_ko": "[지난 회차 누락 보완] 제12차 전기본 '원전 공론화위원회' 첫 공개토론회 — 확대 측 전문위원 3명 참여 중단으로 토론회가 설명회로 전환, 12월 11~13일 시민참여단 숙의 뒤 12월 중 정부 권고",
+   "title_en": "First public forum of Korea's nuclear deliberation committee for the 12th power plan turns into a one-way briefing after three pro-expansion panellists withdraw",
+   "source": "전기신문",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375263",
+   "published": "2026-11-25",
+   "countries": [
+    "KR"
+   ],
+   "summary_ko": "전력수급기본계획을 위한 원전 공론화위원회가 11월 25일 서울 중구 정동1928아트센터에서 첫 공개토론회를 열었으나, 확대 측 전문위원 3명(정범진 경희대·정용훈 KAIST·최성열 서울대)이 참여 중단을 선언해 토론 대신 양측 자료 발표 형식의 설명회로 진행됐다. 김성환 기후에너지환경부 장관이 개회사를 했고, 확대 측은 AI 데이터센터·반도체 클러스터·산업 전기화 수요와 장납기 전원 확보, 계통 관성과 에너지 수입 의존도를 들었고, 감축 측은 수요 전망 불확실성, 피크 시간대 집중, 수요반응·ESS·양수 활용, 태양광·풍력·배터리 단가 하락, 대형로 집중 지역의 동시 탈락 위험을 들었다. 위원회는 2040년까지의 발전원 구성에 대한 의견을 수렴하되 신규 원전 기수·부지·계속운전 허가 같은 개별 사업 쟁점은 다루지 않으며, 12월 11~13일 시민참여단 숙의를 거쳐 12월 중 정부에 최종 권고를 제출하고 정부는 이를 제12차 전력수급기본계획 수립에 참고한다. 참여를 중단한 전문위원들은 논의 범위를 2050년까지의 원자력 비중으로 넓혀야 한다고 요구했다.",
+   "summary_en": "The nuclear public deliberation committee for Korea's basic plan on electricity supply and demand held its first public forum on 25 November at the Jeongdong 1928 Art Center in central Seoul, but three expert panellists from the pro-expansion side - Jung Beom-jin of Kyung Hee University, Jung Yong-hun of KAIST and Choi Sung-yeol of Seoul National University - announced they were withdrawing, so the session became a presentation of each side's material rather than a debate. Climate, Energy and Environment Minister Kim Sung-hwan gave the opening remarks. The expansion side cited demand from AI data centres, chip clusters and industrial electrification, the long lead time of nuclear capacity, grid inertia and Korea's energy import dependence; the reduction side cited uncertain demand forecasts, shortfalls concentrated in limited hours, demand response, storage and pumped hydro, falling solar, wind and battery costs, and the risk of several large units tripping together where they are concentrated. The committee gathers views on the generation mix to 2040 and expressly excludes project-level questions such as the number and siting of new reactors and continued-operation approvals; a citizen deliberation forum runs 11-13 December and the final recommendation goes to the government in December, to be referenced in the 12th basic plan. The withdrawn panellists want the discussion widened to the nuclear share through 2050.",
+   "sales_note": "해외 입찰에서 쓰는 레퍼런스는 결국 국내 수주잔량과 연속 건설 실적에서 나오므로, 12월 권고가 정하는 2040년 원자력 비중은 당사의 국내 물량 전망과 공급망 유지 능력에 직접 걸린다. 확대 측 전문위원 이탈로 권고의 대표성 논란이 생긴 점은 양방향 위험이다 — 권고가 낮게 나오면 국내 신규 발주가 늦어지고, 절차 정당성 시비가 붙으면 권고 자체의 구속력이 흔들려 제12차 전기본 확정까지 불확실성이 길어진다. 12월 11~13일 숙의와 12월 권고 제출을 체코·폴란드 제안서의 국내 레퍼런스 서술을 확정하기 전 확인 시점으로 잡아야 한다.",
+   "sales_note_en": "The references we use in overseas bids ultimately come from the domestic order book and a record of continuous construction, so the nuclear share to 2040 fixed by December's recommendation bears directly on our domestic workload outlook and our ability to hold a supply chain together. The withdrawal of the pro-expansion panellists cuts both ways: a low recommendation delays domestic orders, while a dispute over procedural legitimacy weakens the recommendation's force and stretches uncertainty out to the adoption of the 12th plan. The 11-13 December citizen deliberation and the December submission should be treated as a checkpoint before we finalise how domestic references are described in the Czech and Polish proposals."
+  },
+  {
+   "id": "2026-11-29-04",
+   "region": "domestic",
+   "category": "smr",
+   "importance": 2,
+   "language": "ko",
+   "title": "오리온이엔씨, 소형원자로 수출 연구용역 착수",
+   "title_ko": "[지난 회차 누락 보완] 오리온이엔씨, '소형원자로 해외 수출 경쟁력 확보' 공공 연구용역 착수 — 11월 18일 계약·착수보고, 포스코이앤씨와 SMR·MMR 공동개발, 2027년 말 미국 합작사·2029년 MMR 건설허가 신청 단계 목표",
+   "title_en": "Orion E&C starts a public research contract on export competitiveness for small reactors, with Posco E&C as co-developer and a US joint venture targeted for end-2027",
+   "source": "뉴스핌",
+   "url": "https://www.newspim.com/news/view/20261127000212",
+   "published": "2026-11-27",
+   "countries": [
+    "KR",
+    "US",
+    "IN"
+   ],
+   "summary_ko": "원자력 기업 오리온이엔씨(대표 이운장)가 공개경쟁입찰을 거쳐 10월 최종 수행기관으로 선정된 '소형원자로 해외 수출 경쟁력 확보를 위한 연구용역'을 11월 18일 계약·착수보고와 함께 시작했다. 발주기관명과 용역비는 공개되지 않았다. 회사는 원전 해체·방사성폐기물 처리 기술과 150건 이상의 특허를 근거로 SMR·마이크로모듈원자로(MMR) 수출 경쟁력을 정리하겠다고 밝혔으며, 포스코이앤씨와 국내 SMR·MMR 공동개발을, 서울대 원자력정책센터와 민간 주도 MMR 개념설계를 함께 하고 있다. 일정으로는 2027년 말 미국 합작법인 설립과 MMR 초호기 2029년 건설허가 신청 단계 진입을 제시했고, 올해 5월 인도 ONGC의 SMR 타당성조사 입찰에 참여해 결과를 기다리고 있다고 했다.",
+   "summary_en": "Nuclear firm Orion E&C, led by CEO Lee Woon-jang, began work on 18 November with a contract signing and kickoff report on a research service titled securing overseas export competitiveness for small reactors, having been selected as the performing organisation in October through an open public tender. Neither the commissioning body nor the contract value was disclosed. The company says it will build the export case for SMRs and micro modular reactors on its decommissioning and radioactive waste technology and more than 150 patents; it is co-developing domestic SMRs and MMRs with Posco E&C and working with Seoul National University's Nuclear Policy Center on a privately led MMR conceptual design. Its stated milestones are a US joint venture by the end of 2027 and reaching the construction licence application stage for a first MMR unit in 2029, and it said it bid in May this year for an SMR feasibility study tendered by India's ONGC, with the result still pending.",
+   "sales_note": "i-SMR 외곽에서 민간이 MMR 수출 경로를 따로 짜고 있다는 신호로, 해체·방폐물 역무를 입구로 쓴다는 점이 특징이다. 당사 관점의 실익은 인도 ONGC SMR 타당성조사 입찰 결과다 — 국내 중견사가 먼저 타당성 단계에 들어가면 그 뒤의 기본설계·BOP 역무에 국내 컨소시엄으로 접근할 교두보가 되므로, 결과 공개 시점을 확인해 둘 필요가 있다.",
+   "sales_note_en": "This signals a privately built MMR export route taking shape outside the i-SMR programme, notable for using decommissioning and waste work as the way in. The item of real interest to us is the outcome of the ONGC SMR feasibility tender in India: if a mid-sized Korean firm gets into the feasibility stage first, that becomes a bridgehead for approaching the basic design and balance-of-plant work that follows as a Korean consortium, so it is worth noting when the result is published."
+  },
+  {
+   "id": "2026-11-29-05",
+   "region": "domestic",
+   "category": "policy",
+   "importance": 2,
+   "language": "ko",
+   "title": "원안위, 원자력이용시설 운영 변경허가(안) 의결",
+   "title_ko": "[새 사실] 제2026-19회 원안위 의결 결과 — 대상은 신월성 2호기, 1차 원자로압력용기 감시시험 결과 반영한 운영변경허가 수정·의결, RTPTS 등 평가값 허용기준 내로 수명 말기까지 건전성 유지 확인",
+   "title_en": "The outcome of the NSSC's 19th meeting: the operating change permit approved was for Shin-Wolsong 2, reflecting its first reactor pressure vessel surveillance test",
+   "source": "투데이에너지",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306140",
+   "published": "2026-11-26",
+   "countries": [
+    "KR"
+   ],
+   "summary_ko": "11월 26일 제2026-19회 원자력안전위원회가 심의한 '원자력이용시설 운영 변경허가(안)'의 대상과 결과가 확인됐다 — 한국수력원자력이 신청한 신월성 2호기 건으로, 1차 원자로압력용기 감시시험 결과를 반영해 수정·의결됐다. 중성자 조사 영향을 반영한 건전성 평가에 따라 최종안전성분석보고서의 가압열충격 기준온도(RTPTS)와 운영기술지침서의 압력-온도 제한곡선이 변경됐고, 원안위는 RTPTS를 포함한 평가값이 모두 허용기준 안에 있어 압력용기 건전성이 수명 말기까지 유지된다고 확인했다. 구체적 수치는 공개되지 않았다. 직전 회차 브리핑에서 대상 호기와 의결 결과가 미공개였던 안건의 후속 확인이다.",
+   "summary_en": "The subject and outcome of the draft operating change permit deliberated at the Nuclear Safety and Security Commission's 19th meeting of 2026 on 26 November have been confirmed: it was Shin-Wolsong unit 2, applied for by Korea Hydro & Nuclear Power, and the permit was revised and approved to reflect the results of the unit's first reactor pressure vessel surveillance test. The integrity assessment accounting for neutron exposure changed the reference temperature for pressurised thermal shock (RTPTS) in the final safety analysis report and the pressure-temperature limit curve in the operating technical specifications, and the commission confirmed that the assessed values including RTPTS all sit within allowable limits, so vessel integrity is maintained through end of life. No numerical values were published. This follows up an item whose unit and outcome were not disclosed at the time of the previous briefing.",
+   "sales_note": "감시시험 결과를 반영해 RTPTS와 압력-온도 제한곡선을 바꾸면서도 수명 말기 건전성을 확인한 절차는, 계속운전·장기운전 입찰에서 요구되는 '규제기관 승인 이력'의 실적 한 건이 된다. 핀란드 올킬루오토 1·2호기 설비개선이나 루마니아 체르나보다 개보수처럼 압력용기 수명평가가 쟁점인 안건에서 APR형 운영 실적과 함께 제시할 수 있는 근거다.",
+   "sales_note_en": "A procedure that changed the RTPTS and the pressure-temperature limit curve to reflect surveillance test results while still confirming end-of-life integrity adds one more item to the record of regulator-approved precedents that continued-operation and long-term-operation bids ask for. It is evidence that can be put alongside our APR operating record where pressure vessel lifetime assessment is the contested point, as in the Olkiluoto 1 and 2 plant improvement work in Finland or refurbishment at Cernavoda in Romania."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-01",
+  "run_started": "2026-12-01T08:04:22+09:00",
+  "run_finished": "2026-12-01T08:13:23+09:00",
+  "run_minutes": 9.0,
+  "articles": 0,
+  "by_region": {
+    "overseas": 0,
+    "domestic": 0
+  },
+  "by_importance": {
+    "3": 0,
+    "2": 0,
+    "1": 0
+  },
+  "detection_lag_hours": {
+    "median": 0,
+    "max": 0,
+    "n": 0
+  },
+  "sources_ok": [],
+  "sources_failed": [
+    {
+      "name": "World Nuclear News (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "NucNet (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "IAEA Top News (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "Nuclear Engineering International (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "POWER Magazine (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "UK DESNZ gov.uk (Atom)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "ANS Nuclear Newswire",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "TED (ted.europa.eu)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "정책브리핑 korea.kr",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "한국수력원자력 보도자료",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "한국전력 보도·설명자료",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "더구루 (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "더트래커 (RSS)",
+      "reason": "EGRESS_BLOCKED"
+    }
+  ],
+  "languages": {},
+  "note": "수집 실패 회차. 세션 네트워크 정책이 모든 외부 호스트를 차단(curl: egress 프록시 HTTP 403 connect_rejected / WebFetch: getaddrinfo ENOTFOUND). WebSearch 도구만 동작했으나 기사 페이지를 열 수 없어 게재일 확정이 불가해 기사 0건으로 기록. GitHub 접근·push는 정상. 전일(2026-11-30) 회차는 동일 출처(ted.europa.eu 등)를 정상 수집했음."
+}

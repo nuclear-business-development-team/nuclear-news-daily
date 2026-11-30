@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:07:44+09:00",
+  "period": {
+    "from": "2026-11-30",
+    "to": "2026-12-01"
+  },
+  "overview_ko": "수집 실패 회차 — 이번 실행에서는 세션 네트워크 정책이 모든 외부 호스트를 차단해(curl은 egress 프록시 403 connect_rejected, WebFetch는 DNS 미해석) 해외 RSS 피드(WNN·NucNet·IAEA·NEI·POWER·영국 DESNZ)와 1차 출처, 공고 포털을 한 곳도 열지 못했다. 검색 도구만 작동했으나 기사 본문·피드의 게재일을 확인할 수 없어 기간 내 기사를 확정할 수 없었고, 날짜 미확정 기사는 싣지 않는 규칙에 따라 기사를 0건으로 남긴다. 검색으로 확인된 유일한 원전 관련 사안은 한수원의 두코바니 시공사 후보(현대건설·삼성물산) 건으로, 이는 전일(11-30) 브리핑에 이미 실린 사건이어서 중복 제외했다. 영업 관점: 이번 회차는 해외 시장 판단 근거로 쓸 수 없으므로 전일 브리핑을 기준으로 삼고, 네트워크 허용 목록이 복구된 뒤 다음 회차가 11-30 이후 기간을 넓혀 재수집하도록 해야 한다.",
+  "overview_en": "Failed collection run. The session's network policy blocked every external host this run (curl rejected by the egress proxy with HTTP 403 connect_rejected; WebFetch unable to resolve hostnames), so none of the overseas RSS feeds (WNN, NucNet, IAEA, NEI, POWER, UK DESNZ), none of the primary sources and none of the tender portals could be opened. Only the search tool worked, but without access to article pages or feeds no publication date could be confirmed, and the rule against carrying undated items means this run is recorded with zero articles. The one nuclear item search did surface, KHNP naming Hyundai E&C and Samsung C&T as the likely Dukovany construction bidders, was already carried in yesterday's (30 November) briefing and is excluded as a duplicate. Sales angle: this run cannot be used as a basis for reading the overseas market, so yesterday's briefing stands, and once the network allowlist is restored the next run should widen its window back to 30 November and re-collect.",
+  "domestic_overview_ko": "특이 동향 없음 — 국내 수집도 같은 차단으로 수행하지 못했다. 정책브리핑(korea.kr), 한수원·한전 보도자료 게시판, 국내 RSS(더구루·더트래커)가 모두 열리지 않아 산업통상부·기후에너지환경부·원자력안전위원회 발표와 한전·한수원 공시를 확인할 수 없었다. 영업 관점: 11월 27일 제2차 팀코리아 체코 점검회의에서 예고된 12월 10일 제4차 두코바니 이행점검 협의체가 가장 가까운 확인 대상이므로, 수집이 복구되면 그 일정부터 메운다.",
+  "domestic_overview_en": "No domestic developments recorded. The domestic pass was blocked in the same way: korea.kr policy briefing, the KHNP and KEPCO press-release boards and the domestic RSS feeds (TheGuru, TheTracker) were all unreachable, so announcements from the Ministry of Trade, Industry and Energy, the Ministry of Climate, Energy and Environment and the NSSC (Nuclear Safety and Security Commission), as well as KEPCO and KHNP disclosures, could not be checked. Sales angle: the nearest item to verify is the fourth Dukovany implementation review meeting on 10 December, flagged at the second Team Korea Czech review meeting on 27 November, so that date should be covered first once collection is restored.",
+  "countries_pulse": [],
+  "articles": []
+}

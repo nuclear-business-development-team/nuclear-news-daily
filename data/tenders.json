@@ -1,48 +1,8 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
   "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
   "tenders": [
-    {
-      "country": "SI",
-      "buyer": "Nuklearna elektrarna Krško d.o.o. (NEK)",
-      "title": "슬로베니아 크르슈코 원전(NEK) — 안전 감압밸브(razbremenilni ventili) 교체품 구매",
-      "title_en": "Krško NPP (Slovenia) — procurement of replacement safety relief valves",
-      "scope": "크르슈코 원전 안전 감압밸브 교체품 공급. CPV 42131147(안전밸브), 공고 후 협상 절차(neg-w-call), 참가신청 마감 2026-11-17. 추정금액은 공고 구조화 데이터에 없음.",
-      "scope_en": "Supply of replacement safety relief valves for Krško NPP. CPV 42131147 (safety valves), negotiated procedure with a prior call for competition; requests to participate due 17 November 2026. No estimated value is present in the notice's structured data.",
-      "portal": "ted",
-      "notice_no": "750257-2026",
-      "published": "2026-10-29",
-      "deadline": "2026-11-30",
-      "url": "https://ted.europa.eu/en/notice/750257-2026/pdf"
-    },
-    {
-      "country": "INT",
-      "buyer": "European Joint Undertaking for ITER and the Development of Fusion Energy (F4E)",
-      "title": "유럽 퓨전포에너지(F4E) — ITER 자석 현장역무(보존·예방정비·저온시험·조립) 및 시험코일 제작",
-      "portal": "ted",
-      "notice_no": "777294-2026",
-      "published": "2026-11-09",
-      "deadline": "2026-11-30",
-      "url": "https://ted.europa.eu/en/notice/777294-2026/pdf"
-    },
-    {
-      "country": "GB",
-      "buyer": "UK Atomic Energy Authority",
-      "title": "영국 UKAEA — H3AT 적합성평가기관(CAB)·제3자검사(TPI) 용역 사전공고 (T/100EV/26)",
-      "portal": "uk_fts",
-      "notice_no": "098513-2026",
-      "published": "2026-10-19",
-      "deadline": "2026-11-30",
-      "url": "https://www.find-tender.service.gov.uk/Notice/098513-2026"
-    },
-    {
-      "title": "헝가리 MVM 팍시 원전 — AUMA 제조 구동부품 공급 [기자재 단품, 원제조사 지정]",
-      "portal": "TED",
-      "notice_no": "794211-2026",
-      "deadline": "2026-11-30T12:00:00+01:00",
-      "url": "https://ted.europa.eu/en/notice/794211-2026/pdf"
-    },
     {
       "title": "덴헬더르 지자체 — 관내 SMR 도입 타당성 시장조사(PMC)",
       "portal": "TED",
@@ -122,7 +82,7 @@
       "url": "https://ted.europa.eu/en/notice/767219-2026/xml"
     },
     {
-      "title": "슬로바키아 JESS — 감정평가 용역 4개 범주(건축·비농지/농지·표토수지/산림 23 02 02/산림 23 03 03) [제한입찰, 20만 EUR · 부지 토지수용 진행 지표]",
+      "title": "슬로바키아 JESS — 감정평가 용역 4개 범주(건축·비농지/농지·표토수지/산림 23 02 02/산림 23 03 03) [제한입찰, 20만 EUR]",
       "portal": "TED",
       "notice_no": "793571-2026",
       "deadline": "2026-12-15T10:00:00+01:00",

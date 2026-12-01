@@ -1,78 +1,59 @@
 {
   "date": "2026-12-01",
-  "run_started": "2026-12-01T08:04:22+09:00",
-  "run_finished": "2026-12-01T08:13:23+09:00",
-  "run_minutes": 9.0,
-  "articles": 0,
+  "run_started": "2026-12-01T08:19:03+09:00",
+  "run_finished": "2026-12-01T09:12:00+09:00",
+  "run_minutes": 53.0,
+  "articles": 12,
   "by_region": {
-    "overseas": 0,
-    "domestic": 0
+    "overseas": 10,
+    "domestic": 2
   },
   "by_importance": {
-    "3": 0,
-    "2": 0,
-    "1": 0
+    "3": 3,
+    "2": 7,
+    "1": 2
   },
   "detection_lag_hours": {
-    "median": 0,
-    "max": 0,
-    "n": 0
+    "median": 23.3,
+    "max": 23.3,
+    "n": 12
   },
-  "sources_ok": [],
+  "sources_ok": [
+    "World Nuclear News (RSS)",
+    "NucNet (RSS)",
+    "IAEA Top News (RSS)",
+    "Nuclear Engineering International (RSS)",
+    "POWER Magazine (RSS)",
+    "UK DESNZ gov.uk (Atom)",
+    "더구루 (RSS)",
+    "더트래커 (RSS)",
+    "정책브리핑 korea.kr (원전/SMR/원자력 3회 검색)",
+    "한국수력원자력 보도자료",
+    "한국전력 보도·설명자료",
+    "TED 검색 API (발주처명 67건 전수 + FT~ 보조축 20개 용어)",
+    "UK Find a Tender (OCDS API)",
+    "CanadaBuys 개방공고 CSV",
+    "WebSearch (해외·국내·현지어)"
+  ],
   "sources_failed": [
     {
-      "name": "World Nuclear News (RSS)",
-      "reason": "EGRESS_BLOCKED"
+      "name": "korea.kr 보도자료 본문 HTML (pressReleaseView)",
+      "reason": "본문이 JS 렌더링으로 비어 있음 — 첨부 PDF를 내려받아 대체 확인"
     },
     {
-      "name": "NucNet (RSS)",
-      "reason": "EGRESS_BLOCKED"
+      "name": "TED 공고 본문 PDF/XML (830639-2026)",
+      "reason": "PDF 본문 공백 / XML HTTP 202 빈 응답 — 검색 API 구조화 데이터로 대체 확인"
     },
     {
-      "name": "IAEA Top News (RSS)",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "Nuclear Engineering International (RSS)",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "POWER Magazine (RSS)",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "UK DESNZ gov.uk (Atom)",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "ANS Nuclear Newswire",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "TED (ted.europa.eu)",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "정책브리핑 korea.kr",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "한국수력원자력 보도자료",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "한국전력 보도·설명자료",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "더구루 (RSS)",
-      "reason": "EGRESS_BLOCKED"
-    },
-    {
-      "name": "더트래커 (RSS)",
-      "reason": "EGRESS_BLOCKED"
+      "name": "UK Find a Tender (2026-12-01자)",
+      "reason": "releases 0건 — 영국 현지 시각 기준 당일 공표 전"
     }
   ],
-  "languages": {},
-  "note": "수집 실패 회차. 세션 네트워크 정책이 모든 외부 호스트를 차단(curl: egress 프록시 HTTP 403 connect_rejected / WebFetch: getaddrinfo ENOTFOUND). WebSearch 도구만 동작했으나 기사 페이지를 열 수 없어 게재일 확정이 불가해 기사 0건으로 기록. GitHub 접근·push는 정상. 전일(2026-11-30) 회차는 동일 출처(ted.europa.eu 등)를 정상 수집했음."
+  "languages": {
+    "en": 7,
+    "ko": 2,
+    "sk": 2,
+    "bg": 1
+  },
+  "note": "같은 DATE 재실행 회차. 08:04~08:13 선행 실행은 세션 egress 차단(curl 403 connect_rejected / WebFetch DNS 미해석)으로 기사 0건으로 기록됐으나, 08:19 재시도에서 전 출처가 정상 응답해 §0-3에 따라 period(2026-11-30~12-01)를 유지한 채 재수집했다. run_started/run_minutes는 이번 재수집 회차 기준이다. detection_lag_hours는 게재 시각이 날짜까지만 있는 기사를 그날 09:00(+09:00)으로 간주한 값이며, 2026-12-01 게재 TED 낙찰공고 1건은 이 관례상 run_started보다 늦어 음수(-0.7h)가 나오므로 0으로 절단해 집계했다. 중복 제외 판정 2건: 미 BAAJA 인허가 개혁법안(더구루 11-30 단독)은 2026-11-25 회차에 상원 가결로 이미 수록된 동일 사건이고, 프랑스 CEA/DAM 국방 원자력시설 안전엔지니어링 기본협약(833993-2026)은 open.json의 797880-2026과 동일 조달(마감 2026-12-21 동일)이다."
 }

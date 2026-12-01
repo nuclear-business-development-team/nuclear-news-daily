@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "run_started": "2026-12-02T08:04:11+09:00",
+  "run_finished": "2026-12-02T08:18:28+09:00",
+  "run_minutes": 14.3,
+  "articles": 9,
+  "by_region": {
+    "overseas": 7,
+    "domestic": 2
+  },
+  "by_importance": {
+    "3": 3,
+    "2": 4,
+    "1": 2
+  },
+  "detection_lag_hours": {
+    "median": 23.1,
+    "max": 47.1,
+    "n": 9
+  },
+  "sources_ok": [
+    "World Nuclear News (RSS)",
+    "NucNet (RSS)",
+    "IAEA Top News (RSS)",
+    "POWER Magazine (RSS)",
+    "UK DESNZ gov.uk (Atom)",
+    "더구루 (RSS)",
+    "더트래커 (RSS)",
+    "ANS Nuclear Newswire (목록)",
+    "정책브리핑 korea.kr (원전·SMR·원자력 3회 검색)",
+    "한국수력원자력 보도자료 게시판",
+    "한국전력 보도·설명자료 게시판",
+    "TED 검색 API (발주처명 68건 전수 + FT~ 보조축 19개 용어)",
+    "UK Find a Tender (검색)",
+    "CanadaBuys 개방공고 CSV (924건)",
+    "체코 CENIA 환경영향평가 등록부",
+    "WebSearch (해외·국내·현지어)"
+  ],
+  "sources_failed": [
+    {
+      "name": "Nuclear Engineering International (RSS)",
+      "reason": "empty response (0 bytes)"
+    },
+    {
+      "name": "IAEA 본문 (iaea.org newscenter)",
+      "reason": "402"
+    },
+    {
+      "name": "TED 공고 본문 PDF/HTML (835144-2026)",
+      "reason": "empty body — API 필드로 대체 확인"
+    },
+    {
+      "name": "korea.kr 보도자료 본문(원문 HTML)",
+      "reason": "본문 미노출 — 모바일 페이지로 대체 확인"
+    }
+  ],
+  "languages": {
+    "en": 6,
+    "cs": 1,
+    "ko": 2
+  },
+  "notes": "TED는 발주처명 67건 전수 질의 + FT~ 19개 용어 보조축으로 2단 수집. 보조축에서 발주처 목록 밖 신규 발주처 1곳(Povodí Vltavy, 835144-2026 테멜린 신규호기 기자재 환적장)을 회수 — 보조축이 제 역할을 한 네 번째 사례."
+}

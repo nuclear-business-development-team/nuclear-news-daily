@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:18:28+09:00",
+  "period": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+  },
+  "overview_ko": "미국 원자력규제위원회가 글로벌레이저엔리치먼트의 켄터키주 파두카 레이저농축시설에 특수핵물질 허가를 발급해, 상업용 레이저농축 설비로는 세계 최초로 인허가가 끝났다 — 연간 천연 육불화우라늄 최대 2,000MTU와 농축역무 최대 600만 단위, 감손우라늄 테일에서 천연등급·5% LEU·8% LEU+ 생산이 허가 범위이고 캐머코와 장기 인수계약이 걸려 있으나 최종투자결정과 상업운전 시점은 공표되지 않았다. 체코에서는 두코바니에 몰려 있던 원자력 발주가 테멜린 신규 호기 쪽에서도 처음 물리적 준비 단계로 내려와, 국영 블타바강유역관리청이 오를리크 댐 상·하류 두 곳에 초대형 기자재 환적장과 연결 인프라를 짓는 공사를 2억 760만 코루나에 공고했다(접수 2027년 1월 15일, 환경영향평가는 2022년 7월 추가 평가 불요로 종결). 아시아에서는 중국 톈완 7호기(VVER-1200, 순출력 1,100MWe)가 12월 1일 100시간 연속운전을 마쳐 상업운전 조건을 충족했고 — 2021년 5월 착공 기준 약 5년 5개월 — 인도는 라자스탄 8호기(700MWe 국산 PHWR)가 11월 30일 03시 35분 최초 임계에 도달해 가동 25기·9,480MW가 됐으며 카이가 1호기도 607일 개보수를 끝내고 11월 29일 계통에 복귀했다. 이 밖에 블루코어에너지가 아이다호국립연구소와 바지선형 10MWe 경수로 'Nautilus'의 시험·임계 실증을 함께 추진하기로 했고, ITER는 9개 토카막 모듈 중 7번째를 약 1,400톤 현수하중·좌우 여유 5cm로 설치했다. 영업 관점: 오늘의 발주 신호는 노형 패키지가 아니라 그 앞뒤 구간 — 농축 설비와 기자재 반입 인프라 — 에 몰려 있어, 체코는 테멜린 기자재 인도 시점을 역산할 일정 지표로, 미국 농축 허가는 해외 제안서의 연료 조달 다변화 근거로 각각 쓰는 것이 현재로서 실질적이다.",
+  "overview_en": "The US Nuclear Regulatory Commission issued a special nuclear material licence to Global Laser Enrichment's Paducah facility in Kentucky, completing licensing for the world's first commercial laser enrichment plant: up to 2,000 MTU a year of natural UF6 and up to six million units of enrichment, authorising natural-grade uranium from depleted tails, LEU to 5% and LEU+ to 8%, with a Cameco long-term offtake in place but no FID or start-up date announced. In Czechia, nuclear procurement concentrated on Dukovany reached physical preparation for the new Temelín units for the first time: the state river-basin enterprise Povodí Vltavy tendered CZK 207.6 million of transhipment facilities and connecting infrastructure for oversized components at the upper and lower water of the Orlík dam, with tenders due 15 January 2027 and environmental screening closed in July 2022 with no full assessment required. In Asia, China's Tianwan 7 (VVER-1200, 1,100 MWe net) completed its 100-hour trial run on 1 December and met the conditions for commercial operation, about five years and five months after first construction in May 2021, while India's Rajasthan 8 (a domestic 700 MWe PHWR) reached first criticality at 03:35 on 30 November - taking the fleet to 25 reactors and 9,480 MW - and Kaiga 1 returned to the grid on 29 November after a 607-day refurbishment. Elsewhere, Bluecore Energy and Idaho National Laboratory agreed to pursue testing and a criticality demonstration for the 10 MWe barge-mounted Nautilus reactor, and ITER installed the seventh of nine tokamak modules in a lift of nearly 1,400 tonnes with about 5 cm of clearance either side. Sales angle: today's procurement signals sit either side of the reactor package rather than in it - enrichment capacity and component-delivery infrastructure - so the practical uses are to work back component delivery dates for the new Temelín units from the Czech tender, and to cite the US enrichment licence as evidence of fuel-supply diversification in overseas proposals.",
+  "domestic_overview_ko": "한전원자력연료가 UAE 바라카 원전에 핵연료 6주기를 추가 공급하기로 확인됐다 — 한전 주계약 컨소시엄의 일원으로 초기 12주기를 설계·제작한 데 이어 연료 설계·엔지니어링을 계속하고, 자사 개량연료 설계를 바라카에 도입하기 위한 인허가 완료를 발주처와 함께 지원한다(계약금액·기간·집합체 수와 체결일은 미공개). 정책 쪽에서는 외교부가 12월 1일 2026년도 재외공관장회의의 일환으로 「원자력 및 방산 분야 중점의제 전략회의」를 열어, 외교전략정보본부장 주재로 재외공관장과 국방부·방위사업청, 원자력 산업계 협회가 수원국별 맞춤 수주전략·수출금융 강화·범정부 지원체계를 논의했고 체코·UAE 주재 대사가 참석했다(수출 목표치·사업명 비공개). 한편 한국수력원자력은 같은 날 협력사 정비품질 포상 행사를 열며 국내 발전사 최초라는 정비절차 준수 종합점검(상주 협력사 9곳·32개 사업장) 결과를 공유했으나, 포상 중심 단신이어서 이번 기사 선별에서는 제외했다. 영업 관점: 바라카 건은 '노형 수출 이후 수십 년의 연료·엔지니어링 매출'을 실적으로 보여주는 반면 ENEC이 프라마톰 계약과 자국 제조시설 입찰을 병행하고 있어 복수 공급 구도가 굳어지는 중이므로, 해외 제안서에서는 공급 독점이 아니라 운영단계 공급 지속성과 개량연료 인허가 수행 경험을 근거로 쓰는 편이 정확하다.",
+  "domestic_overview_en": "KEPCO Nuclear Fuel confirmed it will supply six more cycles of fuel to the Barakah plant in the UAE: having designed and manufactured the initial 12 cycles as part of the KEPCO-led prime contractor consortium, it will continue fuel design and engineering work and support the owner in completing licensing for a possible introduction of its advanced fuel design at Barakah, with no value, duration, assembly count or signing date disclosed. On policy, the foreign ministry held a strategy session on nuclear and defence priorities on 1 December as part of the 2026 Conference of Heads of Overseas Missions, chaired by the Director-General for Diplomatic Strategy and Intelligence, where heads of missions, the defence ministry, the Defense Acquisition Program Administration and a nuclear industry association discussed country-tailored bidding strategies, stronger export financing and a reinforced whole-of-government support system; the ambassadors to Czechia and the UAE attended, and no targets or project names were released. Separately, KHNP held an awards event the same day for partner firms and shared results from what it calls the first comprehensive maintenance-procedure compliance inspection by a Korean generator, covering nine resident partner firms and 32 sites; as an awards item it was excluded from this selection. Sales angle: Barakah evidences decades of fuel and engineering revenue following a reactor export, but with ENEC running a Framatome agreement and a domestic fabrication tender in parallel, the supply structure is settling into multiple sources - so in overseas proposals the accurate claim is continuity of operating-phase supply and experience in licensing an advanced fuel design, not exclusivity.",
+  "countries_pulse": [
+    {
+      "country": "US",
+      "name_ko": "미국",
+      "name_en": "United States",
+      "stance": "expanding",
+      "signal": "농축·선진로 양쪽에서 인허가가 진전 — 레이저농축 상업설비 첫 허가, 바지선형 소형로는 국립연구소 시험 단계 진입",
+      "signal_en": "Licensing advanced on both the enrichment and advanced-reactor fronts: a first licence for a commercial laser enrichment plant, and a barge-mounted small reactor entering national-laboratory testing",
+      "article_ids": [
+        "2026-12-02-01",
+        "2026-12-02-05"
+      ]
+    },
+    {
+      "country": "CZ",
+      "name_ko": "체코",
+      "name_en": "Czechia",
+      "stance": "expanding",
+      "signal": "두코바니에 이어 테멜린 신규 호기도 물리적 준비 단계로 — 초대형 기자재 환적장 공사가 2억 760만 코루나로 공고",
+      "signal_en": "After Dukovany, the new Temelín units also move into physical preparation, with transhipment works for oversized components tendered at CZK 207.6 million",
+      "article_ids": [
+        "2026-12-02-02"
+      ]
+    },
+    {
+      "country": "CN",
+      "name_ko": "중국",
+      "name_en": "China",
+      "stance": "expanding",
+      "signal": "톈완 7호기가 착공 약 5년 5개월 만에 상업운전 조건 충족, 8호기는 2027년 예정",
+      "signal_en": "Tianwan 7 met the conditions for commercial operation about five years and five months after first construction, with unit 8 due in 2027",
+      "article_ids": [
+        "2026-12-02-03"
+      ]
+    },
+    {
+      "country": "IN",
+      "name_ko": "인도",
+      "name_en": "India",
+      "stance": "expanding",
+      "signal": "국산 700MWe PHWR 신규 임계와 220MWe 개보수 복귀가 같은 주에 — 가동 25기·9,480MW",
+      "signal_en": "A new domestic 700 MWe PHWR went critical and a refurbished 220 MWe unit returned in the same week, taking the fleet to 25 reactors and 9,480 MW",
+      "article_ids": [
+        "2026-12-02-04",
+        "2026-12-02-06"
+      ]
+    },
+    {
+      "country": "AE",
+      "name_ko": "아랍에미리트",
+      "name_en": "United Arab Emirates",
+      "stance": "steady",
+      "signal": "기조 유지 — 바라카 연료 공급을 한전원자력연료 6주기 추가로 연장하되 프라마톰·자국 제조시설과 복수 공급 구도 유지",
+      "signal_en": "Steady: Barakah's fuel supply is extended with six more KNF cycles while the multi-supplier structure with Framatome and a planned domestic fabrication plant is maintained",
+      "article_ids": [
+        "2026-12-02-08"
+      ]
+    },
+    {
+      "country": "INT",
+      "name_ko": "국제",
+      "name_en": "International",
+      "stance": "steady",
+      "signal": "기조 유지 — ITER 토카막 모듈 9개 중 7개 설치 완료, 2개 남음",
+      "signal_en": "Steady: seven of ITER's nine tokamak modules are now installed, with two to go",
+      "article_ids": [
+        "2026-12-02-07"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-02-01",
+      "title": "NRC issues licence for world's first commercial laser enrichment plant",
+      "title_ko": "美 NRC, 세계 최초 상업용 레이저농축시설 허가 — GLE 파두카(PLEF)에 특수핵물질 허가, 연 2,000MTU·농축역무 600만 단위·최대 8% LEU+ 승인",
+      "title_en": "NRC issues licence for world's first commercial laser enrichment plant",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
+      "published": "2026-12-01",
+      "category": "fuel",
+      "countries": [
+        "US"
+      ],
+      "importance": 3,
+      "summary_ko": "미국 원자력규제위원회(NRC)가 글로벌레이저엔리치먼트(GLE)의 켄터키주 파두카 레이저농축시설(PLEF)에 특수핵물질 허가를 발급해, 상업용 레이저농축 설비로는 세계 최초로 인허가를 마쳤다. 허가 범위는 연간 천연 육불화우라늄 최대 2,000MTU 처리와 농축역무 최대 600만 단위이며, 감손우라늄 테일에서 천연등급 우라늄과 5%까지의 LEU, 8%까지의 LEU+ 생산이 인정된다(LEU·LEU+ 생산은 최종투자결정 조건부). 캐머코(Cameco)와 장기 농축 인수계약이 체결돼 있고 부지정지는 착수했으나, 최종투자결정 시점과 상업운전 개시일은 공표되지 않았다.",
+      "summary_en": "The US Nuclear Regulatory Commission has issued a special nuclear material licence to Global Laser Enrichment for its Paducah Laser Enrichment Facility in Kentucky, the first commercial laser enrichment plant anywhere to be licensed. The licence covers up to 2,000 MTU a year of natural UF6 and up to six million units of enrichment, authorising natural-grade uranium recovered from depleted uranium tails, LEU up to 5% U-235 and LEU+ up to 8% U-235, with the LEU and LEU+ output conditional on a final investment decision. Cameco holds a long-term enrichment offtake agreement and site preparation has begun, but no FID date or start of commercial operation has been announced.",
+      "sales_note": "서방 농축역무에 러시아 외 신규 공급원이 하나 더 인허가 단계를 통과했다. 8%까지의 LEU+ 생산이 허가 범위에 들어간 점은 기존 경수로 고연소도 연료와 일부 SMR 연료 수요를 겨냥한 것으로, 향후 해외 사업 제안 시 연료 조달선 다변화 근거로 쓸 수 있다. 다만 최종투자결정 전이므로 실제 공급 시점은 아직 가정하지 않는 것이 안전하다.",
+      "sales_note_en": "Another non-Russian source of Western enrichment capacity has cleared licensing. The authorisation up to 8% LEU+ is aimed at high-burnup LWR fuel and some SMR fuel demand, and is usable as evidence of supply diversification in overseas bids - though with FID still outstanding, no delivery date should yet be assumed.",
+      "related": [
+        "https://www.ans.org/news/2026-12-01/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/"
+      ],
+      "region": "overseas",
+      "language": "en"
+    },
+    {
+      "id": "2026-12-02-02",
+      "title": "Orlík překladiště – horní a dolní voda (TED 835144-2026)",
+      "title_ko": "체코, 신규 테멜린 호기용 초대형 기자재 환적장 공사 발주 — 블타바강유역관리청, 오를리크 댐 상·하류 2억 760만 코루나, 접수 2027년 1월 15일",
+      "title_en": "Czechia tenders heavy-component transhipment works at the Orlík dam for the new Temelín units (TED 835144-2026)",
+      "source": "TED (EU 공공조달)",
+      "url": "https://ted.europa.eu/en/notice/835144-2026/pdf",
+      "published": "2026-12-01",
+      "category": "large",
+      "countries": [
+        "CZ"
+      ],
+      "importance": 3,
+      "language": "cs",
+      "summary_ko": "체코 국영 블타바강유역관리청(Povodí Vltavy, s.p.)이 12월 1일 TED에 공고 835144-2026을 올려, 테멜린 원전용 초대형 기자재(NTK) 환적장과 연결 인프라를 오를리크(Orlík) 댐 상류·하류 두 곳에 건설하는 공사를 발주했다. 추정·총액은 2억 760만 코루나, 입찰 접수 마감은 2027년 1월 15일 10시(CET)이며, 두 개의 별도 사업을 하나의 공공조달로 묶어 시행한다. 같은 사업의 환경영향평가 등록(STC2496, 'NJZ ETE 수송용 교통인프라 대책 준비 — 오를리크 상·하류')은 사업시행자를 블타바강유역관리청, 관할을 중앙보헤미아주로 적고 프르지브람군 보호스티체·솔레니체를 대상지로 명시했으며, 2022년 7월 22일 추가 환경영향평가 불요로 종결됐다.",
+      "summary_en": "The Czech state river-basin enterprise Povodí Vltavy published TED notice 835144-2026 on 1 December, tendering construction of transhipment areas and connecting infrastructure for oversized heavy components bound for the Temelín nuclear plant, at both the upper and lower water of the Orlík dam. The estimated and total value is CZK 207,600,000 and tenders are due by 10:00 CET on 15 January 2027, with two separate schemes executed as a single contract. The matching environmental screening record (STC2496, covering transport-infrastructure measures for component delivery to the new Temelín units) names Povodí Vltavy as developer, the Central Bohemian Region as competent authority and the municipalities of Bohostice and Solenice in the Příbram district, and was closed on 22 July 2022 with no full EIA required.",
+      "sales_note": "두코바니에 집중돼 있던 체코 원자력 발주가 테멜린 신규 호기 쪽에서도 물리적 준비 단계로 넘어갔다는 첫 조달 증거다. 역무 자체는 하천 환적장 토목이라 당사 입찰 대상으로 보기 어렵지만, 초대형 기자재 반입 경로가 지금 발주된다는 것은 테멜린 신규 호기의 기자재 인도 시점을 역산할 수 있는 일정 지표가 된다.",
+      "sales_note_en": "This is the first procurement evidence that Czech nuclear spending, concentrated on Dukovany until now, has reached physical preparation for the new Temelín units as well. The work itself - river transhipment civil works - is not a realistic bid target for us, but the fact that the heavy-component delivery route is being tendered now gives a schedule marker from which component delivery dates for the new Temelín units can be worked back.",
+      "related": [
+        "https://portal.cenia.cz/eiasea/detail/EIA_STC2496?lang=en"
+      ],
+      "region": "overseas"
+    },
+    {
+      "id": "2026-12-02-03",
+      "title": "Seventh unit at Tianwan site commissioned",
+      "title_ko": "중국 톈완 7호기(VVER-1200, 1,100MWe 순출력) 100시간 연속운전 완료 — 상업운전 조건 충족, 8호기는 2027년 예정",
+      "title_en": "Seventh unit at China's Tianwan site completes commissioning run",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+      "published": "2026-12-01",
+      "category": "large",
+      "countries": [
+        "CN"
+      ],
+      "importance": 2,
+      "summary_ko": "중국핵공업집단(CNNC)은 톈완 7호기가 12월 1일 100시간 연속운전을 마쳐 상업운전 조건을 충족했다고 밝혔다. 러시아 설계 VVER-1200 노형으로 순출력 1,100MWe이며, 2021년 5월 착공해 9월 말 최소제어출력에서 자립연쇄반응에 도달했고 10월 8일 계통에 연결됐다. 운영사는 장쑤핵전유한공사(CNNC 50%·중국전력투자집단 30%·장쑤궈신그룹 20%)이고, 1~4호기는 러시아 VVER·5~6호기는 ACPR1000이며 8호기는 고온기능시험과 초기 장전을 마쳐 2027년 상업운전이 예정돼 있다.",
+      "summary_en": "CNNC says Tianwan 7 completed a 100-hour trial run on 1 December and now meets the conditions for commercial operation. The Russian-designed VVER-1200 has a net output of 1,100 MWe; construction began in May 2021, the unit reached a self-sustaining chain reaction at minimum controllable power in late September and was connected to the grid on 8 October. The operator is Jiangsu Nuclear Power Company - CNNC 50%, China Power Investment Corporation 30% and Jiangsu Guoxin Group 20% - and with units 1-4 Russian VVERs and 5-6 ACPR1000s, unit 8 has completed hot tests and initial fuel load for commercial operation in 2027.",
+      "sales_note": "착공(2021년 5월)에서 계통연결까지 약 5년 5개월로, 러시아 노형을 중국 현지에서 짓는 공기가 다시 확인됐다. 공기·비용을 다투는 제3국 입찰에서 상대 레퍼런스로 인용될 수치이므로 당사 실적 비교표에 반영할 필요가 있다.",
+      "sales_note_en": "About five years and five months from first construction to grid connection, reconfirming the schedule achievable for a Russian design built in China. It is a figure competitors will cite in third-country bids fought on schedule and cost, and should be reflected in our own reference comparisons.",
+      "region": "overseas",
+      "language": "en"
+    },
+    {
+      "id": "2026-12-02-04",
+      "title": "First criticality for Indian plant",
+      "title_ko": "인도 라자스탄 8호기(700MWe 국산 PHWR) 11월 30일 03시 35분 최초 임계 — 가동 원자로 25기·설비용량 9,480MW로",
+      "title_en": "India's Rajasthan 8 reaches first criticality",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
+      "published": "2026-12-01",
+      "category": "large",
+      "countries": [
+        "IN"
+      ],
+      "importance": 2,
+      "summary_ko": "인도원자력발전공사(NPCIL)는 라자스탄주 라와트바타의 라자스탄 원자력 8호기(RAPP-8)가 11월 30일 03시 35분 최초 임계에 도달했다고 발표했다. 인도가 자체 설계한 700MWe급 가압중수로(PHWR)로, 상업운전은 3월 31일로 끝나는 현 회계연도 안에 목표한다. 이로써 인도의 가동 원자로는 25기·설비용량 9,480MW가 됐으며, 같은 부지의 7호기는 2024년 9월 최초 임계·2025년 3월 계통연결 후 전출력에 도달해 있다.",
+      "summary_en": "NPCIL says unit 8 of the Rajasthan Atomic Power Project at Rawatbhata reached first criticality at 03:35 on 30 November. The Indian-designed 700 MWe pressurised heavy water reactor is targeted to enter commercial operation within the financial year ending 31 March. India's fleet now stands at 25 operating reactors and 9,480 MW of installed capacity; the neighbouring unit 7 first went critical in September 2024, was grid-connected in March 2025 and has since reached full power.",
+      "sales_note": "인도는 국산 700MWe PHWR 연속 건설로 자체 공급망을 키우는 중이어서, 대형 노형 수출 대상으로는 당분간 열리지 않는 시장이다. 반면 기자재·설계용역 단위 참여 여지는 남아 있으므로 노형 수주가 아닌 패키지 공급 관점에서 추적하는 편이 현실적이다.",
+      "sales_note_en": "India is scaling its own supply chain through serial construction of the domestic 700 MWe PHWR, so the market is unlikely to open to large-reactor exports for some time. Component and design-service packages remain the realistic avenue, and the market is better tracked on that basis than as a reactor-sales target.",
+      "region": "overseas",
+      "language": "en"
+    },
+    {
+      "id": "2026-12-02-05",
+      "title": "INL to support Bluecore reactor testing and development",
+      "title_ko": "美 아이다호국립연구소, 블루코어에너지 바지선형 원전 'Nautilus' 시험·개발 지원 — 초기 10MWe, 4.95% 농축 LEU, 임계 실증 예정",
+      "title_en": "Idaho National Laboratory to support Bluecore's floating reactor testing",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/inl-to-support-bluecore-reactor-testing-development",
+      "published": "2026-12-01",
+      "category": "smr",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "summary_ko": "캘리포니아 롱비치항에 본사를 둔 블루코어에너지가 아이다호국립연구소(INL) 및 산하 국립원자로혁신센터(NRIC)와 파트너십을 맺고, 바지선에 싣는 소형 경수로 'Nautilus 부유식 원전'의 시험·개발을 추진한다. 초기 시스템은 10MWe이며 연료는 U-235 4.95% 농축 육불화우라늄 기반 저농축우라늄으로 수년간 1회 장전 운전을 설계 목표로 한다. 회사는 6월 미국선급협회(ABS) 개념승인, 9월 NRC 규제협의계획 제출, 10월 품질보증계획서 제출(심사 접수)과 저농축우라늄 확보를 거쳤고, 우라늄은 INL에 보관한 뒤 향후 연료 장전 시험과 임계 실증을 수행할 계획이나 일정과 사업비는 공개되지 않았다.",
+      "summary_en": "Bluecore Energy, headquartered at the Port of Long Beach in California, has partnered with Idaho National Laboratory and its National Reactor Innovation Center to test and develop the Nautilus Floating Nuclear Power Plant, small modular water-cooled reactors mounted on barges. The initial system is 10 MWe, fuelled with low-enriched uranium supplied as UF6 enriched to 4.95% U-235 and designed to be fuelled once for years of operation. The company received ABS Approval in Principle in June, submitted a Regulatory Engagement Plan to the NRC in September and a Quality Assurance Program Description in October - since accepted for review - and announced its LEU purchase the same month; the uranium is to be held at INL ahead of fuelled testing and a criticality demonstration, with no dates or funding figures disclosed.",
+      "sales_note": "해상·부유식 원전이 선급 개념승인과 국립연구소 시험 인프라를 묶는 경로로 굳어지고 있다. 조선·해양 역무와 원자력 역무가 만나는 구간이어서 국내 조선사와의 협업 구도에서 참고할 사례이나, 아직 설계 인허가 전 단계라 발주 기회로 보기에는 이르다.",
+      "sales_note_en": "Marine and floating nuclear is consolidating around a route that pairs class-society approval in principle with national-laboratory test infrastructure. It is a useful reference for teaming with Korean shipbuilders where marine and nuclear scopes meet, but at pre-licensing stage it is too early to treat as an order opportunity.",
+      "region": "overseas",
+      "language": "en"
+    },
+    {
+      "id": "2026-12-02-06",
+      "title": "India's Kaiga-1 Nuclear Plant Returns To Grid After Major Refurbishment",
+      "title_ko": "[새 사실] 인도 카이가 1호기(220MWe PHWR), 607일 개보수 마치고 11월 29일 13시 58분 계통 복귀 — 냉각재채널·급수관 교체로 수명 연장",
+      "title_en": "India's Kaiga 1 back on the grid after a 607-day refurbishment",
+      "source": "NucNet",
+      "url": "https://www.nucnet.org/news/india-s-kaiga-1-nuclear-plant-returns-to-grid-after-major-refurbishment-12-2-2026",
+      "published": "2026-12-01",
+      "category": "large",
+      "countries": [
+        "IN"
+      ],
+      "importance": 1,
+      "summary_ko": "직전 회차에서 임계 도달까지만 확인됐던 건으로, 계통 복귀가 추가 확인됐다. 인도원자력발전공사(NPCIL)는 카르나타카주 카이가 1호기를 11월 29일 현지시각 13시 58분 계통에 연결했다고 밝혔다. 220MW 가압중수로로 2025년 4월 1일 냉각재채널·급수관 교체와 노후화 관리를 포함한 개보수를 위해 정지했으며, 총 607일 만에 복귀해 운전수명 연장을 목표로 한다.",
+      "summary_en": "New detail on an item previously reported only as far as criticality: NPCIL says Kaiga unit 1 in Karnataka was synchronised to the grid at 13:58 local time on 29 November. The 220 MW pressurised heavy water reactor was shut down on 1 April 2025 for replacement of coolant channels and feeder pipes along with modernisation and ageing-management work intended to extend its operating life, returning after 607 days.",
+      "sales_note": "대규모 개보수 공기 607일이라는 실측치가 나왔다. 계속운전·설비개선 입찰에서 공기 산정의 비교값으로 쓸 수 있다.",
+      "sales_note_en": "A measured 607-day duration for a major refurbishment outage, usable as a comparison point when estimating schedules in continued-operation and plant-improvement bids.",
+      "region": "overseas",
+      "language": "en"
+    },
+    {
+      "id": "2026-12-02-07",
+      "title": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module",
+      "title_ko": "ITER, 9개 토카막 모듈 중 7번째 설치 — 약 1,400톤 현수하중·좌우 여유 약 5cm, 기설치 모듈 사이 삽입은 최초",
+      "title_en": "ITER installs its seventh tokamak module in a 1,400-tonne lift",
+      "source": "NucNet",
+      "url": "https://www.nucnet.org/news/iter-completes-most-challenging-lift-yet-with-1-400-tonne-tokamak-module-11-1-2026",
+      "published": "2026-11-30",
+      "category": "policy",
+      "countries": [
+        "INT",
+        "FR"
+      ],
+      "importance": 1,
+      "summary_ko": "프랑스에 건설 중인 220억 유로(239억 달러) 규모 국제핵융합실험로(ITER)에서 9개 토카막 모듈 중 7번째가 설치돼, 토러스형 노심 구성품 중 2개만 남았다. 5층 높이 모듈을 이미 설치된 두 모듈 사이에 밀어 넣은 것은 ITER에서 처음이며, 인양장비를 포함한 현수하중은 약 1,400톤, 좌우 여유는 약 5cm였다.",
+      "summary_en": "The seventh of nine tokamak modules has been installed at the EUR 22 billion (USD 23.9 billion) ITER fusion project in France, leaving two segments of the torus-shaped core to go. It was the first time at ITER that a five-storey-tall module was manoeuvred into place between two previously installed modules, with a suspended load of nearly 1,400 tonnes including the lifting rig and clearances of about 5 cm on either side.",
+      "sales_note": "",
+      "sales_note_en": "",
+      "region": "overseas",
+      "language": "en"
+    },
+    {
+      "id": "2026-12-02-08",
+      "region": "domestic",
+      "language": "ko",
+      "title": "한전원자력연료, 바라카 원전에 핵연료 6주기 추가 공급 확인 — 초기 12주기 설계·제작에 이어, 개량연료 인허가 지원도",
+      "title_ko": "한전원자력연료, 바라카 원전에 핵연료 6주기 추가 공급 확인 — 초기 12주기 설계·제작에 이어, 개량연료 인허가 지원도",
+      "title_en": "KEPCO Nuclear Fuel to supply six more fuel cycles for Barakah",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/korea-to-supply-more-nuclear-fuel-for-barakah",
+      "published": "2026-12-01",
+      "category": "fuel",
+      "countries": [
+        "KR",
+        "AE"
+      ],
+      "importance": 3,
+      "summary_ko": "한전원자력연료(KNF)가 아랍에미리트 바라카 원전에 핵연료 6주기를 추가 공급하기로 확인됐다. KNF는 한전이 이끄는 주계약 컨소시엄의 일원으로 초기 12주기 연료를 설계·제작했으며, 이번 추가 공급과 함께 기존 연료 설계·엔지니어링 업무를 계속하고 바라카에 자사 개량연료 설계를 도입하기 위한 인허가 완료를 에미리트원자력공사(ENEC)와 함께 지원한다. 계약금액·공급기간·공급 집합체 수와 체결일은 공개되지 않았다.",
+      "summary_en": "KEPCO Nuclear Fuel has confirmed it will supply an additional six cycles of fuel to the Barakah plant in the UAE. KNF, part of the KEPCO-led prime contractor consortium, designed and manufactured the initial 12 cycles; alongside the new supply it will continue existing fuel design and engineering work and support ENEC in completing licensing for a possible introduction of its advanced fuel design at Barakah. No contract value, duration, assembly count or signing date was disclosed.",
+      "sales_note": "바라카는 노형 수출 이후 연료·엔지니어링이 수십 년간 이어지는 후속 매출 구조를 보여주는 레퍼런스다. 특히 개량연료 설계의 현지 인허가를 발주처와 함께 추진한다는 점은, 당사가 해외 사업 제안에서 '건설 이후 운영단계 공급 지속성'을 입증할 때 인용할 수 있는 실적이다. 다만 ENEC이 2025년 7월 프라마톰과 연료·엔지니어링 계약을 맺고 2024년 1월 자국 내 연료 제조시설 입찰을 띄운 상태라, 연료 공급은 단독 구조가 아니라 복수 공급 구도로 굳어지고 있다.",
+      "sales_note_en": "Barakah demonstrates the decades of follow-on fuel and engineering revenue that can follow a reactor export. That KNF is pursuing local licensing of its advanced fuel design together with the owner is a credential we can cite when arguing continuity of supply beyond construction. It is worth noting, though, that ENEC signed a fuel and engineering agreement with Framatome in July 2025 and tendered a domestic fuel fabrication facility in January 2024, so Barakah's fuel supply is settling into a multi-supplier structure rather than a sole one.",
+      "related": [
+        "https://www.world-nuclear-news.org/articles/framatome-to-supply-nuclear-fuel-to-uaes-barakah-plant"
+      ]
+    },
+    {
+      "id": "2026-12-02-09",
+      "region": "domestic",
+      "language": "ko",
+      "title": "외교부, 2026년도 재외공관장회의 「원자력 및 방산 분야 중점의제 전략회의」 개최",
+      "title_ko": "외교부, 재외공관장회의서 원자력·방산 중점의제 전략회의 — 수원국별 맞춤 수주전략·수출금융·범정부 지원체계 논의, 체코·UAE 대사 참석",
+      "title_en": "Korea's foreign ministry convenes a nuclear and defence export strategy session with its ambassadors",
+      "source": "정책브리핑(korea.kr) — 외교부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791846",
+      "published": "2026-12-01",
+      "category": "policy",
+      "countries": [
+        "KR",
+        "CZ",
+        "AE"
+      ],
+      "importance": 2,
+      "summary_ko": "외교부는 12월 1일 오후 서울 외교부 청사에서 2026년도 재외공관장회의의 일환으로 「원자력 및 방산 분야 중점의제 전략회의」를 열었다. 외교전략정보본부장 주재로 재외공관장들과 국방부·방위사업청 관계자, 원자력 산업계 협회가 참석했고, 협회가 세계 원전시장 전망과 주요국 수출 동향을 발표한 뒤 한국 원전의 경쟁력과 주요 수주 성공 요인을 논의했다. 참석자들은 수원국별 맞춤형 수주전략, 수출금융 강화, 범정부 지원체계 보강이 필요하다는 데 의견을 모았으며, 체코·UAE 주재 대사가 참석했다. 수출 목표치나 구체 사업명은 공개되지 않았다.",
+      "summary_en": "On the afternoon of 1 December the Ministry of Foreign Affairs held a strategy session on nuclear and defence industry priorities at its Seoul headquarters, as part of the 2026 Conference of Heads of Overseas Missions. Chaired by the Director-General for Diplomatic Strategy and Intelligence, it brought together heads of missions, officials from the defence ministry and the Defense Acquisition Program Administration, and a nuclear industry association, which presented the global market outlook and other countries' export trends before discussion turned to Korea's competitiveness and the factors behind its major contract wins. Participants converged on the need for bidding strategies tailored to each recipient country, stronger export financing and a reinforced whole-of-government support system; the ambassadors to Czechia and the UAE attended. No export targets or named projects were disclosed.",
+      "sales_note": "재외공관을 수주 지원의 '전진기지'로 쓰겠다는 방향이 회의체로 확인됐고, 체코·UAE 대사가 함께 앉은 구성은 현재 진행 사업 두 축을 그대로 반영한다. 수출금융 강화가 의제에 오른 만큼, 당사가 참여하는 사업의 금융 애로는 공관 경로로 제기할 창구가 열려 있다고 볼 수 있다.",
+      "sales_note_en": "The intent to use overseas missions as forward bases for order support is now embedded in a standing forum, and the presence of the ambassadors to Czechia and the UAE mirrors the two live export tracks. With export financing on the agenda, financing obstacles on projects we are involved in have a channel through the missions."
+    }
+  ]
+}

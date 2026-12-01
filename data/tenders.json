@@ -1,15 +1,8 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
   "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
   "tenders": [
-    {
-      "title": "네덜란드 덴헬더르 지자체 — 관내 SMR 도입 타당성 시장조사(PMC)",
-      "portal": "TED",
-      "notice_no": "731770-2026",
-      "deadline": "2026-12-01",
-      "url": "https://ted.europa.eu/en/notice/731770-2026/pdf"
-    },
     {
       "country": "RO",
       "buyer": "Societatea Nationala NUCLEARELECTRICA S.A.",
@@ -583,6 +576,19 @@
       "published": "2026-12-01",
       "deadline": "2027-01-14",
       "url": "https://ted.europa.eu/en/notice/834730-2026/pdf"
+    },
+    {
+      "country": "CZ",
+      "buyer": "Povodí Vltavy, s.p. (체코 국영 블타바강유역관리 기업)",
+      "title": "체코 블타바강유역관리청 — 테멜린 신규 호기(NJZ ETE)용 초대형 기자재 환적장 신설 (오를리크 댐 상·하류)",
+      "title_en": "Povodí Vltavy (Czechia) — construction of transhipment facilities for oversized heavy components for the new Temelín units, at the upper and lower water of the Orlík dam",
+      "scope": "테멜린 원전용 초대형 기자재(NTK) 환적장 및 연결 인프라를 오를리크 댐 상류·하류 두 곳에 건설하는 공사. 별도 2개 사업을 하나의 공공조달로 묶어 시행한다.",
+      "scope_en": "Construction works to build transhipment areas and connecting infrastructure for oversized heavy components bound for the Temelín nuclear plant, at both the upper and lower water of the Orlík dam; two separate schemes are let as a single contract.",
+      "published": "2026-12-01",
+      "portal": "TED",
+      "notice_no": "835144-2026",
+      "deadline": "2027-01-15",
+      "url": "https://ted.europa.eu/en/notice/835144-2026/pdf"
     }
   ]
 }

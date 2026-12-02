@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-03",
+  "run_started": "2026-12-03T08:04:19+09:00",
+  "run_finished": "2026-12-03T08:35:00+09:00",
+  "run_minutes": 30.7,
+  "articles": 17,
+  "by_region": {
+    "overseas": 14,
+    "domestic": 3
+  },
+  "by_importance": {
+    "3": 2,
+    "2": 11,
+    "1": 4
+  },
+  "detection_lag_hours": {
+    "median": 23.1,
+    "max": 23.1,
+    "n": 17
+  },
+  "sources_ok": [
+    "World Nuclear News (RSS)",
+    "NucNet (RSS)",
+    "IAEA Top News (RSS)",
+    "POWER Magazine (RSS)",
+    "UK DESNZ gov.uk (Atom)",
+    "더트래커 (RSS)",
+    "더구루 (RSS, 기간 내 원자력 항목 0건)",
+    "ANS Nuclear Newswire (목록 페이지)",
+    "정책브리핑 korea.kr (원전·SMR·원자력·체코 4회 검색)",
+    "산업통상부 motir.go.kr (보도자료 목록·본문)",
+    "한국수력원자력 보도자료 게시판",
+    "한국전력 보도·설명자료",
+    "전기신문 (목록)",
+    "에너지데일리 (목록·본문)",
+    "TED 검색 API (발주처명 68개 + FT~ 18개 용어)",
+    "UK Find a Tender OCDS API (12-02~03 전수 535건)",
+    "CanadaBuys 개방공고 CSV",
+    "현지어 검색 CZ·PL·SI·TR·JP(일부)·CN·RU/KZ/UZ"
+  ],
+  "sources_failed": [
+    {
+      "name": "Nuclear Engineering International RSS",
+      "reason": "HTTP 200이나 최신 항목이 2026-06-16자에 멈춤 — 기간 내 기사 0건. 출처 점검 필요"
+    },
+    {
+      "name": "ANS Nuclear Newswire RSS (https://www.ans.org/news/rss/)",
+      "reason": "404 — 목록 페이지(WebFetch)로 대체"
+    },
+    {
+      "name": "TED 공고 본문 (/pdf·/xml, 839111·837964·835771-2026)",
+      "reason": "202 빈 응답(3회 재시도 포함) — 검색 API 구조화 필드로 대체, 본문 미확인"
+    },
+    {
+      "name": "정책브리핑 korea.kr 보도자료 본문",
+      "reason": "본문이 렌더링되지 않아 제목·날짜만 노출 — 산업통상부 원문(motir.go.kr)으로 대체"
+    },
+    {
+      "name": "일본 현지어 검색 (asahi.com·nhk.or.jp)",
+      "reason": "크롤러 차단 도메인으로 allowed_domains 거부(400) — nikkei·denkishimbun·jaif로 축소 수행"
+    },
+    {
+      "name": "슬로바키아 현지어 검색 (hnonline.sk)",
+      "reason": "크롤러 차단 도메인으로 allowed_domains 거부(400)"
+    }
+  ],
+  "languages": {
+    "en": 9,
+    "ko": 3,
+    "it": 1,
+    "cs": 1,
+    "de": 1,
+    "sk": 1,
+    "bg": 1
+  }
+}

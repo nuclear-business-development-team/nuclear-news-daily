@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:05:00+09:00",
+  "period": {
+    "from": "2026-12-02",
+    "to": "2026-12-03"
+  },
+  "overview_ko": "미 의회가 에너지 인허가 개편법(BAAJA, H.R. 2347)을 최종 통과시켜 12월 3일 대통령 서명을 앞뒀다 — 쟁점이 없는 원자로 인허가 절차의 의무 청문이 심사 중인 신청까지 포함해 없어지고, 우라늄 농축시설은 인허가 전 일부 공사를 사업자 위험부담으로 할 수 있게 되며, 특정 NRC 인가는 신설 심사기한 적용에서 빠진다. 같은 날 미 에너지부는 원자력 생애주기 혁신캠퍼스 호스트 협정 대상을 유타·오클라호마·테네시 3개 주로 좁혔고(구속력 없음, 착공 목표 2027년), 부유식 원전 쪽에서는 오션애토믹스가 7,500만 달러 시드 투자와 함께 해군 원자로국과 연구협력을 맺어 블루코어에 이어 두 번째 정부기관 협력 사례가 됐다. 유럽에서는 헝가리 파크시 II 1호기가 기초 슬래브 타설(콘크리트 약 2만 5,000㎥·철근 약 8,000톤)을 끝냈고, 영국은 원자력 정책·규제 기술자문을 8년·1억 8,000만 파운드 기본협약으로 국립원자력연구소에 묶었다. 발주 쪽에서는 이탈리아 SOGIN이 카오르소 압력용기·내부구조물 해체 설계+공사 일괄 입찰(5,891만 유로)의 접수기한을 2027년 1월 22일로 5주 연장했고, 체코 ČEZ는 테멜린 부지에서 DN3400 차단밸브와 DN800 우회배관 개조를 설계·공급·설치 일괄로 공고했으며, 독일 BGE는 아세 II 725m 준위 방폐물 전량 회수의 인허가획득설계를 열었다. 영업 관점: 미국은 인허가 기간 가정을 다시 잡아야 하는 국면이고, 유럽은 설계와 공사를 한 계약자에게 묶어 주는 패키지가 연이어 나오고 있어 설계·시공 일괄 수행 역량을 전면에 세운 제안이 유리하다.",
+  "overview_en": "The US Congress gave final approval to the Bipartisan American Affordability and Jobs Act (H.R. 2347), due to be signed on 3 December: mandatory hearings in uncontested reactor licensing proceedings disappear, including for applications already under review; uranium enrichment facilities may begin certain construction before licensing at the developer's risk; and specified NRC authorisations are exempted from the new review deadlines. The same week, DOE narrowed its Nuclear Lifecycle Innovation Campus host states to Utah, Oklahoma and Tennessee (non-binding, with groundbreaking targeted for 2027), and Ocean Atomics paired $75 million in seed funding with a research collaboration with Naval Reactors, the second government tie-up for floating nuclear after Bluecore. In Europe, Hungary's Paks II unit 1 completed its foundation slab (about 25,000 m3 of concrete and 8,000 tonnes of steel), and the UK tied its nuclear policy and regulatory technical advice to the National Nuclear Laboratory under an eight-year, GBP 180 million framework. On the procurement side, Italy's SOGIN pushed the deadline for its EUR 58.9 million Caorso vessel and internals design-and-dismantling tender back five weeks to 22 January 2027, CEZ tendered DN3400 shut-off valves and a new DN800 bypass at the Temelin site as a single design-supply-install package, and Germany's BGE opened permit-application planning for full waste retrieval from the 725 m level of Asse II. Sales angle: US licensing-duration assumptions need to be rebuilt, while Europe keeps issuing packages that bundle design with construction under one contractor - favouring proposals that lead with combined design-and-build capability.",
+  "domestic_overview_ko": "박동일 산업통상부 차관이 12월 2일 제3차 한수원 체코사업 추진계획 점검회의를 열어, 12월 10~11일 하블리체크 체코 제1부총리 방한 대응방안과 신규 시공사 선정 현황, 시공 업무 연속성 확보 현황을 점검했다 — 11월 24~27일 한수원 사업관리 부사장의 체코 출장으로 사업 정상 추진에 대한 체코 측 신뢰를 확인했다고 보고됐고, 차관은 신속·공정·투명한 선정과 역량 있는 시공사 선정을 함께 주문하며 방한 기간 중 양국 원자력업계 비즈니스 행사 준비를 지시했다. 수출 쪽에서는 한국원자력연구원·㈜미래와도전 컨소시엄이 12월 2일 요르단원자력위원회와 요르단 연구용원자로(JRTR) 중성자변환도핑(NTD) 시설 구축 본계약을 맺어, 2010년 수출한 JRTR에서 16년 만의 후속 사업을 확보했다(6인치 2기·8인치 1기, 36개월, 계약금액 비공개). 공급망에서는 에너지기술평가원이 11월 30일 창원에 'SMR 로봇활용 제작지원센터'를 착공했다(총사업비 323억원·국비 97억원, 2028년 완공). 영업 관점: 두코바니는 12월 10~11일 체코 제1부총리 방한이 올해 마지막 분기점이고, 요르단 후속 수주는 '연구로 수출이 수명주기 동안 후속 물량을 만든다'는 레퍼런스로 중동·동남아 제안에 바로 쓸 수 있다.",
+  "domestic_overview_en": "Vice Minister Park Dong-il chaired the third review of KHNP's Czech project implementation plan on 2 December, covering preparations for Czech First Deputy Prime Minister Havlicek's 10-11 December visit to Korea, the status of selecting a new construction contractor, and continuity of construction-related work. KHNP reported that its executive vice president for project management secured Czech confidence that the project is on track during a 24-27 November trip, and the vice minister called for a fast, fair and transparent selection that still picks a capable builder, instructing officials to prepare a business event for both countries' nuclear industries during the visit. On exports, a consortium of KAERI and Mirae & Challenge signed the main contract with the Jordan Atomic Energy Commission on 2 December to build neutron transmutation doping facilities at the Jordan Research and Training Reactor - follow-on work 16 years after the JRTR was exported in 2010 (two six-inch and one eight-inch units, 36 months, value undisclosed). In the supply chain, KETEP broke ground in Changwon on 30 November on an SMR robotic manufacturing support centre (KRW 32.3 billion total, KRW 9.7 billion government-funded, due 2028). Sales angle: for Dukovany the Czech First Deputy Prime Minister's 10-11 December visit is the last decision point of the year, and the Jordan follow-on is immediately usable in Middle East and Southeast Asia proposals as evidence that a research reactor export generates further work across its lifecycle.",
+  "countries_pulse": [
+    {
+      "country": "US",
+      "name_ko": "미국",
+      "name_en": "United States",
+      "stance": "expanding",
+      "signal": "인허가 제도 자체가 바뀌는 단계 — 무쟁점 원자로 인허가의 의무 청문을 없애는 법안이 의회를 통과해 12월 3일 서명 예정이고, 에너지부는 원자력 생애주기 혁신캠퍼스 호스트 주를 3곳으로 좁혔다",
+      "signal_en": "The licensing regime itself is changing: a bill removing mandatory hearings in uncontested reactor proceedings cleared Congress and is due to be signed on 3 December, and DOE narrowed its Nuclear Lifecycle Innovation Campus host states to three",
+      "article_ids": [
+        "2026-12-03-01",
+        "2026-12-03-04",
+        "2026-12-03-05",
+        "2026-12-03-07"
+      ]
+    },
+    {
+      "country": "GB",
+      "name_ko": "영국",
+      "name_en": "United Kingdom",
+      "stance": "expanding",
+      "signal": "정부가 원자력 정책·규제 기술자문을 8년·1억 8,000만 파운드 기본협약으로 국립원자력연구소에 묶었고, 입지기준 개편 근거용역도 같은 기관에 돌아갔다",
+      "signal_en": "The government tied its nuclear policy and regulatory technical advice to the National Nuclear Laboratory under an eight-year, GBP 180 million framework, and the siting-criteria evidence study went to the same body",
+      "article_ids": [
+        "2026-12-03-02",
+        "2026-12-03-14",
+        "2026-12-03-15"
+      ]
+    },
+    {
+      "country": "CZ",
+      "name_ko": "체코",
+      "name_en": "Czechia",
+      "stance": "expanding",
+      "signal": "테멜린 쪽 발주가 이어져 대구경 차단밸브·우회배관 개조가 설계+공급+설치 일괄로 나왔고, 두코바니는 12월 10~11일 체코 제1부총리 방한을 앞두고 있다",
+      "signal_en": "Procurement at Temelin continues, with large-bore valve and bypass modifications tendered as a single design-supply-install package, while Dukovany awaits the Czech First Deputy Prime Minister's 10-11 December visit to Korea",
+      "article_ids": [
+        "2026-12-03-08",
+        "2026-12-03-16"
+      ]
+    },
+    {
+      "country": "HU",
+      "name_ko": "헝가리",
+      "name_en": "Hungary",
+      "stance": "steady",
+      "signal": "파크시 II 1호기 기초 슬래브 타설을 끝내 물리적 공정은 계획대로 나아갔으나, 새 정부의 계약 재검토 결론이 아직 남아 있다",
+      "signal_en": "Paks II unit 1 completed its foundation slab, keeping physical progress on plan, but the new government's review of the contracts has yet to conclude",
+      "article_ids": [
+        "2026-12-03-03"
+      ]
+    },
+    {
+      "country": "IT",
+      "name_ko": "이탈리아",
+      "name_en": "Italy",
+      "stance": "expanding",
+      "signal": "해체 쪽에서 카오르소 압력용기·내부구조물 설계+공사 일괄 입찰(5,891만 유로)의 접수기한을 2027년 1월 22일로 5주 늦췄다",
+      "signal_en": "On the decommissioning side, the deadline for the EUR 58.9 million Caorso vessel and internals design-and-works tender was pushed back five weeks to 22 January 2027",
+      "article_ids": [
+        "2026-12-03-06"
+      ]
+    },
+    {
+      "country": "SK",
+      "name_ko": "슬로바키아",
+      "name_en": "Slovakia",
+      "stance": "steady",
+      "signal": "신규 호기 논의와 별개로 가동 VVER-440 안전등급 주기기 재투자가 이어져, 제어봉구동장치 40대를 1,875만 유로에 계약했다",
+      "signal_en": "Separately from the new-unit debate, reinvestment in safety-class primary equipment on the operating VVER-440 fleet continues, with 40 control rod drives contracted for EUR 18.75 million",
+      "article_ids": [
+        "2026-12-03-10"
+      ]
+    },
+    {
+      "country": "CN",
+      "name_ko": "중국",
+      "name_en": "China",
+      "stance": "expanding",
+      "signal": "2023년 11월 착공한 쉬다바오 1호기(CAP1000)가 주제어실 부분 사용 단계에 들어가 AP1000 계열 공기 실적이 또 하나 쌓였다",
+      "signal_en": "Xudabao 1 (CAP1000), which started construction in November 2023, reached control-room partial usability, adding another data point to China's build-duration record on the AP1000 family",
+      "article_ids": [
+        "2026-12-03-11"
+      ]
+    },
+    {
+      "country": "DE",
+      "name_ko": "독일",
+      "name_en": "Germany",
+      "stance": "retreating",
+      "signal": "발주는 해체·처분에 한정 — 아세 II 갱도 725m 준위 방폐물 전량 회수를 위한 인허가획득설계·실시설계를 공고했다",
+      "signal_en": "Procurement remains confined to decommissioning and disposal: BGE tendered permit-application and execution planning for the full retrieval of waste from the 725 m level of the Asse II mine",
+      "article_ids": [
+        "2026-12-03-09"
+      ]
+    },
+    {
+      "country": "BG",
+      "name_ko": "불가리아",
+      "name_en": "Bulgaria",
+      "stance": "steady",
+      "signal": "코즈로두이 5호기 노내 정보감시계통을 687만 유로에 교체하기로 해, 정격 104% 출력운전을 위한 계측 선행 투자가 확인됐다",
+      "signal_en": "Kozloduy 5 will replace its in-core information monitoring system for EUR 6.88 million, confirming instrumentation investment ahead of operation at up to 104% of nominal power",
+      "article_ids": [
+        "2026-12-03-12"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump",
+      "title_ko": "미 의회, 에너지 인허가 개편법 최종 통과 — 무쟁점 원자로 인허가의 의무 청문 폐지·농축시설 사전공사 허용, 12월 3일 서명 예정",
+      "title_en": "Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump",
+      "source": "POWER Magazine",
+      "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
+      "published": "2026-12-02",
+      "category": "policy",
+      "countries": [
+        "US"
+      ],
+      "importance": 3,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "미 하원이 12월 1일 상원 수정안에 249대 176으로 동의해 '초당적 미국 적정부담·일자리법(BAAJA, H.R. 2347)'의 의회 절차가 끝났다. 상원은 11월 18일 대체수정안(SA 6883)을 69대 27로, 11월 19일 본안을 62대 33으로 통과시켰다. 원자력 조항으로는 ▲쟁점이 없는 원자로 인허가 절차의 의무 청문 폐지(심사 중인 신청 포함, 당사자의 청문 요구권은 유지) ▲우라늄 농축시설의 인허가 전 일부 공사를 사업자 위험부담으로 허용 ▲원자력시설·핵물질·방폐물 처분에 관한 특정 NRC 인가를 신설된 90·120일 및 1년 기한 적용에서 제외하는 내용이 담겼다. 기존 NEPA 1·2년 심사기한과 신설 45일 결정기록 요건은 그대로 적용되며, 백악관 관계자에 따르면 대통령 서명은 12월 3일로 예정돼 있다.",
+      "summary_en": "The US House voted 249-176 on 1 December to concur in the Senate amendment to the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), completing congressional action. The Senate had adopted the substitute (SA 6883) 69-27 on 18 November and passed the amended bill 62-33 on 19 November. For nuclear, the act removes mandatory hearings in uncontested reactor licensing proceedings, including pending applications, while leaving parties free to request a hearing; permits certain construction at uranium enrichment facilities before licensing, at the developer's own risk; and exempts specified NRC authorisations for nuclear facilities, materials and waste disposal from the new 90- and 120-day and one-year deadlines. Existing one- and two-year NEPA review deadlines and a new 45-day record-of-decision requirement still apply. A White House official said the president is expected to sign on 3 December.",
+      "sales_note": "미국 신규 원전 인허가의 최대 일정 리스크였던 의무 청문 단계가 제도적으로 빠진다. 심사 중인 신청에도 소급 적용되므로 대미 투자 원전 구도에서 거론되는 AP1000·APR1400 모두 인허가 기간 가정을 다시 잡을 수 있고, 농축시설 사전공사 허용은 연료 공급망 참여 검토 시 일정 전제를 앞당길 근거가 된다. 다만 당사자의 청문 요구권은 남아 있어 쟁점화된 사업까지 단축되는 것은 아니다.",
+      "sales_note_en": "The mandatory-hearing step, the single biggest schedule risk in US new-build licensing, is removed by statute and applies to applications already under review - so licensing-duration assumptions for both AP1000 and APR1400 in the Korea-US investment framework can be revisited. Allowing pre-licence construction at enrichment plants similarly pulls forward schedule assumptions for fuel-supply-chain participation. Parties can still request a hearing, however, so contested projects will not see the same gain.",
+      "id": "2026-12-03-01"
+    },
+    {
+      "title": "DESNZ UKNNL Framework (contract award notice 113962-2026)",
+      "title_ko": "영국 에너지안보탄소중립부, 국립원자력연구소와 8년·1억 8,000만 파운드 기술자문 기본협약 수의계약 — 2027년 1월 1일~2034년 12월 31일",
+      "title_en": "UK DESNZ awards eight-year, GBP 180 million technical framework to National Nuclear Laboratory",
+      "source": "UK Find a Tender 113962-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/113962-2026",
+      "published": "2026-12-02",
+      "category": "policy",
+      "countries": [
+        "GB"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "영국 에너지안보탄소중립부(DESNZ)가 국립원자력연구소(NNL)에 'DESNZ UKNNL 기본협약'을 수의계약으로 발주한 낙찰공고를 12월 2일 공표했다. 계약금액은 부가세 제외 1억 8,000만 파운드(총액 2억 1,600만 파운드), 계약기간은 2027년 1월 1일부터 2034년 12월 31일까지 8년이며 낙찰일은 11월 18일이다. 공고는 발주 목적으로 정책 의사결정 근거 제공, 안전·핵물질 방호를 담보하는 규제체계 운영 지원, 국내외 파트너와의 협력을 들었다.",
+      "summary_en": "DESNZ published a contract award notice on 2 December for the 'DESNZ UKNNL Framework', directly awarded to the National Nuclear Laboratory. The value is GBP 180 million excluding VAT (GBP 216 million gross) over eight years, from 1 January 2027 to 31 December 2034, with an award date of 18 November. The notice states the framework is to underpin evidence-based policy decisions, support an effective regulatory regime for safe and safeguarded nuclear generation, and sustain domestic and international partnerships.",
+      "sales_note": "영국이 원자력 정책·규제 기술자문을 8년 단위로 국립연구소에 묶었다는 뜻이다. 영국 선단형 SMR·신규 대형원전 사업에서 발주처·정부 측 기술검토의 창구가 NNL로 사실상 고정되므로, 영국 입찰 제안서의 기술 논증은 NNL이 쓰는 평가 기준·방법론에 맞춰 준비하는 것이 유리하다.",
+      "sales_note_en": "The UK has locked its nuclear policy and regulatory technical advice into an eight-year framework with its national laboratory. NNL effectively becomes the standing technical reviewer on the government side for fleet SMR and new large-build programmes, so technical arguments in UK bids are best framed against the assessment criteria and methodologies NNL uses.",
+      "id": "2026-12-03-02"
+    },
+    {
+      "title": "Concreting completed for Paks II unit's foundation",
+      "title_ko": "헝가리 파크시 II 1호기 기초 슬래브 콘크리트 타설 완료 — 약 2만 5,000㎥·철근 약 8,000톤, 평균 두께 3m",
+      "title_en": "Concreting completed for Paks II unit's foundation slab",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "HU",
+        "RU"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "헝가리 파크시 II 첫 호기(VVER-1200)의 기초 슬래브 콘크리트 타설이 끝났다. 콘크리트 약 2만 5,000㎥와 철근 약 8,000톤이 들어갔고 평균 두께는 3m로, 2026년 2월 초 착수해 11월 말 안전·보조건물 기초를 마지막으로 완료했다. 사업은 로사톰과 종합계약자 아톰스트로이엑스포트가 수행하며 2014년 정부간협정에 따라 러시아 국가차관 최대 100억 유로가 사업비의 80%를 조달한다. 계통연계 목표는 2030년대 초이고, 2026년 5월 발표된 새 정부의 파크시 II 계약 재검토는 수 주 내 결론이 날 전망이다.",
+      "summary_en": "Concreting of the foundation slab for the first Paks II unit (VVER-1200) in Hungary is complete, using about 25,000 m3 of concrete and about 8,000 tonnes of reinforcing steel at an average thickness of 3 metres. Work began in early February 2026 and finished at the end of November with the foundations for the safety and auxiliary buildings. Rosatom and general contractor Atomstroyexport are delivering the project, with a Russian state loan of up to EUR 10 billion covering 80% of the cost under a 2014 intergovernmental agreement. Grid connection is targeted for the beginning of the 2030s, and the contract review announced by the new government in May 2026 is expected to conclude within weeks.",
+      "sales_note": "EU 안에서 로사톰이 수행 중인 유일한 신규 대형원전이 물리적 공정의 1단계를 넘겼다. 체코·폴란드가 러시아를 배제한 상태에서 헝가리만 러시아 노형·러시아 금융으로 진도를 내고 있어, 동유럽 발주처가 공기·금융조건을 비교할 때의 기준점이 하나 더 생겼다는 점을 제안 논리에서 의식할 필요가 있다.",
+      "sales_note_en": "The only new large reactor Rosatom is building inside the EU has cleared its first major physical milestone. With Czechia and Poland excluding Russian supply, Hungary is the one case advancing on Russian technology and Russian finance, giving Eastern European buyers another reference point when comparing schedule and financing terms - worth anticipating in bid narratives.",
+      "id": "2026-12-03-03"
+    },
+    {
+      "title": "Ocean Atomics Attracts $75M in Capital and Links up with US Navy to Advance Maritime Nuclear",
+      "title_ko": "미 오션애토믹스, 7,500만 달러 시드 투자 유치·해군 원자로국과 연구협력 — 50MW 가압경수로 OAR-1, LEU 연료",
+      "title_en": "Ocean Atomics raises $75 million and signs research collaboration with US Navy on maritime nuclear",
+      "source": "POWER Magazine",
+      "url": "https://www.powermag.com/ocean-atomics-attracts-75m-in-capital-and-links-up-with-us-navy-to-advance-maritime-nuclear/",
+      "published": "2026-12-02",
+      "category": "smr",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "선박용 원자로 개발사 오션애토믹스가 스텔스를 벗고 7,500만 달러 시드 투자 유치를 공표했다(투자자 비공개). 동시에 해군 원자로국(Naval Reactors)과 해군시설·원정전투공병센터와 부유식 원전을 회복력 있는 전력원으로 검토하는 연구협력을 맺었다. 개발 노형 OAR-1은 50MW 가압경수로로, HALEU가 아닌 저농축우라늄을 써 기존 공급망을 그대로 쓴다는 점을 내세운다. 조립·정비·재장전을 위한 연안 '원자력 도크야드' 구상도 함께 제시했으며, 배치·건설 일정은 공표하지 않았다.",
+      "summary_en": "Ocean Atomics, emerging from stealth, announced $75 million in seed funding (investors not named) alongside a research collaboration with Naval Reactors and the Naval Facilities Engineering and Expeditionary Warfare Center on floating nuclear plants as a source of resilient power. Its OAR-1 design is a 50 MW pressurised water reactor fuelled with low-enriched uranium rather than HALEU, which the company presents as using the existing supply chain. It also set out a coastal 'nuclear dockyard' concept for assembly, maintenance and refuelling. No deployment or construction dates were given.",
+      "sales_note": "해상·부유식 원전이 같은 주에 블루코어(아이다호국립연구소 시험 지원)에 이어 두 번째로 정부기관과 공식 협력에 들어갔다. LEU를 쓰는 소형 PWR이라 조선·해양 기자재 공급망과 접점이 크고, 국내 조선·플랜트 기업과 묶어 기자재·모듈 공급을 제안할 수 있는 영역으로 추적 가치가 있다.",
+      "sales_note_en": "Maritime and floating nuclear picked up a second formal government tie-up in the same week, after Bluecore's testing support from Idaho National Laboratory. Because it is a small LEU-fuelled PWR, the overlap with shipbuilding and offshore equipment supply chains is large, making it worth tracking as a place to position Korean yards and plant suppliers for modules and components.",
+      "id": "2026-12-03-04"
+    },
+    {
+      "title": "DOE selects three states for NLIC host agreements",
+      "title_ko": "미 에너지부, 원자력 생애주기 혁신캠퍼스(NLIC) 호스트 협정 대상으로 유타·오클라호마·테네시 3개 주 선정 — 구속력 없는 단계",
+      "title_en": "DOE selects Utah, Oklahoma and Tennessee to draft NLIC host agreements",
+      "source": "ANS Nuclear Newswire",
+      "url": "https://www.ans.org/news/2026-12-02/article-8630/doe-selects-three-states-for-nlic-host-agreements/",
+      "published": "2026-12-02",
+      "category": "policy",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "미 에너지부 원자력국이 12월 1일 원자력 생애주기 혁신캠퍼스(NLIC) 호스트 협정을 체결할 주로 유타·오클라호마·테네시 3곳을 고르겠다고 밝혔다. 에너지부는 이번 선정이 해당 주에 캠퍼스를 짓겠다는 구속력 있는 약속은 아니라고 단서를 달았다. 7월 양해각서를 맺은 5개 최종후보 가운데 아이다호와 루이지애나는 제외됐고, 아이다호 주지사실은 에너지부와 협의를 계속하고 있다고 밝혔다. 에너지부는 현재 검토 중인 다른 주는 없다고 했으며 NLIC 부지 착공 목표는 2027년이다.",
+      "summary_en": "The US Department of Energy's Office of Nuclear Energy said on 1 December that it will draft Nuclear Lifecycle Innovation Campus host agreements with Utah, Oklahoma and Tennessee. DOE cautioned that the selection is not a binding commitment to establish a campus in any of them. Idaho and Louisiana, two of the five finalists that signed memoranda of understanding in July, were not chosen; the Idaho governor's office said the state remains in discussions with DOE. DOE said no other states are under consideration, and is targeting 2027 for breaking ground on NLIC sites.",
+      "sales_note": "미국이 원자로 제조·연료·폐기물을 묶은 산업단지를 어느 주에 앉힐지가 3곳으로 좁혀졌다. 대미 투자 원전·SMR 기자재 거점을 검토할 때 입지 후보와 주정부 인센티브 구조를 이 3개 주 중심으로 좁혀 볼 수 있다. 다만 구속력 없는 단계이므로 부지 확정으로 읽지 않는다.",
+      "sales_note_en": "The shortlist for where the US will cluster reactor manufacturing, fuel and waste activity is now three states. Anyone weighing a US manufacturing footprint for new-build or SMR components can narrow site screening and state-incentive analysis to Utah, Oklahoma and Tennessee - while noting that this stage is explicitly non-binding and not a site decision.",
+      "id": "2026-12-03-05"
+    },
+    {
+      "title": "C0106L26 - Procedura aperta avente ad oggetto il Servizio di Progettazione ed i Lavori di smantellamento degli Internals e del Vessel della Centrale Nucleare di Caorso (PC)",
+      "title_ko": "[새 사실] 이탈리아 SOGIN, 카오르소 원전 압력용기·내부구조물 해체 설계+공사 일괄 입찰 접수기한을 2027년 1월 22일로 연장 — 5,891만 3,852유로",
+      "title_en": "SOGIN extends tender deadline to 22 January 2027 for Caorso vessel and internals dismantling design and works (EUR 58.9 million)",
+      "source": "EU 공공조달공고(TED) 839111-2026",
+      "url": "https://ted.europa.eu/en/notice/839111-2026/pdf",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "IT"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "it",
+      "summary_ko": "이탈리아 소진(SOGIN)이 카오르소 원전(피아첸차)의 원자로 압력용기·내부구조물 해체 설계용역과 해체공사를 묶은 공개입찰(C0106L26)을 12월 2일 다시 공표하며 접수기한을 2027년 1월 22일 12시로 잡았다. 같은 사업은 11월 5일 공고(767219-2026) 때 접수기한이 2026년 12월 14일이었으므로, 접수기한이 약 5주 늦춰진 것이 새로운 사실이다. 추정금액은 5,891만 3,852.15유로로 동일하다. 범위는 압력용기 상부헤드, 고정·가동 내부구조물, 압력용기 본체, 용기에 연결된 배관 구간, 해체에 간섭하는 열차폐체 일부의 해체와 해체 종료 후 사용후연료·기기 저장조 라이너 및 원자로 캐비티 최종 세정이며, 실시설계(progetto esecutivo)를 낙찰자가 작성한다.",
+      "summary_en": "Italy's SOGIN republished its open procedure C0106L26 on 2 December for the design service and dismantling works covering the reactor vessel and internals at the Caorso plant (Piacenza), setting the deadline for receipt of tenders at 12:00 on 22 January 2027. The same procedure, published on 5 November as notice 767219-2026, had a deadline of 14 December 2026, so the new fact is a roughly five-week extension. The estimated value is unchanged at EUR 58,913,852.15. The scope covers the vessel head, fixed and mobile internals, the vessel itself, pipe sections connected to it and parts of the thermal shield that interfere with dismantling, plus final cleaning of the pool and reactor cavity liners once dismantling ends, with the executive design to be produced by the contractor.",
+      "sales_note": "유럽 해체 시장에서 설계와 공사를 한 계약자에게 묶어 주는 5,900만 유로급 패키지의 접수기한이 5주 늘었다. 설계·시공 일괄 수행 실적을 쌓으려는 입장에서는 팀 구성과 현지 파트너 확보에 쓸 시간이 그만큼 생긴 것으로, 같은 유형(해체 설계+공사 일괄)의 후속 공고 대응 준비에도 참고가 된다.",
+      "sales_note_en": "A EUR 59 million European decommissioning package that bundles design and works under a single contractor now has five more weeks on the clock. For anyone building a record in combined design-and-build dismantling, that is extra time to assemble a team and line up local partners, and a useful marker for responding to further notices of the same type.",
+      "id": "2026-12-03-06"
+    },
+    {
+      "title": "Lance restarts operations as cybersecurity incident 'contained'",
+      "title_ko": "[새 사실] 미 와이오밍 랜스 우라늄 ISR 사업, 사이버 침해 '완전 차단' 확인 후 단계적 재가동 — 2027년 생산전망 50만~60만 파운드 U3O8 유지",
+      "title_en": "Lance uranium project restarts in stages after cybersecurity incident declared contained",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/lance-restarts-operations-as-cybersecurity-incident-contained",
+      "published": "2026-12-02",
+      "category": "fuel",
+      "countries": [
+        "US",
+        "AU"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "페닌슐라에너지가 11월 27일 전한 조업 중단 이후, 와이오밍 랜스 우라늄 ISR 사업의 사이버 침해가 '완전히 차단'됐다고 밝히고 단계적 재가동에 들어갔다. 침해된 플랜트·정호장 제어 소프트웨어는 백업에서 복구했고, 11월 30일 발표 기준 정호장 채광과 이온교환 회로는 3~5일 내, 전체 조업 정상화는 4~6주에 걸쳐 이뤄질 것으로 봤다. 조사 결과 영향은 플랜트·정호장 운영 소프트웨어에 국한되며 기밀·개인정보 탈취 정황은 없다고 밝혔고, 미 연방 수사기관에 신고해 협조 중이다. 2027년 생산 가이던스 50만~60만 파운드 U3O8(192~231tU)은 변경되지 않았다.",
+      "summary_en": "Following the shutdown reported on 27 November, Peninsula Energy says the cybersecurity incident at its Lance in-situ recovery uranium project in Wyoming is 'fully contained' and that a staged restart is under way. Affected plant and wellfield control software was restored from backups; as of the company's 30 November announcement, wellfield extraction and the ion exchange circuit were expected to resume within three to five days and full operations over four to six weeks. Investigations indicate the incident was confined to plant and wellfield operating software, with no evidence of theft of classified or personal data, and it has been reported to US federal law enforcement. CY2027 guidance of 500,000-600,000 lb U3O8 (192-231 tU) is unchanged.",
+      "sales_note": "서방 우라늄 공급 사업장에 대한 사이버 공격이 실제 조업 중단으로 이어졌다가 4~6주 만에 회복되는 선례가 생겼다. 연료 조달 리스크 평가에서 지정학 외에 OT 보안을 변수로 넣을 근거이고, 해외 사업 제안서의 공급 안정성 항목에서 복구 체계를 함께 묻는 발주처가 늘 수 있다.",
+      "sales_note_en": "A cyberattack on a Western uranium producer has now produced a documented case of an actual production halt followed by recovery over four to six weeks. That is grounds for adding OT security, not just geopolitics, to fuel-supply risk assessments, and buyers may increasingly ask about recovery arrangements under supply-security sections of bids.",
+      "id": "2026-12-03-07"
+    },
+    {
+      "title": "J199 - PODMIŇUJÍCÍ TECHNICKÉ ÚPRAVY PRO MOŽNOST REALIZACE F115",
+      "title_ko": "체코 ČEZ, 테멜린 원전 DN3400 차단밸브 공급·설치 및 DN800 우회배관 신설 입찰 — 설계도서 작성 포함, 접수 2027년 1월 11일",
+      "title_en": "CEZ tenders DN3400 shut-off valves and a new DN800 bypass at the Temelin site, documentation included, bids due 11 January 2027",
+      "source": "EU 공공조달공고(TED) 837964-2026",
+      "url": "https://ted.europa.eu/en/notice/837964-2026/pdf",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "CZ"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "cs",
+      "summary_ko": "체코 ČEZ가 12월 2일 'J199 — F115 실현을 위한 전제 기술개조' 입찰을 공표했다. 범위는 설계도서(Dokumentační část) 일괄 작성과, 배관계통 1VC01Z003·2VC01Z004에 DN3400 차단밸브와 배관신축이음·목플랜지를 공급·설치하고, 1VC01Z004·2VC01Z003 계통에는 밸브·신축이음·토목·전기공사를 포함한 DN800 우회배관(바이패스)을 신설하는 것이다. 절차는 공고 있는 협상절차이고 접수기한은 2027년 1월 11일 12시이며, 이행지역은 남보헤미아주(CZ031)로 테멜린 원전 소재지다. 추정금액은 공고에 1코루나로만 표기돼 실제 금액은 공개되지 않았다.",
+      "summary_en": "CEZ published a notice on 2 December for 'J199 - enabling technical modifications to allow F115'. The scope is full preparation of the design documentation plus supply and installation of DN3400 shut-off valves with pipe expansion joints and neck flanges in pipe runs 1VC01Z003 and 2VC01Z004, and construction of a new DN800 bypass on runs 1VC01Z004 and 2VC01Z003 including valve, expansion joint, civil and electrical work. It is a negotiated procedure with a call for competition, with bids due at 12:00 on 11 January 2027. The place of performance is South Bohemia (CZ031), where the Temelin plant is located. The estimated value is shown only as CZK 1, so the real figure is not disclosed.",
+      "sales_note": "테멜린 기존 호기에서 대구경 배관 개조 물량이 설계+공급+설치 일괄로 나오고 있다. 체코 발주처가 같은 묶음 방식을 신규 호기 보조계통에도 적용할 가능성이 있어, 두코바니·테멜린 신규 사업의 BOP 패키지 분할 방식을 읽는 참고 자료가 된다.",
+      "sales_note_en": "Large-bore piping modification work at the existing Temelin units is coming to market as a single design-plus-supply-plus-install package. The Czech buyer may apply the same bundling to auxiliary systems on the new units, so this is a useful read on how balance-of-plant packages at Dukovany and Temelin may be split.",
+      "id": "2026-12-03-08"
+    },
+    {
+      "title": "Genehmigungserlangungs- und Ausführungsplanung für die Rückholung der radioaktiven Abfälle von der 725-m-Sohle der Schachtanlage Asse II",
+      "title_ko": "독일 연방최종처분공사(BGE), 아세 II 갱도 725m 준위 방폐물 전량 회수를 위한 인허가획득설계·실시설계 입찰 — 접수 2027년 1월 29일",
+      "title_en": "Germany's BGE tenders permit-application and execution planning for full retrieval of waste from the 725 m level of the Asse II mine",
+      "source": "EU 공공조달공고(TED) 835771-2026",
+      "url": "https://ted.europa.eu/en/notice/835771-2026/pdf",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "DE"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "de",
+      "summary_ko": "독일 연방최종처분공사(BGE)가 아세 II 갱도 725m 준위에 있는 방사성폐기물 전량 회수를 위한 인허가획득설계(GEP)와, 단계별로 발주될 수 있는 실시설계(AFP) 용역을 공고했다. 이미 끝난 기본설계(Entwurfsplanung)를 토대로 하며, 1단계의 주된 목적은 완전한 인허가 신청서 제출에 필요한 기술문서·입증자료 작성이다. 수급인은 필요한 기술문서를 모두 작성하고 발주처의 조직문서 작성을 지원하되, 인허가 신청서 자체는 발주처가 작성·제출한다. 절차는 공고 있는 협상절차, CPV는 71000000(건축·엔지니어링 용역), 접수기한은 2027년 1월 29일 11시이며 추정금액은 공고에 표기되지 않았다.",
+      "summary_en": "Germany's federal repository company BGE has tendered permit-application planning (GEP) and, in optional stages, execution planning (AFP) for the full retrieval of radioactive waste from the 725 m level of the Asse II mine, building on completed concept design. The main aim of stage 1 is to produce the technical documents and supporting evidence needed to file a complete licence application; the contractor prepares all technical documentation and supports the client with organisational documents, while BGE itself writes and submits the application. It is a negotiated procedure with a call for competition under CPV 71000000 (architectural and engineering services), with bids due at 11:00 on 29 January 2027. No estimated value is given.",
+      "sales_note": "인허가 신청용 설계를 별도 용역으로 떼어 발주하는 독일식 분할은 우리 범위의 기본설계·엔지니어링 용역이 단독 패키지로 열리는 유형이다. 금액 비공개이지만 단계별 발주 구조라 초기 단계 수주로 후속 실시설계까지 연결되는 구도여서, 유럽 엔지니어링 용역 진입 경로로 유형화해 둘 가치가 있다.",
+      "sales_note_en": "Splitting the licence-application design out as its own contract is the German pattern in which basic design and engineering services open as a standalone package. The value is undisclosed, but the staged structure means winning the early stage can carry through to the execution design - worth cataloguing as a route into European engineering-services work.",
+      "id": "2026-12-03-09"
+    },
+    {
+      "title": "Pohony Havarijnej regulačnej a kompenzačnej kazety so snímačom polohy",
+      "title_ko": "슬로바키아 SE, VVER-440 비상제어·보상집합체 구동장치(HRK) 40대 공급계약 체결 — 1,875만 유로, 11월 16일 체결",
+      "title_en": "Slovenske elektrarne awards EUR 18.75 million contract for 40 VVER-440 control and compensation assembly drives",
+      "source": "EU 공공조달공고(TED) 835433-2026",
+      "url": "https://ted.europa.eu/en/notice/835433-2026/pdf",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "SK"
+      ],
+      "importance": 2,
+      "region": "overseas",
+      "language": "sk",
+      "summary_ko": "슬로바키아 전력공사(Slovenské elektrárne)가 VVER-440 V-213용 위치검출기 부착 비상제어·보상집합체 구동장치(HRK) 신품 40대 구매계약의 낙찰공고를 12월 2일 공표했다. 계약은 11월 16일 체결됐고, 추정금액은 2,058만 8,160유로, 계약총액은 1,875만 유로다. 대상 설비는 보후니체(EBO)와 모호브체(EMO12·EMO34)이고, 설계수명은 해당 원자로에서 25주기다. 공고는 HRK 구동장치가 원자로 출력 제어와 보호계통 작동기 역할을 동시에 맡는 슬로바키아 규제상 '선정설비'에 해당한다고 밝혔다.",
+      "summary_en": "Slovenske elektrarne published a contract award notice on 2 December for 40 new emergency control and compensation assembly drives with position sensors (HRK drives) for VVER-440 V-213 reactors. The contract was concluded on 16 November; the estimated value was EUR 20,588,160 and the contract total is EUR 18.75 million. The drives are for the Bohunice (EBO) and Mochovce (EMO12 and EMO34) units, with a design life of 25 fuel campaigns. The notice notes the drives both regulate reactor power and act as the actuator for reactor protection, making them 'selected equipment' under Slovak regulation.",
+      "sales_note": "슬로바키아가 기존 VVER 설비에 안전등급 주기기를 계속 재투자하고 있다는 신호다. 보후니체 신규 호기 논의와 별개로 가동 호기 개보수 발주가 꾸준해, 슬로바키아 시장은 신규 건설보다 개보수·교체 패키지에서 먼저 진입로를 찾는 편이 현실적이다.",
+      "sales_note_en": "Slovakia continues to reinvest in safety-class primary equipment on its existing VVER fleet. Refurbishment awards keep coming regardless of the debate over a new Bohunice unit, so the realistic entry route into the Slovak market is through refurbishment and replacement packages rather than new build.",
+      "id": "2026-12-03-10"
+    },
+    {
+      "title": "Main control room ready for use at Xudabao 1",
+      "title_ko": "중국 쉬다바오 1호기(CAP1000·1,250MWe) 주제어실 부분 사용 개시 — 설비 설치 완료·기능 정상 확인",
+      "title_en": "Main control room reaches partial usability at Xudabao 1",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "CN"
+      ],
+      "importance": 1,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "중국핵공업집단(CNNC)이 랴오닝성 후루다오 싱청시 인근 쉬다바오 1호기의 주제어실과 부속설비 설치를 모두 끝내고 설비가 정상 작동한다고 밝혔다. 주제어실은 일부 감시·조작·경보 기능을 갖춘 '부분 사용' 단계에 들어가 계통별 시운전과 통합시험의 토대가 마련됐다. 1·2호기 풀스코프 시뮬레이터는 8월부터 가동해 1차 운전원 교육이 시작됐다. 노형은 웨스팅하우스 AP1000의 중국형인 CAP1000(1,250MWe), 소유사는 랴오닝원자력(CNNC 70%·다탕국제발전 20%·국가개발투자공사 10%)이고 종합계약자는 중국핵전공정이다. 상업운전 일자는 공표되지 않았다.",
+      "summary_en": "CNNC says the main control room and its auxiliary facilities at Xudabao unit 1, near Xingcheng in Huludao, Liaoning Province, are fully installed and functioning normally. The room has reached 'partial usability', with some monitoring, operation and alarm functions, laying the groundwork for subsystem commissioning and integrated testing. The full-scope simulator for units 1 and 2 entered service in August and training of the first batch of operators has started. The unit is a CAP1000, the Chinese version of the Westinghouse AP1000, rated 1,250 MWe. The owner is Liaoning Nuclear Power (CNNC 70%, Datang International Power Generation 20%, SDIC 10%), with China Nuclear Power Engineering as general contractor. No commercial operation date was announced.",
+      "sales_note": "2023년 11월 착공한 CAP1000 호기가 3년여 만에 주제어실 사용 단계에 들어갔다. 중국이 AP1000 계열에서 확보하고 있는 공기 실적은 제3국 입찰에서 공기·가격 비교의 기준으로 쓰이므로, 우리 제안의 공기 논거를 세울 때 대비표로 관리할 자료다.",
+      "sales_note_en": "A CAP1000 unit that started construction in November 2023 has reached control-room availability in a little over three years. China's build-duration record on the AP1000 family is used as the schedule and price benchmark in third-country bids, so it belongs in the comparison table behind any schedule argument in our proposals.",
+      "id": "2026-12-03-11"
+    },
+    {
+      "title": "Проектиране, доставка и монтаж на нова система за вътрешнореакторно информационно наблюдение WINCISE",
+      "title_ko": "불가리아 코즈로두이 5호기 노내 정보감시계통(WINCISE) 교체 계약 공표 — 계약총액 687만 6,518유로, 정격 104% 출력운전 대응",
+      "title_en": "Kozloduy publishes award for WINCISE in-core monitoring system replacement on unit 5 (EUR 6.88 million)",
+      "source": "EU 공공조달공고(TED) 835824-2026",
+      "url": "https://ted.europa.eu/en/notice/835824-2026/pdf",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "BG"
+      ],
+      "importance": 1,
+      "region": "overseas",
+      "language": "bg",
+      "summary_ko": "불가리아 코즈로두이 원전이 5호기 노내감시계통(SVRK-NU)을 대체하는 신규 노내 정보감시계통 WINCISE의 설계·제작·공급·설치·시운전·시험·설계자 감리 계약 낙찰공고를 12월 2일 공표했다. 계약은 2025년 8월 12일 체결됐고 추정금액은 1,370만 레프, 계약총액은 687만 6,518유로다. 공고는 RWFA 집합체로 균질 노심을 장전한 뒤 정격출력 104%까지의 안전운전을 담보하는 것이 목적이라고 밝혔다.",
+      "summary_en": "Bulgaria's Kozloduy plant published a contract award notice on 2 December covering the design, manufacture, supply, installation, commissioning, testing and designer supervision of WINCISE, a new in-core information monitoring system replacing the SVRK-NU system on unit 5. The contract was concluded on 12 August 2025, with an estimated value of BGN 13.7 million and a contract total of EUR 6,876,518. The notice states the purpose is to underpin safe operation at up to 104% of nominal power once a homogeneous core of RWFA assemblies is loaded.",
+      "sales_note": "출력증강을 전제로 계측계통부터 바꾸는 순서가 드러난 사례다. 동유럽 가동 호기에서 연료 전환과 출력증강이 묶여 움직이므로, 계측·제어 교체 물량이 연료 공급사 변경 뒤 따라오는 패턴으로 선행 감시할 수 있다.",
+      "sales_note_en": "A clear case of instrumentation being replaced first to enable an uprate. In Eastern Europe fuel switching and uprates move together, so I&C replacement work can be anticipated as a follow-on to a change of fuel supplier.",
+      "id": "2026-12-03-12"
+    },
+    {
+      "title": "AGHS Remote Access and Cybersecurity Upgrade",
+      "title_ko": "영국 원자력청(UKAEA), 활성가스처리계통(AGHS) 원격접속·사이버보안 개량을 ABB에 수의계약 — 71만 5,292파운드",
+      "title_en": "UKAEA directly awards ABB a GBP 715,292 upgrade of the active gas handling system's control platform",
+      "source": "UK Find a Tender 113929-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/113929-2026",
+      "published": "2026-12-02",
+      "category": "large",
+      "countries": [
+        "GB"
+      ],
+      "importance": 1,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "영국 원자력청(UKAEA)이 활성가스처리계통(AGHS)의 J25 800xA 제어계통 운영기술(OT) 요소를 설계·구축하고 수명주기 개량과 신규 기능을 통합하는 공사를 ABB에 수의계약으로 발주했다. 계약금액은 부가세 제외 71만 5,292.40파운드(총액 85만 8,350.88파운드), 기간은 2026년 12월 18일부터 2027년 9월 17일까지다. 공고는 설치된 ABB 800xA 플랫폼이 독점 기술이어서 계통 통합사업자이자 원기술 공급자인 ABB 외에는 안전성·사이버보안을 해치지 않고 변경·확장할 수 없다는 점을 수의계약 사유로 들었다.",
+      "summary_en": "UKAEA has directly awarded ABB the design and build of the operational technology elements of the J25 800xA control system for its active gas handling system, integrating lifecycle upgrades and new functionality. The value is GBP 715,292.40 excluding VAT (GBP 858,350.88 gross), running from 18 December 2026 to 17 September 2027. The notice justifies the direct award on the proprietary nature of the installed ABB 800xA platform, arguing that only ABB, as system integrator and original technology provider, can modify or expand it without compromising system integrity or cybersecurity compliance.",
+      "sales_note": "제어계통이 독점 플랫폼이면 개량 물량이 원공급사로 수의계약된다는 점을 다시 보여 준다. 해외 사업에서 계측제어 패키지를 잡으면 장기 개량·보수 물량까지 따라오므로, 초기 입찰에서 I&C 플랫폼 참여 여부의 의미를 금액 이상으로 평가할 근거다.",
+      "sales_note_en": "Another reminder that when the control platform is proprietary, upgrade work is directly awarded to the original supplier. Winning the I&C package on an overseas project carries long-term upgrade and maintenance volume with it, which argues for valuing I&C participation in an initial bid above its face value.",
+      "id": "2026-12-03-13"
+    },
+    {
+      "title": "Semi-Urban Population Density criterion in EN-7 and development of a risk-based Societal Risk criterion for new nuclear siting policy",
+      "title_ko": "[새 사실] 영국 신규 원전 입지정책 EN-7 개편 근거용역 낙찰공고 — 국립원자력연구소에 21만 파운드(총액 25만 2,000파운드), 2027년 3월 31일까지",
+      "title_en": "Award notice confirms UK EN-7 siting-criteria study went to National Nuclear Laboratory for GBP 210,000",
+      "source": "UK Find a Tender 113976-2026",
+      "url": "https://www.find-tender.service.gov.uk/Notice/113976-2026",
+      "published": "2026-12-02",
+      "category": "policy",
+      "countries": [
+        "GB"
+      ],
+      "importance": 1,
+      "region": "overseas",
+      "language": "en",
+      "summary_ko": "영국 에너지안보탄소중립부가 12월 1일 보도된 EN-7 '준도심 인구밀도' 기준 재검토 용역의 공식 낙찰공고를 12월 2일 공표했다. 수급자는 국립원자력연구소(NNL)이고 계약금액은 부가세 제외 21만 파운드(총액 25만 2,000파운드), 이행기간은 2026년 12월 18일부터 2027년 3월 31일까지로, 앞서 보도된 21만 6,000파운드와 금액 표기가 다르다. 역무는 소형 가압경수로(PWR)를 대상으로 대표 원자로 계통을 정의하고 한계 사고 시나리오 2건을 골라 방사성핵종 재고량을 모델링한 뒤 MELCOR 중대사고 해석으로 시간의존 방출 선원항을 산출·검증하는 것으로, 결과는 EN-7 기준 재검토와 위험기반 사회적위험 기준 개발에 쓰인다.",
+      "summary_en": "DESNZ published the formal award notice on 2 December for the EN-7 'semi-urban population density' criterion review reported on 1 December. The supplier is the National Nuclear Laboratory, the value is GBP 210,000 excluding VAT (GBP 252,000 gross) and the period runs from 18 December 2026 to 31 March 2027 - a different figure from the GBP 216,000 previously reported. The work defines a representative small pressurised water reactor system, selects two bounding accident scenarios, models radionuclide inventories, runs MELCOR severe accident simulations and produces and verifies time-dependent release source terms, feeding the EN-7 review and the development of a risk-based societal risk criterion.",
+      "sales_note": "영국 입지기준 완화의 기술적 근거가 '소형 PWR의 중대사고 선원항'으로 좁혀져 있음이 공고로 확인됐다. 2027년 3월 말 결과가 나오므로, 영국 선단형 SMR 입지 논의의 분기점을 그 시점으로 잡고 대응 일정을 짜는 편이 맞다.",
+      "sales_note_en": "The notice confirms the technical basis for relaxing UK siting criteria is narrowly about severe-accident source terms for a small PWR. Results are due by the end of March 2027, so that is the date to treat as the hinge in UK fleet-SMR siting discussions when planning our response.",
+      "id": "2026-12-03-14"
+    },
+    {
+      "title": "산업부 차관, 한수원의 체코사업 추진현황 및 체코와의 소통현황 점검",
+      "title_ko": "산업부 차관, 제3차 한수원 체코사업 추진계획 점검회의 — 12월 10~11일 하블리체크 체코 제1부총리 방한 대응·신규 시공사 선정 현황 점검",
+      "title_en": "Korea's vice industry minister holds third review of KHNP's Czech project ahead of Czech First Deputy PM's 10-11 December visit",
+      "source": "산업통상부 보도자료",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172484/view",
+      "published": "2026-12-02",
+      "category": "policy",
+      "countries": [
+        "KR",
+        "CZ"
+      ],
+      "importance": 3,
+      "region": "domestic",
+      "language": "ko",
+      "summary_ko": "박동일 산업통상부 차관이 12월 2일 대한상공회의소에서 제3차 '한수원 체코사업 추진계획 점검회의'를 열었다. 11월 초 가동한 비상관리체제의 일환으로, 장관 주재 팀코리아 점검회의 2회(11월 12·26일)와 차관 주재 한수원 점검회의 2회(11월 2·18일)에 이은 회의다. 한수원은 12월 10~11일 하블리체크 체코 제1부총리 방한 대응방안, 신규 시공사 선정 현황, 시공 관련 업무의 연속성 확보 현황을 보고했고, 11월 24~27일 사업관리 부사장의 체코 출장에서 체코 정부·발주사·원자력업계를 만나 사업이 정상 추진 중이라는 신뢰를 확보하고 원자력 협력 강화 방안을 협의했다고 설명했다. 박 차관은 신규 시공사 선정을 신속·공정·투명하게 하되 역량 있는 시공사를 뽑는 것이 중요하다고 했고, 방한 기간 중 양국 원자력업계 협력 의지가 드러나도록 비즈니스 행사를 준비하라고 주문했다.",
+      "summary_en": "Vice Minister Park Dong-il of the Ministry of Trade, Industry and Energy chaired the third 'KHNP Czech project implementation review meeting' at the Korea Chamber of Commerce and Industry on 2 December. It follows two minister-chaired Team Korea reviews (12 and 26 November) and two vice-ministerial KHNP reviews (2 and 18 November) under the emergency management structure set up in early November. KHNP reported on preparations for the 10-11 December visit to Korea by Czech First Deputy Prime Minister Havlicek, the status of selecting a new construction contractor, and measures to maintain continuity of construction-related work. It said a Czech trip by its executive vice president for project management on 24-27 November, including meetings with the Czech government, the project owner and the nuclear industry, secured confidence that the project is on track. The vice minister said selection of the new contractor must be fast, fair and transparent while still choosing a capable builder, and told officials to prepare a business event showing both countries' nuclear industries' willingness to cooperate.",
+      "sales_note": "시공사 공백 국면에서 정부 점검 주기가 주 단위로 고정됐고, 12월 10~11일 체코 제1부총리 방한이 올해 마지막 분기점이다. 방한 기간 비즈니스 행사가 예고된 만큼 기자재·시공 참여를 노리는 국내 업체에는 발주처·체코 산업계와의 직접 접점이 생기는 시점이며, '신속·공정·투명'과 '역량'을 함께 요구한 발언은 신규 시공사 선정이 가격 단독 기준으로 가지 않는다는 신호로 읽힌다.",
+      "sales_note_en": "With the contractor slot vacant, government reviews have settled into a weekly rhythm, and the Czech First Deputy Prime Minister's 10-11 December visit is the last decision point of the year. A business event is planned during the visit, giving Korean suppliers chasing equipment and construction scope direct access to the owner and Czech industry. The vice minister's pairing of 'fast, fair and transparent' with 'capable' signals that the new contractor will not be picked on price alone.",
+      "id": "2026-12-03-15"
+    },
+    {
+      "title": "[단독]원자력연구원, 요르단 반도체 핵심시설 구축사업 본계약 체결",
+      "title_ko": "한국원자력연구원·미래와도전 컨소시엄, 요르단 연구용원자로(JRTR) 중성자변환도핑(NTD) 시설 구축 본계약 체결 — 12월 2일 서명, 36개월",
+      "title_en": "KAERI consortium signs main contract to build neutron transmutation doping facilities at Jordan's research reactor",
+      "source": "더트래커",
+      "url": "https://thetracker.co.kr/View.aspx?No=4340976",
+      "published": "2026-12-03",
+      "category": "policy",
+      "countries": [
+        "KR",
+        "JO"
+      ],
+      "importance": 2,
+      "region": "domestic",
+      "language": "ko",
+      "summary_ko": "한국원자력연구원과 원자력 엔지니어링 기업 ㈜미래와도전이 꾸린 컨소시엄이 현지시간 12월 2일 요르단원자력위원회(JAEC)와 요르단 연구용원자로(JRTR) 중성자변환도핑(NTD) 시설 구축사업 본계약을 체결했다. 2026년 3월 제안서를 내 7월 우선협상대상자로 선정됐고, 사업기간은 최종 계약 체결일로부터 36개월이다. 시설은 6인치 2기와 8인치 1기로 구성되며, NTD는 고순도 실리콘에 중성자를 조사해 고품질 전력반도체용으로 만드는 기술이다. 원자력연구원이 시뮬레이션 프로그램 설계와 노심 조사설비 설계·제작을, 미래와도전이 부대설비 설계·제작과 설치를 맡고 범위는 설계부터 시운전·운전원 교육까지다. 계약금액은 공개되지 않았다.",
+      "summary_en": "A consortium of the Korea Atomic Energy Research Institute and the nuclear engineering firm Mirae & Challenge signed the main contract with the Jordan Atomic Energy Commission on 2 December local time to build neutron transmutation doping facilities at the Jordan Research and Training Reactor. The consortium submitted its proposal in March 2026 and was named preferred bidder in July; the project runs 36 months from final contract signature. The facilities comprise two six-inch units and one eight-inch unit. NTD irradiates high-purity silicon with neutrons to make it suitable for high-quality power semiconductors. KAERI handles the simulation programme design and the design and manufacture of in-core irradiation equipment, Mirae & Challenge the auxiliary facilities and installation, with scope running from design through commissioning and operator training. The contract value was not disclosed.",
+      "sales_note": "2010년 수출한 JRTR에서 16년 만에 후속 물량이 나왔다는 점이 핵심이다. 연구로 수출이 단발 공급으로 끝나지 않고 설비 증설·업그레이드로 이어진다는 실증 사례이므로, 중동·동남아 신규 연구로·대형원전 제안에서 '수명주기 동안의 후속 사업 창출'을 입증하는 레퍼런스로 쓸 수 있다.",
+      "sales_note_en": "The significant point is that the JRTR, exported in 2010, has generated follow-on work 16 years later. It is concrete evidence that a research reactor export does not end at handover but produces facility additions and upgrades - usable as a reference for 'lifecycle follow-on business' in proposals for research reactors and large plants in the Middle East and Southeast Asia.",
+      "id": "2026-12-03-16"
+    },
+    {
+      "title": "에기평, 국내 기업 SMR 역량 키운다",
+      "title_ko": "에너지기술평가원, 'SMR 로봇활용 제작지원센터' 창원에 착공 — 총사업비 323억원(국비 97억원), 2028년 완공",
+      "title_en": "KETEP breaks ground on an SMR robotic manufacturing support centre in Changwon, KRW 32.3 billion total",
+      "source": "에너지데일리",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205738",
+      "published": "2026-12-02",
+      "category": "smr",
+      "countries": [
+        "KR"
+      ],
+      "importance": 2,
+      "region": "domestic",
+      "language": "ko",
+      "summary_ko": "한국에너지기술평가원이 11월 30일 창원시 성산구 남지동에서 'SMR 로봇활용 제작지원센터' 착공식을 열었다. 기후에너지환경부 공모사업으로 총사업비 323억원 가운데 국비가 97억원이며 2028년 완공 목표다. 센터는 SMR 로봇용접 제작기술 실증을 위한 제작·검사 장비를 들여, 개별 기업이 자체 확보하기 어려운 로봇 기반 첨단 제작공정을 중소·중견기업에 지원한다. 총사업비 293억원·2029년 완공 목표인 'SMR 제조부품 시험검사 지원센터'와 연계해 제작부터 시험·검사까지 묶는 구상이며, 착공식에는 에기평과 경상남도·창원특례시·경남테크노파크가 참석했다.",
+      "summary_en": "The Korea Institute of Energy Technology Evaluation and Planning broke ground on 30 November on an 'SMR robotic manufacturing support centre' in Namji-dong, Seongsan-gu, Changwon. Selected through an open call by the Ministry of Climate, Energy and Environment, the centre has a total project cost of KRW 32.3 billion, of which KRW 9.7 billion is government funding, and is due for completion in 2028. It will install manufacturing and inspection equipment to demonstrate robotic welding for SMR fabrication and give small and mid-sized firms access to advanced robot-based processes they would struggle to acquire alone. It is to be linked with an 'SMR manufacturing parts testing and inspection support centre', budgeted at KRW 29.3 billion and due in 2029, to cover fabrication through testing and inspection. KETEP, Gyeongsangnam-do, Changwon and the Gyeongnam Technopark attended the ceremony.",
+      "sales_note": "국내 SMR 기자재 공급망의 병목인 로봇용접 제작역량을 공공이 설비로 메우는 투자다. 2028~2029년 두 센터가 가동되면 중소 협력사의 SMR 모듈 제작 자격 확보가 빨라져, 해외 SMR 입찰에서 '국내 공급망 준비도'를 정량으로 제시할 근거가 생긴다. 다만 가동 시점이 2028년 이후라 당장의 입찰 논거로는 계획 단계로만 쓸 수 있다.",
+      "sales_note_en": "Public money is being used to plug the robotic welding bottleneck in Korea's SMR component supply chain. Once both centres operate in 2028-2029, smaller suppliers should qualify faster for SMR module fabrication, giving a quantifiable basis for claims about domestic supply-chain readiness in overseas SMR bids. Since they only come online from 2028, however, they can be cited for now only as planned capability.",
+      "id": "2026-12-03-17"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
   "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
   "tenders": [
@@ -66,13 +66,6 @@
       "published": "2026-11-12",
       "deadline": "2026-12-11",
       "url": "https://ted.europa.eu/en/notice/787403-2026/pdf"
-    },
-    {
-      "title": "이탈리아 SOGIN — 카오르소 원전 원자로 내부구조물·압력용기 해체 설계용역+해체공사 일괄 (C0106L26) [마감 연장, €5,891만]",
-      "portal": "TED",
-      "notice_no": "767219-2026",
-      "deadline": "2026-12-14",
-      "url": "https://ted.europa.eu/en/notice/767219-2026/xml"
     },
     {
       "title": "슬로바키아 JESS — 감정평가 용역 4개 범주(건축·비농지/농지·표토수지 산림 23 02 02·산림 23 03 03) [제한입찰, 20만 EUR]",
@@ -589,6 +582,71 @@
       "notice_no": "835144-2026",
       "deadline": "2027-01-15",
       "url": "https://ted.europa.eu/en/notice/835144-2026/pdf"
+    },
+    {
+      "country": "DE",
+      "buyer": "Bundesgesellschaft für Endlagerung mbH (BGE)",
+      "title": "독일 연방최종처분공사(BGE) — 아세 II 갱도 725m 준위 방폐물 전량 회수를 위한 인허가획득설계(GEP)·실시설계(AFP)",
+      "title_en": "BGE (Germany) — permit-application planning (GEP) and execution planning (AFP) for full retrieval of radioactive waste from the 725 m level of the Asse II mine",
+      "scope": "완료된 기본설계를 토대로 아세 II 갱도 725m 준위 방사성폐기물 전량 회수를 위한 인허가획득설계와 단계별 실시설계를 수행한다. 1단계는 완전한 인허가 신청서 제출에 필요한 기술문서·입증자료 작성이 주 목적이며, 수급인이 기술문서 일체를 작성하고 발주처의 조직문서 작성을 지원하되 인허가 신청서 자체는 발주처가 작성·제출한다. 공고 있는 협상절차, CPV 71000000.",
+      "scope_en": "Building on completed concept design, the contract covers permit-application planning and staged execution planning for the full retrieval of radioactive waste from the 725 m level of the Asse II mine. Stage 1 is chiefly the production of technical documents and supporting evidence needed to file a complete licence application; the contractor prepares all technical documentation and supports the client with organisational documents, while the client writes and submits the application itself. Negotiated procedure with a call for competition, CPV 71000000.",
+      "portal": "TED",
+      "notice_no": "835771-2026",
+      "published": "2026-12-02",
+      "deadline": "2027-01-29T11:00:00+01:00",
+      "url": "https://ted.europa.eu/en/notice/835771-2026/pdf"
+    },
+    {
+      "country": "CZ",
+      "buyer": "ČEZ, a. s.",
+      "title": "체코 ČEZ — 테멜린 부지(CZ031) DN3400 차단밸브 공급·설치 및 DN800 우회배관 신설, 설계도서 포함 (J199)",
+      "title_en": "CEZ (Czechia) — supply and installation of DN3400 shut-off valves and a new DN800 bypass at the Temelin site, documentation included (J199)",
+      "scope": "설계도서 일괄 작성과 함께, 배관 1VC01Z003·2VC01Z004에 DN3400 차단밸브·배관신축이음·목플랜지를 공급·설치하고 1VC01Z004·2VC01Z003에 밸브·신축이음·토목·전기공사를 포함한 DN800 우회배관을 신설한다. 공고명은 'J199 — F115 실현을 위한 전제 기술개조'. 공고 있는 협상절차, CPV 42131292.",
+      "scope_en": "Full preparation of the design documentation plus supply and installation of DN3400 shut-off valves with pipe expansion joints and neck flanges in pipe runs 1VC01Z003 and 2VC01Z004, and construction of a new DN800 bypass on runs 1VC01Z004 and 2VC01Z003 including valve, expansion joint, civil and electrical work. Titled 'J199 - enabling technical modifications to allow F115'. Negotiated procedure with a call for competition, CPV 42131292.",
+      "portal": "TED",
+      "notice_no": "837964-2026",
+      "published": "2026-12-02",
+      "deadline": "2027-01-11T12:00:00+01:00",
+      "url": "https://ted.europa.eu/en/notice/837964-2026/pdf"
+    },
+    {
+      "country": "GB",
+      "buyer": "Department for Energy Security & Net Zero",
+      "title": "영국 DESNZ — 국립원자력연구소(NNL)와 8년 기술자문 기본협약 수의계약",
+      "title_en": "UK DESNZ — eight-year technical advisory framework directly awarded to the National Nuclear Laboratory",
+      "scope": "정책 의사결정 근거 제공, 안전·핵물질 방호를 담보하는 규제체계 운영 지원, 국내외 파트너 협력을 위한 기본협약. 수의계약, 수급자 National Nuclear Laboratory, 낙찰일 2026-11-18, 계약기간 2027-01-01~2034-12-31.",
+      "scope_en": "A framework to underpin evidence-based policy decisions, support an effective regulatory regime for safe and safeguarded nuclear generation, and sustain domestic and international partnerships. Direct award to the National Nuclear Laboratory, award date 18 November 2026, contract period 1 January 2027 to 31 December 2034.",
+      "portal": "UK Find a Tender",
+      "notice_no": "113962-2026",
+      "published": "2026-12-02",
+      "deadline": null,
+      "url": "https://www.find-tender.service.gov.uk/Notice/113962-2026"
+    },
+    {
+      "country": "GB",
+      "buyer": "Department for Energy Security & Net Zero",
+      "title": "영국 DESNZ — EN-7 신규 원전 입지기준 개편 근거용역 낙찰 (NNL, 21만 파운드)",
+      "title_en": "UK DESNZ — award of the EN-7 new nuclear siting criteria evidence study to NNL (GBP 210,000)",
+      "scope": "소형 가압경수로 대표 계통 정의, 한계 사고 시나리오 2건 선정, 방사성핵종 재고량 모델링, MELCOR 중대사고 해석, 시간의존 방출 선원항 산출·검증. 결과는 EN-7 '준도심 인구밀도' 기준 재검토와 위험기반 사회적위험 기준 개발에 투입. 수의계약, 기간 2026-12-18~2027-03-31.",
+      "scope_en": "Defining a representative small pressurised water reactor system, selecting two bounding accident scenarios, modelling radionuclide inventories, running MELCOR severe accident simulations and producing and verifying time-dependent release source terms, feeding the review of the EN-7 semi-urban population density criterion and development of a risk-based societal risk criterion. Direct award, 18 December 2026 to 31 March 2027.",
+      "portal": "UK Find a Tender",
+      "notice_no": "113976-2026",
+      "published": "2026-12-02",
+      "deadline": null,
+      "url": "https://www.find-tender.service.gov.uk/Notice/113976-2026"
+    },
+    {
+      "country": "IT",
+      "buyer": "SOGIN S.p.A.",
+      "title": "이탈리아 SOGIN — 카오르소 원전 압력용기·내부구조물 해체 설계용역+해체공사 일괄 (C0106L26)",
+      "title_en": "SOGIN (Italy) — design service and dismantling works for the Caorso reactor vessel and internals (C0106L26), republished with the deadline extended to 22 January 2027, EUR 58.9 million",
+      "scope": "카오르소 원자로건물의 압력용기 상부헤드·고정식/가동식 내부구조물·압력용기 본체, 용기 연결배관 구간, 해체에 간섭하는 열차폐체 일부를 해체하고, 해체 종료 후 기기·사용후연료 저장조 라이너와 원자로 캐비티를 최종 세정한다. 실시설계(progetto esecutivo)는 낙찰자가 작성한다. 공개입찰, CPV 45111300.",
+      "scope_en": "Dismantling of the vessel head, fixed and mobile internals, the vessel itself, pipe sections connected to it and parts of the thermal shield that interfere with dismantling in the Caorso reactor building, plus final cleaning of the equipment and fuel pool liners and the reactor cavity once dismantling ends. The contractor produces the executive design. Open procedure, CPV 45111300.",
+      "portal": "TED",
+      "notice_no": "839111-2026",
+      "published": "2026-12-02",
+      "deadline": "2027-01-22T12:00:00+01:00",
+      "url": "https://ted.europa.eu/en/notice/839111-2026/pdf"
     }
   ]
 }

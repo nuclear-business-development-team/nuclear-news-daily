@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "run_started": "2026-12-04T08:03:54+09:00",
+  "run_finished": "2026-12-04T08:21:03+09:00",
+  "run_minutes": 17.1,
+  "articles": 12,
+  "by_region": {
+    "overseas": 9,
+    "domestic": 3
+  },
+  "by_importance": {
+    "3": 2,
+    "2": 8,
+    "1": 2
+  },
+  "detection_lag_hours": {
+    "median": 23.1,
+    "max": 47.1,
+    "n": 12
+  },
+  "sources_ok": [
+    "World Nuclear News (RSS)",
+    "NucNet (RSS)",
+    "IAEA Top News (RSS)",
+    "POWER Magazine (RSS)",
+    "UK DESNZ gov.uk (Atom)",
+    "Nuclear Engineering International (RSS, 기간 내 신규 0건)",
+    "ANS Nuclear Newswire (목록 페이지)",
+    "TED Search API (발주처명 68건 + FT 보조축 25개 용어)",
+    "UK Find a Tender OCDS API",
+    "CanadaBuys 개방공고 CSV",
+    "정책브리핑 korea.kr (원전·SMR·원자력 3회 + 첨부 PDF/HWPX)",
+    "한국수력원자력 보도자료 게시판",
+    "한국전력 보도·설명자료",
+    "더구루 (RSS)",
+    "더트래커 (RSS)",
+    "nen.nipez.cz",
+    "rolls-royce-smr.com",
+    "opg.com",
+    "etimad.sa/sppc.sa",
+    "ezamowienia.gov.pl",
+    "sam.gov",
+    "delo.si/sta.si/sme.sk",
+    "rp.pl/wysokienapiecie.pl/biznesalert.pl",
+    "irozhlas.cz/hn.cz/e15.cz/seznamzpravy.cz"
+  ],
+  "sources_failed": [
+    {
+      "name": "IAEA 기사 본문 (iaea.org)",
+      "reason": "402"
+    },
+    {
+      "name": "ANS Nuclear Newswire RSS",
+      "reason": "404"
+    },
+    {
+      "name": "hnonline.sk (슬로바키아)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "di.se (스웨덴)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "lesechos.fr (프랑스)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "lemonde.fr (프랑스)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "economictimes.indiatimes.com (인도)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "thehindubusinessline.com (인도)",
+      "reason": "EGRESS_BLOCKED"
+    },
+    {
+      "name": "한국수력원자력 보도자료 본문 (khnp.co.kr 상세)",
+      "reason": "본문 미제공 — 복수 매체 교차 확인"
+    }
+  ],
+  "languages": {
+    "en": 9,
+    "ko": 3
+  }
+}

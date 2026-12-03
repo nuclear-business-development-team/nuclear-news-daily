@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "article_count": 12,
+      "headline_ko": "영국이 민간 주도 선진원자로를 처음으로 정부 재정협상 트랙에 올렸다 — 센트리카·X-에너지의 하틀풀 Xe-100 최대 12기(960MWe)가 '선진원자로 파이프라인' 첫 등재 사업이 되어 국부펀드와 자금구조 협상에 들어간다",
+      "headline_en": "Britain puts its first privately led advanced reactor on a state funding track: Centrica and X-energy's 12-unit, 960 MWe Xe-100 project at Hartlepool becomes the first entry in the UK Advanced Nuclear Pipeline"
+    },
+    {
       "date": "2026-12-03",
       "article_count": 17,
       "headline_ko": "미 의회가 원자로 인허가 의무 청문을 없애는 에너지 인허가 개편법을 최종 통과시켰다 — 심사 중인 신청에도 적용되고 농축시설은 인허가 전 사전공사가 허용되며, 12월 3일 대통령 서명 예정",

@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:20:06+09:00",
+  "period": {
+    "from": "2026-12-03",
+    "to": "2026-12-04"
+  },
+  "overview_ko": "영국이 민간 주도 선진원자로를 처음으로 정부 재정협상 트랙에 올렸다 — 센트리카·X-에너지의 하틀풀 Xe-100 최대 12기(960MWe)가 '선진원자로 파이프라인' 첫 등재 사업이 되어 국부펀드와의 자금구조 협상이 열렸다. 같은 날 온타리오주는 OPG 자회사 Origin Nuclear를 출범시키고 영국 3개 부지 BWRX-300 14기(약 4,200MW)의 운영사로 선정됐다고 밝혔으며, 폴란드 OSGE 최대 24기도 지원한다 — 설계는 GEVH, 제작은 BWXT 캐나다, 운영은 Origin으로 선단 역할이 굳어지는 모습이다. 연료 쪽에서는 마이크로원자로 개발사 안타레스가 ConverDyn과 천연우라늄·UF6 변환 계약을 맺어 원자로 20기분 이상을 확보했고, 중국 산아오 2호기는 12월 2일 13시 35분 최초 임계에 도달했다. 제도 측면에서는 EU 집행위가 2030년 전 핵융합 규제틀과 2034년 유럽 내 핵융합 발전소 로드맵을 내놨고, 미 듀크에너지는 브런즈윅 1·2호기 80년 운전 신청을 제출했다. 영업 관점: BWRX-300·Xe-100 선단에서 노형·제작·운영 자리가 빠르게 채워지고 있어 한국 기업이 들어갈 틈은 시공·BOP·모듈 제작으로 좁혀진다 — 패키지 분할 시점을 발주처별로 앞당겨 확인해야 한다.",
+  "overview_en": "The UK put a privately led advanced reactor on a state funding track for the first time: Centrica and X-energy's Hartlepool project, up to 12 Xe-100 units for 960 MWe, became the first entry in the Advanced Nuclear Pipeline, opening negotiations on a funding framework with the National Wealth Fund. The same day Ontario launched OPG's Origin Nuclear subsidiary and said it had been selected to operate a planned 14-unit, roughly 4,200 MW BWRX-300 fleet across three UK sites while also supporting up to 24 units in Poland, hardening fleet roles into design by GEVH, manufacturing by BWXT Canada and operations by Origin. On fuel, microreactor developer Antares secured natural uranium and UF6 conversion from ConverDyn, enough for more than 20 reactors, and China's San'ao 2 reached first criticality at 13:35 on 2 December. On policy, the European Commission proposed an EU fusion regulatory framework before 2030 with a road map to Europe-based fusion plants by 2034, and Duke Energy filed for 80-year operation of both Brunswick units. Sales angle: with design, manufacturing and operating roles in the BWRX-300 and Xe-100 fleets filling up fast, the room left for Korean firms is construction, balance of plant and module fabrication - so the timing of package breakdown needs confirming buyer by buyer, earlier than planned.",
+  "domestic_overview_ko": "국내는 규제·기술 기반 쪽 소식이 모였다. 원자력안전위원회 '27년 예산이 12월 2일 국회 본회의 의결로 3,079억 원(올해보다 152억 원·5.2% 증가)으로 확정되면서 비경수형 SMR 규제체계 R&D 80억 원, '27년 초 신청 예정인 비경수형 노형 사전검토 27억 원, i-SMR 전주기 안전성 검증 123억 원이 배정됐다. 최원호 원안위원장은 같은 날 두산에너빌리티 창원을 찾아 신한울 3·4호기 가압기·원자로냉각재배관 제작과 KINS 공급자 검사를 점검하고, SMR 전용 생산시설 예정 부지를 확인했다. 한수원은 방사선보건원에서 '20대 핵심기술 개발 선포식'을 열어 원전 안전·운영, SMR 경쟁력, 수력·양수·수소 융복합, AI·로봇 4대 분야를 제시했다(개별 과제·일정은 비공개). 영업 관점: i-SMR 심사와 비경수형 사전검토에 규제 예산이 선행 배정됐고 제작단계 품질보증이 규제기관 점검 대상으로 올라온 만큼, 해외 발주처 실사에서 '인허가·품질 준비도'를 입증할 근거로 바로 쓸 수 있다.",
+  "domestic_overview_en": "Domestic news clustered on the regulatory and technology base. The NSSC's 2027 budget was confirmed at KRW 307.9 billion by the National Assembly plenary on 2 December, up KRW 15.2 billion or 5.2% on this year, with KRW 8.0 billion of R&D for a non-light-water SMR regulatory framework, KRW 2.7 billion for pre-application review of a non-light-water design to be filed in early 2027, and KRW 12.3 billion for full-lifecycle i-SMR safety verification. The same day NSSC chairman Choi Won-ho visited Doosan Enerbility in Changwon to inspect fabrication of the Shin-Hanul 3-4 pressuriser and reactor coolant piping along with KINS supplier inspections, and viewed the site planned for a dedicated SMR production facility. KHNP held a core technology declaration ceremony at its Radiation Health Institute setting out four areas - plant safety and operations, SMR competitiveness, hydro/pumped-storage/hydrogen convergence, and AI and robotics - without disclosing individual tasks or schedules. Sales angle: with regulatory budget committed ahead of the i-SMR review and non-light-water pre-application review, and manufacturing-stage QA now under the regulator's own inspection, both are immediately usable as evidence of licensing and quality readiness in overseas buyer due diligence.",
+  "countries_pulse": [
+    {
+      "country": "GB",
+      "name_ko": "영국",
+      "name_en": "United Kingdom",
+      "stance": "expanding",
+      "signal": "선진원자로 파이프라인 첫 승인(하틀풀 Xe-100 12기)과 BWRX-300 14기 운영사 확정으로 민간 주도 선단에 정부 재정협상 트랙이 열렸다.",
+      "signal_en": "The first Advanced Nuclear Pipeline endorsement (12 Xe-100s at Hartlepool) and the naming of an operator for 14 BWRX-300s open a state funding-negotiation track for privately led fleets.",
+      "article_ids": [
+        "2026-12-04-01",
+        "2026-12-04-02"
+      ]
+    },
+    {
+      "country": "CA",
+      "name_ko": "캐나다",
+      "name_en": "Canada",
+      "stance": "expanding",
+      "signal": "온타리오가 OPG 자회사 Origin Nuclear로 운영서비스·기자재를 묶어 유럽 SMR 선단에 수출하는 구조를 공식화했다.",
+      "signal_en": "Ontario formalised a structure for exporting operating services and components to European SMR fleets through OPG's new Origin Nuclear subsidiary.",
+      "article_ids": [
+        "2026-12-04-02"
+      ]
+    },
+    {
+      "country": "PL",
+      "name_ko": "폴란드",
+      "name_en": "Poland",
+      "stance": "expanding",
+      "signal": "OSGE 24기(6개 부지) 선단에 캐나다 운영역량과 온타리오 BWXT 제작이 결합, 2035년까지 최소 2기 목표.",
+      "signal_en": "OSGE's 24-unit fleet across six sites is being paired with Canadian operating capability and BWXT manufacturing in Ontario, targeting at least two units by 2035.",
+      "article_ids": [
+        "2026-12-04-02"
+      ]
+    },
+    {
+      "country": "US",
+      "name_ko": "미국",
+      "name_en": "United States",
+      "stance": "expanding",
+      "signal": "마이크로원자로 개발사가 변환까지 전단 연료 공급망을 선점 계약으로 묶는 한편, 80년 운전(2차 계속운전) 신청이 이어진다.",
+      "signal_en": "A microreactor developer locked the front end of the fuel chain down to conversion, while subsequent licence renewal filings for 80-year operation keep coming.",
+      "article_ids": [
+        "2026-12-04-01",
+        "2026-12-04-04",
+        "2026-12-04-06"
+      ]
+    },
+    {
+      "country": "CN",
+      "name_ko": "중국",
+      "name_en": "China",
+      "stance": "expanding",
+      "signal": "산아오 2호기 최초 임계(12월 2일)로 화룽원 선단 반복 건설 속도가 유지되고 있다.",
+      "signal_en": "San'ao 2's first criticality on 2 December shows the Hualong One fleet maintaining its repeat-build pace.",
+      "article_ids": [
+        "2026-12-04-05"
+      ]
+    },
+    {
+      "country": "DK",
+      "name_ko": "덴마크",
+      "name_en": "Denmark",
+      "stance": "expanding",
+      "signal": "코펜하겐 애토믹스가 IAEA와 3년 용융염로 실무약정을 맺어 비경수형 노형의 국제기구 네트워크 선점이 이어진다.",
+      "signal_en": "Copenhagen Atomics' three-year molten salt Practical Arrangements with the IAEA continue the trend of non-light-water designs capturing agency networks.",
+      "article_ids": [
+        "2026-12-04-03"
+      ]
+    },
+    {
+      "country": "RU",
+      "name_ko": "러시아",
+      "name_en": "Russia",
+      "stance": "steady",
+      "signal": "기조 유지 — 레닌그라드 2-3호기 증기발생기 4기 전량 인도, 설치는 2027년.",
+      "signal_en": "Course unchanged - all four steam generators delivered for Leningrad 2-3, with installation in 2027.",
+      "article_ids": [
+        "2026-12-04-08"
+      ]
+    },
+    {
+      "country": "IT",
+      "name_ko": "이탈리아",
+      "name_en": "Italy",
+      "stance": "cautious",
+      "signal": "재도입 시행령 준비와 병행해 IAEA 점검으로 규제체계 정비 단계를 지나고 있다.",
+      "signal_en": "Italy is working through regulatory framework repair under IAEA review while preparing its nuclear re-entry decree.",
+      "article_ids": [
+        "2026-12-04-09"
+      ]
+    },
+    {
+      "country": "INT",
+      "name_ko": "국제기구",
+      "name_en": "International",
+      "stance": "expanding",
+      "signal": "EU 집행위가 2030년 전 핵융합 규제틀 제안과 2034년 유럽 내 핵융합 발전소 로드맵을 제시, IAEA는 용융염로 협력을 확대했다.",
+      "signal_en": "The European Commission set out an EU fusion regulatory framework before 2030 and a road map to Europe-based fusion plants by 2034, while the IAEA widened molten salt reactor cooperation.",
+      "article_ids": [
+        "2026-12-04-07",
+        "2026-12-04-03"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-04-01",
+      "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+      "title_ko": "영국, X-에너지·센트리카의 하틀풀 Xe-100 최대 12기 사업 승인 — '선진원자로 파이프라인' 첫 등재",
+      "title_en": "UK endorses X-energy/Centrica 12-unit HTGR project at Hartlepool",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "smr",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "importance": 3,
+      "language": "en",
+      "summary_ko": "영국 정부가 센트리카와 X-에너지(X-energy)가 제안한 하틀풀(Hartlepool) 고온가스로 사업을 '선진원자로 파이프라인(Advanced Nuclear Pipeline)'에 처음으로 받아들였다. Xe-100 최대 12기·총 960MWe(기당 80MWe) 규모로 기존 AGR 부지 인접지에 들어서며, 2026년 3월 신청해 9월 일반설계심사(GDA)에 진입한 노형이다. 등재는 사업 '원칙'을 인정한 것으로, 공공·민간 투자와 수익보전 방식, 자본금 278억 파운드 규모 국부펀드(National Wealth Fund)와의 협상을 시작할 수 있게 한다.",
+      "summary_en": "The UK government has accepted the Centrica/X-energy Hartlepool high-temperature gas-cooled reactor project into its Advanced Nuclear Pipeline, the first project admitted to the register. The plant would host up to 12 Xe-100 units for a potential 960 MWe (80 MWe each) next to the existing AGR station, which is due to close in 2030. Acceptance endorses the project in principle and opens negotiations on a funding framework covering public and private investment, revenue support and talks with the GBP27.8 billion National Wealth Fund.",
+      "sales_note": "영국이 대형원전(SMR 선정) 외에 민간 주도 AMR까지 정부 재정협상 트랙에 올렸다는 신호다. 선단형 발주가 늘어나는 만큼 노형사가 아닌 시공·BOP·모듈 공급 측면에서 파이프라인 등재 사업들을 조기에 추적할 필요가 있다.",
+      "sales_note_en": "A signal that the UK is extending state-backed funding talks beyond its SMR competition to privately led AMR projects. As fleet-scale procurement grows, pipeline-listed projects are worth tracking early from the construction, balance-of-plant and module-supply side rather than the reactor-vendor side.",
+      "related": [
+        "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+        "https://www.powermag.com/x-energy-and-centrica-secure-first-uk-advanced-nuclear-pipeline-endorsement-for-960-mw-hartlepool-project/"
+      ]
+    },
+    {
+      "id": "2026-12-04-02",
+      "title": "Ontario agreements support European SMR roll-outs",
+      "title_ko": "온타리오주, OPG 자회사 'Origin Nuclear' 출범 — 영국 BWRX-300 14기 운영사로 선정·폴란드 최대 24기 지원",
+      "title_en": "Ontario launches OPG's Origin Nuclear as operator for 14 UK BWRX-300s and backer of up to 24 in Poland",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "smr",
+      "countries": [
+        "CA",
+        "GB",
+        "PL"
+      ],
+      "importance": 3,
+      "language": "en",
+      "summary_ko": "온타리오주 정부가 OPG의 신설 자회사 Origin Nuclear 출범을 공식 발표하고, 이 회사가 영국 3개 부지 BWRX-300 14기(약 4,200MW)의 운영사로 선정됐다고 밝혔다. 상대는 폴란드 SGE의 영국 사업회사 SGE UK이며, 첫 호기는 2034년 가동 목표다. 폴란드에서는 ORLEN SGE(OSGE)를 지원하는데 OSGE는 6개 부지 24기에 대한 원칙결정을 확보하고 2035년까지 최소 2기를 목표로 하며, 주기기는 온타리오 BWXT 캐나다 공장에서 제작돼 향후 10년간 온타리오 공급사에 약 10억 캐나다달러(7억 달러) 규모 계약이 예상된다.",
+      "summary_en": "The Government of Ontario formally launched Origin Nuclear, a new OPG subsidiary, and announced its selection as operator for a planned 14-unit, roughly 4,200 MW BWRX-300 fleet across three UK sites. The counterparty is SGE UK, the UK project company of Poland-based SGE, with the first reactor targeted for 2034. In Poland, Origin will support ORLEN SGE (OSGE), which holds decisions-in-principle for 24 units at six locations and expects at least two by 2035; key components would be made at BWXT Canada in Ontario, with about CAD 1 billion (USD 700 million) of contracts for Ontario suppliers over the next decade.",
+      "sales_note": "BWRX-300 선단이 '설계(GEVH)–제작(BWXT 캐나다)–운영(Origin/OPG)'으로 역할이 고정되는 흐름이다. 영국·폴란드 선단에서 한국 기업이 들어갈 자리는 시공·BOP·모듈 제작으로 좁혀지므로, 11월 SGE SMR UK 공급망 설명회 후속으로 패키지 분할 시점을 확인해야 한다.",
+      "sales_note_en": "Roles in the BWRX-300 fleet are hardening into design (GEVH), component manufacturing (BWXT Canada) and operations (Origin/OPG). For Korean firms the remaining room in the UK and Polish fleets is construction, balance of plant and module fabrication, so the timing of package breakdown after November's SGE SMR UK supply-chain briefing is the thing to confirm.",
+      "related": [
+        "https://www.world-nuclear-news.org/articles/joint-venture-to-operate-planned-uk-bwrx-300-fleet"
+      ]
+    },
+    {
+      "id": "2026-12-04-03",
+      "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+      "title_ko": "코펜하겐 애토믹스·IAEA, 용융염로 협력 '실무약정' 체결 — 3년·비독점·비구속",
+      "title_en": "Copenhagen Atomics and IAEA sign three-year molten salt reactor Practical Arrangements",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "smr",
+      "countries": [
+        "DK",
+        "INT"
+      ],
+      "importance": 2,
+      "language": "en",
+      "summary_ko": "IAEA와 덴마크 코펜하겐 애토믹스(Copenhagen Atomics)가 용융염로(MSR) 협력을 위한 '실무약정(Practical Arrangements)'에 서명했다. 3년간 비독점·비구속 형태로, IAEA 회원국 교육 지원, 전문가 파견·기술회의 참여, 염 시험 프로그램의 비독점 기술자료 공유를 담았다. 이 회사는 중수 감속 컨테이너형 100MWt 노형을 개발 중이며 스위스 폴셰러연구소(PSI)에서 첫 시험로 가동, 2030년대 초 상용화를 목표로 한다.",
+      "summary_en": "The IAEA and Denmark's Copenhagen Atomics signed Practical Arrangements on molten salt reactor technology, running three years on a non-exclusive, non-binding basis. The scope covers contributions to IAEA member-state training, participation in expert missions and technical meetings, and sharing non-proprietary data from the company's molten salt testing programme. Copenhagen Atomics is developing a containerised 100 MWt heavy-water-moderated MSR, expects its first test reactor at Switzerland's Paul Scherrer Institute, and targets commercial deployment in the early 2030s.",
+      "sales_note": "IAEA 실무약정은 수주와 직접 연결되지 않지만, 신흥국 발주처가 노형 신뢰도를 판단할 때 쓰는 근거가 된다. 비경수형 노형이 국제기구 네트워크를 선점하는 속도를 경쟁 노형 비교자료에 반영할 필요가 있다.",
+      "sales_note_en": "Practical Arrangements do not translate into orders, but newcomer buyers use them as evidence when judging a design's credibility. The pace at which non-light-water designs capture IAEA networks is worth folding into competitive design comparisons."
+    },
+    {
+      "id": "2026-12-04-04",
+      "title": "ConverDyn agreement sees Antares secure its fuel supply",
+      "title_ko": "미 안타레스, ConverDyn과 천연우라늄 조달·변환 계약 — 원자로 20기분 이상 확보",
+      "title_en": "Antares signs uranium procurement and conversion agreement with ConverDyn",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "language": "en",
+      "summary_ko": "마이크로원자로 개발사 안타레스(Antares)가 ConverDyn과 천연우라늄 조달 및 육불화우라늄(UF6) 변환 계약을 체결해 '원자로 20기분 이상'의 천연우라늄을 확보했다. ConverDyn은 Solstice Advanced Materials와 제너럴애토믹스의 합작사로 미국 유일의 가동 변환시설인 메트로폴리스웍스(Metropolis Works) UF6 전량의 독점 판매대리인이다. 안타레스는 올해 센트러스·제너럴매터·우렌코와 농축, BWXT·스탠더드뉴클리어와 성형가공 계약을 각각 맺었고, Mark-0은 6월 아이다호국립연구소에서 영출력 임계에 도달했으며 Mark-1은 2027년 발전, 2028년 첫 고객 인도를 목표로 한다.",
+      "summary_en": "Microreactor developer Antares signed a uranium procurement and conversion agreement with ConverDyn, securing natural uranium described as enough to fuel more than 20 reactors plus UF6 conversion services. ConverDyn, a partnership of Solstice Advanced Materials and General Atomics, is the exclusive marketing agent for all UF6 produced at Metropolis Works, the only licensed operating conversion plant in the USA. Antares separately signed enrichment deals with Centrus, General Matter and Urenco and fabrication deals with BWXT and Standard Nuclear this year; its Mark-0 reached zero-power criticality at Idaho National Laboratory in June and the Mark-1 targets electricity in 2027 with first customer deployments in 2028.",
+      "sales_note": "HALEU 상용공급이 2030년대로 밀린 상황에서 개발사들이 변환·농축·가공을 선점 계약으로 묶는 흐름이 뚜렷하다. 우리 노형의 해외 제안 시 연료 확보 경로를 함께 제시하지 못하면 평가에서 밀릴 수 있다.",
+      "sales_note_en": "With commercial HALEU supply pushed into the 2030s, developers are locking conversion, enrichment and fabrication through pre-emptive contracts. Bids for Korean designs that cannot present a secured fuel pathway alongside the plant risk scoring poorly."
+    },
+    {
+      "id": "2026-12-04-05",
+      "title": "Second San'ao unit achieves first criticality",
+      "title_ko": "중국 산아오 2호기(화룽원 HPR1000) 최초 임계 — 12월 2일 13시 35분, 2027년 전력공급 예정",
+      "title_en": "China's San'ao 2 (HPR1000) achieves first criticality",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "CN"
+      ],
+      "importance": 2,
+      "language": "en",
+      "summary_ko": "중국 저장성 산아오(San'ao) 원전 2호기가 12월 2일 13시 35분 최초 임계에 도달했다고 중국광핵(CGN)이 발표했다. 임계 제어점은 12월 1일 23시 55분 해제됐고, 2021년 12월 30일 최초 콘크리트 타설 이후 2025년 10월 저온기능시험·2026년 4월 고온기능시험을 거쳤으며 2027년 전력 공급 예정이다. 1호기는 2026년 2월 임계·3월 계통연결·4월 29일 상업운전에 들어갔고, 3호기는 2025년 11월, 4호기는 2026년 11월 원자로건물 최초 콘크리트를 쳤다(총 6기 계획).",
+      "summary_en": "Unit 2 of the San'ao nuclear plant in Zhejiang province reached first criticality at 13:35 on 2 December, China General Nuclear announced. The criticality control point was released at 23:55 on 1 December; first concrete was poured on 30 December 2021, cold functional tests finished in October 2025 and hot functional tests in April 2026, with electricity supply scheduled for 2027. Unit 1 reached criticality in February 2026, was grid-connected in March and entered commercial operation on 29 April, while units 3 and 4 poured first concrete in November 2025 and November 2026 respectively, out of six planned.",
+      "sales_note": "산아오는 1호기 임계에서 상업운전까지 약 2개월, 2호기는 1호기 임계 10개월 뒤 임계로 선단 반복 효과가 수치로 드러난다. 체코·폴란드 입찰에서 공기 신뢰성을 다툴 때 화룽원의 선단 공기 실적이 비교 기준으로 쓰일 수 있다.",
+      "sales_note_en": "San'ao shows fleet repetition in hard numbers: unit 1 went from criticality to commercial operation in about two months, and unit 2 reached criticality ten months after unit 1. Hualong One's fleet schedule record is likely to be used as a benchmark whenever schedule credibility is contested in Czech and Polish procurements."
+    },
+    {
+      "id": "2026-12-04-06",
+      "title": "Duke Energy Seeks Second Lifetime Extension For Brunswick Nuclear Reactors",
+      "title_ko": "미 듀크에너지, 브런즈윅 1·2호기 2차 계속운전(60→80년) 신청 — NRC에 20년 추가 연장 제출",
+      "title_en": "Duke Energy applies for subsequent licence renewal of both Brunswick reactors",
+      "source": "NucNet",
+      "url": "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "language": "en",
+      "summary_ko": "미국 듀크에너지가 노스캐롤라이나주 브런즈윅(Brunswick) 원전 1·2호기 운영허가를 20년 추가 연장해 달라는 신청서를 원자력규제위원회(NRC)에 제출했다. NRC는 2차 계속운전(subsequent licence renewal)을 운전 60년에서 80년으로 넘어가는 연장 단계로 정의하며, 브런즈윅은 2006년 6월 26일 1차 갱신허가를 받았다. NRC 제출 예정 목록에도 브런즈윅 1·2호기는 2026년 10~12월 신청 구간으로 올라 있었다.",
+      "summary_en": "Duke Energy has applied to the US Nuclear Regulatory Commission to extend the operating licences of both Brunswick reactors in North Carolina by a further 20 years. The NRC defines subsequent licence renewal as the extension from 60 to 80 years of operation; Brunswick received its first renewed licence on 26 June 2006. The NRC's future-submittals list had placed the Brunswick application in an October-to-December 2026 window.",
+      "sales_note": "미국의 80년 운전 신청이 줄줄이 이어지면서 계속운전 심사·설비개선 수요가 커지고 있다. 국내 계속운전 실적과 개보수 역무를 묶어 북미·유럽 LTO 시장 제안 자료로 쓸 수 있는지 검토할 가치가 있다.",
+      "sales_note_en": "A steady run of US 80-year applications is enlarging the market for licence-renewal review support and plant upgrades. It is worth testing whether Korea's own continued-operation record plus refurbishment scope can be packaged into proposals for the North American and European LTO market."
+    },
+    {
+      "id": "2026-12-04-07",
+      "title": "EC plans fusion framework, calls for new test facilities",
+      "title_ko": "EU 집행위 핵융합 전략 — 2030년 전 핵융합 규제틀 제안·2034년 유럽 내 핵융합 발전소 로드맵, 시험설비 2기 신설 요구",
+      "title_en": "European Commission fusion strategy: EU regulatory framework before 2030 and two new test facilities",
+      "source": "ANS Nuclear Newswire",
+      "url": "https://www.ans.org/news/2026-12-03/article-8633/ec-plans-fusion-framework-calls-for-new-test-facilities/",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "INT"
+      ],
+      "importance": 2,
+      "language": "en",
+      "summary_ko": "EU 집행위원회가 핵융합 전략을 내놓고 2030년 전에 EU 차원의 핵융합 규제체계를 제안하겠다고 밝혔다. 명확한 규제가 민간투자를 끌어들인다는 논리이며, 유럽 내 핵융합 발전소를 2034년에 가능하게 하는 상용화 로드맵도 함께 제시했다. 전략은 자기밀폐형과 관성밀폐형 각 1기씩 시험설비 2기 신설을 요구하는 '기술중립' 접근을 택했고, 자기밀폐 실증로는 삼중수소 생산 실증·원자로 환경에서의 핵심기기 검증·기술시험 플랫폼 역할을 맡는다. 집행위는 3월 출범시킨 핵융합 민관협력체(PPP)가 2027년 초 대형 과제공고를 낸다고 밝혔다.",
+      "summary_en": "The European Commission has set out a fusion strategy and intends to propose an EU fusion regulatory framework before 2030, arguing clear rules will attract private investment. It also published a commercialisation road map aimed at enabling Europe-based fusion power plants by 2034. The strategy takes a technology-neutral line, calling for two new facilities - one magnetic confinement, one inertial confinement - with the magnetic confinement pilot plant intended to demonstrate tritium production, qualify critical components in a reactor-relevant environment and serve as a technology testing platform. The Commission said the fusion public-private partnership it launched in March will issue a major call for proposals in early 2027.",
+      "sales_note": "핵융합은 아직 영업 대상이 아니지만, EU가 분열로와 별도 규제틀을 만들면 시험설비·기기 제작 발주가 2027년부터 공고로 나온다. 유럽 원자력 발주처 목록에 F4E 외 핵융합 시행기관이 추가될 가능성을 공고 감시 범위에 반영해야 한다.",
+      "sales_note_en": "Fusion is not yet a sales target, but if the EU builds a framework separate from fission, procurement for test facilities and components will start appearing as notices from 2027. Tender monitoring should allow for fusion implementing bodies beyond F4E joining the list of European nuclear buyers."
+    },
+    {
+      "id": "2026-12-04-08",
+      "title": "Steam Generator Set Delivered For Russia's Leningrad 2-3 Nuclear Plant",
+      "title_ko": "[지난 회차 누락 보완] 러시아 레닌그라드 2-3호기 증기발생기 4기 전량 인도 — 설치는 2027년 예정",
+      "title_en": "Full set of four steam generators delivered for Russia's Leningrad 2-3",
+      "source": "NucNet",
+      "url": "https://www.nucnet.org/news/steam-generator-set-delivered-for-russia-s-leningrad-2-3-nuclear-plant-12-3-2026",
+      "published": "2026-12-02",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "RU"
+      ],
+      "importance": 1,
+      "language": "en",
+      "summary_ko": "러시아 북서부 소스노비보르 인근에 건설 중인 레닌그라드 2-3호기용 증기발생기 4기 한 세트가 전량 인도됐으며 설치는 2027년으로 계획됐다고 로사톰이 밝혔다. 직전 회차(12월 3일)에서 빠진 건으로, 로사톰 발표 외 세부 수치는 확인하지 않았다.",
+      "summary_en": "A complete set of four steam generators has been delivered for the Leningrad 2-3 unit under construction near Sosnovy Bor in northwest Russia, with installation planned for 2027, Rosatom said. The item was missed in the previous briefing of 3 December; no figures beyond Rosatom's statement were verified.",
+      "sales_note": "",
+      "sales_note_en": ""
+    },
+    {
+      "id": "2026-12-04-09",
+      "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+      "title_ko": "IAEA 점검단, 이탈리아 원자력·방사선 안전 규제체계 개선 의지 확인",
+      "title_en": "IAEA mission says Italy is committed to improving its nuclear and radiation safety regulatory framework",
+      "source": "IAEA",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+      "published": "2026-12-03",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "IT",
+        "INT"
+      ],
+      "importance": 1,
+      "language": "en",
+      "summary_ko": "IAEA가 이탈리아 원자력·방사선 안전 규제체계 점검 결과 이탈리아가 규제체계 개선에 의지를 보이고 있다고 밝혔다. IAEA 본문 페이지는 HTTP 402로 열리지 않아 공식 피드의 제목·게재일만 확인했으며, 점검 유형·권고 내용·수치는 확인하지 못해 적지 않는다. 이탈리아는 원전 재도입 시행령 준비 단계로, SOGIN의 해체 발주와 병행해 규제 정비가 진행되는 국면이다.",
+      "summary_en": "The IAEA said a review of Italy's nuclear and radiation safety regulatory framework found the country committed to improving it. The IAEA article page returned HTTP 402, so only the title and publication date from the official feed were verified; the mission type, recommendations and figures could not be confirmed and are therefore omitted. Italy is preparing the decree for its nuclear re-entry while SOGIN continues to tender decommissioning work.",
+      "sales_note": "",
+      "sales_note_en": ""
+    },
+    {
+      "id": "2026-12-04-10",
+      "title": "원자력안전위원회 '27년 예산 3,079억 원 확정",
+      "title_ko": "원자력안전위원회 '27년 예산 3,079억 원 확정 — 비경수형 SMR 규제체계 80억·사전검토 27억, i-SMR 안전성 검증 123억",
+      "title_en": "Korea's NSSC 2027 budget confirmed at KRW 307.9 billion, weighted to SMR safety regulation",
+      "source": "정책브리핑(원자력안전위원회)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792067",
+      "published": "2026-12-03",
+      "region": "domestic",
+      "category": "policy",
+      "countries": [
+        "KR"
+      ],
+      "importance": 2,
+      "language": "ko",
+      "summary_ko": "원자력안전위원회는 '27년도 예산안이 12월 2일 국회 본회의에서 의결돼 총 3,079억 원으로 확정됐다고 밝혔다. 올해(2,927억 원)보다 152억 원(5.2%) 늘었고 세종 이전 지원 등 2개 사업에서 정부안(3,030억 원)보다 49억 원이 증액됐다. SMR 쪽은 비경수형 SMR 규제체계 구축 R&D 80억 원, '27년 초 사업자가 신청할 예정인 비경수형 노형 사전검토 27억 원, i-SMR 전주기 안전성 검증 기술개발 123억 원이 배정됐고, R&D 총액은 705억 원이다. 이 밖에 원전 전주기 안전성 확인 641억 원, '27년 1월 시행되는 상시검사 대응 정기검사 예산 77억 원(+25억 원), 정보공유센터 48억 원(고창·한울·대전 3곳 추가), 국가방사능감시센터 설치 14억 원이 포함됐다.",
+      "summary_en": "Korea's Nuclear Safety and Security Commission (NSSC) said its 2027 budget was fixed at KRW 307.9 billion after the National Assembly plenary vote on 2 December, up KRW 15.2 billion (5.2%) on 2026's KRW 292.7 billion and KRW 4.9 billion above the government's KRW 303.0 billion proposal, with the increase going to two items including the agency's relocation to Sejong. SMR lines include KRW 8.0 billion of R&D to build a regulatory framework for non-light-water SMRs, KRW 2.7 billion for pre-application design review of a non-light-water design an operator plans to file in early 2027, and KRW 12.3 billion for full-lifecycle safety verification of the domestic i-SMR; total R&D is KRW 70.5 billion. Other items are KRW 64.1 billion for whole-lifecycle plant safety checks, KRW 7.7 billion for periodic inspections (up KRW 2.5 billion) as a year-round continuous inspection regime starts in January 2027, KRW 4.8 billion for public information-sharing centres with three new sites, and KRW 1.4 billion to set up a national radiation monitoring centre at KINS.",
+      "sales_note": "i-SMR 표준설계인가 심사와 비경수형 사전검토에 규제 예산이 선행 배정됐다는 점은 해외 제안에서 '규제 준비도'를 입증할 근거가 된다. 특히 '27년 초 비경수형 사전검토 신청 일정은 해외 발주처 실사 때 국내 인허가 로드맵 질문에 대비할 수치다.",
+      "sales_note_en": "Regulatory budget committed ahead of the i-SMR standard design approval review and of pre-application review for a non-light-water design gives Korea evidence of regulatory readiness in overseas bids. The early-2027 filing date in particular is a concrete number to have ready when foreign buyers probe the domestic licensing roadmap during due diligence."
+    },
+    {
+      "id": "2026-12-04-11",
+      "title": "원안위원장 \"원전 안전은 제작 단계부터\" 두산에너빌리티㈜ 현장 점검",
+      "title_ko": "원안위원장, 두산에너빌리티 창원 현장 점검 — 신한울 3·4호기 가압기·원자로냉각재배관 제작과 SMR 전용 생산시설 부지 확인",
+      "title_en": "NSSC chair inspects Doosan Enerbility: Shin-Hanul 3-4 component fabrication and the planned SMR production facility",
+      "source": "정책브리핑(원자력안전위원회)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792165",
+      "published": "2026-12-03",
+      "region": "domestic",
+      "category": "policy",
+      "countries": [
+        "KR"
+      ],
+      "importance": 2,
+      "language": "ko",
+      "summary_ko": "최원호 원자력안전위원장이 12월 3일 경남 창원 두산에너빌리티를 방문해 건설 중인 신한울 3·4호기에 공급될 주요 기기 제작 현장을 점검했다. 제작 중인 가압기와 원자로냉각재배관을 직접 확인하고, 기술기준·설계요건 충족 여부와 품질보증계획서 이행 등 제작업체의 품질보증활동, 이를 검증하는 한국원자력안전기술원(KINS)의 공급자 등 검사 수행 현황을 함께 봤다. 이어 두산에너빌리티가 최근 밝힌 SMR 생산 거점 조성 계획에 따른 소형모듈원자로 전용 생산시설 예정 부지를 찾아 공장 건설·운영 계획을 청취하고, 모듈 형태로 공장 제작되는 SMR 특성을 고려한 제작단계 안전성 확인을 강조했다.",
+      "summary_en": "NSSC chairman Choi Won-ho visited Doosan Enerbility in Changwon on 3 December to inspect fabrication of major components for the Shin-Hanul 3 and 4 units under construction. He examined the pressuriser and reactor coolant piping in production, the manufacturer's quality assurance activities against technical standards, design requirements and its QA plan, and how the Korea Institute of Nuclear Safety (KINS) carries out supplier inspections to verify them. He then visited the site earmarked for Doosan's dedicated small modular reactor production facility, heard the plant's construction and operating plans, and stressed that safety verification at the manufacturing stage matters given that SMRs are factory-built in modular form.",
+      "sales_note": "주기기 제작 물량이 늘어나는 국면에서 규제기관이 제작단계 품질보증과 KINS 공급자 검사를 직접 챙긴다는 점은 두코바니 등 수출사업 실사에서 품질체계 근거로 쓸 수 있다. SMR 전용 공장 부지가 규제기관 점검 대상에 들어온 것은 모듈 제작 역량을 해외 제안서에 반영할 시점이 가까워졌다는 신호다.",
+      "sales_note_en": "With component volumes rising, the regulator personally reviewing manufacturing-stage QA and KINS supplier inspections is usable evidence of Korea's quality system in export due diligence such as Dukovany. The dedicated SMR factory site entering the regulator's inspection scope signals that module-fabrication capability is close to being citable in overseas proposals."
+    },
+    {
+      "id": "2026-12-04-12",
+      "title": "한국수력원자력, 미래 성장 이끌 20대 핵심기술 개발 선포",
+      "title_ko": "한수원, '20대 핵심기술 개발 선포식' — 원전 안전·운영, SMR 경쟁력, 수력·양수·수소, AI·로봇 4대 분야",
+      "title_en": "KHNP declares a 20-technology core development programme across four areas",
+      "source": "한국수력원자력 보도자료",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttList.do?bbsNo=71&key=2289",
+      "published": "2026-12-03",
+      "region": "domestic",
+      "category": "policy",
+      "countries": [
+        "KR"
+      ],
+      "importance": 2,
+      "language": "ko",
+      "summary_ko": "한국수력원자력이 12월 3일 방사선보건원에서 '핵심기술 개발 선포식'을 열고 20대 핵심기술을 공개했다. 개발 과제는 ①원전 안전성 강화 및 운영 경쟁력 고도화 ②SMR 기술경쟁력 확보 ③수력·양수·수소 등 에너지 융복합 기술 확대 ④AI·로봇·기후테크 등 미래혁신기술 확보의 4대 분야로 나뉜다. 김회천 사장이 기술개발 책임자들에게 직접 목표 달성 미션을 부여했고, 경주 SMR 국가산업단지와 문무대왕과학연구소가 연구·협력 거점으로 함께 언급됐다. 개별 기술명과 목표 연도·투자액은 공개되지 않아 적지 않는다.",
+      "summary_en": "Korea Hydro & Nuclear Power held a core technology declaration ceremony at its Radiation Health Institute on 3 December, unveiling 20 core technologies. The programme is split into four areas: strengthening plant safety and operational competitiveness; securing SMR technology competitiveness; expanding energy convergence across hydro, pumped storage and hydrogen; and securing future innovation technologies such as AI, robotics and climate tech. President Kim Hoe-cheon personally assigned delivery missions to the technology leads, and the Gyeongju SMR national industrial complex and the Munmu Daewang Science Research Institute were cited as research and collaboration bases. Individual technology names, target years and investment figures were not disclosed and are therefore omitted.",
+      "sales_note": "SMR 기술경쟁력이 4대 분야 중 하나로 공식화된 것은 해외 제안 시 노형 개발 지속성을 설명할 근거가 된다. 다만 개별 과제·일정이 공개되지 않아 입찰 자료에 쓰려면 후속 과제 공고나 사업단 발표를 기다려야 한다.",
+      "sales_note_en": "Making SMR technology competitiveness one of four formal pillars gives a reference point for explaining continuity of design development in overseas bids. Because individual tasks and schedules were not disclosed, using this in tender material will require waiting for follow-up project notices or programme announcements."
+    }
+  ]
+}

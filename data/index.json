@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "article_count": 12,
+      "headline_ko": "영국 셀라필드가 자기 공급망의 제작역량 부족을 공고문에 먼저 적었다 — 3m³ 방폐물 용기 7,400~8,500개(14억 파운드) 시장조사에서 '공급사가 설비·장비·인력에 투자해 제작역량을 신설하거나 확장해야 할 수 있다'고 명시, 회신기한 2027년 1월 4일",
+      "headline_en": "Sellafield concedes its own supply-chain shortfall in a GBP1.4bn RFI for 7,400-8,500 waste boxes, saying suppliers may have to build or expand manufacturing capacity to win it"
+    },
+    {
       "date": "2026-12-04",
       "article_count": 12,
       "headline_ko": "영국이 민간 주도 선진원자로를 처음으로 정부 재정협상 트랙에 올렸다 — 센트리카·X-에너지의 하틀풀 Xe-100 최대 12기(960MWe)가 '선진원자로 파이프라인' 첫 등재 사업이 되어 국부펀드와 자금구조 협상에 들어간다",

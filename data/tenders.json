@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
   "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
   "tenders": [
@@ -370,8 +370,8 @@
     {
       "country": "PL",
       "buyer": "Bechtel Polska Sp. z o.o. (사업주 Polskie Elektrownie Jądrowe)",
-      "title": "폴란드 첫 원전 Balance of Plant 건축허가 설계도서 작성 및 종합설계자(General Designer) 지원 용역 (★ 팀 최우선 목표 패키지 — BOP 기본·허가설계)",
-      "title_en": "",
+      "title": "폴란드 첫 원전 Balance of Plant 건축허가 설계도서 작성 및 종합설계자(General Designer) 지원 용역",
+      "title_en": "Poland first NPP - Balance of Plant building-permit design documentation and General Designer support services",
       "scope": "",
       "scope_en": "",
       "portal": "ted",

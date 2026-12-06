@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T08:17:09+09:00",
+ "period": {
+  "from": "2026-12-05",
+  "to": "2026-12-07"
+ },
+ "overview_ko": "주말(12월 5~6일)이 끼어 수집이 축소된 회차다. World Nuclear News·ANS·NucNet·TED·UK FTS·CanadaBuys 모두 12월 4일 이후 신규 게재가 없었고, 정책브리핑(korea.kr)과 한수원·한전 게시판도 12월 4일자가 최신이었다. 그 안에서 확인된 가장 큰 변화는 자포리자 원전의 외부전원이 12월 5일 17시 46분 재연결돼 10일간의 비상디젤 의존이 끝난 것이다 — IAEA 중재 아홉 번째 국지 휴전이 복구를 가능하게 했고, 2022년 2월 이후 28번째 전원상실이었다. 프랑스는 12월 3일 혁신형 원자로 3개 사업(Otrera·Blue Capsule·EDF의 NUWARD)을 France 2030 2단계로 올리면서, EPR2 8기 추가 발표를 12월 8일 원자력정책위원회로 예고했다. 핀란드 올킬루오토 1호기는 연료집합체 결함 처리를 끝내고 12월 1일 정상출력 복귀에 들어갔다. 영업 관점: 이번 주 실제 변수는 12월 8일 프랑스 원자력정책위원회와 뒤이을 EDF 최종투자결정이다 — 유럽 대형로 물량과 NUWARD의 2단계 진입이 같은 주에 확정되면 유럽 SMR·대형로 진영 구도가 다시 정리되므로, 발표 직후 노형별 공급망 접점을 재점검할 필요가 있다.",
+ "overview_en": "A reduced-collection run: 5-6 December fell on the weekend. World Nuclear News, ANS, NucNet, TED, UK Find a Tender and CanadaBuys all show nothing published after 4 December, and Korea's policy briefing portal (korea.kr) and the KHNP and KEPCO boards likewise stop at 4 December. The clearest change inside that window was at Zaporizhzhia, where off-site power was reconnected at 17:46 on 5 December, ending ten days on emergency diesel generators - the ninth IAEA-brokered local ceasefire made the repair possible, and it was the station's 28th loss of off-site power since February 2022. In France, three innovative-reactor projects (Otrera, Blue Capsule and EDF's NUWARD) moved into phase 2 of France 2030 on 3 December, with eight additional EPR2 units flagged for announcement at the Nuclear Policy Council on 8 December. In Finland, Olkiluoto 1 began returning to full output on 1 December after a defective fuel element was handled. Sales angle: the real variable this week is the French Nuclear Policy Council on 8 December and the EDF final investment decision expected to follow - if European large-reactor volume and NUWARD's phase-2 entry are confirmed in the same week, the European SMR and large-reactor camps get redrawn, so supply-chain touchpoints should be re-checked design by design straight after the announcement.",
+ "domestic_overview_ko": "특이 동향 없음. 주말로 정책브리핑(korea.kr)·한수원·한전 보도자료가 모두 12월 4일자에서 멈췄고, 그 12월 4일자 세 건(원안위 월성 원자력안전정보공유센터 개소, 한수원 산불지연제 항공살포 훈련, 한전 디지털학습 장학금 수여식)은 모두 기관 홍보성 행사 단신으로 선별 규칙상 제외했다. 체코 두코바니 시공사 재선정, i-SMR 표준설계인가, 원전 수출체계 개편은 추가 검색에서도 기간 내 새 사실이 확인되지 않았다. 영업 관점: 12월 10~11일 하블리체크 체코 제1부총리 방한이 이번 주 국내 최대 변수이므로, 그 전까지 시공사 선정 관련 공식 발표 여부를 계속 확인할 필요가 있다.",
+ "domestic_overview_en": "Nothing of note. The weekend left Korea's policy briefing portal (korea.kr) and the KHNP and KEPCO press boards all stopped at 4 December, and the three items dated 4 December - the NSSC's opening of a Wolsong nuclear safety information-sharing centre, a KHNP wildfire-retardant spraying drill and a KEPCO scholarship ceremony - were all institutional-PR event notices and excluded under the selection rules. Follow-up searches found no new facts within the period on the re-selection of the Dukovany construction contractor, the i-SMR standard design approval (a Korean pre-licensing step for a reactor design) or the restructuring of Korea's nuclear export governance. Sales angle: the visit of Czech First Deputy Prime Minister Havlicek to Seoul on 10-11 December is the week's main domestic variable, so official announcements on contractor selection are worth watching closely until then.",
+ "countries_pulse": [
+  {
+   "country": "UA",
+   "name_ko": "우크라이나",
+   "name_en": "Ukraine",
+   "stance": "steady",
+   "signal": "자포리자 외부전원이 12월 5일 복구돼 10일간의 비상디젤 의존이 끝났지만, 전력은 여전히 330kV 단일 회선에 걸려 있다 — 전시 핵안전의 구조적 취약성은 그대로.",
+   "signal_en": "Off-site power at Zaporizhzhia was restored on 5 December, ending ten days on emergency diesels, but the plant still hangs on a single 330 kV line - the structural fragility of wartime nuclear safety is unchanged.",
+   "article_ids": [
+    "2026-12-07-01"
+   ]
+  },
+  {
+   "country": "INT",
+   "name_ko": "국제기구",
+   "name_en": "International",
+   "stance": "steady",
+   "signal": "IAEA 중재 국지 휴전이 아홉 번째로 성사돼 복구작업을 가능하게 했다 — 중재 자체가 상설 수단으로 굳어지는 양상.",
+   "signal_en": "A ninth IAEA-brokered local ceasefire enabled the repairs, with the mediation itself hardening into a standing instrument.",
+   "article_ids": [
+    "2026-12-07-01"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "혁신형 원자로 3개 사업(Otrera·Blue Capsule·NUWARD)이 France 2030 2단계로 진입하고, EPR2 8기 추가는 12월 8일 원자력정책위원회에서 발표 예정 — 대형로와 SMR을 같은 주에 동시 가속.",
+   "signal_en": "Three innovative-reactor projects (Otrera, Blue Capsule, NUWARD) move into phase 2 of France 2030, with eight more EPR2 units due to be announced at the 8 December Nuclear Policy Council - large reactors and SMRs accelerating in the same week.",
+   "article_ids": [
+    "2026-12-07-02"
+   ]
+  },
+  {
+   "country": "FI",
+   "name_ko": "핀란드",
+   "name_en": "Finland",
+   "stance": "steady",
+   "signal": "기조 유지 — 올킬루오토 1호기가 연료집합체 결함 처리를 마치고 12월 1일 정상출력 복귀에 들어갔다.",
+   "signal_en": "Policy unchanged - Olkiluoto 1 began returning to full output on 1 December after a defective fuel element was dealt with.",
+   "article_ids": [
+    "2026-12-07-03"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-07-01",
+   "title": "Zaporizhzhia Nuclear Power Plant Restores External Power From Ukraine's Grid After 10-Day Outage",
+   "title_ko": "[새 사실] 자포리자 원전, 10일 만에 외부전원 복구 — 12월 5일 17시 46분 페로스플라브나-1(330kV) 재연결, 2022년 2월 이후 28번째 전원상실",
+   "title_en": "Zaporizhzhia restores external power from Ukraine's grid after a 10-day outage",
+   "source": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/92188",
+   "published": "2026-12-06",
+   "category": "policy",
+   "countries": [
+    "UA",
+    "INT"
+   ],
+   "importance": 2,
+   "region": "overseas",
+   "language": "en",
+   "summary_ko": "전날 브리핑에서 다룬 '휴전 발효·복구공사 착수'에 이어, 자포리자 원전(ZNPP)의 유일하게 살아 있던 외부 송전선 페로스플라브나-1(Ferrosplavna-1, 330kV)이 12월 5일 현지시각 17시 46분 재연결돼 약 10일간의 외부전원 상실이 끝났다. 에네르고아톰(Energoatom)은 발전소가 핵안전 내부 수요 전력을 우크라이나 계통에서 다시 공급받기 시작했다고 밝혔고, 현장은 비상디젤발전기에 걸려 있던 부하를 계통으로 옮기는 작업에 들어갔다. IAEA 중재로 12월 5일 발효된 아홉 번째 국지 휴전이 드니프로강 북안 복구작업을 가능하게 했으며, 2022년 2월 이후 28번째 완전 전원상실로 기록됐다.",
+   "summary_en": "Following yesterday's item on the ceasefire taking effect and repairs starting, Zaporizhzhia's only working off-site line - the 330 kV Ferrosplavna-1 - was reconnected at 17:46 local time on 5 December, ending roughly ten days without external power. Energoatom said the plant had resumed drawing electricity from the Ukrainian grid for its internal nuclear-safety needs, and technicians began shifting loads off the emergency diesel generators. The ninth IAEA-brokered local ceasefire, in force from 5 December, allowed repair crews to work on the northern bank of the Dnipro. It was the station's 28th complete loss of off-site power since February 2022.",
+   "sales_note": "복구가 됐어도 전력은 단일 외부 회선에 의존하는 상태다. 외부전원 상실이 28회까지 쌓이면서 발주처 기술요구서의 외부전원 다중화·비상디젤 연료저장 일수 요건이 강화되는 흐름이 이어질 것으로 보이므로, BOP 범위 산정 때 해당 조항을 미리 확인해 둘 가치가 있다.",
+   "sales_note_en": "Even after the fix the plant depends on a single off-site line. With 28 losses of off-site power now on record, buyers' technical specifications are likely to keep tightening on off-site power redundancy and on-site diesel fuel-storage days, so it is worth checking those clauses early when sizing balance-of-plant scope.",
+   "related": [
+    "https://en.lb.ua/news/2026/12/05/52986_iaea_says_ninth_ceasefire_takes.html",
+    "https://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine"
+   ]
+  },
+  {
+   "id": "2026-12-07-02",
+   "title": "Relance du nucléaire : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants soutenus dans le cadre de France 2030",
+   "title_ko": "프랑스 혁신형 원자로 3개 사업(Otrera·Blue Capsule·NUWARD) France 2030 2단계 진입 — 마크롱 12월 3일 발표, EPR2 8기 추가는 12월 8일 원자력정책위원회에서",
+   "title_en": "France moves three innovative reactor projects - Otrera, Blue Capsule and NUWARD - into phase 2 of France 2030",
+   "source": "Boursorama",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/relance-du-nucleaire-emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants-soutenus-dans-le-cadre-de-france-2030-6c1cf5a3e293e7d674beec27d23ab7f4",
+   "published": "2026-12-04",
+   "category": "smr",
+   "countries": [
+    "FR"
+   ],
+   "importance": 2,
+   "region": "overseas",
+   "language": "fr",
+   "summary_ko": "마크롱 대통령이 12월 3일 France 2030 출범 5주년 계기에 '혁신형 원자로(réacteurs nucléaires innovants)' 공모사업의 3개 사업 — Otrera, Blue Capsule, 그리고 EDF의 NUWARD — 이 2단계(phase 2)로 넘어간다고 발표했다. 앞서 올해 3월에는 Calogena와 Jimmy 2개 사업이 2단계에 진입했다. 이번 3개 사업에 배정되는 지원 금액은 공개되지 않았다. 같은 자리에서 마크롱은 EPR2 대형로 8기 추가 건설을 12월 8일(화) 원자력정책위원회에서 발표하겠다고 확인했다.",
+   "summary_en": "On 3 December, marking five years of the France 2030 programme, President Macron said three projects under the innovative-reactors call - Otrera, Blue Capsule and EDF's NUWARD - are moving into phase 2. Calogena and Jimmy had already advanced to phase 2 in March. No funding figures were disclosed for the three new entrants. At the same event Macron confirmed he would announce eight additional large EPR2 units at the Nuclear Policy Council on Tuesday 8 December.",
+   "sales_note": "프랑스가 같은 주에 EPR2 대형로와 자국 SMR 포트폴리오를 동시에 밀어올리고 있다. NUWARD가 2단계로 올라오면 유럽 SMR 시장에서 EDF 진영이 Rolls-Royce SMR·BWRX-300과 정면으로 겹치는 구도가 굳어지므로, 유럽 SMR 기자재·시공 패키지는 노형별 진영을 나눠 접근할 필요가 있다.",
+   "sales_note_en": "France is pushing its large-reactor and domestic SMR tracks in the same week. With NUWARD into phase 2, the EDF camp now overlaps head-on with Rolls-Royce SMR and the BWRX-300 in Europe, so European SMR equipment and construction packages should be approached camp by camp rather than as one market.",
+   "related": [
+    "https://www.usinenouvelle.com/editorial/trois-derniers-projets-de-reacteurs-nucleaires-innovants-soutenus-par-france-2030.N2210246",
+    "https://www.europe1.fr/politique/france-2030-emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants-1250756"
+   ]
+  },
+  {
+   "id": "2026-12-07-03",
+   "title": "Olkiluoto 1 to return to full production output",
+   "title_ko": "[지난 회차 누락 보완] 핀란드 올킬루오토 1호기, 12월 1일 정상출력 복귀 착수 — 연료집합체 결함 처리로 약 465MW까지 낮췄던 출력 회복",
+   "title_en": "Olkiluoto 1 begins returning to full output after fuel-element defect handled",
+   "source": "TVO",
+   "url": "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2026/olkiluoto1toreturntofullproductionoutput.html",
+   "published": "2026-12-01",
+   "category": "large",
+   "countries": [
+    "FI"
+   ],
+   "importance": 1,
+   "region": "overseas",
+   "language": "en",
+   "summary_ko": "TVO는 올킬루오토 1호기의 출력 상승 작업을 12월 1일(화) 시작했고 호기가 정상 전력생산을 재개할 수 있게 됐다고 밝혔다. 이 호기는 결함이 있는 연료집합체를 찾아 처리하기 위해 출력을 약 465MW로 낮춘 상태로 운전해 왔다.",
+   "summary_en": "TVO said the power increase at Olkiluoto 1 began on Tuesday 1 December and that the unit can now resume normal electricity production. It had been running at about 465 MW while a defective fuel element was located and dealt with.",
+   "sales_note": "유럽 가동 원전의 계속운전·설비개선 수요는 연료와 계통 설비의 노후화와 함께 커지는 흐름이다. 다만 이 건 자체는 운전 이력 정보로, 발주 일정과 직접 연결되는 사안은 아니다.",
+   "sales_note_en": "Demand for life extension and plant-improvement work at Europe's operating fleet grows alongside ageing fuel and system equipment. This item itself, though, is operating-history information and does not connect directly to any procurement schedule."
+  }
+ ]
+}

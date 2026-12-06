@@ -1,472 +1,478 @@
 {
-  "days": [
-    {
-      "date": "2026-12-06",
-      "article_count": 5,
-      "headline_ko": "남아공이 신규 원전 5,200MW 조달을 법정 절차에 올렸다 — 전력에너지부가 IRP 2025의 '제안 결정'을 공표하고 2027년 1월 26일까지 의견수렴, 사업비 최대 1조 7,000억 랜드에 에스콤이 경쟁입찰을 운영하고 노형은 미정",
-      "headline_en": "South Africa puts 5,200 MW of new nuclear into statutory procurement: a proposed determination is out for comment until 26 January 2027, costed at up to R1.7 trillion, with Eskom running a competitive process and no reactor technology chosen"
-    },
-    {
-      "date": "2026-12-05",
-      "article_count": 12,
-      "headline_ko": "영국 셀라필드가 자기 공급망의 제작역량 부족을 공고문에 먼저 적었다 — 3m³ 방폐물 용기 7,400~8,500개(14억 파운드) 시장조사에서 '공급사가 설비·장비·인력에 투자해 제작역량을 신설하거나 확장해야 할 수 있다'고 명시, 회신기한 2027년 1월 4일",
-      "headline_en": "Sellafield concedes its own supply-chain shortfall in a GBP1.4bn RFI for 7,400-8,500 waste boxes, saying suppliers may have to build or expand manufacturing capacity to win it"
-    },
-    {
-      "date": "2026-12-04",
-      "article_count": 12,
-      "headline_ko": "영국이 민간 주도 선진원자로를 처음으로 정부 재정협상 트랙에 올렸다 — 센트리카·X-에너지의 하틀풀 Xe-100 최대 12기(960MWe)가 '선진원자로 파이프라인' 첫 등재 사업이 되어 국부펀드와 자금구조 협상에 들어간다",
-      "headline_en": "Britain puts its first privately led advanced reactor on a state funding track: Centrica and X-energy's 12-unit, 960 MWe Xe-100 project at Hartlepool becomes the first entry in the UK Advanced Nuclear Pipeline"
-    },
-    {
-      "date": "2026-12-03",
-      "article_count": 17,
-      "headline_ko": "미 의회가 원자로 인허가 의무 청문을 없애는 에너지 인허가 개편법을 최종 통과시켰다 — 심사 중인 신청에도 적용되고 농축시설은 인허가 전 사전공사가 허용되며, 12월 3일 대통령 서명 예정",
-      "headline_en": "Congress clears the energy permitting bill that scraps mandatory hearings in uncontested reactor licensing - applying to pending applications, allowing pre-licence construction at enrichment plants, with signature due 3 December"
-    },
-    {
-      "date": "2026-12-02",
-      "article_count": 9,
-      "headline_ko": "미국이 세계 최초로 상업용 레이저농축 설비에 인허가를 내줬다 — 원자력규제위원회가 글로벌레이저엔리치먼트의 켄터키주 파두카 레이저농축시설(PLEF)에 특수핵물질 허가를 발급해, 연간 천연 육불화우라늄 최대 2,000MTU 처리와 농축역무 최대 600만 단위, 감손우라늄 테일에서 천연등급 우라늄과 5%까지의 LEU·8%까지의 LEU+ 생산이 허가 범위에 들어갔고(LEU·LEU+는 최종투자결정 조건부) 캐머코와 장기 농축 인수계약이 체결돼 부지정지는 착수했으나 최종투자결정과 상업운전 시점은 공표되지 않았다. 체코에서는 두코바니에 몰려 있던 발주가 테멜린 신규 호기 쪽에서도 처음 물리적 준비 단계로 내려와, 국영 블타바강유역관리청(Povodí Vltavy)이 오를리크 댐 상류·하류 두 곳에 초대형 기자재 환적장과 연결 인프라를 짓는 공사를 2억 760만 코루나에 공고했다(TED 835144-2026, 접수 2027년 1월 15일 10시 CET, 두 개 사업을 하나의 조달로 묶음). 같은 사업의 환경영향평가 등록(STC2496)은 사업시행자를 블타바강유역관리청·관할을 중앙보헤미아주로 적고 프르지브람군 보호스티체·솔레니체를 대상지로 명시한 뒤 2022년 7월 22일 추가 평가 불요로 종결됐다. 아시아에서는 중국 톈완 7호기(VVER-1200, 순출력 1,100MWe)가 12월 1일 100시간 연속운전을 마쳐 상업운전 조건을 충족하고 — 2021년 5월 착공 기준 약 5년 5개월, 운영사는 장쑤핵전(CNNC 50%·중국전력투자 30%·장쑤궈신 20%), 8호기는 2027년 예정 — 인도는 라자스탄 8호기(700MWe 국산 PHWR)가 11월 30일 03시 35분 최초 임계에 도달해 가동 25기·9,480MW가 됐고 카이가 1호기(220MW PHWR)도 냉각재채널·급수관 교체를 포함한 607일 개보수를 끝내고 11월 29일 13시 58분 계통에 복귀했다. 국내에서는 한전원자력연료가 UAE 바라카 원전에 핵연료 6주기를 추가 공급하기로 확인돼 초기 12주기 설계·제작에 이어 연료 설계·엔지니어링을 계속하고 자사 개량연료 설계의 바라카 도입 인허가를 발주처와 함께 지원하기로 했으며(계약금액·기간·집합체 수·체결일 미공개), 외교부는 12월 1일 2026년도 재외공관장회의의 일환으로 원자력·방산 중점의제 전략회의를 열어 수원국별 맞춤 수주전략·수출금융 강화·범정부 지원체계를 논의하고 체코·UAE 주재 대사를 참석시켰다.",
-      "headline_en": "The United States licensed the world's first commercial laser enrichment plant: the Nuclear Regulatory Commission issued a special nuclear material licence to Global Laser Enrichment's Paducah Laser Enrichment Facility in Kentucky, covering up to 2,000 MTU a year of natural UF6 and up to six million units of enrichment and authorising natural-grade uranium recovered from depleted uranium tails, LEU up to 5% U-235 and LEU+ up to 8% - the LEU and LEU+ output conditional on a final investment decision - with a Cameco long-term offtake agreement in place and site preparation begun, but neither an FID date nor a start of commercial operation announced. In Czechia, procurement concentrated on Dukovany reached physical preparation for the new Temelín units for the first time: the state river-basin enterprise Povodí Vltavy tendered CZK 207,600,000 of transhipment areas and connecting infrastructure for oversized heavy components at both the upper and lower water of the Orlík dam (TED 835144-2026, tenders due 10:00 CET on 15 January 2027, two schemes let as one contract); the matching environmental screening record STC2496 names Povodí Vltavy as developer and the Central Bohemian Region as competent authority, covers the municipalities of Bohostice and Solenice in the Příbram district, and was closed on 22 July 2022 with no full assessment required. In Asia, China's Tianwan 7 (a VVER-1200 of 1,100 MWe net) completed a 100-hour trial run on 1 December and met the conditions for commercial operation - about five years and five months after construction began in May 2021, operated by Jiangsu Nuclear Power Company with CNNC at 50%, China Power Investment at 30% and Jiangsu Guoxin at 20%, and unit 8 due in 2027 - while India's Rajasthan 8, a domestic 700 MWe PHWR, reached first criticality at 03:35 on 30 November to take the fleet to 25 reactors and 9,480 MW, and Kaiga 1, a 220 MW PHWR, returned to the grid at 13:58 on 29 November after a 607-day refurbishment that replaced coolant channels and feeder pipes. In Korea, KEPCO Nuclear Fuel confirmed six further fuel cycles for Barakah, continuing fuel design and engineering after the initial 12 cycles and supporting the owner in licensing its advanced fuel design for the plant, with no value, duration, assembly count or signing date disclosed; and the foreign ministry convened a nuclear and defence export strategy session on 1 December as part of the 2026 Conference of Heads of Overseas Missions, discussing country-tailored bidding strategies, stronger export financing and a reinforced whole-of-government support system with the ambassadors to Czechia and the UAE attending."
-    },
-    {
-      "date": "2026-12-01",
-      "article_count": 12,
-      "headline_ko": "대만이 국민투표로 원자력 복귀를 결정했다 — 11월 28일 투표에서 '비핵가연' 정책 폐기안이 찬성 743만 4,677표(유효표 62%)·반대 455만 7,768표로 가결돼 유권자 2,000만 3,835명의 4분의 1인 500만 959표 요건을 넘겼고, 규제기관은 마안산 1·2호기 재가동 예비계획을 이미 승인했으나 이번 투표가 원자력 단계적 폐지 법조항을 자동 폐기하거나 즉시 재가동을 허가하지는 않아 행정원은 안전 확보·폐기물 해법·사회적 합의를 조건으로 달았고 가장 이른 재가동은 2028년으로 보도됐다. 두코바니는 시공사 공백과 무관하게 규제 축이 일정대로 움직여, 원자력안전위원회가 11월 30일부터 12월 3일까지 프라하에서 KINS와 체코 국립방사선방호연구소(SURO) 간 규제기술 워크숍을 열어 KINS가 수행 중인 APR1000 표준설계인가 심사기준과 안전해석·중대사고·기계재료·계통·계측제어전기·방사선폐기물 6개 분야 심사경험을 공유하며 사업자 EDU II는 2027년 4월 건설허가를 신청할 계획으로 확인됐다. 이 밖에 캐나다 브루스파워가 최대 4,800MW 브루스 C의 사업영향평가서·부지준비면허 신청을 노형 미정 상태로 제출해 통합 영향평가가 시작됐고, 영국 에너지안보탄소중립부는 소형 가압경수로를 기준 노형으로 EN-7 준도심 인구밀도 기준 재검토와 위험기반 사회적 위험 기준 신설의 근거용역을 영국원자력연구소에 21만 6,000파운드로 발주해 SMR 입지 제약 완화에 착수했으며, 한수원은 신한울 3·4호기 현장에서 강판콘크리트 구조 실물모형으로 공정 최대 40% 단축을 실증했다.",
-      "headline_en": "Taiwan voted its way back to nuclear power: the referendum of 28 November carried the abolition of the nuclear-free homeland policy with 7,434,677 votes in favour against 4,557,768, clearing the threshold of 5,000,959 - one quarter of the 20,003,835 registered voters - and the regulator has already approved preliminary restart plans for Maanshan 1 and 2, though the vote neither repeals the statutory phase-out of itself nor authorises an immediate restart, so the Cabinet attached conditions of assured safety, a waste solution and social consensus, with the earliest restart reported as 2028. At Dukovany the regulatory track moved on schedule regardless of the vacancy in the construction contract: Korea's Nuclear Safety and Security Commission is holding a regulatory technology workshop in Prague from 30 November to 3 December between KINS and the Czech National Radiation Protection Institute, sharing the review criteria for the APR1000 standard design approval KINS is currently assessing along with review experience in six disciplines - safety analysis, severe accidents, mechanical and materials, systems, I&C and electrical, and radiation and waste - and confirming that the project company EDU II plans to file its construction licence application in April 2027. Elsewhere, Bruce Power filed its Project Impact Statement and site preparation licence application for the up to 4,800 MW Bruce C project with no reactor technology yet chosen, starting the integrated impact assessment; the UK's DESNZ awarded the National Nuclear Laboratory GBP 216,000 for the evidence to review EN-7's semi-urban population density criterion and create a risk-based societal risk criterion around a small PWR, beginning the loosening of SMR siting constraints; and KHNP demonstrated up to a 40% cut in construction time with a full-scale steel-plate concrete mock-up at the Shin-Hanul 3 and 4 site."
-    },
-    {
-      "date": "2026-11-30",
-      "article_count": 7,
-      "headline_ko": "두코바니 시공사 공백이 처음으로 두 회사 이름으로 좁혀졌다 — 한수원 최일경 사업개발·무역관리 부사장이 11월 28일 체코 국영방송 ČT 인터뷰에서 신규 시공사 유력 후보로 현대건설과 삼성물산을 직접 거명하며 \"원전 건설 경험이 가장 많은 두 곳이자 가장 유력한 입찰자\"라고 밝히고 한국 기업 대상 새 입찰로 2027년 7월까지 선정을 마치겠다고 했으며, 발주사 두코바니II 대변인은 일정·가격이 바뀌지 않고 그렇지 않으면 기한·위약금이 정해진 EPC 계약이 적용된다고 확인했고 체코 원자력안전청 슈테판 코하네크 청장은 건설허가 신청이 2027년 봄에 들어와 행정절차에 약 1년 6개월이 걸린다고 했다 — 이어 11월 29일 보도로 한수원이 2023년 현대건설의 신한울 3·4호기 수주 방식인 종합심사낙찰제(시공능력·기술제안이 총점의 80%)를 준용하고 기본설계 승인 목표가 2029년 7월경이라는 사실이 더해져, 고정된 공기·가격 안에서 공사비 위험을 누가 지는지가 직전 대우건설·두산 협상을 깬 설계물량 정산 쟁점 그대로 남았다. 해외는 응찰 가능한 신규 공고가 0건인 주말 축소 수집 회차로, EU 집행위 에너지총국이 유럽 방사성동위원소밸리구상(ERVI) 이행 기본협약을 400만 유로에 뉘크어드바이저 등 4개사에 낙찰해 REPowerEU 로드맵이 지시한 금속 HALEU·안정동위원소 역내 생산역량 확충과 러시아 의존 축소를 실행 단계로 옮겼고, 인도네시아 Bapeten은 국영 PLN 누산타라파워의 서부 방카 250MWe 선진 SMR 부지평가를 표준 6개월보다 짧은 4개월 18영업일에 승인했으나 물리적 건설 허가가 아니며 부지승인·설계승인·건설허가가 모두 남았다.",
-      "headline_en": "The contractor vacuum at Dukovany narrowed for the first time to two named firms: KHNP executive vice president Choi Il-kyung told Czech public broadcaster CT on 28 November that Hyundai E&C and Samsung C&T are the two firms with the most nuclear construction experience and the likeliest bidders, and that a fresh tender among Korean companies would settle the selection by July 2027. The owner's spokesperson confirmed that schedule and price are unchanged and that otherwise the EPC contract, with its fixed deadlines and penalties, applies, while the Czech regulator's chairman Stepan Kochanek said the construction licence application is due in spring 2027 with an administrative process of about 18 months. Reporting on 29 November added that KHNP will follow the comprehensive-evaluation method by which Hyundai E&C won Shin Hanul 3 and 4 in 2023 - construction capability and the technical proposal carrying 80% of the score - and targets basic design approval around July 2029, leaving intact the question that broke the Daewoo and Doosan talks: who carries construction cost risk inside a fixed schedule and price. Overseas it was a reduced weekend run with no biddable new notices: the European Commission's DG ENER awarded a EUR 4 million framework contract to NucAdvisor and three partners to implement the European Radioisotope Valley Initiative, moving into execution the in-bloc metallic HALEU and stable isotope capacity, and the cut in Russian dependency, that the REPowerEU Roadmap directed, and Indonesia's Bapeten approved site evaluation for state-owned PLN Nusantara Power's 250 MWe advanced SMR in West Bangka in four months and 18 working days against a six-month standard - though that is not a construction permit, with site approval, design approval and a construction permit all still ahead."
-    },
-    {
-      "date": "2026-11-29",
-      "article_count": 5,
-      "headline_ko": "주말 이틀 동안 해외 전문지·규제기관·조달 포털에서 신규 공표가 0건이어서 수집 기간을 11월 25일까지 넓힌 축소 수집 회차다 — 국내에서 제12차 전력수급기본계획으로 가는 원전 공론화위원회가 11월 25일 서울 정동1928아트센터에서 첫 공개토론회를 열었으나 확대 측 전문위원 3명(정범진 경희대·정용훈 KAIST·최성열 서울대)이 참여 중단을 선언해 토론회가 양측 자료 발표식 설명회로 바뀌었고, 위원회는 2040년까지의 발전원 구성만 다루며 신규 원전 기수·부지·계속운전 허가는 제외한 채 12월 11~13일 시민참여단 숙의를 거쳐 12월 중 정부에 최종 권고를 제출한다 — 이탈한 전문위원들이 논의 범위를 2050년까지의 원자력 비중으로 넓히라고 요구해 절차의 대표성 논란이 붙은 터라, 권고가 낮게 나오면 국내 신규 발주가 늦어지고 정당성 시비가 붙으면 권고의 구속력이 흔들려 어느 쪽이든 제12차 전기본 확정까지 불확실성이 길어진다. 규제에서는 직전 회차에 대상·결과가 미공개였던 제2026-19회 원안위 안건이 신월성 2호기로 확인돼, 1차 원자로압력용기 감시시험 결과를 반영해 RTPTS와 압력-온도 제한곡선을 변경하는 운영변경허가가 수정·의결되고 평가값이 모두 허용기준 내로 수명 말기 건전성이 유지된다고 확인됐다(수치 미공개). 해외에서는 도쿄전력홀딩스가 AI 인프라 명목의 9년 10조 2,000억엔 투자계획에서 2035년도까지 송전망 4조 9,000억엔·원전 보강 2조 5,000억엔을 배정하고 데이터센터 전력 판매를 2027년도 43억kWh에서 2040년도 약 16배로 늘려 연 5,000억엔이 드는 후쿠시마 제1 폐로·배상 재원을 만들겠다는 계획을 자본 제휴 후보(소프트뱅크·JIP·KKR 등 5곳 실사)에게 제시했고, 9월 상원을 통과한 이탈리아 원자력 법안은 안전기준·인허가·폐기물·부지 선정 시행령을 1년 안에 마련하는 단계로 넘어가 뉴워드(EDF)·에디슨·안살도·마이레가 2035년 첫 SMR을 목표로 하면서 이탈리아 기조가 해체 발주 중심 '유지'에서 '확대'로 올라섰다.",
-      "headline_en": "A reduced-collection weekend run - nothing new was published across the overseas trade press, regulators or tender portals on 28-29 November, so the window was widened back to 25 November. In Korea, the nuclear public deliberation committee feeding the 12th basic plan on electricity held its first public forum on 25 November at Seoul's Jeongdong 1928 Art Center, but three pro-expansion expert panellists - Jung Beom-jin of Kyung Hee University, Jung Yong-hun of KAIST and Choi Sung-yeol of Seoul National University - withdrew, turning the debate into a one-way presentation of each side's material; the committee covers only the generation mix to 2040, expressly excluding the number and siting of new reactors and continued-operation approvals, and will submit its final recommendation to the government in December after a citizen deliberation forum on 11-13 December. Because the departing panellists demanded the scope be widened to the nuclear share through 2050, the process's representativeness is now contested: a low recommendation would delay domestic orders, while a legitimacy dispute would weaken the recommendation's force - either way uncertainty runs to the adoption of the plan. On regulation, the item whose subject and outcome were undisclosed at the previous briefing, the 19th Nuclear Safety and Security Commission meeting of 2026, is confirmed as Shin-Wolsong 2: an operating change permit reflecting the first reactor pressure vessel surveillance test was revised and approved, changing the RTPTS and the pressure-temperature limit curve, with all assessed values within allowable limits so vessel integrity holds through end of life, though no figures were published. Overseas, Tokyo Electric Power Holdings presented prospective capital partners - SoftBank, Japan Industrial Partners and KKR among five parties in due diligence - with a nine-year JPY 10.2 trillion plan framed around AI infrastructure that earmarks JPY 4.9 trillion for transmission and JPY 2.5 trillion for reinforcing its nuclear plants through fiscal 2035 and lifts data-centre power sales from 4.3 billion kWh in fiscal 2027 to about sixteen times that by fiscal 2040, to fund Fukushima Daiichi decommissioning and compensation running at some JPY 500 billion a year. And Italy's nuclear law, passed by the Senate in September, has moved to drafting implementing decrees on safety standards, licensing, waste and site selection within a year, with Nuward (EDF), Edison, Ansaldo and Maire targeting a first SMR in 2035 - lifting Italy's stance from steady, visible to us only through decommissioning tenders, to expanding."
-    },
-    {
-      "date": "2026-11-28",
-      "article_count": 13,
-      "headline_ko": "영국 선단 발주가 공급사 모집 단계로 내려왔다 — SGE SMR UK가 GE버노바히타치·삼성물산과 11월 24일 버밍엄에서 영국 기업 200곳 이상을 모아 BWRX-300 14기·약 4.2GW·350억 파운드 제안의 공급망 설명회를 열고 엔지니어링·제작·시공·전기설비·물류·장기 정비 참여 의향 등록을 받았으며, 최초 전력은 2034년 목표이고 운전수명은 60~80년으로 제시됐으나 제안은 정부 선진원자력 체계의 사전 규제평가 단계로 건설 승인을 받지 않았고 사업비·일정·영국 현지 기여분도 모두 미확정이다. 같은 기간 체코는 스톡홀름에서 움직여 주스웨덴 체코대사관과 체코무역진흥청이 11월 25일 '체코-스웨덴 원자력 로드맵' 행사를 열고 롤스로이스SMR·바텐폴·ČEZ와 공급망 참여를 논의했고, 체코 원자력안전청은 두코바니 2027년 4월 건설허가 신청에 대비해 기기 건전성·수명평가 전문기술지원 기본협약(495만 8,677코루나, 접수 2027년 1월 7일)을 띄웠다. 국내에서는 11월 27일 한성숙 국무총리와 김정관 산업통상부 장관이 같은 날 응이 베트남 당 중앙정책전략위원장을 각각 만나 닌투언 2 원전 사업 협력을 요청했는데, 베트남 산업무역부가 전력개발계획 개정 초안으로 닌투언 1·2호기를 2037~2040년으로 미루는 안을 의견수렴에 올린 직후여서 일정 재조정 국면에 참여 의사를 못 박는 성격이고, 한수원 최일경 사업총괄부사장은 11월 24~27일 체코에 머물며 두코바니 건설소 신규 사무실을 열고(상주 약 20명) EDU II·ČEZ·두산스코다파워·스코다JS·체코 산업통상부 원자력국장을 차례로 만나 2027년 4월 건설허가 신청·2029년 착공 일정을 재확인했다.",
-      "headline_en": "Britain's fleet plan reached the stage of recruiting suppliers: SGE SMR UK, GE Vernova Hitachi and Samsung C&T gathered more than 200 British firms in Birmingham on 24 November and opened registration for engineering, manufacturing, construction, electrical, logistics and long-term maintenance work on a proposed GBP 35 billion fleet of 14 BWRX-300 units, about 4.2 GW, aiming at first power in 2034 — though the proposal is only at preliminary regulatory assessment under the Advanced Nuclear Framework, has no construction approval, and its cost, schedule and UK content remain undefined. Czechia worked the same week from Stockholm, where its embassy and CzechTrade convened a Czech-Sweden nuclear roadmap session with Rolls-Royce SMR, Vattenfall and CEZ, while the Czech regulator tendered CZK 4,958,677 of expert support on component integrity and lifetime assessment ahead of the April 2027 Dukovany licence application. In Seoul, the prime minister and the industry minister each met Vietnam's policy commission chair on 27 November to press for Ninh Thuan 2, days after Hanoi floated pushing both units to 2037-2040, and KHNP's project chief spent 24-27 November in Czechia opening a 20-strong Dukovany construction office and reconfirming the April 2027 licence application and a 2029 construction start."
-    },
-    {
-      "date": "2026-11-27",
-      "article_count": 17,
-      "headline_ko": "시공사 공백에도 정부가 두코바니 일정을 공개적으로 붙들었다 — 김정관 산업통상부 장관이 11월 26일 한전 남서울본부에서 한수원·한전기술·한전원자력연료·한전KPS와 제2차 팀코리아 점검회의를 열어, 11월 20일 대우건설·두산에너빌리티 컨소시엄과의 시공 협력협약이 공식 종료된 뒤의 신규 시공사 선정과 사업 연속성을 점검하고 2027년 4월 건설허가 신청·2029년 11월 착공을 핵심 일정으로 확인했으며, 12월 중 하블리체크 체코 제1부총리 방한에 맞춰 12월 10일 제4차 두코바니 이행점검 협의체가 열린다(11월 첫째 주 비상관리체제 가동 이후 네 번째 점검). 같은 날 체코 현지 보도에서는 한수원의 현지 공급 확대 윤곽이 드러났다 — 두산스코다파워가 신규 2개 호기 증기터빈 공급에 이미 합의한 상태에서 터빈홀 보조기기로 범위 확대가 유력하게 거론되고, 스코다JS는 ASME 인증을 취득해 보조기기·자재 4개 패키지의 한수원 공급사 등록을 진행 중이며, 펌프·복수기는 아직 협상 중인 핵심 패키지로 남아 BOP 기자재에서 현지사와 경합할 실질 구간이 됐다. 해외에서는 베트남 산업무역부가 전력개발계획 개정 초안에서 닌투언 1호기 2037~2038년·2호기 2039~2040년을 제시해 현행 2030~2035년 목표를 최소 2년 뒤로 미루는 안을 의견수렴에 올렸으나, EVN(2034~2035년)과 한국 기술 파트너와 2호기를 추진하는 페트로베트남(2035~2036년)이 단축안으로 맞서 아직 확정 단계는 아니다.",
-      "headline_en": "Seoul publicly holds the Dukovany clock despite having no builder: Industry Minister Kim Jung-kwan's second Team Korea review on 26 November reaffirmed an April 2027 licence application and a November 2029 construction start after the Daewoo-Doosan construction agreement formally ended on 20 November, with the fourth implementation council set for 10 December — while Czech reporting the same day showed KHNP widening local supply to Plzen, leaving pumps and condensers as the balance-of-plant packages still up for grabs. In Vietnam, the industry ministry's draft power plan would slip Ninh Thuan 1 to 2037-2038 and unit 2 to 2039-2040, at least two years beyond the current target, with EVN and Petrovietnam pushing back."
-    },
-    {
-      "date": "2026-11-26",
-      "article_count": 11,
-      "headline_ko": "설계사가 공급망을 먼저 닫는다 — 웨스팅하우스가 BWXT 캐나다에 AP1000 증기발생기·원자로내부구조물 제작 자격인증 계약을 발주해 북미 주기기 공급선을 복수화했고(폴란드·우크라이나·불가리아가 계약 단계, 케임브리지 공장 8,000만 캐나다달러 확장 직후), 프라마톰은 르크뢰조에 약 1억 유로·1만 5,000㎡ 원자로내부구조물 전용 공장을 준공해 프랑스 EPR2 6기 물량(첫 인도 2032년)을 국내로 묶었다 — 12월 EPR2 최종투자결정을 앞두고 토목에 이어 주기기까지 발주국 현지로 닫히는 구도여서 당사 접점은 FID 이후 열릴 기계·전기·계측제어·BOP 후속 발주로 좁혀진다. 국내에서는 두코바니 현지화율의 '산정 기준'이 쟁점으로 올라섰다 — 한수원이 체코 기업 참여율 산정 방법론 연구를 발주하며 60% 목표 유지를 재확인한 반면, 하블리체크 체코 부총리 겸 산업장관은 총 계약금액 기준 비율만 인정하겠다고 밝혀 지난해 가격 기준 2,000억 코루나(2기 총사업비 4,070억 코루나) 이상의 체코 수주가 필요해졌다.",
-      "headline_en": "Reactor designers lock up their supply chains: Westinghouse qualifies BWXT Canada for AP1000 steam generators and reactor internals while Framatome opens a EUR100 million internals workshop for EPR2 — and at Dukovany the fight moves to how the 60% Czech share is counted"
-    },
-    {
-      "date": "2026-11-25",
-      "article_count": 21,
-      "headline_ko": "유럽 양대 신규 대형원전 사업의 계약 일정이 같은 날 윤곽을 드러냈다 — 폴란드 첫 원전 사업주 PEJ의 마레크 보슈치크 사장은 11월 23일 블룸버그 인터뷰에서 1호기 EPC 본계약을 내년 초 서명한다고 밝혔고, 포메라니아 3,750MW 3기(총사업비 약 470억 달러)의 착공은 2028년 4분기, 1호기 가동 2036년, 2·3호기 2037~2038년 목표이며 자금은 2028년부터 국가예산 약 600억 즈워티에 미 수출입은행 차관 등 차입을 더해 집행하고 금융기관의 참여 의향이 이미 필요 규모를 넘었다고 했다 — 장납기 기자재 발주가 이미 시작된 터라 기자재·하도급 패키지 진입 창구가 2027년 상반기에 몰린다는 뜻이고, 두산에너빌리티가 웨스팅하우스 주요 기자재 공급사로 수혜 후보로 거론된다. 프랑스에서는 EDF가 EPR2 6기 토목공사를 뱅시·부이그·에파주·NGE·파야 5사 컨소시엄과 약 140억 유로(2020년 조건 120억 유로, 6기 총사업비 728억 유로의 약 6분의 1)로 마무리하는 단계로, 11월 말 이사회 승인 후 12월 최종투자결정을 노리며 1·2호기는 팡리(2038년 가동), 이후 그라블린·뷔제 순이다 — 토목은 현지 5사로 닫힌 만큼 당사 접점은 FID 이후 열릴 기계·전기·계측제어·BOP 후속 발주다. 미국에서는 상원이 원자력 인허가 개정 4건(NRC 무쟁점 공청회 선택화, 농축시설 인허가 전 착공 허용, NRC 보수 개선, 에너지부 연례보고)을 담은 초당적 인허가 개혁법안을 11월 19일 62대 33으로 가결해 하원 레임덕 회기로 넘겼고, 11월 9일 발급된 다우 롱모트 Xe-100 4기(800MWt·320MWe) 건설허가의 조건이 공개돼 건설완료 시한 2033년 7~12월, 다우 예비투자결정 2027년, 엑스에너지 ARDP 총액 21억 5,000만 달러(2026년 9월까지 누적 6억 1,800만 달러 집행)가 확인됐다. 연료에서는 미국 유일 재래식 제련소 화이트메사의 가동 중단으로 3분기 미국 우라늄 생산이 24만 3,673파운드로 78% 급감했고(12월 처리 재개로 약 100만 파운드 계획), 스탠더드뉴클리어는 테네시·아이다호 TRISO 공장 문서화안전분석을 에너지부에 제출했다. 국내에서는 삼성중공업이 미 테서아토믹스·노르웨이 선급 DNV·노르웨이과기대와 원자력추진 LNG선 실증 4자 양해각서를 맺어 로이드선급에 이어 DNV까지 해양 원자력 인증 경로에 끌어들였고, 한국전력은 다크웹 '입찰자료 확보' 주장에 대해 해커와 협상한 사실이 없고 군·정부시설 정보는 나라장터 공개 제재정보와 일치한다고 반박하며 152만 248건 개인정보 유출 통지를 완료했다고 밝혔다.",
-      "headline_en": "Contract timetables for Europe's two biggest nuclear new-build programmes came into view on the same day. Marek Woszczyk, CEO of Poland's nuclear owner PEJ, told Bloomberg on 23 November that the Unit 1 EPC contract will be signed in early 2027; the 3,750 MW three-unit project in Pomerania, costed at about USD 47 billion, starts construction in Q4 2028 with Unit 1 operating in 2036 and Units 2 and 3 in 2037-2038, funded from 2028 by roughly PLN 60 billion of state budget plus borrowing including a US EXIM loan, with lender interest already exceeding the amount needed. Because long-lead item procurement is already under way, that concentrates the window for equipment and subcontract packages in the first half of 2027, with Doosan Enerbility named as a likely beneficiary through its Westinghouse equipment supply. In France, EDF is finalising the civil works package for six EPR2 units with a consortium of Vinci, Bouygues, Eiffage, NGE and Fayat at close to EUR 14 billion (EUR 12 billion at 2020 conditions, about one sixth of the EUR 72.8 billion programme), aiming for board approval by end-November and a final investment decision in December, with the first pair at Penly for 2038 operation followed by Gravelines and Bugey - civil works are closed off to the five local firms, so the opening is the mechanical, electrical, I&C and balance-of-plant procurement that follows the FID. In the US, the Senate passed a bipartisan permitting reform bill 62-33 on 19 November carrying four nuclear licensing changes - making uncontested NRC hearings optional, letting enrichment facilities start construction before licensing, improving NRC staff pay and requiring annual DOE reporting - sending it to the House in the lame-duck session, while the terms of the 9 November construction permit for Dow's four Xe-100 units at Long Mott (800 MWth / 320 MWe) emerged: construction completion between July and December 2033, a Dow preliminary investment decision in 2027, and X-energy's ARDP award rising to USD 2.15 billion with USD 618 million reimbursed through September 2026. On fuel, US uranium output fell 78% in Q3 to 243,673 lb after the country's only conventional mill, White Mesa, stopped processing - a December campaign is planned for about 1 million lb - and Standard Nuclear filed Documented Safety Analyses for its Tennessee and Idaho TRISO plants with the DOE. Domestically, Samsung Heavy Industries signed a four-party MOU with Tesser Atomics, Norwegian class society DNV and NTNU on a nuclear-powered LNG carrier demonstration, bringing DNV onto the marine nuclear certification path after Lloyd's Register, and KEPCO rebutted dark-web claims of captured bid documents, saying it never negotiated with the hacker and that the military and government facility data matches publicly listed debarment records, and that notification of the 1,520,248 leaked personal records is complete."
-    },
-    {
-      "date": "2026-11-24",
-      "article_count": 21,
-      "headline_ko": "한국수력원자력 등 팀코리아가 11월 23일 공동 입장을 내고 체코 두코바니 5·6호기(APR1000 2기·계약금액 약 4,220억 코루나, 체결 당시 약 27조원) 사업이 시공사 공백 속에서도 전체 일정대로 진행 중이라고 밝혔다 — 10월 29일 대우건설·두산에너빌리티 컨소시엄과의 시공계약 협상이 공사비 등에서 합의하지 못해 종료된 뒤 종합설계·주기기·핵연료 공급과 시운전·정비는 기존 주계약에 따라 한수원이 주도하고, 시공 역무에는 비상대응체계를 가동해 검증된 업체와 새 협력관계를 조기에 구축하겠다는 내용이다. 건설허가 신청 2027년 4월, 착공 2029년 11월, 시운전 목표 5호기 2037년 4월·6호기 2038년 4월 일정은 그대로이며 11월 초 산업통상부 장·차관 비상관리체계(한수원·한전기술·한전원자력연료·한전KPS 점검), 11월 12일 팀코리아 점검회의, 11월 13일 김정관 장관–카렐 하블리체크 체코 산업통상부 장관 영상회의가 뒷받침한다 — 다만 새 시공사 선정과 계약·착공 준비에 걸리는 시간이 일정 준수의 핵심 관리 과제로 남는다. 같은 날 한국무역보험공사–슬로바키아 수출입은행 협약의 세부가 공개돼 한국 기업이 슬로바키아 원전 공공입찰에 성공하면 양 기관이 해당 거래를 지원하고, 슬로바키아 사업자등록번호를 가진 한국 기업은 요건 충족 시 Eximbanka 금융수단을 쓸 수 있으며, 슬로바키아 하도급사가 한국 기업의 해외사업(EPC+F 포함)에 참여하는 길까지 협력 범위에 들어간 사실이 확인됐고, 효성굿스프링스는 원전용 펌프 전 제품 ASME 인증을 받아 두코바니와 웨스팅하우스 AP1000 6기·APR1400 2기 공급을 겨냥한다고 밝혔다. 해외에서는 슬로베니아 GEN에네르기야가 신규원전 JEK2의 국가공간계획(DPN) 절차 문서·활동 '계속' 용역을 1,520만 유로로 현지 3사(IBE·사바프로옉트 크르슈코·류블랴나도시계획원)에 낙찰해(11월 20일 체결) 사업 결정 전에도 공간계획 예산이 실제 집행되고 있음이 공개 조달로 확인됐고, 불가리아 코즐로두이는 추가 기술용수공급 '찬 수로 2' 건설 투자제안의 환경영향평가를 145만 7,209유로로 낙찰해 AP1000 7·8호기와 별도로 부지 인프라 확장을 선행시켰다. 제도 쪽에서는 뉴욕주가 선진원자력 마스터플랜을 주 공공서비스부 백서와 함께 확정해(12개 연구·1,000쪽 분석, 기존 3.4GWe 외 업스테이트 신규 5GW) 원자력 공급사 준비 프로그램과 브라운필드 포함 부지 평가·조기 부지특성조사를 과제로 명시했고, 미 에너지부는 아이다호국립연구소 컴퓨팅시설을 원자력 전용 고성능컴퓨팅 이용자시설로 미국 처음 지정하며 GPU 시스템 Arco를 띄웠다.",
-      "headline_en": "Team Korea, led by KHNP, said in a joint statement on 23 November that Czechia's Dukovany 5 and 6 - two APR1000 units worth about CZK 422 billion, roughly KRW 27 trillion when signed - is running to schedule despite having no construction contractor. After talks with the Daewoo E&C and Doosan Enerbility consortium ended on 29 October without agreement on construction cost and other terms, KHNP leads comprehensive design, main equipment and fuel supply plus commissioning and maintenance under the existing main contract, and has activated an emergency response system for construction scope while it builds a new partnership with proven firms. The construction licence application in April 2027, construction start in November 2029 and trial operation in April 2037 for unit 5 and April 2038 for unit 6 are unchanged, backed by an industry ministry emergency management structure set up in early November covering KHNP, KEPCO E&C, KEPCO Nuclear Fuel and KEPCO KPS, a Team Korea review meeting on 12 November and a video call between Minister Kim Jeong-kwan and Czech industry minister Karel Havlicek on 13 November - though the time needed to select a contractor, sign and prepare for construction remains the central risk to those dates. The same day brought the detail of K-Sure's memorandum with the Export-Import Bank of Slovakia: the two will support commercial transactions if Korean firms win Slovak nuclear public tenders, Korean firms holding a Slovak business registration number may use Eximbanka's instruments if they meet its conditions, and Slovak subcontractors joining Korean overseas projects, including EPC+F, falls within the cooperation. Hyosung Goodsprings obtained ASME certification across its whole nuclear pump line, targeting Dukovany plus six Westinghouse AP1000 and two APR1400 units. Overseas, Slovenia's GEN energija awarded EUR 15.2 million, concluded on 20 November, for continuing documentation and activities in the national spatial plan procedure for the planned JEK2 unit, to three Slovenian firms - IBE, SAVAPROJEKT of Krsko and the Ljubljana Urban Planning Institute - public procurement evidence that spatial planning budget is being spent before any project decision; Bulgaria's Kozloduy awarded the environmental impact assessment for its Cold Channel 2 additional technical water supply at EUR 1,457,209, advancing site infrastructure separately from AP1000 units 7 and 8. On policy, New York finalised its advanced nuclear master plan alongside a Department of Public Service white paper - 12 studies, more than 1,000 pages of analysis, 5 GWe of new upstate capacity on top of an existing 3.4 GWe - writing in a nuclear supplier readiness programme, site evaluation including brownfields and support for early site characterisation, and the US Department of Energy designated the Idaho National Laboratory Computing Facility as the country's first user facility dedicated to nuclear high-performance computing, launching the GPU system Arco with it."
-    },
-    {
-      "date": "2026-11-23",
-      "article_count": 10,
-      "headline_ko": "한국수력원자력의 체코 두코바니 신규원전 냉각탑 입찰이 MVM EGI·메트로스타브와 JC 하몬·호흐티프 2개 컨소시엄 경쟁으로 확인 — 11월 18일부터 현장설명회, 공사계약은 2027년 상반기 목표",
-      "headline_en": "Two foreign consortia square off for Dukovany's cooling towers — MVM EGI/Metrostav against JC Hamon/Hochtief — with KHNP targeting a contract in H1 2027"
-    },
-    {
-      "date": "2026-11-22",
-      "article_count": 7,
-      "headline_ko": "한국수력원자력이 11월 20일 체코 두코바니 신규원전의 시공 분야 공동협력 협약을 대우건설·두산에너빌리티 컨소시엄과 공식 종료했다 — 2025년 6월 체코 발주사와 본계약을 맺은 뒤 주설비공사 시공계약을 실무협상·이견조정위원회·경영진 협상까지 끌고 갔으나 공사비와 추가비용 부담 방식에 합의하지 못해 10월 29일 협상이 결렬된 데 따른 후속 조치다. 새 시공사는 관계 법령에 따른 경쟁입찰로 2027년 7월 계약 체결을 목표로 선정하며 종전 협상 대상이던 두 회사의 입찰 참여도 열어두고, 2029년 11월 착공 등 주요 일정은 예정대로 추진하면서 시공사 선정 전까지 필요한 일부 업무는 한수원이 직접 수행해 공백을 최소화한다 — 체코 산업부 카렐 하블리체크 장관은 현 시점에 건설과 그 일정이 위협받는 상황은 아니라고 밝혔다. 노형(APR1000) 공급과 설계·인허가는 한수원이 그대로 안고 가므로 바뀐 것은 주설비 시공 패키지가 다시 열렸다는 점이다. 같은 기간 외교부는 IAEA가 한국 핵추진잠수함에 대한 사무총장 최초 보고서를 11월 정기이사회 계기로 공개해 전면안전조치협정·추가의정서상 신고 의무 이행과 협력에 만족한다는 평가를 담았다고 밝히고, 정부가 농축도 20% 미만 저농축우라늄 사용 계획을 설명했으며 안전조치협정 제14조에 따른 별도 약정을 시한 없이 협의 중임을 확인했다. 해외에서는 신규 건설 발주가 조용한 가운데 영국 원자력복원서비스(NRS)가 둔레이 수직구·습식 사일로 중준위폐기물 인출설비를 각 1,800만 파운드 규모 사전시장조사 2건으로 띄워, 공정셀·인출크레인과 사일로 인출암(SWORD)·진입플랫폼(SWIFT)의 설계·제작·공급이 본입찰 전 단계에서 먼저 열렸다.",
-      "headline_en": "KHNP formally terminated the joint construction cooperation agreement for Czechia's new Dukovany units with the Daewoo E&C and Doosan Enerbility consortium on 20 November, following the collapse of negotiations on 29 October over construction cost and how additional costs would be borne - talks that had run through working level, a dispute adjustment committee and management level after the main contract with the Czech owner was signed in June 2025. A new contractor will be chosen by competitive tender under the applicable legislation, targeting signature in July 2027, with the two former negotiating partners free to bid; key milestones including a November 2029 construction start are to be kept, and KHNP will carry out some necessary work itself until a contractor is in place. Czech industry minister Karel Havlicek said neither construction nor its schedule is under threat at this point. APR1000 supply plus design and licensing stay with KHNP, so what has changed is that the main works construction package is open again. In the same period Korea's foreign ministry said the IAEA had released the first Director General report on the Republic of Korea's naval nuclear propulsion around its November Board of Governors, assessing that Korea met its declaration obligations under its Comprehensive Safeguards Agreement and Additional Protocol and expressing satisfaction with cooperation; the government has explained a plan to use low-enriched uranium below 20% enrichment and is negotiating a separate arrangement under Article 14 of the safeguards agreement with no deadline set. Overseas, with new-build tendering quiet, the UK's Nuclear Restoration Services put the retrieval plant for the Dounreay Shaft and wet Silo intermediate-level waste stores out as two preliminary market engagement notices worth GBP 18 million each, opening the design, manufacture and supply of the process cell and shaft retrieval crane, and of the Silo retrieval arm SWORD and intervention platform SWIFT, ahead of any formal tender."
-    },
-    {
-      "date": "2026-11-21",
-      "article_count": 14,
-      "headline_ko": "폴란드 첫 원전 사업주 PEJ가 11월 19일 바르샤바 P-TEC 장관회의에서 웨스팅하우스·벡텔 컨소시엄과 의향서를 체결해 설계용역계약 범위를 1호기 장납기 기자재(LLI) 조달까지 넓혔고, 같은 보도에서 9월 '2026년 말 종결'로 제시됐던 EPC 본계약 서명이 2027년으로 이동한 사실이 확인됐다 — 2028년 원자력계통 착공과 1호기 2036년(2·3호기 2037·2038년) 상업운전 목표는 유지되며, 원자로건물 모듈·벽체 패키지는 폴란드 4개사(모스토스탈 키엘체·에네르고몬타주-푸브노츠 그디니아·모스토스탈 크라쿠프·FAMAK)에 ASME NQA-1 충족 조건부로, 1호기 격납용기와 대형 강재모듈의 설계·조달은 일본 IHI에 나갔고 총사업비는 유럽집행위 추정 약 520억 달러다. 같은 날 뉴욕주는 업스테이트 신규 5GW·기존 포함 8.4GW의 30개 항목 '선진원자력 마스터플랜'을 확정해 뉴욕전력청이 1단계 1GW 이상을 주도하기로 했고(일정 미제시, 연방 참여 대기), 남아공은 신규 5.2GW 결정고시 초안을 공개협의에 부쳐 2027년 4월 말 확정을 목표로 조달 개시의 법정 요건을 밟기 시작했다. 국내에서는 한국수력원자력이 체코 두코바니 냉각탑 입찰의 잠재공급사 현장설명회를 현지시간 11월 18~19일 마쳤다고 밝혔다 — 참여사는 MVM EGI–메트로스타프와 JC 하몽–호흐티프 2개 컨소시엄, 입찰 개시 10월 26일, 계약 목표 내년 상반기이며 냉각탑은 국내 원전사업에서 시공한 적이 없는 설비다.",
-      "headline_en": "PEJ, owner of Poland's first nuclear plant, signed a letter of intent with the Westinghouse-Bechtel consortium at the P-TEC ministerial meeting in Warsaw on 19 November, widening its engineering development agreement to cover procurement of long-lead items for unit 1 - and the same reporting confirmed that signature of the EPC contract, expected in September to close by the end of 2026, has slipped to 2027. The 2028 nuclear construction start and commercial operation in 2036, 2037 and 2038 are unchanged; reactor building module and wall packages went to four Polish firms (Mostostal Kielce, Energomontaz-Polnoc Gdynia, Mostostal Krakow and FAMAK) subject to ASME NQA-1 compliance, Japan's IHI took engineering and procurement of the unit 1 containment vessel and an associated large steel module, and the European Commission puts the project at about USD 52 billion. The same day New York finalised a 30-point Advanced Nuclear Master Plan for 5 GW of new upstate capacity, 8.4 GW including the existing fleet, with the New York Power Authority leading a first phase of at least 1 GW though no timeline was given and the state is waiting on federal engagement; and South Africa put a draft determination for 5.2 GW out for public participation, starting the statutory step that opens procurement, with final sign-off targeted for end-April 2027. In Korea, KHNP said it had completed the supplier site briefing for the Dukovany cooling tower tender on 18-19 November local time, with two consortia bidding - MVM EGI with Metrostav, and JC Hamon with Hochtief - bidding opened on 26 October, contract signature targeted for the first half of next year, and the cooling towers a facility never built on a Korean nuclear project."
-    },
-    {
-      "date": "2026-11-20",
-      "article_count": 11,
-      "headline_ko": "불가리아 국영 전력공사 NEK가 폴란드 SGE(구 신토스그린에너지)·현지 블루버드에너지와 GE버노바히타치 BWRX-300(300MWe) 도입 양해각서를 11월 19일 이바 페트로바 에너지부 장관 입회로 체결해, 웨스팅하우스 AP1000이 이미 선정된 코즐로두이 7·8호기(합계 2,300MW·2035·2037년 가동 목표)와 별도의 SMR 경로가 공식화됐다 — 3사는 부지·금융구조·사업수행모델·인허가 체계를 공동 검토하며 부지·기수·일정은 미정이고, 지난해 SGE–블루버드에너지 간 의향서를 확대해 국영 발주처가 당사자로 들어온 것이 새 사실이다. SGE는 폴란드·영국에 이어 중동부 유럽 BWRX-300 거점을 또 하나 늘렸다. 같은 주 IEA는 세계에너지전망 2026에서 2050년 설비를 현행정책 825GWe(종전 728GWe)·넷제로 1,203GWe로, IAEA 이사회는 2050년 1,045GWe·2060년 1,284GWe로 각각 상향하고 건설중 설비 약 90GW가 35년 만의 최대치임을 확인했으나 IEA는 상향분 상당 부분이 중국·미국에 있다고 못박았다. 발주 쪽에서는 네덜란드 신규원전 운영주체 NEON이 이용자 100명→1,000명 규모 설계문서관리시스템을 노르웨이 Omega 365에 630만 유로로 낙찰해 검토 단계에서 사업조직 구축 단계로 넘어갔고, 국내에서는 삼성중공업이 미국 테서아토믹스와 대서양 횡단 원자력추진 LNG선 실증사업 상호 독점 양해각서를 노르웨이에서 체결했다(노형은 TRISO 연료·저압 용융염 냉각재의 소형 불화염냉각 고온로 'Triton', 출력 미공개).",
-      "headline_en": "Bulgaria's state utility NEK signed a memorandum on 19 November with Poland's SGE (formerly Synthos Green Energy) and local firm Blue Bird Energy, in the presence of energy minister Iva Petrova, to deploy GE Vernova Hitachi's 300 MWe BWRX-300 - formalising an SMR route separate from Kozloduy 7 and 8, where Westinghouse's AP1000 is already selected for 2,300 MW combined and operation in 2035 and 2037. The three will jointly assess sites, financing structures, delivery models and the licensing framework, with no site, unit count or schedule set; the deal expands a letter of intent signed last year between SGE and Blue Bird Energy, and the new element is that the state utility is now a party, adding another Central and Eastern European BWRX-300 foothold for SGE after Poland and the UK. In the same week the IEA's World Energy Outlook 2026 raised 2050 capacity to 825 GWe under Current Policies, against 728 GWe before, and 1,203 GWe under Net Zero, while the IAEA Board of Governors was given projections of 1,045 GWe by 2050 and 1,284 GWe by 2060, both confirming that the nearly 90 GW under construction is the most in over 35 years - though the IEA placed much of the upside in China and the United States. On procurement, Dutch new-build entity NEON awarded an engineering document management system scaled from 100 to 1,000 users to Norway's Omega 365 for EUR 6.3 million, moving from study to building a project organisation; and in Korea, Samsung Heavy Industries signed a mutually exclusive memorandum in Norway with US firm Tesser Atomics for a transatlantic nuclear-powered LNG carrier demonstration using Tesser's Triton, a compact fluoride-salt-cooled high-temperature reactor with TRISO fuel and a low-pressure molten salt coolant whose output is undisclosed."
-    },
-    {
-      "date": "2026-11-19",
-      "article_count": 15,
-      "headline_ko": "기후에너지환경부가 원전 정부승인차액계약을 2027년 1월 1일부터 5년간 적용한다고 11월 19일 밝혔다 — 한국수력원자력과 한국전력이 각각 이사회를 거쳐 10월 말 서명하고 11월 13일 전기위원회 심의를 마쳤으며, 대상은 2025년 전력시장 거래 기준 연간 전력거래량의 약 32.1%로 2014년 전기사업법 개정으로 도입된 이 제도가 주력 전원에 적용되는 첫 사례다(종전 적용은 2015~2020년 포스코에너지 0.6%·현대그린파워 0.9%의 부생가스 발전기뿐). 같은 기간 삼성물산은 폴란드 SGE와 GE버노바히타치와 함께 현지시간 11월 24일 버밍엄에서 공급망 행사를 열어 영국 3개 부지 BWRX-300 14기·4.2GW(약 350억 파운드, 첫 호기 2034년 가동 목표, GBE-N 예비 규제평가 심층검토 단계) 사업의 현지 파트너 발굴에 들어가고, 산업통상부는 박동일 차관 주재 제2차 한수원 추진계획 점검회의에서 설계·인허가·부지정보 검증·숙소부지 선정·신규 시공사 선정의 주단위 관리계획을 연내 보고 목표로 수립 중임을 확인하며 제4차 한·체코 장관급 두코바니 이행점검위원회를 12월 10일 국내에서 열기로 했다. 해외에서는 롤스로이스 SMR이 원자로섬 하부 면진베어링 받침대를 영국 돈캐스터 공장에서 사전제작 실증체로 검증해, 구조·토건 초호기 패키지가 본공사 입찰보다 공급망 실증으로 먼저 열리는 구도를 보였다.",
-      "headline_en": "Korea's Ministry of Climate, Energy and Environment said on 19 November that a government-approved contract for difference will apply to nuclear generation for five years from 1 January 2027: KHNP and KEPCO each obtained board approval and signed in late October, the Electricity Commission completed its review on 13 November, and the scheme covers about 32.1% of annual electricity traded on 2025 market volumes - the first application to a main power source of a mechanism introduced by a 2014 amendment to the Electricity Business Act, which until now had covered only by-product gas generators run by POSCO Energy and Hyundai Green Power, at 0.6% and 0.9% of traded volume, from 2015 to 2020. In the same period Samsung C&T, with Poland's SGE and GE Vernova Hitachi, will hold a supply chain event in Birmingham on 24 November local time to find local partners for a 14-unit, 4.2 GW BWRX-300 programme across three UK sites, costed at some GBP 35 billion with first operation targeted for 2034 and now in detailed GBE-N preliminary regulatory assessment; and the industry ministry's second vice-ministerial review of KHNP's plan confirmed that week-by-week management plans for design and licensing, site-information verification, accommodation site selection and selection of a new construction contractor are due to be reported by the end of the year, with the fourth Korea-Czech ministerial Dukovany implementation review council set for 10 December in Korea. Overseas, Rolls-Royce SMR proved out the aseismic bearing pedestal beneath its nuclear island as a factory-precast demonstrator in Doncaster, showing structural first-of-a-kind packages opening as supply chain trials ahead of any main construction bid."
-    },
-    {
-      "date": "2026-11-18",
-      "article_count": 12,
-      "headline_ko": "폴란드 첫 원전(사업주 PEJ, 호체보 루비아토보-코팔리노 부지, AP1000 3기·최대 3,750MW)의 EPC사 벡텔 폴란드가 Balance of Plant 건축허가 설계도서 작성과 종합설계자(General Designer) 지원 용역을 11월 17일 공고해, 이 사업의 발주 단계가 기자재 단품에서 허가설계·설계총괄로 올라섰다 — 역무는 폴란드 건축법에 따른 BOP 영구설비 건축허가 설계도서 4개 대형 패키지와, 벡텔·웨스팅하우스·제3자 설계입력이 섞인 13개 허가패키지 간 인터페이스를 총괄하는 종합설계자 역무로 나뉘고, 실비정산(Time and Material) 방식에 하도급 완료 시점은 2035년 12월 전망이며 공고에 마감일·추정금액이 없고 제출은 벡텔 자체 공급사 포털을 거친다. 국내에서는 두산에너빌리티가 두코바니 5·6호기 원자로계통 설계를 맡은 한전기술을 대상으로 11월 16~18일 품질보증감사를 실시하고 체코 원자력안전위원회(SÚJB) 3명과 발주사 EDU II 3명이 전 과정을 참관해, 계약 체결 이후 체코 규제기관이 이런 감사를 직접 참관한 첫 사례가 됐다.",
-      "headline_en": "Bechtel Polska, the EPC contractor for Poland's first nuclear plant - owned by Polskie Elektrownie Jadrowe and sited at Lubiatowo-Kopalino for three AP1000 units of up to 3,750 MW - published a contract notice on 17 November for balance-of-plant construction permit design development and General Designer support, lifting procurement on the project from single equipment items to permit design and design coordination. The scope splits between four large construction permit design packages for permanent BOP structures under Polish Building Law and the General Designer role coordinating interfaces across 13 permit packages that carry design inputs from Bechtel, Westinghouse and third parties; it runs on a time-and-material basis with the subcontract forecast to complete in December 2035, and the notice carries no deadline and no estimated value, with bids going through Bechtel's own supplier portal. In Korea, Doosan Enerbility audited KEPCO E&C, which holds the reactor system design for Dukovany 5 and 6, from 16 to 18 November, with three officials from the Czech regulator SUJB and three from the owner company EDU II observing throughout - the first time the Czech regulator has observed such an audit since the contract was signed."
-    },
-    {
-      "date": "2026-11-17",
-      "article_count": 16,
-      "headline_ko": "슬로바키아 전력공사 Slovenské elektrárne가 모호우체 1·2호기 안전계통(SORR·SIS·CPL) 현대화 2억 7,690만 유로 경쟁적 대화 공고를 11월 16일 다시 게재해 참가신청 마감을 12월 8일에서 12월 23일로 15일 연장했고, 같은 기간 체코 ČEZ ENERGOSERVIS는 두코바니·테멜린 전기설치공사·DOSP 지원 역무의 자격심사시스템을 새로 열어 — 신규 건설 입찰이 조용한 구간에 유럽 가동원전의 개보수·계측제어 현대화와 시공 자격심사가 동시에 열렸다. 같은 날 프랑스 감사원은 EPR2 6기 사업비를 2025년 가치 840억 유로(당초 517억 유로)로 재산정하고 전력가격 70유로/MWh 하회 시 추가 국고 없이는 자금조달이 어렵다고 경고했으며, 국내에서는 원자력안전위원회가 한울원전 취수구 삼중수소 검출(지하수 관측정 3만Bq/L·취수구 117Bq/L·제한구역 외부 해수 불검출, 액체 방사성폐기물 배출 배관 손상 추정) 사건조사에 착수했다.",
-      "headline_en": "Slovak utility Slovenske elektrarne republished its EUR 276.9 million competitive dialogue to modernise the Mochovce 1-2 safety systems (SORR, SIS and CPL) on 16 November, extending the deadline for requests to participate by 15 days from 8 to 23 December, while Czechia's ČEZ ENERGOSERVIS opened a new supplier qualification system for electrical installation works and DOSP support at Dukovany and Temelin - so with new-build tendering quiet, Europe's operating-fleet refurbishment and I&C modernisation work and its installation qualification systems opened at the same time. The same day France's state auditor recalculated the six-unit EPR2 programme at EUR 84 billion in 2025 values, against EUR 51.7 billion originally, and warned it could not be financed without additional state money if power prices fall below EUR 70/MWh, while in Korea the Nuclear Safety and Security Commission opened an incident investigation into tritium at the Hanul plant intake - 30,000 Bq/L in a groundwater monitoring well, 117 Bq/L at the intake, nothing detected in seawater outside the restricted area, and damage to the liquid radioactive waste discharge pipe the suspected cause."
-    },
-    {
-      "date": "2026-11-16",
-      "article_count": 5,
-      "headline_ko": "캐나다 AtkinsRéalis(캔두에너지)가 튀르키예 시놉 사업의 자체 일정을 처음 숫자로 공개했다 — 타당성조사 2027년 5월, 기본설계(FEED) 2027년 말~2028년 초, 튀르키예의 노형 최종 선정 목표는 2028년 1분기로, 한국·캐나다 2파전의 결정 시점이 종전 보도의 '2027년'보다 뒤로 제시됐고 캐나다 정부가 건설비의 최소 일부를 조달할 의향과 한국·프랑스 전략 공급사 활용이 함께 거론됐다. 국내에서는 한국무역보험공사가 11월 13일 슬로바키아 수출입은행(Eximbanka SR)과 원전·전력·유틸리티 사업 및 공급망 지원 업무협약을 체결해(11월 15일 공개) 야슬로브스케보후니체 신규호기(최대 1,200MW·9월 국가전략투자 지정·추정 최소 109억 3,800만 유로) 쪽 금융협력 창구를 열었다 — 다만 이 호기의 기본설계는 이미 웨스팅하우스에 수의계약으로 넘어가 있어 기자재·BOP 경로가 실질 과제다.",
-      "headline_en": "Canada's AtkinsRealis has for the first time put numbers on its own schedule for Turkey's Sinop project - a feasibility study by May 2027, front-end engineering design by late 2027 or early 2028 and a target of the first quarter of 2028 for Turkey's final technology choice - pushing the decision in a two-horse race with Korea later than the \"2027\" previously reported, while citing a Canadian government willingness to fund at least part of construction and strategic Candu suppliers in Korea and France. In Korea, the export credit agency K-SURE signed a memorandum with Slovakia's Eximbanka SR on 13 November, disclosed on 15 November, covering nuclear, power and utility projects and their supply chains, opening a financing channel toward the new unit of up to 1,200 MW at Jaslovske Bohunice - designated a national strategic investment in September and estimated at no less than EUR 10.938 billion - though with that unit's front-end design already awarded to Westinghouse without competition, the real opening is in equipment and balance of plant."
-    },
-    {
-      "date": "2026-11-15",
-      "article_count": 6,
-      "headline_ko": "체코 두코바니 신규원전 발주사 EDU II가 신규호기를 체코 송전계통에 접속하는 계약(SoSB)의 제3차 추가합의를 송전계통운영사 ČEPS와 10억 5,000만 코루나 규모로 체결한 사실이 EU 공공조달공고에 공표됐다 — 낙찰 결정은 9월 30일, 절차는 단일 송전사업자 수의계약으로, 10월 29일 시공계약 협상 종료 이후에도 발주처가 자체 예산으로 계통연계를 집행하고 있음을 보여주는 공개 근거다. 같은 날 폴란드는 첫 원전 EJ1(루비아토보-코팔리노) 부지의 중량물 하역부두(MOLF) 건설공사를 낙찰해 분할 불가 초대형 기자재를 Ro-Ro·Lo-Lo로 반입할 해상 인프라를 발주 단계로 넘겼고, 국내에서는 체즈(ČEZ)가 올해 테멜린 원전 설비 현대화 등에 38억 코루나를 투자할 계획이라는 체코 전력시장 동향이 확인됐다.",
-      "headline_en": "A TED award notice revealed that EDU II, the owner company for the Czech Dukovany new build, has concluded a third amendment worth CZK 1.05 billion with transmission operator ČEPS to connect the new units to the Czech grid - decided on 30 September under a sole-source negotiated procedure - public evidence that the client keeps funding grid connection from its own budget even after the construction contract talks ended on 29 October. The same day Poland awarded construction of the MOLF marine offloading facility at the Lubiatowo-Kopalino site of its first plant, EJ1, moving into procurement the sea infrastructure that will bring in abnormal indivisible loads by Ro-Ro or Lo-Lo; and on the Korean side a Czech market report put ČEZ's plant modernisation spending, including the Temelín nuclear station, at CZK 3.8 billion this year."
-    },
-    {
-      "date": "2026-11-14",
-      "article_count": 8,
-      "headline_ko": "뉴욕전력청(NYPA)이 뉴욕주 첫 신규 원전 사업의 사전자격심사 통과 개발·통합사 10곳을 공표했다 — 대형원전·SMR 양쪽 가능 6곳(아반그리드·엘리멘틀파워·넥스트에라·오펜하이머에너지·더뉴클리어컴퍼니·터쿼이즈파워)과 SMR 전용 4곳(블루에너지·홀텍·테라파워·엑스에너지)으로 갈렸고, 5월 RFQ 응답 21건에서 좁힌 결과이며 부지·노형·개발 파트너는 모두 미정으로 선정 시점은 \"수개월 내\"다. 국내에서는 한국수력원자력이 11월 9~12일 서울에서 체코 발주사 EDU II와 합동 점검회의를 열어 두코바니 건설허가 신청(2027년 4월)·착공(2029년 11월) 일정 유지를 발주처 대표(페트르 자보드스키 사장) 입으로 확인하고, 보조기기 약 200개 품목을 연내 첫 입찰부터 2030년까지 순차 발주하며 냉각탑은 현지시간 11월 18~19일 설명회를 거쳐 2027년 상반기 계약을 목표로 한다고 밝혔다.",
-      "headline_en": "The New York Power Authority named the ten developer-integrators that cleared pre-qualification for New York's first new nuclear plant in generations - six eligible for either large reactors or SMRs (Avangrid, Elementl Power, NextEra Energy, Oppenheimer Energy, The Nuclear Company and Turquoise Power) and four for SMRs only (Blue Energy, Holtec, TerraPower and X-energy) - narrowed from 21 responses to a May request for qualifications, with no host community, technology or development partner yet chosen and selection promised \"in the coming months\". In Korea, KHNP held a joint review with Czech client EDU II in Seoul from 9 to 12 November at which the client's own chief executive, Petr Zavodsky, confirmed the Dukovany milestones of an April 2027 licence application and November 2029 construction start, and disclosed that roughly 200 auxiliary equipment items will be tendered in sequence from a first tender this year through 2030, with the cooling towers running through a supplier briefing on 18-19 November local time toward a contract in the first half of 2027."
-    },
-    {
-      "date": "2026-11-13",
-      "article_count": 11,
-      "headline_ko": "튀르키예가 COP31 개최국으로서 캐나다 AtkinsRéalis(캔두에너지)와 캔두 6기·약 4,500MW 확장사업의 타당성조사·기본설계(FEED) 협약을 체결해, 한국·캐나다를 병행 저울질해 온 구도에서 캐나다가 먼저 문서화된 단계로 진입했다 — 후보지는 시놉과 트라키아, 조사 완료는 2027년 말, 결정 시점은 2027년이며 AtkinsRéalis는 자본비의 약 35~40% 조달 의향을 밝혔다. 국내에서는 산업통상부가 장관 주재 팀코리아 체코 원전 점검회의에서 10월 29일 종료된 시공계약 협상의 후속으로 신규 시공사를 국가계약법상 종합심사 낙찰제로 2027년 7월까지 선정한다고 밝혔고, 두코바니 건설허가 신청(2027년 4월)과 착공(2029년 11월) 일정은 유지되며 한수원·한전기술 합동 태스크포스가 신한울 3·4호기 입찰자료를 참고한다(한전기술 설계문서 15개월간 약 3,800건 제출).",
-      "headline_en": "Turkey, hosting COP31, signed a feasibility and front-end engineering design agreement with Canada's AtkinsRealis for an expansion of up to six Candu reactors totalling about 4,500 MW - the first documented step after months of parallel talks with Korea and Canada - with Sinop and Thrace as candidate sites, the study due by end-2027, 2027 named as the decision year and AtkinsRealis offering to fund some 35-40% of capital expenditure. In Korea, the industry ministry's minister-chaired Team Korea review of the Czech project set out what follows the construction contract talks that ended on 29 October: a new construction contractor will be selected by July 2027 under the comprehensive-review bidding method, the Dukovany milestones of an April 2027 permit application and November 2029 construction start are unchanged, and a joint KHNP and KEPCO E&C task force will draw on Shin Hanul 3 and 4 bid material, with KEPCO E&C reporting some 3,800 design documents submitted over 15 months."
-    },
-    {
-      "date": "2026-11-12",
-      "article_count": 7,
-      "headline_ko": "온타리오전력(OPG)이 달링턴 BWRX-300 1호기가 2030년 10월 상업운전과 77억 캐나다달러 추정치를 모두 지키지 못한다고 공식 확인했다 — 서방권 첫 SMR 건설 프로젝트의 공기·원가가 공표된 채로 무너진 첫 사례로, 원인은 GE버노바히타치의 초호기 설계 엔지니어링 미완과 그에 따른 시공 수행·공급망 성능 영향이고 수정 추정치는 2027년 중반에 나오며, CNSC 건설허가(2025년 4월)와 온타리오주 4기 209억 캐나다달러 예산은 유지된다. 국내에서는 두산에너빌리티가 11월 2~5일 체코 플젠에서 스코다JS 본사와 비츠코비체·BAEST·MICo 등 현지 4개사의 제작역량을 실사하고 원자로 내부구조물 등 품목별 기술협력을 검토 중이라고 밝혀, 두코바니 5·6호기 현지화가 발주처 지시가 아니라 공급사 주도 사전 자격심사로 진행되는 구도가 확인됐다(스코다JS 후속 기술협의 2027년 초).",
-      "headline_en": "Ontario Power Generation has confirmed that the first BWRX-300 unit at Darlington will miss both its October 2030 in-service date and its CAD7.7 billion estimate - the first openly declared schedule and cost break on a Western SMR construction project - blaming incomplete first-of-a-kind engineering by GE Vernova Hitachi and its knock-on effects on construction execution and supply chain performance, with a revised estimate due around mid-2027 while the April 2025 CNSC construction licence and Ontario's CAD20.9 billion four-unit budget stand. In Korea, Doosan Enerbility said it spent 2-5 November in Plzen auditing Skoda JS and three other Czech firms - Vitkovice, BAEST and MICo - and is weighing item-level cooperation such as reactor internals, showing that Dukovany localisation is running as supplier-led pre-qualification rather than an owner mandate, with follow-up talks with Skoda JS set for early 2027."
-    },
-    {
-      "date": "2026-11-11",
-      "article_count": 10,
-      "headline_ko": "튀르키예가 시놉 신규원전(4기) 파트너 경합을 한국·캐나다 2파전으로 좁혔다 — 바이라크타르 에너지천연자원부 장관이 11월 10일 안탈리아 COP31에서 \"앞으로 몇 달이 매우 중요하다\"며 한국 APR1400과 캐나다 앳킨스레알리스 CANDU를 기술 면에서 긍정 평가했고, 11월 3일 정상 간 금융협력 양해각서로 한전–튀르키예원자력청 MOU가 금융까지 확장됐으며 한전은 예비 타당성조사를 수행 중이다. 같은 날 EU 공공조달공고(TED)에는 슬로바키아 JESS가 야슬로브스케보후니체 AP1000 기본설계(FEED)를 웨스팅하우스에 '공고 없는 협상절차'로 발주한 낙찰공고가 올라왔다(접수 입찰 1건·추정 450만 8,310유로·계약 10월 28일) — 대형원전 기본설계가 공개 경쟁 없이 노형 공급사로 직행한 사례다. 미 NRC는 다우 시드리프트 부지의 롱모트 발전소에 엑스에너지 Xe-100 4기(각 80MWe·200MWt) 건설허가를 발급했다 — 미국 고온가스로 건설허가는 약 60년 만이고 다중모듈 선진로·페블베드 노심·온라인 재장전 설계 인가는 모두 NRC 첫 사례로, 두산에너빌리티의 16기분 기자재 공급과 DL이앤씨의 표준설계·EPC 역무가 실행 단계로 넘어갔다.",
-      "headline_en": "Turkey has narrowed the contest for its four-unit Sinop plant to South Korea and Canada, with energy minister Alparslan Bayraktar telling COP31 in Antalya on 10 November that the coming months are critical and that he views Korea's APR1400 and AtkinsRealis's CANDU positively on technology; a 3 November presidential memorandum extended the KEPCO-TAEK cooperation into financing and KEPCO is running a pre-feasibility study. The same day, a TED award notice showed Slovakia's JESS giving Westinghouse the Jaslovske Bohunice AP1000 front-end engineering and design study through a negotiated procedure without a call for competition - one tender received, estimated at EUR 4,508,310, contract concluded 28 October - a case of large-reactor front-end design going straight to the technology supplier. The US NRC also issued a construction permit for the Long Mott Generating Station at Dow's Seadrift site - four X-energy Xe-100 units of 80 MWe / 200 MWt each - the first US construction permit for a high-temperature gas-cooled reactor in nearly 60 years and the NRC's first approval of a multi-module advanced reactor facility, a pebble-bed core and an online-refuelling design, moving Doosan Enerbility's equipment supply for 16 units and DL E&C's standardised-design and EPC scopes into execution."
-    },
-    {
-      "date": "2026-11-10",
-      "article_count": 10,
-      "headline_ko": "에스토니아가 첫 원전 후보지를 6곳에서 비루니굴라 3곳(마달라·말라·레티페아)으로 좁히고 러시아 접경 뤼가누세 3곳을 안보 사유로 배제했다 — 삼성물산이 2025년 4월 티밍협약으로 pre-FEED·FEED에 들어가 EPC 주계약자 후보로 거론되는 BWRX-300 2기 사업이고, 2027년 말 부지 확정·2029년 건설허가 신청·2035년 하반기 가동 일정은 유지됐다. 같은 날 캐나다 2026 예산은 원자력에너지전략에 5년 5억 1,850만 캐나다달러를 새로 배정하고 CNSC를 단일 연방 규제·환경평가 기관으로 정리했으며, 누적 65억 캐나다달러에 루마니아 CANDU 2기 수출금융 최대 30억 캐나다달러가 포함됐다.",
-      "headline_en": "Estonia cut its first-plant shortlist from six sites to three in Viru-Nigula - Madala, Malla and Letipea - ruling out the Russia-bordering Lüganuse area on security grounds, firming up the design inputs for a two-unit BWRX-300 project where Samsung C&T has been inside pre-FEED and FEED since an April 2025 teaming agreement and is named a prospective EPC prime, with the site decision still set for end-2027, a construction permit application in 2029 and operation from the second half of 2035. The same day, Canada's Budget 2026 added CAD518.5 million over five years to its Nuclear Energy Strategy and made the CNSC the sole federal regulator and impact-assessment authority, with CAD6.5 billion committed to date including up to CAD3 billion of export financing for two new CANDU units in Romania."
-    },
-    {
-      "date": "2026-11-09",
-      "article_count": 5,
-      "headline_ko": "대미 원전 8기 프레임워크의 100억 달러 선급금이 미 중간선거 결과와 맞물려 쟁점으로 올라왔다 — 선급금은 원자로용기 54개월·증기발생기 57개월·원자로냉각재펌프 65개월짜리 장주기 기자재를 미리 발주하기 위한 것이고, 민주당이 상·하원과 후보지인 오하이오·사우스캐롤라이나를 가져가면서 AI 데이터센터 규제가 전력수요 전망의 변수로 지목됐다. 산업통상부는 후보지 통보 후 송전망 연계와 장기 전력구매계약 주체를 보고 대응하겠다는 입장이다.",
-      "headline_en": "Korea's USD 10 billion prepayment for eight US reactors now hinges on the midterms - the advance exists to order 54-to-65-month lead-time equipment early, and with Democrats taking both chambers plus candidate states Ohio and South Carolina, tighter AI data-centre rules have become the demand-side risk; Seoul says it will decide once Washington names the sites."
-    },
-    {
-      "date": "2026-11-08",
-      "article_count": 2,
-      "headline_ko": "주말로 신규 게재가 거의 없었던 회차다 — 전문지·국내 공식 발표가 모두 11월 6일 이후 멈추고 EU TED 공고도 11월 7·8일 0건(11월 6일 3,799건)으로 확인됐으며, 새로 확인된 것은 IAEA 종합규제검토단이 러시아 로스테흐나드조르를 \"독립적·역량 있음\"으로 평가하며 인력계획·부처간 조정 보완을 권고한 결과 공표와, 한국전력이 브랜드파이낸스 'Energy 100 2026' 전력·유틸리티 부문에서 전년 16위에서 10위로 올라 브랜드가치 36억 1,900만 달러를 기록한 건 두 가지다.",
-      "headline_en": "A near-empty weekend edition: the trade press and Korean official sources all went quiet after 6 November and EU TED published zero notices on 7-8 November (against 3,799 on 6 November), leaving two confirmed items — the IAEA review mission's published finding that Russia's Rostechnadzor is independent and capable, with recommendations on workforce planning and inter-agency coordination, and KEPCO's climb from 16th to 10th among power and utility brands in Brand Finance's Energy 100 2026 at a brand value of USD 3.619 billion."
-    },
-    {
-      "date": "2026-11-07",
-      "article_count": 11,
-      "headline_ko": "두코바니 시공협상 결렬의 쟁점이 금액이 아니라 계약구조로 확인됐다 — 한수원은 기본설계 물량 기준 총액계약을, 대우건설·두산 컨소시엄은 유럽 초호기 APR1000의 설계변경을 전제로 상세설계 후 실정산을 요구하며, 한수원은 2027년 7월 신규 시공사 선정·2029년 착공 일정을 유지했고 삼성물산·현대건설은 입찰에 신중하다고 보도됐다. 해외에서는 엑스에너지가 에너지노스웨스트 '캐스케이드' Xe-100 4기(320MWe)의 원자력섬을 플루어에, 통상섬과 전 설비 통합을 키위트·블랙앤비치·에이콘 합작사에 맡겨 지난 4월 다우 시드리프트와 같은 역무 분할을 두 번째로 반복했다.",
-      "headline_en": "The Dukovany construction breakdown turns on contract structure, not price - KHNP wants a lump sum priced on basic-design quantities while the Daewoo E&C and Doosan consortium wants re-measurement after detailed design, arguing design changes are inevitable on Europe's first APR1000; KHNP is holding to contractor selection by July 2027 and construction in 2029, with Samsung C&T and Hyundai E&C reported cautious about bidding. Abroad, X-energy repeated the Dow Seadrift split for a second time, giving the nuclear island of four Xe-100 units (320 MWe) at Energy Northwest's Cascade facility to Fluor and the conventional island and plant-wide integration to a Kiewit, Black & Veatch and Aecon joint venture."
-    },
-    {
-      "date": "2026-11-06",
-      "article_count": 7,
-      "headline_ko": "웨스팅하우스가 폴란드 루비아토보-코팔리노 AP1000 1호기용 격납용기와 CA01 '슈퍼모듈'(47개 소형모듈) 설계·조달을 일본 IHI에 발주하고, 벽체·바닥 모듈 4개 패키지는 모스토스탈 키엘체·에네르고몬타주 그디니아·모스토스탈 크라쿠프·FAMAK 등 폴란드 4개사에 조건부로 돌려 폴란드 대형원전이 설계에서 제작 단계로 넘어갔다 — '핵심 대형 모듈=해외 역량업체, 부수 구조물=현지화' 분할이 드러났고 착공 2028년·1호기 상업운전 2036년·3기 전체 가동 2038년이다. 국내에서는 시놉 원전에 중국·캐나다·미국·프랑스 기업이 함께 남아 금융조건과 발전원가가 선정 기준으로 걸린 구도가 확인됐다.",
-      "headline_en": "Westinghouse has ordered Poland's first AP1000 containment vessel and its 47-piece CA01 'super module' from Japan's IHI, while conditionally placing four wall and floor module packages with Polish firms Mostostal Kielce, Energomontaz-Polnoc Gdynia, Mostostal Krakow and FAMAK - moving the Lubiatowo-Kopalino project from design into fabrication and exposing a split of critical large modules to qualified foreign suppliers and secondary structures to local industry, with construction in 2028, first operation in 2036 and all three units running by 2038."
-    },
-    {
-      "date": "2026-11-05",
-      "article_count": 5,
-      "headline_ko": "두산에너빌리티가 미국 엑스에너지 Xe-100 증기발생기용 특수합금 튜브를 스웨덴 알레이마에 첫 발주해, 지난해 12월 소재 예약계약이 실제 구매로 넘어갔다 — 텍사스 다우 화학단지의 Xe-100 4기(총 320MW)용으로, 11월 3일 美 NRC의 롱모트 건설허가 최종안전평가보고서 발행과 맞물렸다. 해외에서는 카자흐스탄 토카예프 대통령이 계획 원전 100년분을 감당할 국가 전략 우라늄 비축(2050년까지 최소 15만 톤)을 지시하고, 중국 싼아오 2호기가 11월 2일 노심 연료장전을 마쳤다.",
-      "headline_en": "Doosan Enerbility places its first order for Xe-100 steam generator tubing with Sweden's Alleima, turning last December's materials reservation agreement into a real purchase for the four-unit, 320 MW Xe-100 plant at Dow's Texas site - days after the US NRC issued the construction-permit safety report for Long Mott. Abroad, Kazakhstan's president ordered a strategic uranium reserve of at least 150,000 tonnes by 2050, and China's San'ao 2 completed fuel loading on 2 November."
-    },
-    {
-      "date": "2026-11-04",
-      "article_count": 15,
-      "headline_ko": "에르도안 대통령 국빈 방한에서 튀르키예 원자력공사(TUNAS)와 한국수출입은행이 원전 금융협력 양해각서를 체결해, 시놉 2원전 논의가 부지평가에서 금융구조 협의 단계로 넘어갔다.",
-      "headline_en": "Korea and Turkey sign a nuclear financing MOU during Erdogan's state visit, moving the Sinop project from site evaluation into financing-structure talks."
-    },
-    {
-      "date": "2026-11-03",
-      "article_count": 9,
-      "headline_ko": "산업통상부가 11월 2일 체코 두코바니 사업에 장·차관이 직접 주재하는 비상관리체제를 가동해, 김정관 장관의 '팀코리아 체코 원전사업 추진현황 점검회의'와 박동일 차관의 '한수원 추진계획 점검회의'를 매주 번갈아 열기로 했다 — 같은 날 첫 회의에서 신규 시공사 선정 절차와 2027년 4월 건설허가 신청·2029년 1월 부지정지·2029년 11월 착공 일정 사수 방안을 점검했고, 총액 확정 대 물량 정산의 1조 원 이상 격차는 그대로 남아 한수원은 컨소시엄과의 공동협력협약을 11월 중 종료할 계획이다. 체코 현지 분석은 사업 중단 가능성을 낮게 보면서도 비용·공기 관리를 쟁점으로 꼽고 체코 기업의 시공 참여가 넓어질 수 있다고 봤다. 해외에서는 폴란드 PEJ가 루비아토보-코팔리노 AP1000 3기 선행공사 건축허가를 신청하며 3기 전체 가동 목표가 2038년으로 3년 밀린 것을 함께 확인했고, 미 NRC는 10월 30일 엑스에너지 Xe-100 4기(800MWt·320MWe) 롱모트 건설허가 최종안전평가보고서를 발행해 건설허가 발표가 임박했으며, 현대건설은 미국 SMR 개발사 FANCO와 납-비스무트 고속로 EAGL-1의 시공성 검토·설계 컨설팅을 담당하는 5년 기본서비스계약을 맺었다",
-      "headline_en": "Seoul has put its flagship export project under emergency management: on 2 November the industry ministry began running Dukovany through two standing reviews that alternate weekly, one chaired by Minister Kim Jung-kwan for Team Korea and one by Vice Minister Park Dong-il for KHNP. The first meeting took up the process for picking a new contractor and how to hold the April 2027 construction permit application, January 2029 site preparation and November 2029 construction start; the gap that broke the talks - lump sum against settlement on measured quantities, more than KRW 1 trillion - is untouched, and KHNP will end the joint cooperation agreement with the consortium during November. Czech analysts see little chance the project stops but name cost and schedule control as the real risk, and expect Czech firms to take a larger share of construction. Abroad, Poland's PEJ applied for an early works permit at Lubiatowo-Kopalino while confirming full capacity has slipped three years to 2038; the US NRC issued its final safety evaluation on 30 October for four X-energy Xe-100 units at Long Mott, leaving a construction permit imminent; and Hyundai E&C signed a five-year master services agreement with US developer FANCO for constructability and design work on the lead-bismuth EAGL-1"
-    },
-    {
-      "date": "2026-11-02",
-      "article_count": 2,
-      "headline_ko": "두코바니 시공사 재선정의 쟁점이 공사비 금액에서 계약조건으로 옮겨갔다 — 총액 기준물량·설계변경 보상·물가조정이 과제로 꼽히고, 현대건설이 재입찰 참여 의사를 공식화했다 (해외 신규 보도는 주말 공백으로 0건)",
-      "headline_en": "Dukovany re-tender now hinges on risk-sharing terms, not price, as Hyundai E&C confirms it will bid; overseas trade press silent through the weekend"
-    },
-    {
-      "date": "2026-11-01",
-      "article_count": 5,
-      "headline_ko": "주말로 해외 신규 보도가 사실상 멈춘 가운데, 체코 두코바니의 사업비 윤곽이 발주처 입에서 처음 수치로 나왔다 — 카렐 하블리첵 체코 부총리는 공사비가 3,000억 코루나(약 18조 3,600억 원) 더 들 수 있고 금융비용을 포함하면 2기 총액이 6,000~7,000억 코루나(약 36조 7,200억~42조 8,400억 원)에 이를 수 있다고 밝혔는데, 계약금액 4,070억 코루나(약 24조 8,955억 원)와 직전 내각 추정 4,000억 코루나를 크게 웃돈다. 대우건설의 협상 시한 12월 31일 연장 요청은 받아들여지지 않았고, 두산에너빌리티는 재입찰 참여 의사를 밝혔으며 기존 컨소시엄 구성사의 재입찰도 허용돼 2027년 7월 선정까지 시공 패키지가 다시 열려 있다. 함께 보완 수집으로 확인된 건으로, 한수원은 이미 10월 26일 두코바니 신규 2기의 하이브리드 냉각탑을 설계·공급·시공 일괄 제한경쟁으로 발주했고 참여 자격은 MVM EGI–메트로스타브, JC 아몽–호흐티프 두 컨소시엄으로 닫혀 11월 입찰설명회·2027년 상반기 계약을 목표로 한다 — 시공 본계약과 별개로 BOP 패키지가 쪼개져 나오고 있다는 뜻이다",
-      "headline_en": "With the weekend halting overseas reporting almost entirely, the cost of Czech Dukovany was put into figures by the client side for the first time. Deputy Prime Minister Karel Havlicek said costs could rise by a further CZK300 billion (about KRW18.36 trillion) and that with financing the two units could reach CZK600-700 billion (about KRW36.72-42.84 trillion) - well above the CZK407 billion contract value (about KRW24.90 trillion) and the previous cabinet s CZK400 billion estimate. Daewoo E&C s request to extend the negotiating deadline to 31 December was refused; Doosan Enerbility will bid again and former consortium members may re-bid, leaving the construction package open until the July 2027 selection. Picked up in the same run s catch-up sweep: KHNP had already opened, on 26 October, a restricted design-supply-build tender for the hybrid cooling towers at the two new units, with eligibility closed to two consortia - MVM EGI-Metrostav and JC Hamon-Hochtief - a bidder briefing in November and contract signature intended in the first half of 2027. Balance-of-plant packages, in other words, are being carved out separately from the main construction contract"
-    },
-    {
-      "date": "2026-10-31",
-      "article_count": 13,
-      "headline_ko": "미 NRC가 10월 30일 인허가 쟁송심리에 복잡도별 기한(표준 18개월·중점 12개월·신속 6개월)을 두는 최종규칙을 확정해, 수년씩 걸려 온 쟁송 지연에 처음으로 상한이 생겼다 — 쟁점 채택 후 수 주 안에 심리를 시작해 NRC 실무진의 기술심사와 같은 시점 또는 그 전에 끝내도록 했고, 안전·보안 기준과 일반국민의 쟁점 채택요건은 그대로 두고 절차만 단축했으며 11월 첫 주 관보 게재 30일 후 발효된다. 미국 신규 건설에서 가장 예측이 안 되던 변수에 천장이 생겼다는 뜻이므로, 국내 건설사·기자재사가 지분·시공으로 들어가 있는 미국 SMR·대형원전 사업의 FID 시점과 장납기 발주 계획을 다시 잡을 근거가 된다. 같은 날 두산에너빌리티는 창원에서 뉴스케일 원자로모듈의 상부 원자로압력용기 본제작 계약을 체결해 소재 공급에서 주기기 제작으로 범위를 넓혔고(최초호기는 루마니아 도이체슈티), 카자흐스탄에서는 토카예프 대통령이 발하슈 원전 2027년 착공과 2호 원전 모윤쿰의 조속한 착공을 제시하며 모윤쿰 우선 파트너로 중국 CNPC를 지목해 첫 두 사업이 러시아·중국으로 분점되는 구도를 공식화했다",
-      "headline_en": "The US regulator has put a ceiling on the one thing nobody could schedule: on 30 October the NRC finalised time limits for contested licensing hearings - 18 months standard, 12 focused, six expedited - with hearings to begin within weeks of a contention being admitted and finish at or before the end of staff's technical review. Safety and security standards and the public's contention-admissibility standard are untouched; only the procedure is shortened, effective 30 days after Federal Register publication expected in the first week of November. Hearings have at times run for years, so FID timing and long-lead ordering can be rethought on the US SMR and large-reactor projects Korean contractors and equipment makers have entered through equity and construction. The same day Doosan Enerbility signed at Changwon to manufacture the upper reactor pressure vessel for NuScale's module, widening its scope from materials to the vessel itself, with the first unit due at Doicesti in Romania. And in Kazakhstan President Tokayev set 2027 for breaking ground at Balkhash and called for an early start on a second plant, Moyynkum, naming China's CNPC preferred partner for it - formalising a split of the country's first two programmes between Russia and China"
-    },
-    {
-      "date": "2026-10-30",
-      "article_count": 4,
-      "headline_ko": "한수원이 체코 두코바니 APR1000 2기의 시공계약 협상을 10월 29일 대우건설·두산에너빌리티 컨소시엄과 종료하고 국가계약법 경쟁입찰로 새 시공사를 뽑기로 했다 — 기본설계 기준물량에 근거한 총액계약(한수원)과 실시설계 확정물량 정산(컨소시엄)의 이견이 실무협상·이견조정위원회·경영진 협상 3단계 모두에서 좁혀지지 않았고, 1월 입찰설명회·4월 입찰·2027년 7월 선정을 목표로 하되 선정 전까지는 한수원이 필수업무를 직접 수행한다. 원자로설비·터빈발전기(두산에너빌리티)와 설계용역(한전기술) 계약은 유지되며, 체코 산업통상부와 EDU II는 공정 영향이 없다는 입장을 냈다. 같은 날 슬로바키아에서는 JESS가 웨스팅하우스와 보후니체 AP1000 예비 프로젝트 엔지니어링 계약(6개월, 미 국무부 FIRST가 1단계 500만 달러 지원)을 체결해, 설계용역 단계가 공개입찰이 아니라 정부간협정과 공급국 그랜트로 선점되는 경로를 다시 보여줬다",
-      "headline_en": "KHNP has broken off the construction contract for its flagship export project: on 29 October it ended negotiations with the Daewoo E&C-Doosan Enerbility consortium over the two APR1000 units at Dukovany and will retender under Korea's State Contract Act. Neither side moved on the core question - KHNP's lump sum priced off basic-design quantities against settlement on quantities fixed at detailed design - through working-level talks, a dispute mediation committee and management-level negotiations. A bidders' briefing is targeted for January, bidding for April and selection for July 2027, with KHNP doing essential work itself until then; the Doosan reactor-equipment and KEPCO E&C design contracts stand, and both the Czech industry ministry and EDU II say the schedule holds. The same day in Slovakia, JESS signed Westinghouse for a six-month preliminary project engineering study for an AP1000 at Bohunice, its first phase carrying USD5 million from the US State Department's FIRST programme - design work taken through an intergovernmental agreement and a supplier-country grant rather than any public tender"
-    },
-    {
-      "date": "2026-10-29",
-      "article_count": 8,
-      "headline_ko": "미 에너지부가 콘스텔레이션의 원전 8기 출력증강·현대화에 최대 50억 달러 조건부 대출을 확약해 약 1.1GWe를 늘린다 — 일리노이 6기(브레이드우드·바이런·클린턴·드레스덴·라살·쿼드시티즈)와 메릴랜드 캘버트클리프스, 펜실베이니아 리머릭이 대상이고, 2026년 3월 출범한 UPRISE 사업은 2027년 말까지 2.5GW를 더하는 목표다. 신규 건설이 아니라 기존 호기 증강에 미 연방 금융이 대규모로 붙은 사례로, 발주처가 증설보다 증강·설비개선을 먼저 택할 여지가 커졌다. 러시아는 루프푸르 2호기 초기 장전연료를 납품하면서 모스크바 러·아프리카 정상회의를 창구로 토고와 MOU를 맺고 에티오피아와는 정부간협정 초안을 조율했고, 에티오피아는 1,200MWe 2기와 후보지 3곳을 공개하면서도 외부 검증 전에는 공급사를 정하지 않겠다고 밝혀 계약 전 접점을 남겼다",
-      "headline_en": "The US Department of Energy has committed up to USD5 billion in conditional loans to add nearly 1.1 GWe through uprates and modernisation at eight Constellation reactors - six in Illinois (Braidwood, Byron, Clinton, Dresden, LaSalle and Quad Cities) plus Calvert Cliffs in Maryland and Limerick in Pennsylvania - under the UPRISE initiative launched in March 2026, which targets another 2.5 GW by the end of 2027. It is federal money at scale behind capacity added to existing units rather than new build, making it likelier that owners reach for uprates and plant improvement before new reactors. Meanwhile Russia delivered Rooppur 2's initial fuel load and used the Russia-Africa Summit in Moscow to sign an MoU with Togo and coordinate a draft intergovernmental agreement with Ethiopia - which disclosed plans for two 1,200 MWe units and a three-site shortlist but said it will not choose a vendor before external verification, leaving a window open"
-    },
-    {
-      "date": "2026-10-28",
-      "article_count": 9,
-      "headline_ko": "원자력안전위원회가 10월 27일 고리 3·4호기 계속운전을 의결해 3호기는 2034년 9월 28일, 4호기는 2035년 8월 6일까지 운전할 수 있게 됐다 — 1,025MWe 가압경수로 2기를 한 번에 허가한 첫 사례이고, 설계수명 만료로 각각 2024년 9월·2025년 8월부터 멈춰 있던 두 호기는 설비 교체·개선과 원안위 현장 확인을 거쳐 내년 상반기 순차 재가동한다. 같은 날 인천 송도에서 제6차 IAEA 국제 원자력 장관회의가 한국 주최로 처음 열려 60개국 약 800명이 모였고 정부는 '제조·시공 역량을 세계 원전의 생산거점으로'를 공식 메시지로 내놨다. 해외에서는 싱가포르가 건설 결정 전인데도 인력양성 제도 3종을 띄우며 앳킨스레알리스·CNNC해외·엑스에너지와 첫 파트너십을 맺어, 신규 진입국의 접점이 입찰보다 역량 협약에서 먼저 열린다는 점을 보여줬다",
-      "headline_en": "Korea's regulator has cleared two reactors at once for the first time: on 27 October the Nuclear Safety and Security Commission approved continued operation for Kori 3 and 4, letting the 1,025 MWe units run to September 2034 and August 2035 respectively. Idle since their design lives expired in September 2024 and August 2025, they will restart in sequence in the first half of next year once equipment upgrades pass on-site verification. The same day Korea hosted the sixth IAEA International Ministerial Conference on Nuclear Power in Songdo, Incheon, drawing some 800 delegates from 60 countries, and pitched itself as a global production base for nuclear manufacturing and construction. Abroad, Singapore showed how newcomer markets really open: with no build decision taken, it launched three nuclear workforce schemes and signed its first partnerships with AtkinsRealis, CNNC Overseas and X-energy"
-    },
-    {
-      "date": "2026-10-27",
-      "article_count": 12,
-      "headline_ko": "삼성물산 건설부문이 DS인베스트먼트파트너스가 주도하는 한국 컨소시엄의 전략적 투자자로, 미국 원전 개발사 엘리멘틀파워와 최대 7억 5,000만 달러 규모 개발 파트너십 예비합의(의향서+텀시트)에 참여했다 — 자금은 엘리멘틀의 선진원전 사업 최대 3건을 최종투자결정까지 끌고 가는 인허가·계통연계·장납기 구매에 쓰이고 그중 하나가 BWRX-300 기반 오하이오 1.5GW 사업이며, 컨소시엄은 파트너십의 상당한 소수지분을 갖는다. 9월 카이로스파워 MOU에 이어 국내 건설사의 미국 진입 방식이 시공 수주에서 FID 이전 개발단계 지분투자로 옮겨가고 있다는 뜻이다. 튀르키예 시놉에서는 캐나다가 정상회담·CANDU 타당성조사로 먼저 움직였고 한수원은 자체 타당성조사 뒤 수주를 추진한다는 방침이며, 루마니아 체르나보다 3·4호기 완공 발주는 넉 달째 0건이다",
-      "headline_en": "Samsung C&T's construction arm has put capital, not just an EPC bid, into the US nuclear pipeline: it joins a Korean consortium led by DS Investment Partners in a preliminary agreement with developer Elementl Power worth up to $750 million, funding permitting, grid interconnection and long-lead procurement to carry up to three of Elementl's projects to final investment decision — one of them a 1.5 GW BWRX-300 plant in Ohio — in return for a significant minority interest. Coming a month after its Kairos Power MOU, it marks a shift in how Korean contractors enter the US market, from bidding for construction to taking development-stage equity before FID. At Sinop, Canada moved first with a summit and a CANDU feasibility study while KHNP plans its own study before pursuing the award, and in Romania a fourth month has passed with no procurement at all for completing Cernavoda 3 and 4"
-    },
-    {
-      "date": "2026-10-26",
-      "article_count": 3,
-      "headline_ko": "체코 산업통상부가 '신규 원자력원(NJZ) 개발 법률용역' 기본협약(상한 4,000만 코루나·48개월)을 하벨앤파트너스에 발주했고, 과업 범위가 '두코바니 신규호기 투자자와의 계약 준비·체결, 경우에 따라 테멜린 신규호기 또는 SMR 포함'으로, 이행 장소가 'EU 기관 소재지(특히 브뤼셀·룩셈부르크)'로 명시됐다 — 두코바니 이후 단계와 EU 제도 대응을 체코 정부가 한 계약에 묶어 2030년까지 확보했고, 다음 발주 신호가 ČEZ가 아니라 부처 채널에서 먼저 나올 수 있다는 뜻이다. 루마니아는 10월 발주가 전부 운전 호기 정비·계측 건으로 체르나보다 3·4호기 완공 관련 발주가 넉 달째 0건. 국내는 원안위가 27일 고리 3·4호기 계속운전 허가안을 세 번째로 심의하며, 선례인 고리 2호기도 세 차례 심의 끝에 허가 후 수개월이 지나 재가동했다",
-      "headline_en": "Prague has quietly written down what comes after Dukovany: a ministry retainer for legal services on new nuclear, capped at CZK 40 million over 48 months, whose scope covers the contracts with the Dukovany investor \"and where applicable\" the new Temelin units or SMRs, to be performed partly at the EU institutions in Brussels and Luxembourg. The next procurement signal in Czechia may therefore surface through the ministry rather than CEZ. In Romania every notice the reactor operator issued in October concerned the running units, leaving four months with nothing for the resumption of Cernavoda 3 and 4. In Seoul the regulator takes up the Kori 3 and 4 life-extension permit for a third time on the 27th; the precedent, Kori 2, needed three hearings and then several more months before it restarted"
-    },
-    {
-      "date": "2026-10-25",
-      "article_count": 8,
-      "headline_ko": "캐나다 총리가 앳킨스레알리스의 튀르키예 신규 원전 입찰을 직접 거론하며 결정 시점을 '연말 또는 COP31 무렵'으로 제시했다 — 시놉 부지에 CANDU 타당성조사가 이미 진행 중이고 현지 시공사 협력·공급망 현지화를 제안 축으로 내세웠으므로, 러시아·한국과도 협의가 거론돼 온 부지에서 두 달 안에 결판나는 구도다. 폴란드는 오를렌·신토스·OSGE 우산협약으로 BWRX-300 사업 주도권을 합작사에서 부지별 주도 투자자로 내렸고, 브와츠와베크는 오를렌 지배 특수목적회사가 단계별로 시행하며 오를렌이 노형 라이선스를 직접 취득한다 — 앞으로 공고 주체가 OSGE가 아닐 수 있다. 반대로 슬로베니아는 GEN에너기야 신임 사장이 JEK2 착공을 2035년 전후·시운전을 2040년 이후로 제시하며 뒤로 밀렸다. 국내는 주말 신규 발표가 없고, 원안위가 10월 27일 고리 3·4호기 계속운전 허가안을 재심의한다",
-      "headline_en": "Canada's prime minister put a date on Turkey's next reactor decision - year-end, or around COP31 - and confirmed AtkinsRealis is already running a CANDU feasibility study at Sinop, pitching local construction partners and supply-chain build-out. On a site where talks with Russia and Korea have also been reported, that leaves under two months to compete on package terms rather than reactor type. In Poland, an umbrella agreement moved the BWRX-300 programme's leadership from the Orlen-Synthos joint venture down to a lead investor per site, with Włocławek delivered in stages by an Orlen-controlled SPC that takes the reactor licence directly - so notices may stop coming from OSGE. Slovenia went the other way, its new GEN energija chief putting JEK2 construction around 2035 and operation after 2040. Seoul was quiet, with the nuclear regulator due to revisit the Kori 3 and 4 life-extension permit on 27 October"
-    },
-    {
-      "date": "2026-10-24",
-      "article_count": 8,
-      "headline_ko": "로사톰이 우즈베키스탄 지자흐 대형원전 2기(각 1,000MW) 착공을 2027년으로 못박았다 — 같은 부지의 SMR 2기는 이미 5월 기초슬래브를 치고 시공 중이고, 설비용량이 당초 330MW에서 2,100MWe 이상으로 커지는 동안 공급사는 경쟁 과정 없이 로사톰으로 유지됐다. 미국에서는 NRC와 FERC가 2003년 대정전 이후 20년 만에 합동회의를 열어 데이터센터발 수요(10년간 여름 최대수요 224GW 증가)와 계통연계 병목을 다뤘고, 폐쇄 원전 재가동 3건이 다른 발전소의 연계권리를 넘겨받는 방식으로 진행 중임이 확인됐다. 국내는 금요일 정부·기관 발표가 없었고, 한전기술이 도화엔지니어링과 해외 발전시장 공동진출 업무협약을 맺은 것이 유일한 동향이다(범위에 원자력은 빠짐)",
-      "headline_en": "Rosatom has put a date on Uzbekistan's large reactors - 2027 - while two SMRs on the same site are already being built; what the market should notice is that planned capacity grew from 330 MW to over 2,100 MWe without the work ever going back out to competition. In Washington, the NRC and FERC met jointly for the first time since the 2003 blackout, where the binding constraint on new nuclear now looks less like licensing than like getting onto the grid: three restarts are advancing on interconnection rights inherited from other plants. Seoul was quiet, with only an MOU between KEPCO E&C and Dohwa Engineering on overseas power projects - nuclear not included"
-    },
-    {
-      "date": "2026-10-23",
-      "article_count": 12,
-      "headline_ko": "로이터 보도로 헝가리가 팍시 2단계 주계약자 로사톰 교체를 검토하고 대체 공급사 접촉을 시작한 것이 확인됐다 — 2014년 수의계약으로 넘어간 EU 내 대형원전 2기가 다시 열릴 수 있는 첫 신호이고 결정은 2026년 말~2027년 초, 다만 부지·설계가 VVER 기준이어서 노형 교체 시 설계 전환 범위가 쟁점이 된다. 영국에서는 SGE의 BWRX-300 14기(4.2GW)에 OPG 자회사가 운영사로 붙어 개발사–노형공급사–운영사 3분 구조가 굳어졌고, 핀란드는 포시바 올킬루오토 처분장에 2070년까지 유효한 운영허가를 내 심층처분장 세계 첫 사례가 됐다. 국내는 산업통상부가 스트라스부르에서 EU 산업가속화법 소관 유럽의회 의원 9명을 연쇄 면담하고 원전을 자동차·철강·배터리와 묶어 동등성 원칙 적용을 요청해, 이틀 전 '우려 전달' 단계였던 사안이 입법 심의 창구로 올라갔다",
-      "headline_en": "Hungary is sounding out replacements for Rosatom on Paks II - the first real chance that two large reactors handed over without a tender in 2014 return to competition, though the site is built around VVER and a switch would turn on how much design has to be redone. Britain's SMR fleet meanwhile split cleanly into developer, vendor and operator as an OPG company took on running SGE's planned 14 reactors, and Finland licensed the world's first deep repository to operate. For Korea, the trade ministry took its Industrial Accelerator Act case to nine MEPs in Strasbourg, moving in two days from voicing concern in Prague to lobbying the legislature itself"
-    },
-    {
-      "date": "2026-10-22",
-      "article_count": 13,
-      "headline_ko": "웨스팅하우스가 콜롬비아 공장에 LEU+ 전용 제조동 10억 달러를 투자해 연료 공급을 운전주기 연장·출력증강과 한 묶음으로 파는 구도를 분명히 한 날, 네덜란드 덴헬더르 지자체는 관내 SMR 타당성을 묻는 전범위 시장조사를 원전 건설공사 CPV로 TED에 올려 노형이 정해지기 전 창구를 열었다. 국내는 EU 산업가속화법 이사회 수정안이 한국의 공공조달 동등대우를 'FTA·GPA에 명시된 품목'으로 좁히고 신설 원전 핵심기자재에 EU산 의무를 붙이는 방향으로 전해져, 리스크가 두코바니가 아니라 테믈린 2기 우선협상권 이후로 옮겨 붙었다",
-      "headline_en": "Westinghouse put $1bn into a dedicated LEU+ building at Columbia, making plain that fuel is now sold bundled with longer cycles and uprates - while a Dutch municipality, Den Helder, filed a full-chain SMR feasibility consultation under the nuclear-construction CPV code, opening a channel before any reactor type is chosen. For Korea, the Council's redraft of the EU Industrial Accelerator Act reportedly narrows procurement equivalence to products written into the FTA or GPA and attaches EU-origin requirements to core components, moving the exposure past Dukovany and onto what follows it, Temelin included"
-    },
-    {
-      "date": "2026-10-21",
-      "article_count": 12,
-      "headline_ko": "벡텔 폴란드가 AP1000 3기용 복수탈염설비 자격심사를 내면서 응찰 자격을 정부조달협정(GPA) 가입 여부로 정의한 같은 날, 김정관 산업통상부 장관은 제3차 두코바니 이행점검 협의체에서 EU 산업가속화법이 비EU 기업의 EU 원전시장 참여를 과도하게 제약한다는 우려를 체코 측에 전달하고 EU 내 외교 대응을 요청 — 두코바니 수주 이후 제도 리스크가 처음으로 정부 간 공식 의제가 됐다. 미 인디애나주에서는 Xe-100 960MW에 이어 최대 8기·6GW CANDU 검토 MOU가 이틀 사이 겹쳤고, 필리핀은 2032년 1.2GW·2050년 4.8GW 목표와 설계 중인 조달 틀을 공개했다",
-      "headline_en": "Two definitions of who may sell into Europe's reactor build landed on the same day: Bechtel's Polish prequalification keeps the door open to anyone from a GPA country, while Seoul warned Prague that the EU's Industrial Accelerator Act is heading somewhere narrower - the first time regulatory risk has reached the ministers' table since Korea won Dukovany. Meanwhile Indiana collected a second reactor project in two days, this one up to 6 GW of Candu, and Manila put dates on its first nuclear plant without yet naming a technology"
-    },
-    {
-      "date": "2026-10-20",
-      "article_count": 15,
-      "headline_ko": "민간 수요가 SMR 발주를 끌었다 — AEP·엑스에너지가 인디애나 폐석탄 부지에 Xe-100 12기(960MW) 공동개발협약을 맺고 아마존이 자금지원·장기 전력구매로 참여, 로사톰은 인도네시아 북말루쿠에 부유식 원전 2기(200MW)를 국가예산 없는 민간투자 B2B 전력판매 구조로 공급 합의. 미·사우디 123협정은 상원 불승인 결의안에 걸려 11월 29일 이후 표결. 국내는 국정감사에서 APR1400 8기 총사업비 27.9조→42.4조원(+52%)·공기 6~12년 지연이 수치로 공개",
-      "headline_en": "Customers, not governments, are now writing the orders: Amazon's power contract carries a twelve-reactor plant onto an Indiana coal site, and Rosatom offers Indonesia two floating units with no call on its budget - it keeps the plant and sells only the electricity. In Washington the Saudi enrichment deal waits on a Senate vote, while in Seoul the National Assembly puts a number on Korea's own reactors: 52% over budget and up to twelve years late"
-    },
-    {
-      "date": "2026-10-19",
-      "article_count": 6,
-      "headline_ko": "체코 ČEZ의 조달 문서가 처음으로 '두코바니 신규원전(NJZ) 건설 착수'를 공사 사유로 명기 — 경비구역 경계 남측 물리적방호설비 보강 862만 코루나(수의계약). 같은 날 양 부지 현장 건설·보온 역무가 상한 12억 코루나 다년 기본협약으로 체코 업체군에 정리됐고, 슬로베니아 크르슈코는 냉각탑 현대화 타당성조사 확장을 웨스팅하우스 스페인 법인에 71,850유로로 수의계약. 주말(10/17~18) 수집 기간 신규 기사는 해외·국내 0건",
-      "headline_en": "Czechia's new reactors leave their first procurement footprint: CEZ tells bidders the work on Dukovany's security perimeter is needed because construction of the new units is starting - and on the same day locks up a billion koruna of site labour at both plants with Czech firms only, while Krsko quietly hands Westinghouse the study that will define its next upgrade"
-    },
-    {
-      "date": "2026-10-18",
-      "article_count": 2,
-      "headline_ko": "美 NRC, 웨스팅하우스 AP1000 표준설계인증을 2066년까지 갱신 — 보글 3·4호기 건설 중 심사한 약 200건의 변경을 인증 설계에 반영하고 보글 4호기를 미국 내 표준 참조플랜트로 확정, 12월 28일 발효 예정. 주말(10/17~18) 수집 기간에 새로 게재된 해외·국내 기사는 0건",
-      "headline_en": "America just made its AP1000 a cheaper reactor to license: the NRC folds two hundred Vogtle-era amendments into the certified design, names Vogtle 4 the reference plant and runs the certification to 2066 - the one piece of news in an otherwise empty weekend"
-    },
-    {
-      "date": "2026-10-17",
-      "article_count": 14,
-      "headline_ko": "폴란드 SMR 트랙에 사업주체와 부지가 생겼다 — SGE·ZE PAK이 파트누프 석탄발전 부지에 BWRX-300 최대 6기(1,800MWe) 합작사 설립. 노르웨이 NND는 사용후핵연료 16.5톤을 스웨덴 스터드스비크에 맡기는 2055년까지의 계약(총액 30~40억 크로나 추정)을 맺었고, 국내는 원안위가 고리 3·4호기·한빛 1·2호기 사고관리계획서를 7년여 만에 승인(찬성 7·반대 2)했으나 고리 3·4호기 계속운전 허가는 29일로 미뤘다",
-      "headline_en": "Poland's SMR track finally has an owner and a site: SGE and ZE PAK form a joint venture for up to six BWRX-300s on a retiring coal plot, Norway hands Studsvik its research-reactor fuel on a contract running to 2055, and Seoul's regulator clears four reactors' accident plans after seven years while making Kori 3 and 4 wait until 29 October for the licence extension"
-    },
-    {
-      "date": "2026-10-15",
-      "article_count": 15,
-      "headline_ko": "웨스팅하우스, 폴란드 AP1000 1호기 안전등급 모듈을 폴란드 업체 4곳에 조건부 발주 — 본계약 조건은 NQA-1 인증과 양산 전 검증 목업. 영국 GBE-N은 '그윈도드 SMR 사업' 자금조달 자문을 60만 파운드 본공고로 올렸고, 국내는 폴란드 2호 사업에서 한수원이 지식재산권 합의로 직접 입찰에서 배제된다는 점이 재확인됐다",
-      "headline_en": "Poland's reactor modules go to Polish steel firms - but only on paper until they earn NQA-1: Westinghouse makes certification and a qualification mock-up the price of entry, while Britain starts buying the financing advice for its first SMR"
-    },
-    {
-      "date": "2026-10-14",
-      "article_count": 12,
-      "headline_ko": "폴란드, 제2원전을 에너지부·PEJ·PGE 역할분담 협약으로 제도화 — 베우하투프·코닌 후보지, 2027년 기술 선정·2032년경 착공. 같은 날 1호 사업 금융자문 발주, 체코는 테멜린 롤스로이스 SMR(470MWe) 환경영향평가서 제출. 국내는 국감에서 엘다바 공사손실 충당부채 1조 2,000억원과 농축 조달 러시아 30% 공개",
-      "headline_en": "Poland formalises its second nuclear plant and tenders the financing advice for its first, while Czechia files the environmental case for a 470 MWe Rolls-Royce SMR at Temelin - and in Seoul the audit puts a KRW 1.2 trillion loss provision on El-Dabaa and a 30% Russian share on Korea's enrichment supply"
-    },
-    {
-      "date": "2026-10-13",
-      "article_count": 12,
-      "headline_ko": "김동철 한전 사장, 국감에서 \"미국 APR1400 1기당 20억 달러는 상한 가이드라인\" — 전액 지급 아니라고 선 긋고 웨스팅하우스 지분 규모는 기업실사 뒤로. 해외에서는 발주 창이 전부 기존 부지 부대설비와 해체·후단(ČEZ 두코바니 OB03, 힝클리포인트A 스프링행거)으로 열렸다",
-      "headline_en": "Seoul puts a ceiling on the price of exporting its own reactor: KEPCO's chief tells the National Assembly the USD 2 billion per APR1400 is an upper limit, not a bill - while every tender that opened abroad sat in balance-of-plant and decommissioning, not new build"
-    },
-    {
-      "date": "2026-10-12",
-      "article_count": 2,
-      "headline_ko": "주말 공백 속 신규 2건 — 벨기에 ONDRAF/NIRAS가 B·C급 폐기물 처분 기술용역 마감을 10월 15일에서 11월 2일로 18일 연장(같은 절차 재공고), 국내는 고준위 방폐물 관리위원회 출범 1년 성과 발표(전체회의 8회·전문위 4개, 3차 기본계획 연내·부지 공모 2027년)",
-      "headline_en": "A quiet weekend yields two items: Belgium's ONDRAF/NIRAS reopens its Category B and C waste disposal tender for eighteen more days, to 2 November, and Seoul's high-level waste committee marks a first year with eight plenaries, four subcommittees and a 2027 site call ahead"
-    },
-    {
-      "date": "2026-10-11",
-      "article_count": 0,
-      "headline_ko": "신규 기사 0건 — 10월 10~11일(토·일) 수집 기간에 해외·국내 모두 신규 건이 없었다. 피드·목록·공고 API·현지어 검색을 전부 돌려 '기간 내 0건'을 확인했으며, TED·UK Find a Tender 공고도 신규 0건",
-      "headline_en": "A genuinely empty weekend: nothing new overseas or in Korea across the 10-11 October window, confirmed by running every feed, listing page, procurement API and local-language search - with zero fresh notices on TED and UK Find a Tender too"
-    },
-    {
-      "date": "2026-10-10",
-      "article_count": 14,
-      "headline_ko": "美 NRC, 페르미 아메리카 AP1000 4기 환경영향평가서 초안 완료 — COL 예비 긍정 권고, 최종 EIS 12월 목표. 같은 주 영국·스웨덴에서는 개보수·계속운전이 신규 건설보다 먼저 집행",
-      "headline_en": "Washington's regulator puts four more AP1000s within reach: a completed draft EIS and a preliminary nod to Fermi America's licence, with the final statement due in December - while Britain and Sweden spent the week locking in life extension instead of new build"
-    },
-    {
-      "date": "2026-10-09",
-      "article_count": 11,
-      "headline_ko": "웨스팅하우스, 네덜란드 AP1000 2기 FEED 1 설계에 현대건설 계약 — 후보부지 기술검토·마스터플랜·사업수행전략 담당. KHNP가 철수한 시장에 국내 EPC가 노형 벤더 하도로 진입, 부지 결정은 다음 달 예고",
-      "headline_en": "Korea gets into the Dutch new-build through the back door: Westinghouse hands Hyundai E&C part of the FEED 1 design for two AP1000s, in a market KHNP walked away from, with the site decision due next month"
-    },
-    {
-      "date": "2026-10-08",
-      "article_count": 10,
-      "headline_ko": "산업부·KNA, 원전수출 리더스포럼 발족 — 한미 프레임워크 설명과 함께 30여 개 수출지원사업 고도화·미국 맞춤형 신규 지원 내년 추진, 10월 27~29일 경주 NES 2026에 해외 업계 초청",
-      "headline_en": "Seoul opens its export counter: the new Nuclear Export Leaders Forum walks industry through the Korea-US framework, with thirty support programmes upgraded, US-tailored measures due next year and global buyers invited to NES 2026 in Gyeongju"
-    },
-    {
-      "date": "2026-10-07",
-      "article_count": 8,
-      "headline_ko": "구글–콘스텔레이션, 기존 원전 11개 호기 출력증강으로 890MW 확보 — 43억 달러 투자·20년 PPA. 미국 수요 자금이 신규 건설 대신 기존 설비로 가는 흐름이 이틀 연속",
-      "headline_en": "Google and Constellation buy 890 MW out of eleven reactors already standing, with USD 4.3 billion of uprates behind it - the second day running that US demand money skipped new build"
-    },
-    {
-      "date": "2026-10-06",
-      "article_count": 14,
-      "headline_ko": "미 에너지부, 비스트라에 42억 달러 조건부 대출 공식 확정 — 비버밸리·데이비스베시·페리 433MW 증설과 면허 후 20년 추가 운전. 같은 날 GAO는 NRC 인력 16% 감소 보고",
-      "headline_en": "Washington signs off on the uprate loan: DOE's USD 4.2 billion conditional commitment buys Vistra 433 MW and 20 more years of licence, on the day the GAO reports the NRC 16 percent smaller"
-    },
-    {
-      "date": "2026-10-05",
-      "article_count": 6,
-      "headline_ko": "폴란드 원자력계획 개정 일정 공개 — 1호 원전 상업운전 2036년으로 3년, 2호 원전 2040년으로 1년 연기. 2호 파트너는 2027년 미·불·캐 중 선정",
-      "headline_en": "Poland puts dates on its nuclear retreat: the first plant slips three years to 2036, the second one year to 2040, with its partner picked in 2027 from US, French and Canadian bidders"
-    },
-    {
-      "date": "2026-10-04",
-      "article_count": 4,
-      "headline_ko": "미 에너지부, 비스트라에 42억 달러 대출 추진 보도 — 신규 건설이 아니라 기존 원전 출력증강(uprate)에 연방 금융이 붙기 시작",
-      "headline_en": "Washington's nuclear money turns to uprates: a reported USD 4.2 billion federal loan would raise output at three Vistra plants, no new reactor required"
-    },
-    {
-      "date": "2026-10-03",
-      "article_count": 13,
-      "headline_ko": "원전수출기획위, 미국 APR1400 2기의 기본설계·인허가·EPC·시운전 역무를 단계별로 논의 — 프레임워크에서 비어 있던 역무 경계가 의제로 올라옴",
-      "headline_en": "Korea's nuclear export committee opens the scope question the US framework left blank, working through basic design, licensing, EPC and commissioning for the two APR1400 units"
-    },
-    {
-      "date": "2026-10-02",
-      "article_count": 11,
-      "headline_ko": "한미 원전 프레임워크 확정 — 미국에 AP1000 6기·APR1400 2기, 1,200억 달러. 2025년 타협협정 예외로 한국형 노형이 미 본토 첫 해외 노형이 된다",
-      "headline_en": "Korea and the US settle a USD 120 billion framework for eight reactors, carving an exception that makes the APR1400 the first foreign design built on US soil"
-    },
-    {
-      "date": "2026-10-01",
-      "article_count": 10,
-      "headline_ko": "체르나보다 1호기 개보수 EPC 낙찰 공고 EU 관보 게시 — 한수원이 캔두에너지·안살도 컨소시엄의 정식 계약 당사자로 확인(19억 5,589만 유로)",
-      "headline_en": "KHNP named in the EU tender journal as a contracting party in the EUR 1.96 billion Cernavoda 1 refurbishment consortium"
-    },
-    {
-      "date": "2026-09-30",
-      "article_count": 9,
-      "headline_ko": "캐나다 서스캐처원주, 2050년 원자력 2,600MW 목표 발표 — 북서부 대형원전 2기(1호기 2042년)와 래퍼티 부지 BWRX-300 2기를 함께 올려 SMR 단독 노선에서 벗어남",
-      "headline_en": "Saskatchewan goes beyond SMRs: a 2,600 MW nuclear target for 2050, two large reactors in the northwest and two BWRX-300s at Rafferty"
-    },
-    {
-      "date": "2026-09-29",
-      "article_count": 7,
-      "headline_ko": "미 NRC, TVA 클린치리버 BWRX-300 건설허가 29일 발급 예정 — 미국에서 이 노형이 받는 첫 건설허가",
-      "headline_en": "The NRC is set to issue TVA the first US construction permit for a BWRX-300, at Clinch River"
-    },
-    {
-      "date": "2026-09-28",
-      "article_count": 5,
-      "headline_ko": "슬로베니아 JEK2, 실무그룹을 기반시설에너지부로 이관하고 중량물 수송로 전담 소그룹 신설 — 준비단계가 조달 준비로 내려옴",
-      "headline_en": "Slovenia moves JEK2 groundwork into its energy ministry and carves out a transport-routes sub-group"
-    },
-    {
-      "date": "2026-09-27",
-      "article_count": 5,
-      "headline_ko": "IAEA·미주개발은행 원자력 파트너십 협정 — 세계은행·ADB에 이어 지역 개발금융기관까지 원전 금융 틀 확장",
-      "headline_en": "The IAEA signs a nuclear partnership with the Inter-American Development Bank, widening multilateral financing beyond the World Bank and ADB"
-    },
-    {
-      "date": "2026-09-26",
-      "article_count": 9,
-      "headline_ko": "대만 원안위, 마안산 원전 재가동 초기 계획서 심사 통과 — 민진당 탈원전 기조 규제 단계에서 뒤집혀",
-      "headline_en": "Taiwan's regulator clears the first step toward restarting Ma-anshan, turning the ruling party's nuclear U-turn into procedure"
-    },
-    {
-      "date": "2026-09-25",
-      "article_count": 7,
-      "headline_ko": "한·미·일 SMR 협력각서 이행계획 확정 — 유럽·BWRX-300 전면, 1,500억 달러 투자 촉진 목표",
-      "headline_en": "Seoul, Washington and Tokyo set an implementation plan for third-country SMR deployments, with Europe and the BWRX-300 in the lead"
-    },
-    {
-      "date": "2026-09-24",
-      "article_count": 7,
-      "headline_ko": "폴란드 첫 원전 EPC 주요 상업조건 타결 — 삼성물산은 GE버노바·히타치·SGE와 유럽 BWRX-300 40기 선단 협약",
-      "headline_en": "Poland settles the main commercial terms of its first nuclear EPC as Samsung C&T joins a 40-unit BWRX-300 fleet pact for Europe"
-    },
-    {
-      "date": "2026-09-23",
-      "article_count": 9,
-      "headline_ko": "대미투자 원전, 미국 내 APR1400 최대 2기 합의 — 한국형 원전 수출을 묶어 온 IP 합의도 개정키로",
-      "headline_en": "Korea-US package clears up to two APR1400s for US soil and reopens the IP agreement that has constrained Korean reactor exports"
-    },
-    {
-      "date": "2026-09-22",
-      "article_count": 15,
-      "headline_ko": "웨스팅하우스, 폴란드 AP1000 2·3호기 격납용기·차폐건물 모듈 제작 자격심사 공고 — 마감 10월 12일",
-      "headline_en": "Westinghouse opens supplier qualification for AP1000 containment vessel and shield building modules in Poland, closing 12 October"
-    },
-    {
-      "date": "2026-09-21",
-      "article_count": 7,
-      "headline_ko": "한미 에너지 협력, 전력망·SMR·저탄소 기술로 확장 — 협력 대화 정례화·MOU 추진",
-      "headline_en": "Korea-US energy cooperation widens to grids and SMRs, with a regular dialogue and an MOU in the works"
-    },
-    {
-      "date": "2026-09-20",
-      "article_count": 21,
-      "headline_ko": "체코 두코바니, 체코 기업 60곳 이상 한수원 자격심사 통과 — 11월 첫 기자재 입찰 개시",
-      "headline_en": "Dukovany: over 60 Czech firms clear KHNP qualification, first equipment tender due in November"
-    },
-    {
-      "date": "2026-09-19",
-      "article_count": 17,
-      "headline_ko": "슬로베니아 JEK2, AP1000·EPR 전제로 사업 구체화 — 영국은 Xe-100 GDA 착수",
-      "headline_en": "Slovenia's JEK2 advances on an AP1000/EPR shortlist; UK opens GDA for the Xe-100"
-    }
-  ]
+ "days": [
+  {
+   "date": "2026-12-07",
+   "article_count": 3,
+   "headline_ko": "자포리자 원전이 10일 만에 외부전원을 되찾았다 — 12월 5일 17시 46분 330kV 페로스플라브나-1 재연결, IAEA 중재 아홉 번째 국지 휴전으로 복구작업 성사, 2022년 2월 이후 28번째 전원상실",
+   "headline_en": "Zaporizhzhia is back on the grid after ten days: the 330 kV Ferrosplavna-1 line was reconnected at 17:46 on 5 December under the ninth IAEA-brokered local ceasefire, ending the station's 28th loss of off-site power since February 2022"
+  },
+  {
+   "date": "2026-12-06",
+   "article_count": 5,
+   "headline_ko": "남아공이 신규 원전 5,200MW 조달을 법정 절차에 올렸다 — 전력에너지부가 IRP 2025의 '제안 결정'을 공표하고 2027년 1월 26일까지 의견수렴, 사업비 최대 1조 7,000억 랜드에 에스콤이 경쟁입찰을 운영하고 노형은 미정",
+   "headline_en": "South Africa puts 5,200 MW of new nuclear into statutory procurement: a proposed determination is out for comment until 26 January 2027, costed at up to R1.7 trillion, with Eskom running a competitive process and no reactor technology chosen"
+  },
+  {
+   "date": "2026-12-05",
+   "article_count": 12,
+   "headline_ko": "영국 셀라필드가 자기 공급망의 제작역량 부족을 공고문에 먼저 적었다 — 3m³ 방폐물 용기 7,400~8,500개(14억 파운드) 시장조사에서 '공급사가 설비·장비·인력에 투자해 제작역량을 신설하거나 확장해야 할 수 있다'고 명시, 회신기한 2027년 1월 4일",
+   "headline_en": "Sellafield concedes its own supply-chain shortfall in a GBP1.4bn RFI for 7,400-8,500 waste boxes, saying suppliers may have to build or expand manufacturing capacity to win it"
+  },
+  {
+   "date": "2026-12-04",
+   "article_count": 12,
+   "headline_ko": "영국이 민간 주도 선진원자로를 처음으로 정부 재정협상 트랙에 올렸다 — 센트리카·X-에너지의 하틀풀 Xe-100 최대 12기(960MWe)가 '선진원자로 파이프라인' 첫 등재 사업이 되어 국부펀드와 자금구조 협상에 들어간다",
+   "headline_en": "Britain puts its first privately led advanced reactor on a state funding track: Centrica and X-energy's 12-unit, 960 MWe Xe-100 project at Hartlepool becomes the first entry in the UK Advanced Nuclear Pipeline"
+  },
+  {
+   "date": "2026-12-03",
+   "article_count": 17,
+   "headline_ko": "미 의회가 원자로 인허가 의무 청문을 없애는 에너지 인허가 개편법을 최종 통과시켰다 — 심사 중인 신청에도 적용되고 농축시설은 인허가 전 사전공사가 허용되며, 12월 3일 대통령 서명 예정",
+   "headline_en": "Congress clears the energy permitting bill that scraps mandatory hearings in uncontested reactor licensing - applying to pending applications, allowing pre-licence construction at enrichment plants, with signature due 3 December"
+  },
+  {
+   "date": "2026-12-02",
+   "article_count": 9,
+   "headline_ko": "미국이 세계 최초로 상업용 레이저농축 설비에 인허가를 내줬다 — 원자력규제위원회가 글로벌레이저엔리치먼트의 켄터키주 파두카 레이저농축시설(PLEF)에 특수핵물질 허가를 발급해, 연간 천연 육불화우라늄 최대 2,000MTU 처리와 농축역무 최대 600만 단위, 감손우라늄 테일에서 천연등급 우라늄과 5%까지의 LEU·8%까지의 LEU+ 생산이 허가 범위에 들어갔고(LEU·LEU+는 최종투자결정 조건부) 캐머코와 장기 농축 인수계약이 체결돼 부지정지는 착수했으나 최종투자결정과 상업운전 시점은 공표되지 않았다. 체코에서는 두코바니에 몰려 있던 발주가 테멜린 신규 호기 쪽에서도 처음 물리적 준비 단계로 내려와, 국영 블타바강유역관리청(Povodí Vltavy)이 오를리크 댐 상류·하류 두 곳에 초대형 기자재 환적장과 연결 인프라를 짓는 공사를 2억 760만 코루나에 공고했다(TED 835144-2026, 접수 2027년 1월 15일 10시 CET, 두 개 사업을 하나의 조달로 묶음). 같은 사업의 환경영향평가 등록(STC2496)은 사업시행자를 블타바강유역관리청·관할을 중앙보헤미아주로 적고 프르지브람군 보호스티체·솔레니체를 대상지로 명시한 뒤 2022년 7월 22일 추가 평가 불요로 종결됐다. 아시아에서는 중국 톈완 7호기(VVER-1200, 순출력 1,100MWe)가 12월 1일 100시간 연속운전을 마쳐 상업운전 조건을 충족하고 — 2021년 5월 착공 기준 약 5년 5개월, 운영사는 장쑤핵전(CNNC 50%·중국전력투자 30%·장쑤궈신 20%), 8호기는 2027년 예정 — 인도는 라자스탄 8호기(700MWe 국산 PHWR)가 11월 30일 03시 35분 최초 임계에 도달해 가동 25기·9,480MW가 됐고 카이가 1호기(220MW PHWR)도 냉각재채널·급수관 교체를 포함한 607일 개보수를 끝내고 11월 29일 13시 58분 계통에 복귀했다. 국내에서는 한전원자력연료가 UAE 바라카 원전에 핵연료 6주기를 추가 공급하기로 확인돼 초기 12주기 설계·제작에 이어 연료 설계·엔지니어링을 계속하고 자사 개량연료 설계의 바라카 도입 인허가를 발주처와 함께 지원하기로 했으며(계약금액·기간·집합체 수·체결일 미공개), 외교부는 12월 1일 2026년도 재외공관장회의의 일환으로 원자력·방산 중점의제 전략회의를 열어 수원국별 맞춤 수주전략·수출금융 강화·범정부 지원체계를 논의하고 체코·UAE 주재 대사를 참석시켰다.",
+   "headline_en": "The United States licensed the world's first commercial laser enrichment plant: the Nuclear Regulatory Commission issued a special nuclear material licence to Global Laser Enrichment's Paducah Laser Enrichment Facility in Kentucky, covering up to 2,000 MTU a year of natural UF6 and up to six million units of enrichment and authorising natural-grade uranium recovered from depleted uranium tails, LEU up to 5% U-235 and LEU+ up to 8% - the LEU and LEU+ output conditional on a final investment decision - with a Cameco long-term offtake agreement in place and site preparation begun, but neither an FID date nor a start of commercial operation announced. In Czechia, procurement concentrated on Dukovany reached physical preparation for the new Temelín units for the first time: the state river-basin enterprise Povodí Vltavy tendered CZK 207,600,000 of transhipment areas and connecting infrastructure for oversized heavy components at both the upper and lower water of the Orlík dam (TED 835144-2026, tenders due 10:00 CET on 15 January 2027, two schemes let as one contract); the matching environmental screening record STC2496 names Povodí Vltavy as developer and the Central Bohemian Region as competent authority, covers the municipalities of Bohostice and Solenice in the Příbram district, and was closed on 22 July 2022 with no full assessment required. In Asia, China's Tianwan 7 (a VVER-1200 of 1,100 MWe net) completed a 100-hour trial run on 1 December and met the conditions for commercial operation - about five years and five months after construction began in May 2021, operated by Jiangsu Nuclear Power Company with CNNC at 50%, China Power Investment at 30% and Jiangsu Guoxin at 20%, and unit 8 due in 2027 - while India's Rajasthan 8, a domestic 700 MWe PHWR, reached first criticality at 03:35 on 30 November to take the fleet to 25 reactors and 9,480 MW, and Kaiga 1, a 220 MW PHWR, returned to the grid at 13:58 on 29 November after a 607-day refurbishment that replaced coolant channels and feeder pipes. In Korea, KEPCO Nuclear Fuel confirmed six further fuel cycles for Barakah, continuing fuel design and engineering after the initial 12 cycles and supporting the owner in licensing its advanced fuel design for the plant, with no value, duration, assembly count or signing date disclosed; and the foreign ministry convened a nuclear and defence export strategy session on 1 December as part of the 2026 Conference of Heads of Overseas Missions, discussing country-tailored bidding strategies, stronger export financing and a reinforced whole-of-government support system with the ambassadors to Czechia and the UAE attending."
+  },
+  {
+   "date": "2026-12-01",
+   "article_count": 12,
+   "headline_ko": "대만이 국민투표로 원자력 복귀를 결정했다 — 11월 28일 투표에서 '비핵가연' 정책 폐기안이 찬성 743만 4,677표(유효표 62%)·반대 455만 7,768표로 가결돼 유권자 2,000만 3,835명의 4분의 1인 500만 959표 요건을 넘겼고, 규제기관은 마안산 1·2호기 재가동 예비계획을 이미 승인했으나 이번 투표가 원자력 단계적 폐지 법조항을 자동 폐기하거나 즉시 재가동을 허가하지는 않아 행정원은 안전 확보·폐기물 해법·사회적 합의를 조건으로 달았고 가장 이른 재가동은 2028년으로 보도됐다. 두코바니는 시공사 공백과 무관하게 규제 축이 일정대로 움직여, 원자력안전위원회가 11월 30일부터 12월 3일까지 프라하에서 KINS와 체코 국립방사선방호연구소(SURO) 간 규제기술 워크숍을 열어 KINS가 수행 중인 APR1000 표준설계인가 심사기준과 안전해석·중대사고·기계재료·계통·계측제어전기·방사선폐기물 6개 분야 심사경험을 공유하며 사업자 EDU II는 2027년 4월 건설허가를 신청할 계획으로 확인됐다. 이 밖에 캐나다 브루스파워가 최대 4,800MW 브루스 C의 사업영향평가서·부지준비면허 신청을 노형 미정 상태로 제출해 통합 영향평가가 시작됐고, 영국 에너지안보탄소중립부는 소형 가압경수로를 기준 노형으로 EN-7 준도심 인구밀도 기준 재검토와 위험기반 사회적 위험 기준 신설의 근거용역을 영국원자력연구소에 21만 6,000파운드로 발주해 SMR 입지 제약 완화에 착수했으며, 한수원은 신한울 3·4호기 현장에서 강판콘크리트 구조 실물모형으로 공정 최대 40% 단축을 실증했다.",
+   "headline_en": "Taiwan voted its way back to nuclear power: the referendum of 28 November carried the abolition of the nuclear-free homeland policy with 7,434,677 votes in favour against 4,557,768, clearing the threshold of 5,000,959 - one quarter of the 20,003,835 registered voters - and the regulator has already approved preliminary restart plans for Maanshan 1 and 2, though the vote neither repeals the statutory phase-out of itself nor authorises an immediate restart, so the Cabinet attached conditions of assured safety, a waste solution and social consensus, with the earliest restart reported as 2028. At Dukovany the regulatory track moved on schedule regardless of the vacancy in the construction contract: Korea's Nuclear Safety and Security Commission is holding a regulatory technology workshop in Prague from 30 November to 3 December between KINS and the Czech National Radiation Protection Institute, sharing the review criteria for the APR1000 standard design approval KINS is currently assessing along with review experience in six disciplines - safety analysis, severe accidents, mechanical and materials, systems, I&C and electrical, and radiation and waste - and confirming that the project company EDU II plans to file its construction licence application in April 2027. Elsewhere, Bruce Power filed its Project Impact Statement and site preparation licence application for the up to 4,800 MW Bruce C project with no reactor technology yet chosen, starting the integrated impact assessment; the UK's DESNZ awarded the National Nuclear Laboratory GBP 216,000 for the evidence to review EN-7's semi-urban population density criterion and create a risk-based societal risk criterion around a small PWR, beginning the loosening of SMR siting constraints; and KHNP demonstrated up to a 40% cut in construction time with a full-scale steel-plate concrete mock-up at the Shin-Hanul 3 and 4 site."
+  },
+  {
+   "date": "2026-11-30",
+   "article_count": 7,
+   "headline_ko": "두코바니 시공사 공백이 처음으로 두 회사 이름으로 좁혀졌다 — 한수원 최일경 사업개발·무역관리 부사장이 11월 28일 체코 국영방송 ČT 인터뷰에서 신규 시공사 유력 후보로 현대건설과 삼성물산을 직접 거명하며 \"원전 건설 경험이 가장 많은 두 곳이자 가장 유력한 입찰자\"라고 밝히고 한국 기업 대상 새 입찰로 2027년 7월까지 선정을 마치겠다고 했으며, 발주사 두코바니II 대변인은 일정·가격이 바뀌지 않고 그렇지 않으면 기한·위약금이 정해진 EPC 계약이 적용된다고 확인했고 체코 원자력안전청 슈테판 코하네크 청장은 건설허가 신청이 2027년 봄에 들어와 행정절차에 약 1년 6개월이 걸린다고 했다 — 이어 11월 29일 보도로 한수원이 2023년 현대건설의 신한울 3·4호기 수주 방식인 종합심사낙찰제(시공능력·기술제안이 총점의 80%)를 준용하고 기본설계 승인 목표가 2029년 7월경이라는 사실이 더해져, 고정된 공기·가격 안에서 공사비 위험을 누가 지는지가 직전 대우건설·두산 협상을 깬 설계물량 정산 쟁점 그대로 남았다. 해외는 응찰 가능한 신규 공고가 0건인 주말 축소 수집 회차로, EU 집행위 에너지총국이 유럽 방사성동위원소밸리구상(ERVI) 이행 기본협약을 400만 유로에 뉘크어드바이저 등 4개사에 낙찰해 REPowerEU 로드맵이 지시한 금속 HALEU·안정동위원소 역내 생산역량 확충과 러시아 의존 축소를 실행 단계로 옮겼고, 인도네시아 Bapeten은 국영 PLN 누산타라파워의 서부 방카 250MWe 선진 SMR 부지평가를 표준 6개월보다 짧은 4개월 18영업일에 승인했으나 물리적 건설 허가가 아니며 부지승인·설계승인·건설허가가 모두 남았다.",
+   "headline_en": "The contractor vacuum at Dukovany narrowed for the first time to two named firms: KHNP executive vice president Choi Il-kyung told Czech public broadcaster CT on 28 November that Hyundai E&C and Samsung C&T are the two firms with the most nuclear construction experience and the likeliest bidders, and that a fresh tender among Korean companies would settle the selection by July 2027. The owner's spokesperson confirmed that schedule and price are unchanged and that otherwise the EPC contract, with its fixed deadlines and penalties, applies, while the Czech regulator's chairman Stepan Kochanek said the construction licence application is due in spring 2027 with an administrative process of about 18 months. Reporting on 29 November added that KHNP will follow the comprehensive-evaluation method by which Hyundai E&C won Shin Hanul 3 and 4 in 2023 - construction capability and the technical proposal carrying 80% of the score - and targets basic design approval around July 2029, leaving intact the question that broke the Daewoo and Doosan talks: who carries construction cost risk inside a fixed schedule and price. Overseas it was a reduced weekend run with no biddable new notices: the European Commission's DG ENER awarded a EUR 4 million framework contract to NucAdvisor and three partners to implement the European Radioisotope Valley Initiative, moving into execution the in-bloc metallic HALEU and stable isotope capacity, and the cut in Russian dependency, that the REPowerEU Roadmap directed, and Indonesia's Bapeten approved site evaluation for state-owned PLN Nusantara Power's 250 MWe advanced SMR in West Bangka in four months and 18 working days against a six-month standard - though that is not a construction permit, with site approval, design approval and a construction permit all still ahead."
+  },
+  {
+   "date": "2026-11-29",
+   "article_count": 5,
+   "headline_ko": "주말 이틀 동안 해외 전문지·규제기관·조달 포털에서 신규 공표가 0건이어서 수집 기간을 11월 25일까지 넓힌 축소 수집 회차다 — 국내에서 제12차 전력수급기본계획으로 가는 원전 공론화위원회가 11월 25일 서울 정동1928아트센터에서 첫 공개토론회를 열었으나 확대 측 전문위원 3명(정범진 경희대·정용훈 KAIST·최성열 서울대)이 참여 중단을 선언해 토론회가 양측 자료 발표식 설명회로 바뀌었고, 위원회는 2040년까지의 발전원 구성만 다루며 신규 원전 기수·부지·계속운전 허가는 제외한 채 12월 11~13일 시민참여단 숙의를 거쳐 12월 중 정부에 최종 권고를 제출한다 — 이탈한 전문위원들이 논의 범위를 2050년까지의 원자력 비중으로 넓히라고 요구해 절차의 대표성 논란이 붙은 터라, 권고가 낮게 나오면 국내 신규 발주가 늦어지고 정당성 시비가 붙으면 권고의 구속력이 흔들려 어느 쪽이든 제12차 전기본 확정까지 불확실성이 길어진다. 규제에서는 직전 회차에 대상·결과가 미공개였던 제2026-19회 원안위 안건이 신월성 2호기로 확인돼, 1차 원자로압력용기 감시시험 결과를 반영해 RTPTS와 압력-온도 제한곡선을 변경하는 운영변경허가가 수정·의결되고 평가값이 모두 허용기준 내로 수명 말기 건전성이 유지된다고 확인됐다(수치 미공개). 해외에서는 도쿄전력홀딩스가 AI 인프라 명목의 9년 10조 2,000억엔 투자계획에서 2035년도까지 송전망 4조 9,000억엔·원전 보강 2조 5,000억엔을 배정하고 데이터센터 전력 판매를 2027년도 43억kWh에서 2040년도 약 16배로 늘려 연 5,000억엔이 드는 후쿠시마 제1 폐로·배상 재원을 만들겠다는 계획을 자본 제휴 후보(소프트뱅크·JIP·KKR 등 5곳 실사)에게 제시했고, 9월 상원을 통과한 이탈리아 원자력 법안은 안전기준·인허가·폐기물·부지 선정 시행령을 1년 안에 마련하는 단계로 넘어가 뉴워드(EDF)·에디슨·안살도·마이레가 2035년 첫 SMR을 목표로 하면서 이탈리아 기조가 해체 발주 중심 '유지'에서 '확대'로 올라섰다.",
+   "headline_en": "A reduced-collection weekend run - nothing new was published across the overseas trade press, regulators or tender portals on 28-29 November, so the window was widened back to 25 November. In Korea, the nuclear public deliberation committee feeding the 12th basic plan on electricity held its first public forum on 25 November at Seoul's Jeongdong 1928 Art Center, but three pro-expansion expert panellists - Jung Beom-jin of Kyung Hee University, Jung Yong-hun of KAIST and Choi Sung-yeol of Seoul National University - withdrew, turning the debate into a one-way presentation of each side's material; the committee covers only the generation mix to 2040, expressly excluding the number and siting of new reactors and continued-operation approvals, and will submit its final recommendation to the government in December after a citizen deliberation forum on 11-13 December. Because the departing panellists demanded the scope be widened to the nuclear share through 2050, the process's representativeness is now contested: a low recommendation would delay domestic orders, while a legitimacy dispute would weaken the recommendation's force - either way uncertainty runs to the adoption of the plan. On regulation, the item whose subject and outcome were undisclosed at the previous briefing, the 19th Nuclear Safety and Security Commission meeting of 2026, is confirmed as Shin-Wolsong 2: an operating change permit reflecting the first reactor pressure vessel surveillance test was revised and approved, changing the RTPTS and the pressure-temperature limit curve, with all assessed values within allowable limits so vessel integrity holds through end of life, though no figures were published. Overseas, Tokyo Electric Power Holdings presented prospective capital partners - SoftBank, Japan Industrial Partners and KKR among five parties in due diligence - with a nine-year JPY 10.2 trillion plan framed around AI infrastructure that earmarks JPY 4.9 trillion for transmission and JPY 2.5 trillion for reinforcing its nuclear plants through fiscal 2035 and lifts data-centre power sales from 4.3 billion kWh in fiscal 2027 to about sixteen times that by fiscal 2040, to fund Fukushima Daiichi decommissioning and compensation running at some JPY 500 billion a year. And Italy's nuclear law, passed by the Senate in September, has moved to drafting implementing decrees on safety standards, licensing, waste and site selection within a year, with Nuward (EDF), Edison, Ansaldo and Maire targeting a first SMR in 2035 - lifting Italy's stance from steady, visible to us only through decommissioning tenders, to expanding."
+  },
+  {
+   "date": "2026-11-28",
+   "article_count": 13,
+   "headline_ko": "영국 선단 발주가 공급사 모집 단계로 내려왔다 — SGE SMR UK가 GE버노바히타치·삼성물산과 11월 24일 버밍엄에서 영국 기업 200곳 이상을 모아 BWRX-300 14기·약 4.2GW·350억 파운드 제안의 공급망 설명회를 열고 엔지니어링·제작·시공·전기설비·물류·장기 정비 참여 의향 등록을 받았으며, 최초 전력은 2034년 목표이고 운전수명은 60~80년으로 제시됐으나 제안은 정부 선진원자력 체계의 사전 규제평가 단계로 건설 승인을 받지 않았고 사업비·일정·영국 현지 기여분도 모두 미확정이다. 같은 기간 체코는 스톡홀름에서 움직여 주스웨덴 체코대사관과 체코무역진흥청이 11월 25일 '체코-스웨덴 원자력 로드맵' 행사를 열고 롤스로이스SMR·바텐폴·ČEZ와 공급망 참여를 논의했고, 체코 원자력안전청은 두코바니 2027년 4월 건설허가 신청에 대비해 기기 건전성·수명평가 전문기술지원 기본협약(495만 8,677코루나, 접수 2027년 1월 7일)을 띄웠다. 국내에서는 11월 27일 한성숙 국무총리와 김정관 산업통상부 장관이 같은 날 응이 베트남 당 중앙정책전략위원장을 각각 만나 닌투언 2 원전 사업 협력을 요청했는데, 베트남 산업무역부가 전력개발계획 개정 초안으로 닌투언 1·2호기를 2037~2040년으로 미루는 안을 의견수렴에 올린 직후여서 일정 재조정 국면에 참여 의사를 못 박는 성격이고, 한수원 최일경 사업총괄부사장은 11월 24~27일 체코에 머물며 두코바니 건설소 신규 사무실을 열고(상주 약 20명) EDU II·ČEZ·두산스코다파워·스코다JS·체코 산업통상부 원자력국장을 차례로 만나 2027년 4월 건설허가 신청·2029년 착공 일정을 재확인했다.",
+   "headline_en": "Britain's fleet plan reached the stage of recruiting suppliers: SGE SMR UK, GE Vernova Hitachi and Samsung C&T gathered more than 200 British firms in Birmingham on 24 November and opened registration for engineering, manufacturing, construction, electrical, logistics and long-term maintenance work on a proposed GBP 35 billion fleet of 14 BWRX-300 units, about 4.2 GW, aiming at first power in 2034 — though the proposal is only at preliminary regulatory assessment under the Advanced Nuclear Framework, has no construction approval, and its cost, schedule and UK content remain undefined. Czechia worked the same week from Stockholm, where its embassy and CzechTrade convened a Czech-Sweden nuclear roadmap session with Rolls-Royce SMR, Vattenfall and CEZ, while the Czech regulator tendered CZK 4,958,677 of expert support on component integrity and lifetime assessment ahead of the April 2027 Dukovany licence application. In Seoul, the prime minister and the industry minister each met Vietnam's policy commission chair on 27 November to press for Ninh Thuan 2, days after Hanoi floated pushing both units to 2037-2040, and KHNP's project chief spent 24-27 November in Czechia opening a 20-strong Dukovany construction office and reconfirming the April 2027 licence application and a 2029 construction start."
+  },
+  {
+   "date": "2026-11-27",
+   "article_count": 17,
+   "headline_ko": "시공사 공백에도 정부가 두코바니 일정을 공개적으로 붙들었다 — 김정관 산업통상부 장관이 11월 26일 한전 남서울본부에서 한수원·한전기술·한전원자력연료·한전KPS와 제2차 팀코리아 점검회의를 열어, 11월 20일 대우건설·두산에너빌리티 컨소시엄과의 시공 협력협약이 공식 종료된 뒤의 신규 시공사 선정과 사업 연속성을 점검하고 2027년 4월 건설허가 신청·2029년 11월 착공을 핵심 일정으로 확인했으며, 12월 중 하블리체크 체코 제1부총리 방한에 맞춰 12월 10일 제4차 두코바니 이행점검 협의체가 열린다(11월 첫째 주 비상관리체제 가동 이후 네 번째 점검). 같은 날 체코 현지 보도에서는 한수원의 현지 공급 확대 윤곽이 드러났다 — 두산스코다파워가 신규 2개 호기 증기터빈 공급에 이미 합의한 상태에서 터빈홀 보조기기로 범위 확대가 유력하게 거론되고, 스코다JS는 ASME 인증을 취득해 보조기기·자재 4개 패키지의 한수원 공급사 등록을 진행 중이며, 펌프·복수기는 아직 협상 중인 핵심 패키지로 남아 BOP 기자재에서 현지사와 경합할 실질 구간이 됐다. 해외에서는 베트남 산업무역부가 전력개발계획 개정 초안에서 닌투언 1호기 2037~2038년·2호기 2039~2040년을 제시해 현행 2030~2035년 목표를 최소 2년 뒤로 미루는 안을 의견수렴에 올렸으나, EVN(2034~2035년)과 한국 기술 파트너와 2호기를 추진하는 페트로베트남(2035~2036년)이 단축안으로 맞서 아직 확정 단계는 아니다.",
+   "headline_en": "Seoul publicly holds the Dukovany clock despite having no builder: Industry Minister Kim Jung-kwan's second Team Korea review on 26 November reaffirmed an April 2027 licence application and a November 2029 construction start after the Daewoo-Doosan construction agreement formally ended on 20 November, with the fourth implementation council set for 10 December — while Czech reporting the same day showed KHNP widening local supply to Plzen, leaving pumps and condensers as the balance-of-plant packages still up for grabs. In Vietnam, the industry ministry's draft power plan would slip Ninh Thuan 1 to 2037-2038 and unit 2 to 2039-2040, at least two years beyond the current target, with EVN and Petrovietnam pushing back."
+  },
+  {
+   "date": "2026-11-26",
+   "article_count": 11,
+   "headline_ko": "설계사가 공급망을 먼저 닫는다 — 웨스팅하우스가 BWXT 캐나다에 AP1000 증기발생기·원자로내부구조물 제작 자격인증 계약을 발주해 북미 주기기 공급선을 복수화했고(폴란드·우크라이나·불가리아가 계약 단계, 케임브리지 공장 8,000만 캐나다달러 확장 직후), 프라마톰은 르크뢰조에 약 1억 유로·1만 5,000㎡ 원자로내부구조물 전용 공장을 준공해 프랑스 EPR2 6기 물량(첫 인도 2032년)을 국내로 묶었다 — 12월 EPR2 최종투자결정을 앞두고 토목에 이어 주기기까지 발주국 현지로 닫히는 구도여서 당사 접점은 FID 이후 열릴 기계·전기·계측제어·BOP 후속 발주로 좁혀진다. 국내에서는 두코바니 현지화율의 '산정 기준'이 쟁점으로 올라섰다 — 한수원이 체코 기업 참여율 산정 방법론 연구를 발주하며 60% 목표 유지를 재확인한 반면, 하블리체크 체코 부총리 겸 산업장관은 총 계약금액 기준 비율만 인정하겠다고 밝혀 지난해 가격 기준 2,000억 코루나(2기 총사업비 4,070억 코루나) 이상의 체코 수주가 필요해졌다.",
+   "headline_en": "Reactor designers lock up their supply chains: Westinghouse qualifies BWXT Canada for AP1000 steam generators and reactor internals while Framatome opens a EUR100 million internals workshop for EPR2 — and at Dukovany the fight moves to how the 60% Czech share is counted"
+  },
+  {
+   "date": "2026-11-25",
+   "article_count": 21,
+   "headline_ko": "유럽 양대 신규 대형원전 사업의 계약 일정이 같은 날 윤곽을 드러냈다 — 폴란드 첫 원전 사업주 PEJ의 마레크 보슈치크 사장은 11월 23일 블룸버그 인터뷰에서 1호기 EPC 본계약을 내년 초 서명한다고 밝혔고, 포메라니아 3,750MW 3기(총사업비 약 470억 달러)의 착공은 2028년 4분기, 1호기 가동 2036년, 2·3호기 2037~2038년 목표이며 자금은 2028년부터 국가예산 약 600억 즈워티에 미 수출입은행 차관 등 차입을 더해 집행하고 금융기관의 참여 의향이 이미 필요 규모를 넘었다고 했다 — 장납기 기자재 발주가 이미 시작된 터라 기자재·하도급 패키지 진입 창구가 2027년 상반기에 몰린다는 뜻이고, 두산에너빌리티가 웨스팅하우스 주요 기자재 공급사로 수혜 후보로 거론된다. 프랑스에서는 EDF가 EPR2 6기 토목공사를 뱅시·부이그·에파주·NGE·파야 5사 컨소시엄과 약 140억 유로(2020년 조건 120억 유로, 6기 총사업비 728억 유로의 약 6분의 1)로 마무리하는 단계로, 11월 말 이사회 승인 후 12월 최종투자결정을 노리며 1·2호기는 팡리(2038년 가동), 이후 그라블린·뷔제 순이다 — 토목은 현지 5사로 닫힌 만큼 당사 접점은 FID 이후 열릴 기계·전기·계측제어·BOP 후속 발주다. 미국에서는 상원이 원자력 인허가 개정 4건(NRC 무쟁점 공청회 선택화, 농축시설 인허가 전 착공 허용, NRC 보수 개선, 에너지부 연례보고)을 담은 초당적 인허가 개혁법안을 11월 19일 62대 33으로 가결해 하원 레임덕 회기로 넘겼고, 11월 9일 발급된 다우 롱모트 Xe-100 4기(800MWt·320MWe) 건설허가의 조건이 공개돼 건설완료 시한 2033년 7~12월, 다우 예비투자결정 2027년, 엑스에너지 ARDP 총액 21억 5,000만 달러(2026년 9월까지 누적 6억 1,800만 달러 집행)가 확인됐다. 연료에서는 미국 유일 재래식 제련소 화이트메사의 가동 중단으로 3분기 미국 우라늄 생산이 24만 3,673파운드로 78% 급감했고(12월 처리 재개로 약 100만 파운드 계획), 스탠더드뉴클리어는 테네시·아이다호 TRISO 공장 문서화안전분석을 에너지부에 제출했다. 국내에서는 삼성중공업이 미 테서아토믹스·노르웨이 선급 DNV·노르웨이과기대와 원자력추진 LNG선 실증 4자 양해각서를 맺어 로이드선급에 이어 DNV까지 해양 원자력 인증 경로에 끌어들였고, 한국전력은 다크웹 '입찰자료 확보' 주장에 대해 해커와 협상한 사실이 없고 군·정부시설 정보는 나라장터 공개 제재정보와 일치한다고 반박하며 152만 248건 개인정보 유출 통지를 완료했다고 밝혔다.",
+   "headline_en": "Contract timetables for Europe's two biggest nuclear new-build programmes came into view on the same day. Marek Woszczyk, CEO of Poland's nuclear owner PEJ, told Bloomberg on 23 November that the Unit 1 EPC contract will be signed in early 2027; the 3,750 MW three-unit project in Pomerania, costed at about USD 47 billion, starts construction in Q4 2028 with Unit 1 operating in 2036 and Units 2 and 3 in 2037-2038, funded from 2028 by roughly PLN 60 billion of state budget plus borrowing including a US EXIM loan, with lender interest already exceeding the amount needed. Because long-lead item procurement is already under way, that concentrates the window for equipment and subcontract packages in the first half of 2027, with Doosan Enerbility named as a likely beneficiary through its Westinghouse equipment supply. In France, EDF is finalising the civil works package for six EPR2 units with a consortium of Vinci, Bouygues, Eiffage, NGE and Fayat at close to EUR 14 billion (EUR 12 billion at 2020 conditions, about one sixth of the EUR 72.8 billion programme), aiming for board approval by end-November and a final investment decision in December, with the first pair at Penly for 2038 operation followed by Gravelines and Bugey - civil works are closed off to the five local firms, so the opening is the mechanical, electrical, I&C and balance-of-plant procurement that follows the FID. In the US, the Senate passed a bipartisan permitting reform bill 62-33 on 19 November carrying four nuclear licensing changes - making uncontested NRC hearings optional, letting enrichment facilities start construction before licensing, improving NRC staff pay and requiring annual DOE reporting - sending it to the House in the lame-duck session, while the terms of the 9 November construction permit for Dow's four Xe-100 units at Long Mott (800 MWth / 320 MWe) emerged: construction completion between July and December 2033, a Dow preliminary investment decision in 2027, and X-energy's ARDP award rising to USD 2.15 billion with USD 618 million reimbursed through September 2026. On fuel, US uranium output fell 78% in Q3 to 243,673 lb after the country's only conventional mill, White Mesa, stopped processing - a December campaign is planned for about 1 million lb - and Standard Nuclear filed Documented Safety Analyses for its Tennessee and Idaho TRISO plants with the DOE. Domestically, Samsung Heavy Industries signed a four-party MOU with Tesser Atomics, Norwegian class society DNV and NTNU on a nuclear-powered LNG carrier demonstration, bringing DNV onto the marine nuclear certification path after Lloyd's Register, and KEPCO rebutted dark-web claims of captured bid documents, saying it never negotiated with the hacker and that the military and government facility data matches publicly listed debarment records, and that notification of the 1,520,248 leaked personal records is complete."
+  },
+  {
+   "date": "2026-11-24",
+   "article_count": 21,
+   "headline_ko": "한국수력원자력 등 팀코리아가 11월 23일 공동 입장을 내고 체코 두코바니 5·6호기(APR1000 2기·계약금액 약 4,220억 코루나, 체결 당시 약 27조원) 사업이 시공사 공백 속에서도 전체 일정대로 진행 중이라고 밝혔다 — 10월 29일 대우건설·두산에너빌리티 컨소시엄과의 시공계약 협상이 공사비 등에서 합의하지 못해 종료된 뒤 종합설계·주기기·핵연료 공급과 시운전·정비는 기존 주계약에 따라 한수원이 주도하고, 시공 역무에는 비상대응체계를 가동해 검증된 업체와 새 협력관계를 조기에 구축하겠다는 내용이다. 건설허가 신청 2027년 4월, 착공 2029년 11월, 시운전 목표 5호기 2037년 4월·6호기 2038년 4월 일정은 그대로이며 11월 초 산업통상부 장·차관 비상관리체계(한수원·한전기술·한전원자력연료·한전KPS 점검), 11월 12일 팀코리아 점검회의, 11월 13일 김정관 장관–카렐 하블리체크 체코 산업통상부 장관 영상회의가 뒷받침한다 — 다만 새 시공사 선정과 계약·착공 준비에 걸리는 시간이 일정 준수의 핵심 관리 과제로 남는다. 같은 날 한국무역보험공사–슬로바키아 수출입은행 협약의 세부가 공개돼 한국 기업이 슬로바키아 원전 공공입찰에 성공하면 양 기관이 해당 거래를 지원하고, 슬로바키아 사업자등록번호를 가진 한국 기업은 요건 충족 시 Eximbanka 금융수단을 쓸 수 있으며, 슬로바키아 하도급사가 한국 기업의 해외사업(EPC+F 포함)에 참여하는 길까지 협력 범위에 들어간 사실이 확인됐고, 효성굿스프링스는 원전용 펌프 전 제품 ASME 인증을 받아 두코바니와 웨스팅하우스 AP1000 6기·APR1400 2기 공급을 겨냥한다고 밝혔다. 해외에서는 슬로베니아 GEN에네르기야가 신규원전 JEK2의 국가공간계획(DPN) 절차 문서·활동 '계속' 용역을 1,520만 유로로 현지 3사(IBE·사바프로옉트 크르슈코·류블랴나도시계획원)에 낙찰해(11월 20일 체결) 사업 결정 전에도 공간계획 예산이 실제 집행되고 있음이 공개 조달로 확인됐고, 불가리아 코즐로두이는 추가 기술용수공급 '찬 수로 2' 건설 투자제안의 환경영향평가를 145만 7,209유로로 낙찰해 AP1000 7·8호기와 별도로 부지 인프라 확장을 선행시켰다. 제도 쪽에서는 뉴욕주가 선진원자력 마스터플랜을 주 공공서비스부 백서와 함께 확정해(12개 연구·1,000쪽 분석, 기존 3.4GWe 외 업스테이트 신규 5GW) 원자력 공급사 준비 프로그램과 브라운필드 포함 부지 평가·조기 부지특성조사를 과제로 명시했고, 미 에너지부는 아이다호국립연구소 컴퓨팅시설을 원자력 전용 고성능컴퓨팅 이용자시설로 미국 처음 지정하며 GPU 시스템 Arco를 띄웠다.",
+   "headline_en": "Team Korea, led by KHNP, said in a joint statement on 23 November that Czechia's Dukovany 5 and 6 - two APR1000 units worth about CZK 422 billion, roughly KRW 27 trillion when signed - is running to schedule despite having no construction contractor. After talks with the Daewoo E&C and Doosan Enerbility consortium ended on 29 October without agreement on construction cost and other terms, KHNP leads comprehensive design, main equipment and fuel supply plus commissioning and maintenance under the existing main contract, and has activated an emergency response system for construction scope while it builds a new partnership with proven firms. The construction licence application in April 2027, construction start in November 2029 and trial operation in April 2037 for unit 5 and April 2038 for unit 6 are unchanged, backed by an industry ministry emergency management structure set up in early November covering KHNP, KEPCO E&C, KEPCO Nuclear Fuel and KEPCO KPS, a Team Korea review meeting on 12 November and a video call between Minister Kim Jeong-kwan and Czech industry minister Karel Havlicek on 13 November - though the time needed to select a contractor, sign and prepare for construction remains the central risk to those dates. The same day brought the detail of K-Sure's memorandum with the Export-Import Bank of Slovakia: the two will support commercial transactions if Korean firms win Slovak nuclear public tenders, Korean firms holding a Slovak business registration number may use Eximbanka's instruments if they meet its conditions, and Slovak subcontractors joining Korean overseas projects, including EPC+F, falls within the cooperation. Hyosung Goodsprings obtained ASME certification across its whole nuclear pump line, targeting Dukovany plus six Westinghouse AP1000 and two APR1400 units. Overseas, Slovenia's GEN energija awarded EUR 15.2 million, concluded on 20 November, for continuing documentation and activities in the national spatial plan procedure for the planned JEK2 unit, to three Slovenian firms - IBE, SAVAPROJEKT of Krsko and the Ljubljana Urban Planning Institute - public procurement evidence that spatial planning budget is being spent before any project decision; Bulgaria's Kozloduy awarded the environmental impact assessment for its Cold Channel 2 additional technical water supply at EUR 1,457,209, advancing site infrastructure separately from AP1000 units 7 and 8. On policy, New York finalised its advanced nuclear master plan alongside a Department of Public Service white paper - 12 studies, more than 1,000 pages of analysis, 5 GWe of new upstate capacity on top of an existing 3.4 GWe - writing in a nuclear supplier readiness programme, site evaluation including brownfields and support for early site characterisation, and the US Department of Energy designated the Idaho National Laboratory Computing Facility as the country's first user facility dedicated to nuclear high-performance computing, launching the GPU system Arco with it."
+  },
+  {
+   "date": "2026-11-23",
+   "article_count": 10,
+   "headline_ko": "한국수력원자력의 체코 두코바니 신규원전 냉각탑 입찰이 MVM EGI·메트로스타브와 JC 하몬·호흐티프 2개 컨소시엄 경쟁으로 확인 — 11월 18일부터 현장설명회, 공사계약은 2027년 상반기 목표",
+   "headline_en": "Two foreign consortia square off for Dukovany's cooling towers — MVM EGI/Metrostav against JC Hamon/Hochtief — with KHNP targeting a contract in H1 2027"
+  },
+  {
+   "date": "2026-11-22",
+   "article_count": 7,
+   "headline_ko": "한국수력원자력이 11월 20일 체코 두코바니 신규원전의 시공 분야 공동협력 협약을 대우건설·두산에너빌리티 컨소시엄과 공식 종료했다 — 2025년 6월 체코 발주사와 본계약을 맺은 뒤 주설비공사 시공계약을 실무협상·이견조정위원회·경영진 협상까지 끌고 갔으나 공사비와 추가비용 부담 방식에 합의하지 못해 10월 29일 협상이 결렬된 데 따른 후속 조치다. 새 시공사는 관계 법령에 따른 경쟁입찰로 2027년 7월 계약 체결을 목표로 선정하며 종전 협상 대상이던 두 회사의 입찰 참여도 열어두고, 2029년 11월 착공 등 주요 일정은 예정대로 추진하면서 시공사 선정 전까지 필요한 일부 업무는 한수원이 직접 수행해 공백을 최소화한다 — 체코 산업부 카렐 하블리체크 장관은 현 시점에 건설과 그 일정이 위협받는 상황은 아니라고 밝혔다. 노형(APR1000) 공급과 설계·인허가는 한수원이 그대로 안고 가므로 바뀐 것은 주설비 시공 패키지가 다시 열렸다는 점이다. 같은 기간 외교부는 IAEA가 한국 핵추진잠수함에 대한 사무총장 최초 보고서를 11월 정기이사회 계기로 공개해 전면안전조치협정·추가의정서상 신고 의무 이행과 협력에 만족한다는 평가를 담았다고 밝히고, 정부가 농축도 20% 미만 저농축우라늄 사용 계획을 설명했으며 안전조치협정 제14조에 따른 별도 약정을 시한 없이 협의 중임을 확인했다. 해외에서는 신규 건설 발주가 조용한 가운데 영국 원자력복원서비스(NRS)가 둔레이 수직구·습식 사일로 중준위폐기물 인출설비를 각 1,800만 파운드 규모 사전시장조사 2건으로 띄워, 공정셀·인출크레인과 사일로 인출암(SWORD)·진입플랫폼(SWIFT)의 설계·제작·공급이 본입찰 전 단계에서 먼저 열렸다.",
+   "headline_en": "KHNP formally terminated the joint construction cooperation agreement for Czechia's new Dukovany units with the Daewoo E&C and Doosan Enerbility consortium on 20 November, following the collapse of negotiations on 29 October over construction cost and how additional costs would be borne - talks that had run through working level, a dispute adjustment committee and management level after the main contract with the Czech owner was signed in June 2025. A new contractor will be chosen by competitive tender under the applicable legislation, targeting signature in July 2027, with the two former negotiating partners free to bid; key milestones including a November 2029 construction start are to be kept, and KHNP will carry out some necessary work itself until a contractor is in place. Czech industry minister Karel Havlicek said neither construction nor its schedule is under threat at this point. APR1000 supply plus design and licensing stay with KHNP, so what has changed is that the main works construction package is open again. In the same period Korea's foreign ministry said the IAEA had released the first Director General report on the Republic of Korea's naval nuclear propulsion around its November Board of Governors, assessing that Korea met its declaration obligations under its Comprehensive Safeguards Agreement and Additional Protocol and expressing satisfaction with cooperation; the government has explained a plan to use low-enriched uranium below 20% enrichment and is negotiating a separate arrangement under Article 14 of the safeguards agreement with no deadline set. Overseas, with new-build tendering quiet, the UK's Nuclear Restoration Services put the retrieval plant for the Dounreay Shaft and wet Silo intermediate-level waste stores out as two preliminary market engagement notices worth GBP 18 million each, opening the design, manufacture and supply of the process cell and shaft retrieval crane, and of the Silo retrieval arm SWORD and intervention platform SWIFT, ahead of any formal tender."
+  },
+  {
+   "date": "2026-11-21",
+   "article_count": 14,
+   "headline_ko": "폴란드 첫 원전 사업주 PEJ가 11월 19일 바르샤바 P-TEC 장관회의에서 웨스팅하우스·벡텔 컨소시엄과 의향서를 체결해 설계용역계약 범위를 1호기 장납기 기자재(LLI) 조달까지 넓혔고, 같은 보도에서 9월 '2026년 말 종결'로 제시됐던 EPC 본계약 서명이 2027년으로 이동한 사실이 확인됐다 — 2028년 원자력계통 착공과 1호기 2036년(2·3호기 2037·2038년) 상업운전 목표는 유지되며, 원자로건물 모듈·벽체 패키지는 폴란드 4개사(모스토스탈 키엘체·에네르고몬타주-푸브노츠 그디니아·모스토스탈 크라쿠프·FAMAK)에 ASME NQA-1 충족 조건부로, 1호기 격납용기와 대형 강재모듈의 설계·조달은 일본 IHI에 나갔고 총사업비는 유럽집행위 추정 약 520억 달러다. 같은 날 뉴욕주는 업스테이트 신규 5GW·기존 포함 8.4GW의 30개 항목 '선진원자력 마스터플랜'을 확정해 뉴욕전력청이 1단계 1GW 이상을 주도하기로 했고(일정 미제시, 연방 참여 대기), 남아공은 신규 5.2GW 결정고시 초안을 공개협의에 부쳐 2027년 4월 말 확정을 목표로 조달 개시의 법정 요건을 밟기 시작했다. 국내에서는 한국수력원자력이 체코 두코바니 냉각탑 입찰의 잠재공급사 현장설명회를 현지시간 11월 18~19일 마쳤다고 밝혔다 — 참여사는 MVM EGI–메트로스타프와 JC 하몽–호흐티프 2개 컨소시엄, 입찰 개시 10월 26일, 계약 목표 내년 상반기이며 냉각탑은 국내 원전사업에서 시공한 적이 없는 설비다.",
+   "headline_en": "PEJ, owner of Poland's first nuclear plant, signed a letter of intent with the Westinghouse-Bechtel consortium at the P-TEC ministerial meeting in Warsaw on 19 November, widening its engineering development agreement to cover procurement of long-lead items for unit 1 - and the same reporting confirmed that signature of the EPC contract, expected in September to close by the end of 2026, has slipped to 2027. The 2028 nuclear construction start and commercial operation in 2036, 2037 and 2038 are unchanged; reactor building module and wall packages went to four Polish firms (Mostostal Kielce, Energomontaz-Polnoc Gdynia, Mostostal Krakow and FAMAK) subject to ASME NQA-1 compliance, Japan's IHI took engineering and procurement of the unit 1 containment vessel and an associated large steel module, and the European Commission puts the project at about USD 52 billion. The same day New York finalised a 30-point Advanced Nuclear Master Plan for 5 GW of new upstate capacity, 8.4 GW including the existing fleet, with the New York Power Authority leading a first phase of at least 1 GW though no timeline was given and the state is waiting on federal engagement; and South Africa put a draft determination for 5.2 GW out for public participation, starting the statutory step that opens procurement, with final sign-off targeted for end-April 2027. In Korea, KHNP said it had completed the supplier site briefing for the Dukovany cooling tower tender on 18-19 November local time, with two consortia bidding - MVM EGI with Metrostav, and JC Hamon with Hochtief - bidding opened on 26 October, contract signature targeted for the first half of next year, and the cooling towers a facility never built on a Korean nuclear project."
+  },
+  {
+   "date": "2026-11-20",
+   "article_count": 11,
+   "headline_ko": "불가리아 국영 전력공사 NEK가 폴란드 SGE(구 신토스그린에너지)·현지 블루버드에너지와 GE버노바히타치 BWRX-300(300MWe) 도입 양해각서를 11월 19일 이바 페트로바 에너지부 장관 입회로 체결해, 웨스팅하우스 AP1000이 이미 선정된 코즐로두이 7·8호기(합계 2,300MW·2035·2037년 가동 목표)와 별도의 SMR 경로가 공식화됐다 — 3사는 부지·금융구조·사업수행모델·인허가 체계를 공동 검토하며 부지·기수·일정은 미정이고, 지난해 SGE–블루버드에너지 간 의향서를 확대해 국영 발주처가 당사자로 들어온 것이 새 사실이다. SGE는 폴란드·영국에 이어 중동부 유럽 BWRX-300 거점을 또 하나 늘렸다. 같은 주 IEA는 세계에너지전망 2026에서 2050년 설비를 현행정책 825GWe(종전 728GWe)·넷제로 1,203GWe로, IAEA 이사회는 2050년 1,045GWe·2060년 1,284GWe로 각각 상향하고 건설중 설비 약 90GW가 35년 만의 최대치임을 확인했으나 IEA는 상향분 상당 부분이 중국·미국에 있다고 못박았다. 발주 쪽에서는 네덜란드 신규원전 운영주체 NEON이 이용자 100명→1,000명 규모 설계문서관리시스템을 노르웨이 Omega 365에 630만 유로로 낙찰해 검토 단계에서 사업조직 구축 단계로 넘어갔고, 국내에서는 삼성중공업이 미국 테서아토믹스와 대서양 횡단 원자력추진 LNG선 실증사업 상호 독점 양해각서를 노르웨이에서 체결했다(노형은 TRISO 연료·저압 용융염 냉각재의 소형 불화염냉각 고온로 'Triton', 출력 미공개).",
+   "headline_en": "Bulgaria's state utility NEK signed a memorandum on 19 November with Poland's SGE (formerly Synthos Green Energy) and local firm Blue Bird Energy, in the presence of energy minister Iva Petrova, to deploy GE Vernova Hitachi's 300 MWe BWRX-300 - formalising an SMR route separate from Kozloduy 7 and 8, where Westinghouse's AP1000 is already selected for 2,300 MW combined and operation in 2035 and 2037. The three will jointly assess sites, financing structures, delivery models and the licensing framework, with no site, unit count or schedule set; the deal expands a letter of intent signed last year between SGE and Blue Bird Energy, and the new element is that the state utility is now a party, adding another Central and Eastern European BWRX-300 foothold for SGE after Poland and the UK. In the same week the IEA's World Energy Outlook 2026 raised 2050 capacity to 825 GWe under Current Policies, against 728 GWe before, and 1,203 GWe under Net Zero, while the IAEA Board of Governors was given projections of 1,045 GWe by 2050 and 1,284 GWe by 2060, both confirming that the nearly 90 GW under construction is the most in over 35 years - though the IEA placed much of the upside in China and the United States. On procurement, Dutch new-build entity NEON awarded an engineering document management system scaled from 100 to 1,000 users to Norway's Omega 365 for EUR 6.3 million, moving from study to building a project organisation; and in Korea, Samsung Heavy Industries signed a mutually exclusive memorandum in Norway with US firm Tesser Atomics for a transatlantic nuclear-powered LNG carrier demonstration using Tesser's Triton, a compact fluoride-salt-cooled high-temperature reactor with TRISO fuel and a low-pressure molten salt coolant whose output is undisclosed."
+  },
+  {
+   "date": "2026-11-19",
+   "article_count": 15,
+   "headline_ko": "기후에너지환경부가 원전 정부승인차액계약을 2027년 1월 1일부터 5년간 적용한다고 11월 19일 밝혔다 — 한국수력원자력과 한국전력이 각각 이사회를 거쳐 10월 말 서명하고 11월 13일 전기위원회 심의를 마쳤으며, 대상은 2025년 전력시장 거래 기준 연간 전력거래량의 약 32.1%로 2014년 전기사업법 개정으로 도입된 이 제도가 주력 전원에 적용되는 첫 사례다(종전 적용은 2015~2020년 포스코에너지 0.6%·현대그린파워 0.9%의 부생가스 발전기뿐). 같은 기간 삼성물산은 폴란드 SGE와 GE버노바히타치와 함께 현지시간 11월 24일 버밍엄에서 공급망 행사를 열어 영국 3개 부지 BWRX-300 14기·4.2GW(약 350억 파운드, 첫 호기 2034년 가동 목표, GBE-N 예비 규제평가 심층검토 단계) 사업의 현지 파트너 발굴에 들어가고, 산업통상부는 박동일 차관 주재 제2차 한수원 추진계획 점검회의에서 설계·인허가·부지정보 검증·숙소부지 선정·신규 시공사 선정의 주단위 관리계획을 연내 보고 목표로 수립 중임을 확인하며 제4차 한·체코 장관급 두코바니 이행점검위원회를 12월 10일 국내에서 열기로 했다. 해외에서는 롤스로이스 SMR이 원자로섬 하부 면진베어링 받침대를 영국 돈캐스터 공장에서 사전제작 실증체로 검증해, 구조·토건 초호기 패키지가 본공사 입찰보다 공급망 실증으로 먼저 열리는 구도를 보였다.",
+   "headline_en": "Korea's Ministry of Climate, Energy and Environment said on 19 November that a government-approved contract for difference will apply to nuclear generation for five years from 1 January 2027: KHNP and KEPCO each obtained board approval and signed in late October, the Electricity Commission completed its review on 13 November, and the scheme covers about 32.1% of annual electricity traded on 2025 market volumes - the first application to a main power source of a mechanism introduced by a 2014 amendment to the Electricity Business Act, which until now had covered only by-product gas generators run by POSCO Energy and Hyundai Green Power, at 0.6% and 0.9% of traded volume, from 2015 to 2020. In the same period Samsung C&T, with Poland's SGE and GE Vernova Hitachi, will hold a supply chain event in Birmingham on 24 November local time to find local partners for a 14-unit, 4.2 GW BWRX-300 programme across three UK sites, costed at some GBP 35 billion with first operation targeted for 2034 and now in detailed GBE-N preliminary regulatory assessment; and the industry ministry's second vice-ministerial review of KHNP's plan confirmed that week-by-week management plans for design and licensing, site-information verification, accommodation site selection and selection of a new construction contractor are due to be reported by the end of the year, with the fourth Korea-Czech ministerial Dukovany implementation review council set for 10 December in Korea. Overseas, Rolls-Royce SMR proved out the aseismic bearing pedestal beneath its nuclear island as a factory-precast demonstrator in Doncaster, showing structural first-of-a-kind packages opening as supply chain trials ahead of any main construction bid."
+  },
+  {
+   "date": "2026-11-18",
+   "article_count": 12,
+   "headline_ko": "폴란드 첫 원전(사업주 PEJ, 호체보 루비아토보-코팔리노 부지, AP1000 3기·최대 3,750MW)의 EPC사 벡텔 폴란드가 Balance of Plant 건축허가 설계도서 작성과 종합설계자(General Designer) 지원 용역을 11월 17일 공고해, 이 사업의 발주 단계가 기자재 단품에서 허가설계·설계총괄로 올라섰다 — 역무는 폴란드 건축법에 따른 BOP 영구설비 건축허가 설계도서 4개 대형 패키지와, 벡텔·웨스팅하우스·제3자 설계입력이 섞인 13개 허가패키지 간 인터페이스를 총괄하는 종합설계자 역무로 나뉘고, 실비정산(Time and Material) 방식에 하도급 완료 시점은 2035년 12월 전망이며 공고에 마감일·추정금액이 없고 제출은 벡텔 자체 공급사 포털을 거친다. 국내에서는 두산에너빌리티가 두코바니 5·6호기 원자로계통 설계를 맡은 한전기술을 대상으로 11월 16~18일 품질보증감사를 실시하고 체코 원자력안전위원회(SÚJB) 3명과 발주사 EDU II 3명이 전 과정을 참관해, 계약 체결 이후 체코 규제기관이 이런 감사를 직접 참관한 첫 사례가 됐다.",
+   "headline_en": "Bechtel Polska, the EPC contractor for Poland's first nuclear plant - owned by Polskie Elektrownie Jadrowe and sited at Lubiatowo-Kopalino for three AP1000 units of up to 3,750 MW - published a contract notice on 17 November for balance-of-plant construction permit design development and General Designer support, lifting procurement on the project from single equipment items to permit design and design coordination. The scope splits between four large construction permit design packages for permanent BOP structures under Polish Building Law and the General Designer role coordinating interfaces across 13 permit packages that carry design inputs from Bechtel, Westinghouse and third parties; it runs on a time-and-material basis with the subcontract forecast to complete in December 2035, and the notice carries no deadline and no estimated value, with bids going through Bechtel's own supplier portal. In Korea, Doosan Enerbility audited KEPCO E&C, which holds the reactor system design for Dukovany 5 and 6, from 16 to 18 November, with three officials from the Czech regulator SUJB and three from the owner company EDU II observing throughout - the first time the Czech regulator has observed such an audit since the contract was signed."
+  },
+  {
+   "date": "2026-11-17",
+   "article_count": 16,
+   "headline_ko": "슬로바키아 전력공사 Slovenské elektrárne가 모호우체 1·2호기 안전계통(SORR·SIS·CPL) 현대화 2억 7,690만 유로 경쟁적 대화 공고를 11월 16일 다시 게재해 참가신청 마감을 12월 8일에서 12월 23일로 15일 연장했고, 같은 기간 체코 ČEZ ENERGOSERVIS는 두코바니·테멜린 전기설치공사·DOSP 지원 역무의 자격심사시스템을 새로 열어 — 신규 건설 입찰이 조용한 구간에 유럽 가동원전의 개보수·계측제어 현대화와 시공 자격심사가 동시에 열렸다. 같은 날 프랑스 감사원은 EPR2 6기 사업비를 2025년 가치 840억 유로(당초 517억 유로)로 재산정하고 전력가격 70유로/MWh 하회 시 추가 국고 없이는 자금조달이 어렵다고 경고했으며, 국내에서는 원자력안전위원회가 한울원전 취수구 삼중수소 검출(지하수 관측정 3만Bq/L·취수구 117Bq/L·제한구역 외부 해수 불검출, 액체 방사성폐기물 배출 배관 손상 추정) 사건조사에 착수했다.",
+   "headline_en": "Slovak utility Slovenske elektrarne republished its EUR 276.9 million competitive dialogue to modernise the Mochovce 1-2 safety systems (SORR, SIS and CPL) on 16 November, extending the deadline for requests to participate by 15 days from 8 to 23 December, while Czechia's ČEZ ENERGOSERVIS opened a new supplier qualification system for electrical installation works and DOSP support at Dukovany and Temelin - so with new-build tendering quiet, Europe's operating-fleet refurbishment and I&C modernisation work and its installation qualification systems opened at the same time. The same day France's state auditor recalculated the six-unit EPR2 programme at EUR 84 billion in 2025 values, against EUR 51.7 billion originally, and warned it could not be financed without additional state money if power prices fall below EUR 70/MWh, while in Korea the Nuclear Safety and Security Commission opened an incident investigation into tritium at the Hanul plant intake - 30,000 Bq/L in a groundwater monitoring well, 117 Bq/L at the intake, nothing detected in seawater outside the restricted area, and damage to the liquid radioactive waste discharge pipe the suspected cause."
+  },
+  {
+   "date": "2026-11-16",
+   "article_count": 5,
+   "headline_ko": "캐나다 AtkinsRéalis(캔두에너지)가 튀르키예 시놉 사업의 자체 일정을 처음 숫자로 공개했다 — 타당성조사 2027년 5월, 기본설계(FEED) 2027년 말~2028년 초, 튀르키예의 노형 최종 선정 목표는 2028년 1분기로, 한국·캐나다 2파전의 결정 시점이 종전 보도의 '2027년'보다 뒤로 제시됐고 캐나다 정부가 건설비의 최소 일부를 조달할 의향과 한국·프랑스 전략 공급사 활용이 함께 거론됐다. 국내에서는 한국무역보험공사가 11월 13일 슬로바키아 수출입은행(Eximbanka SR)과 원전·전력·유틸리티 사업 및 공급망 지원 업무협약을 체결해(11월 15일 공개) 야슬로브스케보후니체 신규호기(최대 1,200MW·9월 국가전략투자 지정·추정 최소 109억 3,800만 유로) 쪽 금융협력 창구를 열었다 — 다만 이 호기의 기본설계는 이미 웨스팅하우스에 수의계약으로 넘어가 있어 기자재·BOP 경로가 실질 과제다.",
+   "headline_en": "Canada's AtkinsRealis has for the first time put numbers on its own schedule for Turkey's Sinop project - a feasibility study by May 2027, front-end engineering design by late 2027 or early 2028 and a target of the first quarter of 2028 for Turkey's final technology choice - pushing the decision in a two-horse race with Korea later than the \"2027\" previously reported, while citing a Canadian government willingness to fund at least part of construction and strategic Candu suppliers in Korea and France. In Korea, the export credit agency K-SURE signed a memorandum with Slovakia's Eximbanka SR on 13 November, disclosed on 15 November, covering nuclear, power and utility projects and their supply chains, opening a financing channel toward the new unit of up to 1,200 MW at Jaslovske Bohunice - designated a national strategic investment in September and estimated at no less than EUR 10.938 billion - though with that unit's front-end design already awarded to Westinghouse without competition, the real opening is in equipment and balance of plant."
+  },
+  {
+   "date": "2026-11-15",
+   "article_count": 6,
+   "headline_ko": "체코 두코바니 신규원전 발주사 EDU II가 신규호기를 체코 송전계통에 접속하는 계약(SoSB)의 제3차 추가합의를 송전계통운영사 ČEPS와 10억 5,000만 코루나 규모로 체결한 사실이 EU 공공조달공고에 공표됐다 — 낙찰 결정은 9월 30일, 절차는 단일 송전사업자 수의계약으로, 10월 29일 시공계약 협상 종료 이후에도 발주처가 자체 예산으로 계통연계를 집행하고 있음을 보여주는 공개 근거다. 같은 날 폴란드는 첫 원전 EJ1(루비아토보-코팔리노) 부지의 중량물 하역부두(MOLF) 건설공사를 낙찰해 분할 불가 초대형 기자재를 Ro-Ro·Lo-Lo로 반입할 해상 인프라를 발주 단계로 넘겼고, 국내에서는 체즈(ČEZ)가 올해 테멜린 원전 설비 현대화 등에 38억 코루나를 투자할 계획이라는 체코 전력시장 동향이 확인됐다.",
+   "headline_en": "A TED award notice revealed that EDU II, the owner company for the Czech Dukovany new build, has concluded a third amendment worth CZK 1.05 billion with transmission operator ČEPS to connect the new units to the Czech grid - decided on 30 September under a sole-source negotiated procedure - public evidence that the client keeps funding grid connection from its own budget even after the construction contract talks ended on 29 October. The same day Poland awarded construction of the MOLF marine offloading facility at the Lubiatowo-Kopalino site of its first plant, EJ1, moving into procurement the sea infrastructure that will bring in abnormal indivisible loads by Ro-Ro or Lo-Lo; and on the Korean side a Czech market report put ČEZ's plant modernisation spending, including the Temelín nuclear station, at CZK 3.8 billion this year."
+  },
+  {
+   "date": "2026-11-14",
+   "article_count": 8,
+   "headline_ko": "뉴욕전력청(NYPA)이 뉴욕주 첫 신규 원전 사업의 사전자격심사 통과 개발·통합사 10곳을 공표했다 — 대형원전·SMR 양쪽 가능 6곳(아반그리드·엘리멘틀파워·넥스트에라·오펜하이머에너지·더뉴클리어컴퍼니·터쿼이즈파워)과 SMR 전용 4곳(블루에너지·홀텍·테라파워·엑스에너지)으로 갈렸고, 5월 RFQ 응답 21건에서 좁힌 결과이며 부지·노형·개발 파트너는 모두 미정으로 선정 시점은 \"수개월 내\"다. 국내에서는 한국수력원자력이 11월 9~12일 서울에서 체코 발주사 EDU II와 합동 점검회의를 열어 두코바니 건설허가 신청(2027년 4월)·착공(2029년 11월) 일정 유지를 발주처 대표(페트르 자보드스키 사장) 입으로 확인하고, 보조기기 약 200개 품목을 연내 첫 입찰부터 2030년까지 순차 발주하며 냉각탑은 현지시간 11월 18~19일 설명회를 거쳐 2027년 상반기 계약을 목표로 한다고 밝혔다.",
+   "headline_en": "The New York Power Authority named the ten developer-integrators that cleared pre-qualification for New York's first new nuclear plant in generations - six eligible for either large reactors or SMRs (Avangrid, Elementl Power, NextEra Energy, Oppenheimer Energy, The Nuclear Company and Turquoise Power) and four for SMRs only (Blue Energy, Holtec, TerraPower and X-energy) - narrowed from 21 responses to a May request for qualifications, with no host community, technology or development partner yet chosen and selection promised \"in the coming months\". In Korea, KHNP held a joint review with Czech client EDU II in Seoul from 9 to 12 November at which the client's own chief executive, Petr Zavodsky, confirmed the Dukovany milestones of an April 2027 licence application and November 2029 construction start, and disclosed that roughly 200 auxiliary equipment items will be tendered in sequence from a first tender this year through 2030, with the cooling towers running through a supplier briefing on 18-19 November local time toward a contract in the first half of 2027."
+  },
+  {
+   "date": "2026-11-13",
+   "article_count": 11,
+   "headline_ko": "튀르키예가 COP31 개최국으로서 캐나다 AtkinsRéalis(캔두에너지)와 캔두 6기·약 4,500MW 확장사업의 타당성조사·기본설계(FEED) 협약을 체결해, 한국·캐나다를 병행 저울질해 온 구도에서 캐나다가 먼저 문서화된 단계로 진입했다 — 후보지는 시놉과 트라키아, 조사 완료는 2027년 말, 결정 시점은 2027년이며 AtkinsRéalis는 자본비의 약 35~40% 조달 의향을 밝혔다. 국내에서는 산업통상부가 장관 주재 팀코리아 체코 원전 점검회의에서 10월 29일 종료된 시공계약 협상의 후속으로 신규 시공사를 국가계약법상 종합심사 낙찰제로 2027년 7월까지 선정한다고 밝혔고, 두코바니 건설허가 신청(2027년 4월)과 착공(2029년 11월) 일정은 유지되며 한수원·한전기술 합동 태스크포스가 신한울 3·4호기 입찰자료를 참고한다(한전기술 설계문서 15개월간 약 3,800건 제출).",
+   "headline_en": "Turkey, hosting COP31, signed a feasibility and front-end engineering design agreement with Canada's AtkinsRealis for an expansion of up to six Candu reactors totalling about 4,500 MW - the first documented step after months of parallel talks with Korea and Canada - with Sinop and Thrace as candidate sites, the study due by end-2027, 2027 named as the decision year and AtkinsRealis offering to fund some 35-40% of capital expenditure. In Korea, the industry ministry's minister-chaired Team Korea review of the Czech project set out what follows the construction contract talks that ended on 29 October: a new construction contractor will be selected by July 2027 under the comprehensive-review bidding method, the Dukovany milestones of an April 2027 permit application and November 2029 construction start are unchanged, and a joint KHNP and KEPCO E&C task force will draw on Shin Hanul 3 and 4 bid material, with KEPCO E&C reporting some 3,800 design documents submitted over 15 months."
+  },
+  {
+   "date": "2026-11-12",
+   "article_count": 7,
+   "headline_ko": "온타리오전력(OPG)이 달링턴 BWRX-300 1호기가 2030년 10월 상업운전과 77억 캐나다달러 추정치를 모두 지키지 못한다고 공식 확인했다 — 서방권 첫 SMR 건설 프로젝트의 공기·원가가 공표된 채로 무너진 첫 사례로, 원인은 GE버노바히타치의 초호기 설계 엔지니어링 미완과 그에 따른 시공 수행·공급망 성능 영향이고 수정 추정치는 2027년 중반에 나오며, CNSC 건설허가(2025년 4월)와 온타리오주 4기 209억 캐나다달러 예산은 유지된다. 국내에서는 두산에너빌리티가 11월 2~5일 체코 플젠에서 스코다JS 본사와 비츠코비체·BAEST·MICo 등 현지 4개사의 제작역량을 실사하고 원자로 내부구조물 등 품목별 기술협력을 검토 중이라고 밝혀, 두코바니 5·6호기 현지화가 발주처 지시가 아니라 공급사 주도 사전 자격심사로 진행되는 구도가 확인됐다(스코다JS 후속 기술협의 2027년 초).",
+   "headline_en": "Ontario Power Generation has confirmed that the first BWRX-300 unit at Darlington will miss both its October 2030 in-service date and its CAD7.7 billion estimate - the first openly declared schedule and cost break on a Western SMR construction project - blaming incomplete first-of-a-kind engineering by GE Vernova Hitachi and its knock-on effects on construction execution and supply chain performance, with a revised estimate due around mid-2027 while the April 2025 CNSC construction licence and Ontario's CAD20.9 billion four-unit budget stand. In Korea, Doosan Enerbility said it spent 2-5 November in Plzen auditing Skoda JS and three other Czech firms - Vitkovice, BAEST and MICo - and is weighing item-level cooperation such as reactor internals, showing that Dukovany localisation is running as supplier-led pre-qualification rather than an owner mandate, with follow-up talks with Skoda JS set for early 2027."
+  },
+  {
+   "date": "2026-11-11",
+   "article_count": 10,
+   "headline_ko": "튀르키예가 시놉 신규원전(4기) 파트너 경합을 한국·캐나다 2파전으로 좁혔다 — 바이라크타르 에너지천연자원부 장관이 11월 10일 안탈리아 COP31에서 \"앞으로 몇 달이 매우 중요하다\"며 한국 APR1400과 캐나다 앳킨스레알리스 CANDU를 기술 면에서 긍정 평가했고, 11월 3일 정상 간 금융협력 양해각서로 한전–튀르키예원자력청 MOU가 금융까지 확장됐으며 한전은 예비 타당성조사를 수행 중이다. 같은 날 EU 공공조달공고(TED)에는 슬로바키아 JESS가 야슬로브스케보후니체 AP1000 기본설계(FEED)를 웨스팅하우스에 '공고 없는 협상절차'로 발주한 낙찰공고가 올라왔다(접수 입찰 1건·추정 450만 8,310유로·계약 10월 28일) — 대형원전 기본설계가 공개 경쟁 없이 노형 공급사로 직행한 사례다. 미 NRC는 다우 시드리프트 부지의 롱모트 발전소에 엑스에너지 Xe-100 4기(각 80MWe·200MWt) 건설허가를 발급했다 — 미국 고온가스로 건설허가는 약 60년 만이고 다중모듈 선진로·페블베드 노심·온라인 재장전 설계 인가는 모두 NRC 첫 사례로, 두산에너빌리티의 16기분 기자재 공급과 DL이앤씨의 표준설계·EPC 역무가 실행 단계로 넘어갔다.",
+   "headline_en": "Turkey has narrowed the contest for its four-unit Sinop plant to South Korea and Canada, with energy minister Alparslan Bayraktar telling COP31 in Antalya on 10 November that the coming months are critical and that he views Korea's APR1400 and AtkinsRealis's CANDU positively on technology; a 3 November presidential memorandum extended the KEPCO-TAEK cooperation into financing and KEPCO is running a pre-feasibility study. The same day, a TED award notice showed Slovakia's JESS giving Westinghouse the Jaslovske Bohunice AP1000 front-end engineering and design study through a negotiated procedure without a call for competition - one tender received, estimated at EUR 4,508,310, contract concluded 28 October - a case of large-reactor front-end design going straight to the technology supplier. The US NRC also issued a construction permit for the Long Mott Generating Station at Dow's Seadrift site - four X-energy Xe-100 units of 80 MWe / 200 MWt each - the first US construction permit for a high-temperature gas-cooled reactor in nearly 60 years and the NRC's first approval of a multi-module advanced reactor facility, a pebble-bed core and an online-refuelling design, moving Doosan Enerbility's equipment supply for 16 units and DL E&C's standardised-design and EPC scopes into execution."
+  },
+  {
+   "date": "2026-11-10",
+   "article_count": 10,
+   "headline_ko": "에스토니아가 첫 원전 후보지를 6곳에서 비루니굴라 3곳(마달라·말라·레티페아)으로 좁히고 러시아 접경 뤼가누세 3곳을 안보 사유로 배제했다 — 삼성물산이 2025년 4월 티밍협약으로 pre-FEED·FEED에 들어가 EPC 주계약자 후보로 거론되는 BWRX-300 2기 사업이고, 2027년 말 부지 확정·2029년 건설허가 신청·2035년 하반기 가동 일정은 유지됐다. 같은 날 캐나다 2026 예산은 원자력에너지전략에 5년 5억 1,850만 캐나다달러를 새로 배정하고 CNSC를 단일 연방 규제·환경평가 기관으로 정리했으며, 누적 65억 캐나다달러에 루마니아 CANDU 2기 수출금융 최대 30억 캐나다달러가 포함됐다.",
+   "headline_en": "Estonia cut its first-plant shortlist from six sites to three in Viru-Nigula - Madala, Malla and Letipea - ruling out the Russia-bordering Lüganuse area on security grounds, firming up the design inputs for a two-unit BWRX-300 project where Samsung C&T has been inside pre-FEED and FEED since an April 2025 teaming agreement and is named a prospective EPC prime, with the site decision still set for end-2027, a construction permit application in 2029 and operation from the second half of 2035. The same day, Canada's Budget 2026 added CAD518.5 million over five years to its Nuclear Energy Strategy and made the CNSC the sole federal regulator and impact-assessment authority, with CAD6.5 billion committed to date including up to CAD3 billion of export financing for two new CANDU units in Romania."
+  },
+  {
+   "date": "2026-11-09",
+   "article_count": 5,
+   "headline_ko": "대미 원전 8기 프레임워크의 100억 달러 선급금이 미 중간선거 결과와 맞물려 쟁점으로 올라왔다 — 선급금은 원자로용기 54개월·증기발생기 57개월·원자로냉각재펌프 65개월짜리 장주기 기자재를 미리 발주하기 위한 것이고, 민주당이 상·하원과 후보지인 오하이오·사우스캐롤라이나를 가져가면서 AI 데이터센터 규제가 전력수요 전망의 변수로 지목됐다. 산업통상부는 후보지 통보 후 송전망 연계와 장기 전력구매계약 주체를 보고 대응하겠다는 입장이다.",
+   "headline_en": "Korea's USD 10 billion prepayment for eight US reactors now hinges on the midterms - the advance exists to order 54-to-65-month lead-time equipment early, and with Democrats taking both chambers plus candidate states Ohio and South Carolina, tighter AI data-centre rules have become the demand-side risk; Seoul says it will decide once Washington names the sites."
+  },
+  {
+   "date": "2026-11-08",
+   "article_count": 2,
+   "headline_ko": "주말로 신규 게재가 거의 없었던 회차다 — 전문지·국내 공식 발표가 모두 11월 6일 이후 멈추고 EU TED 공고도 11월 7·8일 0건(11월 6일 3,799건)으로 확인됐으며, 새로 확인된 것은 IAEA 종합규제검토단이 러시아 로스테흐나드조르를 \"독립적·역량 있음\"으로 평가하며 인력계획·부처간 조정 보완을 권고한 결과 공표와, 한국전력이 브랜드파이낸스 'Energy 100 2026' 전력·유틸리티 부문에서 전년 16위에서 10위로 올라 브랜드가치 36억 1,900만 달러를 기록한 건 두 가지다.",
+   "headline_en": "A near-empty weekend edition: the trade press and Korean official sources all went quiet after 6 November and EU TED published zero notices on 7-8 November (against 3,799 on 6 November), leaving two confirmed items — the IAEA review mission's published finding that Russia's Rostechnadzor is independent and capable, with recommendations on workforce planning and inter-agency coordination, and KEPCO's climb from 16th to 10th among power and utility brands in Brand Finance's Energy 100 2026 at a brand value of USD 3.619 billion."
+  },
+  {
+   "date": "2026-11-07",
+   "article_count": 11,
+   "headline_ko": "두코바니 시공협상 결렬의 쟁점이 금액이 아니라 계약구조로 확인됐다 — 한수원은 기본설계 물량 기준 총액계약을, 대우건설·두산 컨소시엄은 유럽 초호기 APR1000의 설계변경을 전제로 상세설계 후 실정산을 요구하며, 한수원은 2027년 7월 신규 시공사 선정·2029년 착공 일정을 유지했고 삼성물산·현대건설은 입찰에 신중하다고 보도됐다. 해외에서는 엑스에너지가 에너지노스웨스트 '캐스케이드' Xe-100 4기(320MWe)의 원자력섬을 플루어에, 통상섬과 전 설비 통합을 키위트·블랙앤비치·에이콘 합작사에 맡겨 지난 4월 다우 시드리프트와 같은 역무 분할을 두 번째로 반복했다.",
+   "headline_en": "The Dukovany construction breakdown turns on contract structure, not price - KHNP wants a lump sum priced on basic-design quantities while the Daewoo E&C and Doosan consortium wants re-measurement after detailed design, arguing design changes are inevitable on Europe's first APR1000; KHNP is holding to contractor selection by July 2027 and construction in 2029, with Samsung C&T and Hyundai E&C reported cautious about bidding. Abroad, X-energy repeated the Dow Seadrift split for a second time, giving the nuclear island of four Xe-100 units (320 MWe) at Energy Northwest's Cascade facility to Fluor and the conventional island and plant-wide integration to a Kiewit, Black & Veatch and Aecon joint venture."
+  },
+  {
+   "date": "2026-11-06",
+   "article_count": 7,
+   "headline_ko": "웨스팅하우스가 폴란드 루비아토보-코팔리노 AP1000 1호기용 격납용기와 CA01 '슈퍼모듈'(47개 소형모듈) 설계·조달을 일본 IHI에 발주하고, 벽체·바닥 모듈 4개 패키지는 모스토스탈 키엘체·에네르고몬타주 그디니아·모스토스탈 크라쿠프·FAMAK 등 폴란드 4개사에 조건부로 돌려 폴란드 대형원전이 설계에서 제작 단계로 넘어갔다 — '핵심 대형 모듈=해외 역량업체, 부수 구조물=현지화' 분할이 드러났고 착공 2028년·1호기 상업운전 2036년·3기 전체 가동 2038년이다. 국내에서는 시놉 원전에 중국·캐나다·미국·프랑스 기업이 함께 남아 금융조건과 발전원가가 선정 기준으로 걸린 구도가 확인됐다.",
+   "headline_en": "Westinghouse has ordered Poland's first AP1000 containment vessel and its 47-piece CA01 'super module' from Japan's IHI, while conditionally placing four wall and floor module packages with Polish firms Mostostal Kielce, Energomontaz-Polnoc Gdynia, Mostostal Krakow and FAMAK - moving the Lubiatowo-Kopalino project from design into fabrication and exposing a split of critical large modules to qualified foreign suppliers and secondary structures to local industry, with construction in 2028, first operation in 2036 and all three units running by 2038."
+  },
+  {
+   "date": "2026-11-05",
+   "article_count": 5,
+   "headline_ko": "두산에너빌리티가 미국 엑스에너지 Xe-100 증기발생기용 특수합금 튜브를 스웨덴 알레이마에 첫 발주해, 지난해 12월 소재 예약계약이 실제 구매로 넘어갔다 — 텍사스 다우 화학단지의 Xe-100 4기(총 320MW)용으로, 11월 3일 美 NRC의 롱모트 건설허가 최종안전평가보고서 발행과 맞물렸다. 해외에서는 카자흐스탄 토카예프 대통령이 계획 원전 100년분을 감당할 국가 전략 우라늄 비축(2050년까지 최소 15만 톤)을 지시하고, 중국 싼아오 2호기가 11월 2일 노심 연료장전을 마쳤다.",
+   "headline_en": "Doosan Enerbility places its first order for Xe-100 steam generator tubing with Sweden's Alleima, turning last December's materials reservation agreement into a real purchase for the four-unit, 320 MW Xe-100 plant at Dow's Texas site - days after the US NRC issued the construction-permit safety report for Long Mott. Abroad, Kazakhstan's president ordered a strategic uranium reserve of at least 150,000 tonnes by 2050, and China's San'ao 2 completed fuel loading on 2 November."
+  },
+  {
+   "date": "2026-11-04",
+   "article_count": 15,
+   "headline_ko": "에르도안 대통령 국빈 방한에서 튀르키예 원자력공사(TUNAS)와 한국수출입은행이 원전 금융협력 양해각서를 체결해, 시놉 2원전 논의가 부지평가에서 금융구조 협의 단계로 넘어갔다.",
+   "headline_en": "Korea and Turkey sign a nuclear financing MOU during Erdogan's state visit, moving the Sinop project from site evaluation into financing-structure talks."
+  },
+  {
+   "date": "2026-11-03",
+   "article_count": 9,
+   "headline_ko": "산업통상부가 11월 2일 체코 두코바니 사업에 장·차관이 직접 주재하는 비상관리체제를 가동해, 김정관 장관의 '팀코리아 체코 원전사업 추진현황 점검회의'와 박동일 차관의 '한수원 추진계획 점검회의'를 매주 번갈아 열기로 했다 — 같은 날 첫 회의에서 신규 시공사 선정 절차와 2027년 4월 건설허가 신청·2029년 1월 부지정지·2029년 11월 착공 일정 사수 방안을 점검했고, 총액 확정 대 물량 정산의 1조 원 이상 격차는 그대로 남아 한수원은 컨소시엄과의 공동협력협약을 11월 중 종료할 계획이다. 체코 현지 분석은 사업 중단 가능성을 낮게 보면서도 비용·공기 관리를 쟁점으로 꼽고 체코 기업의 시공 참여가 넓어질 수 있다고 봤다. 해외에서는 폴란드 PEJ가 루비아토보-코팔리노 AP1000 3기 선행공사 건축허가를 신청하며 3기 전체 가동 목표가 2038년으로 3년 밀린 것을 함께 확인했고, 미 NRC는 10월 30일 엑스에너지 Xe-100 4기(800MWt·320MWe) 롱모트 건설허가 최종안전평가보고서를 발행해 건설허가 발표가 임박했으며, 현대건설은 미국 SMR 개발사 FANCO와 납-비스무트 고속로 EAGL-1의 시공성 검토·설계 컨설팅을 담당하는 5년 기본서비스계약을 맺었다",
+   "headline_en": "Seoul has put its flagship export project under emergency management: on 2 November the industry ministry began running Dukovany through two standing reviews that alternate weekly, one chaired by Minister Kim Jung-kwan for Team Korea and one by Vice Minister Park Dong-il for KHNP. The first meeting took up the process for picking a new contractor and how to hold the April 2027 construction permit application, January 2029 site preparation and November 2029 construction start; the gap that broke the talks - lump sum against settlement on measured quantities, more than KRW 1 trillion - is untouched, and KHNP will end the joint cooperation agreement with the consortium during November. Czech analysts see little chance the project stops but name cost and schedule control as the real risk, and expect Czech firms to take a larger share of construction. Abroad, Poland's PEJ applied for an early works permit at Lubiatowo-Kopalino while confirming full capacity has slipped three years to 2038; the US NRC issued its final safety evaluation on 30 October for four X-energy Xe-100 units at Long Mott, leaving a construction permit imminent; and Hyundai E&C signed a five-year master services agreement with US developer FANCO for constructability and design work on the lead-bismuth EAGL-1"
+  },
+  {
+   "date": "2026-11-02",
+   "article_count": 2,
+   "headline_ko": "두코바니 시공사 재선정의 쟁점이 공사비 금액에서 계약조건으로 옮겨갔다 — 총액 기준물량·설계변경 보상·물가조정이 과제로 꼽히고, 현대건설이 재입찰 참여 의사를 공식화했다 (해외 신규 보도는 주말 공백으로 0건)",
+   "headline_en": "Dukovany re-tender now hinges on risk-sharing terms, not price, as Hyundai E&C confirms it will bid; overseas trade press silent through the weekend"
+  },
+  {
+   "date": "2026-11-01",
+   "article_count": 5,
+   "headline_ko": "주말로 해외 신규 보도가 사실상 멈춘 가운데, 체코 두코바니의 사업비 윤곽이 발주처 입에서 처음 수치로 나왔다 — 카렐 하블리첵 체코 부총리는 공사비가 3,000억 코루나(약 18조 3,600억 원) 더 들 수 있고 금융비용을 포함하면 2기 총액이 6,000~7,000억 코루나(약 36조 7,200억~42조 8,400억 원)에 이를 수 있다고 밝혔는데, 계약금액 4,070억 코루나(약 24조 8,955억 원)와 직전 내각 추정 4,000억 코루나를 크게 웃돈다. 대우건설의 협상 시한 12월 31일 연장 요청은 받아들여지지 않았고, 두산에너빌리티는 재입찰 참여 의사를 밝혔으며 기존 컨소시엄 구성사의 재입찰도 허용돼 2027년 7월 선정까지 시공 패키지가 다시 열려 있다. 함께 보완 수집으로 확인된 건으로, 한수원은 이미 10월 26일 두코바니 신규 2기의 하이브리드 냉각탑을 설계·공급·시공 일괄 제한경쟁으로 발주했고 참여 자격은 MVM EGI–메트로스타브, JC 아몽–호흐티프 두 컨소시엄으로 닫혀 11월 입찰설명회·2027년 상반기 계약을 목표로 한다 — 시공 본계약과 별개로 BOP 패키지가 쪼개져 나오고 있다는 뜻이다",
+   "headline_en": "With the weekend halting overseas reporting almost entirely, the cost of Czech Dukovany was put into figures by the client side for the first time. Deputy Prime Minister Karel Havlicek said costs could rise by a further CZK300 billion (about KRW18.36 trillion) and that with financing the two units could reach CZK600-700 billion (about KRW36.72-42.84 trillion) - well above the CZK407 billion contract value (about KRW24.90 trillion) and the previous cabinet s CZK400 billion estimate. Daewoo E&C s request to extend the negotiating deadline to 31 December was refused; Doosan Enerbility will bid again and former consortium members may re-bid, leaving the construction package open until the July 2027 selection. Picked up in the same run s catch-up sweep: KHNP had already opened, on 26 October, a restricted design-supply-build tender for the hybrid cooling towers at the two new units, with eligibility closed to two consortia - MVM EGI-Metrostav and JC Hamon-Hochtief - a bidder briefing in November and contract signature intended in the first half of 2027. Balance-of-plant packages, in other words, are being carved out separately from the main construction contract"
+  },
+  {
+   "date": "2026-10-31",
+   "article_count": 13,
+   "headline_ko": "미 NRC가 10월 30일 인허가 쟁송심리에 복잡도별 기한(표준 18개월·중점 12개월·신속 6개월)을 두는 최종규칙을 확정해, 수년씩 걸려 온 쟁송 지연에 처음으로 상한이 생겼다 — 쟁점 채택 후 수 주 안에 심리를 시작해 NRC 실무진의 기술심사와 같은 시점 또는 그 전에 끝내도록 했고, 안전·보안 기준과 일반국민의 쟁점 채택요건은 그대로 두고 절차만 단축했으며 11월 첫 주 관보 게재 30일 후 발효된다. 미국 신규 건설에서 가장 예측이 안 되던 변수에 천장이 생겼다는 뜻이므로, 국내 건설사·기자재사가 지분·시공으로 들어가 있는 미국 SMR·대형원전 사업의 FID 시점과 장납기 발주 계획을 다시 잡을 근거가 된다. 같은 날 두산에너빌리티는 창원에서 뉴스케일 원자로모듈의 상부 원자로압력용기 본제작 계약을 체결해 소재 공급에서 주기기 제작으로 범위를 넓혔고(최초호기는 루마니아 도이체슈티), 카자흐스탄에서는 토카예프 대통령이 발하슈 원전 2027년 착공과 2호 원전 모윤쿰의 조속한 착공을 제시하며 모윤쿰 우선 파트너로 중국 CNPC를 지목해 첫 두 사업이 러시아·중국으로 분점되는 구도를 공식화했다",
+   "headline_en": "The US regulator has put a ceiling on the one thing nobody could schedule: on 30 October the NRC finalised time limits for contested licensing hearings - 18 months standard, 12 focused, six expedited - with hearings to begin within weeks of a contention being admitted and finish at or before the end of staff's technical review. Safety and security standards and the public's contention-admissibility standard are untouched; only the procedure is shortened, effective 30 days after Federal Register publication expected in the first week of November. Hearings have at times run for years, so FID timing and long-lead ordering can be rethought on the US SMR and large-reactor projects Korean contractors and equipment makers have entered through equity and construction. The same day Doosan Enerbility signed at Changwon to manufacture the upper reactor pressure vessel for NuScale's module, widening its scope from materials to the vessel itself, with the first unit due at Doicesti in Romania. And in Kazakhstan President Tokayev set 2027 for breaking ground at Balkhash and called for an early start on a second plant, Moyynkum, naming China's CNPC preferred partner for it - formalising a split of the country's first two programmes between Russia and China"
+  },
+  {
+   "date": "2026-10-30",
+   "article_count": 4,
+   "headline_ko": "한수원이 체코 두코바니 APR1000 2기의 시공계약 협상을 10월 29일 대우건설·두산에너빌리티 컨소시엄과 종료하고 국가계약법 경쟁입찰로 새 시공사를 뽑기로 했다 — 기본설계 기준물량에 근거한 총액계약(한수원)과 실시설계 확정물량 정산(컨소시엄)의 이견이 실무협상·이견조정위원회·경영진 협상 3단계 모두에서 좁혀지지 않았고, 1월 입찰설명회·4월 입찰·2027년 7월 선정을 목표로 하되 선정 전까지는 한수원이 필수업무를 직접 수행한다. 원자로설비·터빈발전기(두산에너빌리티)와 설계용역(한전기술) 계약은 유지되며, 체코 산업통상부와 EDU II는 공정 영향이 없다는 입장을 냈다. 같은 날 슬로바키아에서는 JESS가 웨스팅하우스와 보후니체 AP1000 예비 프로젝트 엔지니어링 계약(6개월, 미 국무부 FIRST가 1단계 500만 달러 지원)을 체결해, 설계용역 단계가 공개입찰이 아니라 정부간협정과 공급국 그랜트로 선점되는 경로를 다시 보여줬다",
+   "headline_en": "KHNP has broken off the construction contract for its flagship export project: on 29 October it ended negotiations with the Daewoo E&C-Doosan Enerbility consortium over the two APR1000 units at Dukovany and will retender under Korea's State Contract Act. Neither side moved on the core question - KHNP's lump sum priced off basic-design quantities against settlement on quantities fixed at detailed design - through working-level talks, a dispute mediation committee and management-level negotiations. A bidders' briefing is targeted for January, bidding for April and selection for July 2027, with KHNP doing essential work itself until then; the Doosan reactor-equipment and KEPCO E&C design contracts stand, and both the Czech industry ministry and EDU II say the schedule holds. The same day in Slovakia, JESS signed Westinghouse for a six-month preliminary project engineering study for an AP1000 at Bohunice, its first phase carrying USD5 million from the US State Department's FIRST programme - design work taken through an intergovernmental agreement and a supplier-country grant rather than any public tender"
+  },
+  {
+   "date": "2026-10-29",
+   "article_count": 8,
+   "headline_ko": "미 에너지부가 콘스텔레이션의 원전 8기 출력증강·현대화에 최대 50억 달러 조건부 대출을 확약해 약 1.1GWe를 늘린다 — 일리노이 6기(브레이드우드·바이런·클린턴·드레스덴·라살·쿼드시티즈)와 메릴랜드 캘버트클리프스, 펜실베이니아 리머릭이 대상이고, 2026년 3월 출범한 UPRISE 사업은 2027년 말까지 2.5GW를 더하는 목표다. 신규 건설이 아니라 기존 호기 증강에 미 연방 금융이 대규모로 붙은 사례로, 발주처가 증설보다 증강·설비개선을 먼저 택할 여지가 커졌다. 러시아는 루프푸르 2호기 초기 장전연료를 납품하면서 모스크바 러·아프리카 정상회의를 창구로 토고와 MOU를 맺고 에티오피아와는 정부간협정 초안을 조율했고, 에티오피아는 1,200MWe 2기와 후보지 3곳을 공개하면서도 외부 검증 전에는 공급사를 정하지 않겠다고 밝혀 계약 전 접점을 남겼다",
+   "headline_en": "The US Department of Energy has committed up to USD5 billion in conditional loans to add nearly 1.1 GWe through uprates and modernisation at eight Constellation reactors - six in Illinois (Braidwood, Byron, Clinton, Dresden, LaSalle and Quad Cities) plus Calvert Cliffs in Maryland and Limerick in Pennsylvania - under the UPRISE initiative launched in March 2026, which targets another 2.5 GW by the end of 2027. It is federal money at scale behind capacity added to existing units rather than new build, making it likelier that owners reach for uprates and plant improvement before new reactors. Meanwhile Russia delivered Rooppur 2's initial fuel load and used the Russia-Africa Summit in Moscow to sign an MoU with Togo and coordinate a draft intergovernmental agreement with Ethiopia - which disclosed plans for two 1,200 MWe units and a three-site shortlist but said it will not choose a vendor before external verification, leaving a window open"
+  },
+  {
+   "date": "2026-10-28",
+   "article_count": 9,
+   "headline_ko": "원자력안전위원회가 10월 27일 고리 3·4호기 계속운전을 의결해 3호기는 2034년 9월 28일, 4호기는 2035년 8월 6일까지 운전할 수 있게 됐다 — 1,025MWe 가압경수로 2기를 한 번에 허가한 첫 사례이고, 설계수명 만료로 각각 2024년 9월·2025년 8월부터 멈춰 있던 두 호기는 설비 교체·개선과 원안위 현장 확인을 거쳐 내년 상반기 순차 재가동한다. 같은 날 인천 송도에서 제6차 IAEA 국제 원자력 장관회의가 한국 주최로 처음 열려 60개국 약 800명이 모였고 정부는 '제조·시공 역량을 세계 원전의 생산거점으로'를 공식 메시지로 내놨다. 해외에서는 싱가포르가 건설 결정 전인데도 인력양성 제도 3종을 띄우며 앳킨스레알리스·CNNC해외·엑스에너지와 첫 파트너십을 맺어, 신규 진입국의 접점이 입찰보다 역량 협약에서 먼저 열린다는 점을 보여줬다",
+   "headline_en": "Korea's regulator has cleared two reactors at once for the first time: on 27 October the Nuclear Safety and Security Commission approved continued operation for Kori 3 and 4, letting the 1,025 MWe units run to September 2034 and August 2035 respectively. Idle since their design lives expired in September 2024 and August 2025, they will restart in sequence in the first half of next year once equipment upgrades pass on-site verification. The same day Korea hosted the sixth IAEA International Ministerial Conference on Nuclear Power in Songdo, Incheon, drawing some 800 delegates from 60 countries, and pitched itself as a global production base for nuclear manufacturing and construction. Abroad, Singapore showed how newcomer markets really open: with no build decision taken, it launched three nuclear workforce schemes and signed its first partnerships with AtkinsRealis, CNNC Overseas and X-energy"
+  },
+  {
+   "date": "2026-10-27",
+   "article_count": 12,
+   "headline_ko": "삼성물산 건설부문이 DS인베스트먼트파트너스가 주도하는 한국 컨소시엄의 전략적 투자자로, 미국 원전 개발사 엘리멘틀파워와 최대 7억 5,000만 달러 규모 개발 파트너십 예비합의(의향서+텀시트)에 참여했다 — 자금은 엘리멘틀의 선진원전 사업 최대 3건을 최종투자결정까지 끌고 가는 인허가·계통연계·장납기 구매에 쓰이고 그중 하나가 BWRX-300 기반 오하이오 1.5GW 사업이며, 컨소시엄은 파트너십의 상당한 소수지분을 갖는다. 9월 카이로스파워 MOU에 이어 국내 건설사의 미국 진입 방식이 시공 수주에서 FID 이전 개발단계 지분투자로 옮겨가고 있다는 뜻이다. 튀르키예 시놉에서는 캐나다가 정상회담·CANDU 타당성조사로 먼저 움직였고 한수원은 자체 타당성조사 뒤 수주를 추진한다는 방침이며, 루마니아 체르나보다 3·4호기 완공 발주는 넉 달째 0건이다",
+   "headline_en": "Samsung C&T's construction arm has put capital, not just an EPC bid, into the US nuclear pipeline: it joins a Korean consortium led by DS Investment Partners in a preliminary agreement with developer Elementl Power worth up to $750 million, funding permitting, grid interconnection and long-lead procurement to carry up to three of Elementl's projects to final investment decision — one of them a 1.5 GW BWRX-300 plant in Ohio — in return for a significant minority interest. Coming a month after its Kairos Power MOU, it marks a shift in how Korean contractors enter the US market, from bidding for construction to taking development-stage equity before FID. At Sinop, Canada moved first with a summit and a CANDU feasibility study while KHNP plans its own study before pursuing the award, and in Romania a fourth month has passed with no procurement at all for completing Cernavoda 3 and 4"
+  },
+  {
+   "date": "2026-10-26",
+   "article_count": 3,
+   "headline_ko": "체코 산업통상부가 '신규 원자력원(NJZ) 개발 법률용역' 기본협약(상한 4,000만 코루나·48개월)을 하벨앤파트너스에 발주했고, 과업 범위가 '두코바니 신규호기 투자자와의 계약 준비·체결, 경우에 따라 테멜린 신규호기 또는 SMR 포함'으로, 이행 장소가 'EU 기관 소재지(특히 브뤼셀·룩셈부르크)'로 명시됐다 — 두코바니 이후 단계와 EU 제도 대응을 체코 정부가 한 계약에 묶어 2030년까지 확보했고, 다음 발주 신호가 ČEZ가 아니라 부처 채널에서 먼저 나올 수 있다는 뜻이다. 루마니아는 10월 발주가 전부 운전 호기 정비·계측 건으로 체르나보다 3·4호기 완공 관련 발주가 넉 달째 0건. 국내는 원안위가 27일 고리 3·4호기 계속운전 허가안을 세 번째로 심의하며, 선례인 고리 2호기도 세 차례 심의 끝에 허가 후 수개월이 지나 재가동했다",
+   "headline_en": "Prague has quietly written down what comes after Dukovany: a ministry retainer for legal services on new nuclear, capped at CZK 40 million over 48 months, whose scope covers the contracts with the Dukovany investor \"and where applicable\" the new Temelin units or SMRs, to be performed partly at the EU institutions in Brussels and Luxembourg. The next procurement signal in Czechia may therefore surface through the ministry rather than CEZ. In Romania every notice the reactor operator issued in October concerned the running units, leaving four months with nothing for the resumption of Cernavoda 3 and 4. In Seoul the regulator takes up the Kori 3 and 4 life-extension permit for a third time on the 27th; the precedent, Kori 2, needed three hearings and then several more months before it restarted"
+  },
+  {
+   "date": "2026-10-25",
+   "article_count": 8,
+   "headline_ko": "캐나다 총리가 앳킨스레알리스의 튀르키예 신규 원전 입찰을 직접 거론하며 결정 시점을 '연말 또는 COP31 무렵'으로 제시했다 — 시놉 부지에 CANDU 타당성조사가 이미 진행 중이고 현지 시공사 협력·공급망 현지화를 제안 축으로 내세웠으므로, 러시아·한국과도 협의가 거론돼 온 부지에서 두 달 안에 결판나는 구도다. 폴란드는 오를렌·신토스·OSGE 우산협약으로 BWRX-300 사업 주도권을 합작사에서 부지별 주도 투자자로 내렸고, 브와츠와베크는 오를렌 지배 특수목적회사가 단계별로 시행하며 오를렌이 노형 라이선스를 직접 취득한다 — 앞으로 공고 주체가 OSGE가 아닐 수 있다. 반대로 슬로베니아는 GEN에너기야 신임 사장이 JEK2 착공을 2035년 전후·시운전을 2040년 이후로 제시하며 뒤로 밀렸다. 국내는 주말 신규 발표가 없고, 원안위가 10월 27일 고리 3·4호기 계속운전 허가안을 재심의한다",
+   "headline_en": "Canada's prime minister put a date on Turkey's next reactor decision - year-end, or around COP31 - and confirmed AtkinsRealis is already running a CANDU feasibility study at Sinop, pitching local construction partners and supply-chain build-out. On a site where talks with Russia and Korea have also been reported, that leaves under two months to compete on package terms rather than reactor type. In Poland, an umbrella agreement moved the BWRX-300 programme's leadership from the Orlen-Synthos joint venture down to a lead investor per site, with Włocławek delivered in stages by an Orlen-controlled SPC that takes the reactor licence directly - so notices may stop coming from OSGE. Slovenia went the other way, its new GEN energija chief putting JEK2 construction around 2035 and operation after 2040. Seoul was quiet, with the nuclear regulator due to revisit the Kori 3 and 4 life-extension permit on 27 October"
+  },
+  {
+   "date": "2026-10-24",
+   "article_count": 8,
+   "headline_ko": "로사톰이 우즈베키스탄 지자흐 대형원전 2기(각 1,000MW) 착공을 2027년으로 못박았다 — 같은 부지의 SMR 2기는 이미 5월 기초슬래브를 치고 시공 중이고, 설비용량이 당초 330MW에서 2,100MWe 이상으로 커지는 동안 공급사는 경쟁 과정 없이 로사톰으로 유지됐다. 미국에서는 NRC와 FERC가 2003년 대정전 이후 20년 만에 합동회의를 열어 데이터센터발 수요(10년간 여름 최대수요 224GW 증가)와 계통연계 병목을 다뤘고, 폐쇄 원전 재가동 3건이 다른 발전소의 연계권리를 넘겨받는 방식으로 진행 중임이 확인됐다. 국내는 금요일 정부·기관 발표가 없었고, 한전기술이 도화엔지니어링과 해외 발전시장 공동진출 업무협약을 맺은 것이 유일한 동향이다(범위에 원자력은 빠짐)",
+   "headline_en": "Rosatom has put a date on Uzbekistan's large reactors - 2027 - while two SMRs on the same site are already being built; what the market should notice is that planned capacity grew from 330 MW to over 2,100 MWe without the work ever going back out to competition. In Washington, the NRC and FERC met jointly for the first time since the 2003 blackout, where the binding constraint on new nuclear now looks less like licensing than like getting onto the grid: three restarts are advancing on interconnection rights inherited from other plants. Seoul was quiet, with only an MOU between KEPCO E&C and Dohwa Engineering on overseas power projects - nuclear not included"
+  },
+  {
+   "date": "2026-10-23",
+   "article_count": 12,
+   "headline_ko": "로이터 보도로 헝가리가 팍시 2단계 주계약자 로사톰 교체를 검토하고 대체 공급사 접촉을 시작한 것이 확인됐다 — 2014년 수의계약으로 넘어간 EU 내 대형원전 2기가 다시 열릴 수 있는 첫 신호이고 결정은 2026년 말~2027년 초, 다만 부지·설계가 VVER 기준이어서 노형 교체 시 설계 전환 범위가 쟁점이 된다. 영국에서는 SGE의 BWRX-300 14기(4.2GW)에 OPG 자회사가 운영사로 붙어 개발사–노형공급사–운영사 3분 구조가 굳어졌고, 핀란드는 포시바 올킬루오토 처분장에 2070년까지 유효한 운영허가를 내 심층처분장 세계 첫 사례가 됐다. 국내는 산업통상부가 스트라스부르에서 EU 산업가속화법 소관 유럽의회 의원 9명을 연쇄 면담하고 원전을 자동차·철강·배터리와 묶어 동등성 원칙 적용을 요청해, 이틀 전 '우려 전달' 단계였던 사안이 입법 심의 창구로 올라갔다",
+   "headline_en": "Hungary is sounding out replacements for Rosatom on Paks II - the first real chance that two large reactors handed over without a tender in 2014 return to competition, though the site is built around VVER and a switch would turn on how much design has to be redone. Britain's SMR fleet meanwhile split cleanly into developer, vendor and operator as an OPG company took on running SGE's planned 14 reactors, and Finland licensed the world's first deep repository to operate. For Korea, the trade ministry took its Industrial Accelerator Act case to nine MEPs in Strasbourg, moving in two days from voicing concern in Prague to lobbying the legislature itself"
+  },
+  {
+   "date": "2026-10-22",
+   "article_count": 13,
+   "headline_ko": "웨스팅하우스가 콜롬비아 공장에 LEU+ 전용 제조동 10억 달러를 투자해 연료 공급을 운전주기 연장·출력증강과 한 묶음으로 파는 구도를 분명히 한 날, 네덜란드 덴헬더르 지자체는 관내 SMR 타당성을 묻는 전범위 시장조사를 원전 건설공사 CPV로 TED에 올려 노형이 정해지기 전 창구를 열었다. 국내는 EU 산업가속화법 이사회 수정안이 한국의 공공조달 동등대우를 'FTA·GPA에 명시된 품목'으로 좁히고 신설 원전 핵심기자재에 EU산 의무를 붙이는 방향으로 전해져, 리스크가 두코바니가 아니라 테믈린 2기 우선협상권 이후로 옮겨 붙었다",
+   "headline_en": "Westinghouse put $1bn into a dedicated LEU+ building at Columbia, making plain that fuel is now sold bundled with longer cycles and uprates - while a Dutch municipality, Den Helder, filed a full-chain SMR feasibility consultation under the nuclear-construction CPV code, opening a channel before any reactor type is chosen. For Korea, the Council's redraft of the EU Industrial Accelerator Act reportedly narrows procurement equivalence to products written into the FTA or GPA and attaches EU-origin requirements to core components, moving the exposure past Dukovany and onto what follows it, Temelin included"
+  },
+  {
+   "date": "2026-10-21",
+   "article_count": 12,
+   "headline_ko": "벡텔 폴란드가 AP1000 3기용 복수탈염설비 자격심사를 내면서 응찰 자격을 정부조달협정(GPA) 가입 여부로 정의한 같은 날, 김정관 산업통상부 장관은 제3차 두코바니 이행점검 협의체에서 EU 산업가속화법이 비EU 기업의 EU 원전시장 참여를 과도하게 제약한다는 우려를 체코 측에 전달하고 EU 내 외교 대응을 요청 — 두코바니 수주 이후 제도 리스크가 처음으로 정부 간 공식 의제가 됐다. 미 인디애나주에서는 Xe-100 960MW에 이어 최대 8기·6GW CANDU 검토 MOU가 이틀 사이 겹쳤고, 필리핀은 2032년 1.2GW·2050년 4.8GW 목표와 설계 중인 조달 틀을 공개했다",
+   "headline_en": "Two definitions of who may sell into Europe's reactor build landed on the same day: Bechtel's Polish prequalification keeps the door open to anyone from a GPA country, while Seoul warned Prague that the EU's Industrial Accelerator Act is heading somewhere narrower - the first time regulatory risk has reached the ministers' table since Korea won Dukovany. Meanwhile Indiana collected a second reactor project in two days, this one up to 6 GW of Candu, and Manila put dates on its first nuclear plant without yet naming a technology"
+  },
+  {
+   "date": "2026-10-20",
+   "article_count": 15,
+   "headline_ko": "민간 수요가 SMR 발주를 끌었다 — AEP·엑스에너지가 인디애나 폐석탄 부지에 Xe-100 12기(960MW) 공동개발협약을 맺고 아마존이 자금지원·장기 전력구매로 참여, 로사톰은 인도네시아 북말루쿠에 부유식 원전 2기(200MW)를 국가예산 없는 민간투자 B2B 전력판매 구조로 공급 합의. 미·사우디 123협정은 상원 불승인 결의안에 걸려 11월 29일 이후 표결. 국내는 국정감사에서 APR1400 8기 총사업비 27.9조→42.4조원(+52%)·공기 6~12년 지연이 수치로 공개",
+   "headline_en": "Customers, not governments, are now writing the orders: Amazon's power contract carries a twelve-reactor plant onto an Indiana coal site, and Rosatom offers Indonesia two floating units with no call on its budget - it keeps the plant and sells only the electricity. In Washington the Saudi enrichment deal waits on a Senate vote, while in Seoul the National Assembly puts a number on Korea's own reactors: 52% over budget and up to twelve years late"
+  },
+  {
+   "date": "2026-10-19",
+   "article_count": 6,
+   "headline_ko": "체코 ČEZ의 조달 문서가 처음으로 '두코바니 신규원전(NJZ) 건설 착수'를 공사 사유로 명기 — 경비구역 경계 남측 물리적방호설비 보강 862만 코루나(수의계약). 같은 날 양 부지 현장 건설·보온 역무가 상한 12억 코루나 다년 기본협약으로 체코 업체군에 정리됐고, 슬로베니아 크르슈코는 냉각탑 현대화 타당성조사 확장을 웨스팅하우스 스페인 법인에 71,850유로로 수의계약. 주말(10/17~18) 수집 기간 신규 기사는 해외·국내 0건",
+   "headline_en": "Czechia's new reactors leave their first procurement footprint: CEZ tells bidders the work on Dukovany's security perimeter is needed because construction of the new units is starting - and on the same day locks up a billion koruna of site labour at both plants with Czech firms only, while Krsko quietly hands Westinghouse the study that will define its next upgrade"
+  },
+  {
+   "date": "2026-10-18",
+   "article_count": 2,
+   "headline_ko": "美 NRC, 웨스팅하우스 AP1000 표준설계인증을 2066년까지 갱신 — 보글 3·4호기 건설 중 심사한 약 200건의 변경을 인증 설계에 반영하고 보글 4호기를 미국 내 표준 참조플랜트로 확정, 12월 28일 발효 예정. 주말(10/17~18) 수집 기간에 새로 게재된 해외·국내 기사는 0건",
+   "headline_en": "America just made its AP1000 a cheaper reactor to license: the NRC folds two hundred Vogtle-era amendments into the certified design, names Vogtle 4 the reference plant and runs the certification to 2066 - the one piece of news in an otherwise empty weekend"
+  },
+  {
+   "date": "2026-10-17",
+   "article_count": 14,
+   "headline_ko": "폴란드 SMR 트랙에 사업주체와 부지가 생겼다 — SGE·ZE PAK이 파트누프 석탄발전 부지에 BWRX-300 최대 6기(1,800MWe) 합작사 설립. 노르웨이 NND는 사용후핵연료 16.5톤을 스웨덴 스터드스비크에 맡기는 2055년까지의 계약(총액 30~40억 크로나 추정)을 맺었고, 국내는 원안위가 고리 3·4호기·한빛 1·2호기 사고관리계획서를 7년여 만에 승인(찬성 7·반대 2)했으나 고리 3·4호기 계속운전 허가는 29일로 미뤘다",
+   "headline_en": "Poland's SMR track finally has an owner and a site: SGE and ZE PAK form a joint venture for up to six BWRX-300s on a retiring coal plot, Norway hands Studsvik its research-reactor fuel on a contract running to 2055, and Seoul's regulator clears four reactors' accident plans after seven years while making Kori 3 and 4 wait until 29 October for the licence extension"
+  },
+  {
+   "date": "2026-10-15",
+   "article_count": 15,
+   "headline_ko": "웨스팅하우스, 폴란드 AP1000 1호기 안전등급 모듈을 폴란드 업체 4곳에 조건부 발주 — 본계약 조건은 NQA-1 인증과 양산 전 검증 목업. 영국 GBE-N은 '그윈도드 SMR 사업' 자금조달 자문을 60만 파운드 본공고로 올렸고, 국내는 폴란드 2호 사업에서 한수원이 지식재산권 합의로 직접 입찰에서 배제된다는 점이 재확인됐다",
+   "headline_en": "Poland's reactor modules go to Polish steel firms - but only on paper until they earn NQA-1: Westinghouse makes certification and a qualification mock-up the price of entry, while Britain starts buying the financing advice for its first SMR"
+  },
+  {
+   "date": "2026-10-14",
+   "article_count": 12,
+   "headline_ko": "폴란드, 제2원전을 에너지부·PEJ·PGE 역할분담 협약으로 제도화 — 베우하투프·코닌 후보지, 2027년 기술 선정·2032년경 착공. 같은 날 1호 사업 금융자문 발주, 체코는 테멜린 롤스로이스 SMR(470MWe) 환경영향평가서 제출. 국내는 국감에서 엘다바 공사손실 충당부채 1조 2,000억원과 농축 조달 러시아 30% 공개",
+   "headline_en": "Poland formalises its second nuclear plant and tenders the financing advice for its first, while Czechia files the environmental case for a 470 MWe Rolls-Royce SMR at Temelin - and in Seoul the audit puts a KRW 1.2 trillion loss provision on El-Dabaa and a 30% Russian share on Korea's enrichment supply"
+  },
+  {
+   "date": "2026-10-13",
+   "article_count": 12,
+   "headline_ko": "김동철 한전 사장, 국감에서 \"미국 APR1400 1기당 20억 달러는 상한 가이드라인\" — 전액 지급 아니라고 선 긋고 웨스팅하우스 지분 규모는 기업실사 뒤로. 해외에서는 발주 창이 전부 기존 부지 부대설비와 해체·후단(ČEZ 두코바니 OB03, 힝클리포인트A 스프링행거)으로 열렸다",
+   "headline_en": "Seoul puts a ceiling on the price of exporting its own reactor: KEPCO's chief tells the National Assembly the USD 2 billion per APR1400 is an upper limit, not a bill - while every tender that opened abroad sat in balance-of-plant and decommissioning, not new build"
+  },
+  {
+   "date": "2026-10-12",
+   "article_count": 2,
+   "headline_ko": "주말 공백 속 신규 2건 — 벨기에 ONDRAF/NIRAS가 B·C급 폐기물 처분 기술용역 마감을 10월 15일에서 11월 2일로 18일 연장(같은 절차 재공고), 국내는 고준위 방폐물 관리위원회 출범 1년 성과 발표(전체회의 8회·전문위 4개, 3차 기본계획 연내·부지 공모 2027년)",
+   "headline_en": "A quiet weekend yields two items: Belgium's ONDRAF/NIRAS reopens its Category B and C waste disposal tender for eighteen more days, to 2 November, and Seoul's high-level waste committee marks a first year with eight plenaries, four subcommittees and a 2027 site call ahead"
+  },
+  {
+   "date": "2026-10-11",
+   "article_count": 0,
+   "headline_ko": "신규 기사 0건 — 10월 10~11일(토·일) 수집 기간에 해외·국내 모두 신규 건이 없었다. 피드·목록·공고 API·현지어 검색을 전부 돌려 '기간 내 0건'을 확인했으며, TED·UK Find a Tender 공고도 신규 0건",
+   "headline_en": "A genuinely empty weekend: nothing new overseas or in Korea across the 10-11 October window, confirmed by running every feed, listing page, procurement API and local-language search - with zero fresh notices on TED and UK Find a Tender too"
+  },
+  {
+   "date": "2026-10-10",
+   "article_count": 14,
+   "headline_ko": "美 NRC, 페르미 아메리카 AP1000 4기 환경영향평가서 초안 완료 — COL 예비 긍정 권고, 최종 EIS 12월 목표. 같은 주 영국·스웨덴에서는 개보수·계속운전이 신규 건설보다 먼저 집행",
+   "headline_en": "Washington's regulator puts four more AP1000s within reach: a completed draft EIS and a preliminary nod to Fermi America's licence, with the final statement due in December - while Britain and Sweden spent the week locking in life extension instead of new build"
+  },
+  {
+   "date": "2026-10-09",
+   "article_count": 11,
+   "headline_ko": "웨스팅하우스, 네덜란드 AP1000 2기 FEED 1 설계에 현대건설 계약 — 후보부지 기술검토·마스터플랜·사업수행전략 담당. KHNP가 철수한 시장에 국내 EPC가 노형 벤더 하도로 진입, 부지 결정은 다음 달 예고",
+   "headline_en": "Korea gets into the Dutch new-build through the back door: Westinghouse hands Hyundai E&C part of the FEED 1 design for two AP1000s, in a market KHNP walked away from, with the site decision due next month"
+  },
+  {
+   "date": "2026-10-08",
+   "article_count": 10,
+   "headline_ko": "산업부·KNA, 원전수출 리더스포럼 발족 — 한미 프레임워크 설명과 함께 30여 개 수출지원사업 고도화·미국 맞춤형 신규 지원 내년 추진, 10월 27~29일 경주 NES 2026에 해외 업계 초청",
+   "headline_en": "Seoul opens its export counter: the new Nuclear Export Leaders Forum walks industry through the Korea-US framework, with thirty support programmes upgraded, US-tailored measures due next year and global buyers invited to NES 2026 in Gyeongju"
+  },
+  {
+   "date": "2026-10-07",
+   "article_count": 8,
+   "headline_ko": "구글–콘스텔레이션, 기존 원전 11개 호기 출력증강으로 890MW 확보 — 43억 달러 투자·20년 PPA. 미국 수요 자금이 신규 건설 대신 기존 설비로 가는 흐름이 이틀 연속",
+   "headline_en": "Google and Constellation buy 890 MW out of eleven reactors already standing, with USD 4.3 billion of uprates behind it - the second day running that US demand money skipped new build"
+  },
+  {
+   "date": "2026-10-06",
+   "article_count": 14,
+   "headline_ko": "미 에너지부, 비스트라에 42억 달러 조건부 대출 공식 확정 — 비버밸리·데이비스베시·페리 433MW 증설과 면허 후 20년 추가 운전. 같은 날 GAO는 NRC 인력 16% 감소 보고",
+   "headline_en": "Washington signs off on the uprate loan: DOE's USD 4.2 billion conditional commitment buys Vistra 433 MW and 20 more years of licence, on the day the GAO reports the NRC 16 percent smaller"
+  },
+  {
+   "date": "2026-10-05",
+   "article_count": 6,
+   "headline_ko": "폴란드 원자력계획 개정 일정 공개 — 1호 원전 상업운전 2036년으로 3년, 2호 원전 2040년으로 1년 연기. 2호 파트너는 2027년 미·불·캐 중 선정",
+   "headline_en": "Poland puts dates on its nuclear retreat: the first plant slips three years to 2036, the second one year to 2040, with its partner picked in 2027 from US, French and Canadian bidders"
+  },
+  {
+   "date": "2026-10-04",
+   "article_count": 4,
+   "headline_ko": "미 에너지부, 비스트라에 42억 달러 대출 추진 보도 — 신규 건설이 아니라 기존 원전 출력증강(uprate)에 연방 금융이 붙기 시작",
+   "headline_en": "Washington's nuclear money turns to uprates: a reported USD 4.2 billion federal loan would raise output at three Vistra plants, no new reactor required"
+  },
+  {
+   "date": "2026-10-03",
+   "article_count": 13,
+   "headline_ko": "원전수출기획위, 미국 APR1400 2기의 기본설계·인허가·EPC·시운전 역무를 단계별로 논의 — 프레임워크에서 비어 있던 역무 경계가 의제로 올라옴",
+   "headline_en": "Korea's nuclear export committee opens the scope question the US framework left blank, working through basic design, licensing, EPC and commissioning for the two APR1400 units"
+  },
+  {
+   "date": "2026-10-02",
+   "article_count": 11,
+   "headline_ko": "한미 원전 프레임워크 확정 — 미국에 AP1000 6기·APR1400 2기, 1,200억 달러. 2025년 타협협정 예외로 한국형 노형이 미 본토 첫 해외 노형이 된다",
+   "headline_en": "Korea and the US settle a USD 120 billion framework for eight reactors, carving an exception that makes the APR1400 the first foreign design built on US soil"
+  },
+  {
+   "date": "2026-10-01",
+   "article_count": 10,
+   "headline_ko": "체르나보다 1호기 개보수 EPC 낙찰 공고 EU 관보 게시 — 한수원이 캔두에너지·안살도 컨소시엄의 정식 계약 당사자로 확인(19억 5,589만 유로)",
+   "headline_en": "KHNP named in the EU tender journal as a contracting party in the EUR 1.96 billion Cernavoda 1 refurbishment consortium"
+  },
+  {
+   "date": "2026-09-30",
+   "article_count": 9,
+   "headline_ko": "캐나다 서스캐처원주, 2050년 원자력 2,600MW 목표 발표 — 북서부 대형원전 2기(1호기 2042년)와 래퍼티 부지 BWRX-300 2기를 함께 올려 SMR 단독 노선에서 벗어남",
+   "headline_en": "Saskatchewan goes beyond SMRs: a 2,600 MW nuclear target for 2050, two large reactors in the northwest and two BWRX-300s at Rafferty"
+  },
+  {
+   "date": "2026-09-29",
+   "article_count": 7,
+   "headline_ko": "미 NRC, TVA 클린치리버 BWRX-300 건설허가 29일 발급 예정 — 미국에서 이 노형이 받는 첫 건설허가",
+   "headline_en": "The NRC is set to issue TVA the first US construction permit for a BWRX-300, at Clinch River"
+  },
+  {
+   "date": "2026-09-28",
+   "article_count": 5,
+   "headline_ko": "슬로베니아 JEK2, 실무그룹을 기반시설에너지부로 이관하고 중량물 수송로 전담 소그룹 신설 — 준비단계가 조달 준비로 내려옴",
+   "headline_en": "Slovenia moves JEK2 groundwork into its energy ministry and carves out a transport-routes sub-group"
+  },
+  {
+   "date": "2026-09-27",
+   "article_count": 5,
+   "headline_ko": "IAEA·미주개발은행 원자력 파트너십 협정 — 세계은행·ADB에 이어 지역 개발금융기관까지 원전 금융 틀 확장",
+   "headline_en": "The IAEA signs a nuclear partnership with the Inter-American Development Bank, widening multilateral financing beyond the World Bank and ADB"
+  },
+  {
+   "date": "2026-09-26",
+   "article_count": 9,
+   "headline_ko": "대만 원안위, 마안산 원전 재가동 초기 계획서 심사 통과 — 민진당 탈원전 기조 규제 단계에서 뒤집혀",
+   "headline_en": "Taiwan's regulator clears the first step toward restarting Ma-anshan, turning the ruling party's nuclear U-turn into procedure"
+  },
+  {
+   "date": "2026-09-25",
+   "article_count": 7,
+   "headline_ko": "한·미·일 SMR 협력각서 이행계획 확정 — 유럽·BWRX-300 전면, 1,500억 달러 투자 촉진 목표",
+   "headline_en": "Seoul, Washington and Tokyo set an implementation plan for third-country SMR deployments, with Europe and the BWRX-300 in the lead"
+  },
+  {
+   "date": "2026-09-24",
+   "article_count": 7,
+   "headline_ko": "폴란드 첫 원전 EPC 주요 상업조건 타결 — 삼성물산은 GE버노바·히타치·SGE와 유럽 BWRX-300 40기 선단 협약",
+   "headline_en": "Poland settles the main commercial terms of its first nuclear EPC as Samsung C&T joins a 40-unit BWRX-300 fleet pact for Europe"
+  },
+  {
+   "date": "2026-09-23",
+   "article_count": 9,
+   "headline_ko": "대미투자 원전, 미국 내 APR1400 최대 2기 합의 — 한국형 원전 수출을 묶어 온 IP 합의도 개정키로",
+   "headline_en": "Korea-US package clears up to two APR1400s for US soil and reopens the IP agreement that has constrained Korean reactor exports"
+  },
+  {
+   "date": "2026-09-22",
+   "article_count": 15,
+   "headline_ko": "웨스팅하우스, 폴란드 AP1000 2·3호기 격납용기·차폐건물 모듈 제작 자격심사 공고 — 마감 10월 12일",
+   "headline_en": "Westinghouse opens supplier qualification for AP1000 containment vessel and shield building modules in Poland, closing 12 October"
+  },
+  {
+   "date": "2026-09-21",
+   "article_count": 7,
+   "headline_ko": "한미 에너지 협력, 전력망·SMR·저탄소 기술로 확장 — 협력 대화 정례화·MOU 추진",
+   "headline_en": "Korea-US energy cooperation widens to grids and SMRs, with a regular dialogue and an MOU in the works"
+  },
+  {
+   "date": "2026-09-20",
+   "article_count": 21,
+   "headline_ko": "체코 두코바니, 체코 기업 60곳 이상 한수원 자격심사 통과 — 11월 첫 기자재 입찰 개시",
+   "headline_en": "Dukovany: over 60 Czech firms clear KHNP qualification, first equipment tender due in November"
+  },
+  {
+   "date": "2026-09-19",
+   "article_count": 17,
+   "headline_ko": "슬로베니아 JEK2, AP1000·EPR 전제로 사업 구체화 — 영국은 Xe-100 GDA 착수",
+   "headline_en": "Slovenia's JEK2 advances on an AP1000/EPR shortlist; UK opens GDA for the Xe-100"
+  }
+ ]
 }

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-08",
+  "run_started": "2026-12-08T08:03:53+09:00",
+  "run_finished": "2026-12-08T08:29:54+09:00",
+  "run_minutes": 26.0,
+  "articles": 20,
+  "by_region": {
+    "overseas": 17,
+    "domestic": 3
+  },
+  "by_importance": {
+    "3": 2,
+    "2": 10,
+    "1": 8
+  },
+  "detection_lag_hours": {
+    "median": 23.1,
+    "max": 143.1,
+    "n": 20
+  },
+  "sources_ok": [
+    "World Nuclear News (RSS)",
+    "NucNet (RSS)",
+    "IAEA Top News (RSS)",
+    "POWER Magazine (RSS)",
+    "UK DESNZ gov.uk (Atom)",
+    "더구루 (RSS)",
+    "더트래커 (RSS, 302 리다이렉트 후)",
+    "ANS Nuclear Newswire (목록 페이지)",
+    "정책브리핑 korea.kr (원전·SMR·원자력)",
+    "한국수력원자력 보도자료",
+    "한국전력 보도·설명자료",
+    "TED 검색 API (발주처명 72건 + FT~ 18건)",
+    "UK Contracts Finder (검색)",
+    "CanadaBuys 공개 CSV",
+    "투데이에너지",
+    "e15.cz",
+    "UK Find a Tender OCDS API (12-06~12-08 전수 473건)"
+  ],
+  "sources_failed": [
+    {
+      "name": "Nuclear Engineering International (RSS)",
+      "reason": "empty response (0 bytes)"
+    },
+    {
+      "name": "더트래커 RSS (sources.yaml 주소)",
+      "reason": "302 redirect to https://thetracker.co.kr/RSS/RSS.aspx"
+    },
+    {
+      "name": "TED 공고 본문 (ted.europa.eu/en/notice/<no>/pdf)",
+      "reason": "empty response — TED 검색 API 구조화 필드로 대체"
+    },
+    {
+      "name": "TED 공고 상세·XML (/detail/, /xml)",
+      "reason": "empty response (0 bytes)"
+    },
+    {
+      "name": "WebSearch 당일 색인",
+      "reason": "12-07~12-08 기사 미반환 — 피드·조달 API로 대체"
+    },
+    {
+      "name": "UK Find a Tender 검색엔진 색인",
+      "reason": "12-07자 공고 미반환 — OCDS API 전수 조회로 대체(당일 원자력 공고 3건 회수)"
+    }
+  ],
+  "languages": {
+    "en": 10,
+    "hu": 1,
+    "cs": 1,
+    "sl": 1,
+    "fr": 2,
+    "ro": 1,
+    "de": 1,
+    "sk": 1,
+    "ko": 2
+  },
+  "note": "UK Find a Tender는 검색엔진 경유로는 0건, OCDS API 전수 조회로 당일 원자력 공고 3건(NWS LLWR 3억 1,830만 파운드 포함)을 회수 — 금차 최대 건이 검색엔진 경유로는 누락됐을 사례. 국내는 12-01 국회 기재위 SMR 세법개정안을 '[지난 회차 누락 보완]'으로 담았다."
+}

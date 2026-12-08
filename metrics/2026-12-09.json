@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-09",
+  "run_started": "2026-12-09T08:03:39+09:00",
+  "run_finished": "2026-12-09T08:24:00+09:00",
+  "run_minutes": 20.3,
+  "articles": 12,
+  "by_region": {
+    "overseas": 11,
+    "domestic": 1
+  },
+  "by_importance": {
+    "3": 2,
+    "2": 8,
+    "1": 2
+  },
+  "detection_lag_hours": {
+    "median": 23.1,
+    "max": 23.1,
+    "n": 12
+  },
+  "sources_ok": [
+    "World Nuclear News (RSS)",
+    "NucNet (RSS)",
+    "IAEA Top News (RSS, 기간 내 신규 0건)",
+    "POWER Magazine (RSS)",
+    "UK DESNZ gov.uk (Atom, 기간 내 신규 0건)",
+    "더구루 (RSS, 기간 내 원자력 0건)",
+    "더트래커 (RSS, 301 리다이렉트 후 · 기간 내 원자력 0건)",
+    "ANS Nuclear Newswire (목록 페이지)",
+    "정책브리핑 korea.kr (원전·SMR·원자력 3회)",
+    "한국수력원자력 보도자료",
+    "한국전력 보도·설명자료",
+    "TED 검색 API (발주처명 73건 전수 + FT~ 18개 용어)",
+    "UK Find a Tender OCDS API (12-08자 전수 507건·6페이지)",
+    "CanadaBuys 공개 CSV (976행)",
+    "oenergetice.cz",
+    "e15.cz"
+  ],
+  "sources_failed": [
+    {
+      "name": "Nuclear Engineering International (RSS)",
+      "reason": "stale feed — 응답은 하나 전 항목이 2026-06-16자로 고정(직전 회차는 0 bytes). 2회차 연속 사용 불가"
+    },
+    {
+      "name": "더트래커 RSS (sources.yaml 주소)",
+      "reason": "301 redirect to https://thetracker.co.kr/RSS/RSS.aspx — 2회차 연속"
+    },
+    {
+      "name": "TED 공고 본문 (ted.europa.eu/en/notice/<no>/pdf)",
+      "reason": "empty response — TED 검색 API 구조화 필드로 대체"
+    },
+    {
+      "name": "WebSearch 당일 색인",
+      "reason": "12-08자 기사·공고 미반환 — 피드·조달 API로 대체"
+    },
+    {
+      "name": "UK Find a Tender 검색엔진 색인",
+      "reason": "12-08자 공고 미반환 — OCDS API 전수 조회로 대체"
+    },
+    {
+      "name": "공고 포털 검색엔진 경유 조회 (12곳)",
+      "reason": "WebSearch 색인 지연 — 유효 조회 불가. 직접 조회 경로가 있는 TED·UK Find a Tender·CanadaBuys로 대체"
+    }
+  ],
+  "languages": {
+    "en": 10,
+    "fr": 1,
+    "ko": 1
+  },
+  "note": "국내 1건은 축소 수집이 아니라 수집기간(12-08~12-09) 내 korea.kr·한전 보도자료에 원자력 발표가 실제로 없었던 결과다. 해외 기사 11건 중 10건이 12-08자 피드 항목으로, 당일 검색 색인에는 하나도 걸리지 않았다 — 피드·조달 API 1차 경로가 수집률을 유지했다."
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
   "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
   "tenders": [
@@ -119,19 +119,6 @@
       "published": "2026-12-07",
       "deadline": "2027-02-01",
       "url": "https://www.find-tender.service.gov.uk/Notice/115777-2026"
-    },
-    {
-      "country": "GB",
-      "buyer": "United Kingdom National Nuclear Laboratory",
-      "title": "영국 UKNNL — 제작·기계가공·부대 공급·용역 개방형 기본협약 (NNLC703F) [개방입찰, £1,500만]",
-      "title_en": "",
-      "scope": "",
-      "scope_en": "",
-      "portal": "ukfts",
-      "notice_no": "106629-2026",
-      "published": "2026-11-10",
-      "deadline": "2026-12-08",
-      "url": "https://www.find-tender.service.gov.uk/Notice/106629-2026"
     },
     {
       "country": "",
@@ -461,7 +448,7 @@
     {
       "country": "PL",
       "buyer": "Bechtel Polska Sp. z o.o. (사업주 Polskie Elektrownie Jądrowe)",
-      "title": "폴란드 첫 원전 Balance of Plant 건축허가 설계도서 작성 및 종합설계자(General Designer) 지원 용역 (★ 팀 최우선 목표 패키지 — BOP 기본·허가설계)",
+      "title": "폴란드 첫 원전 Balance of Plant 건축허가 설계도서 작성 및 종합설계자(General Designer) 지원 용역",
       "title_en": "Poland first NPP - Balance of Plant building-permit design documentation and General Designer support services",
       "scope": "",
       "scope_en": "",
@@ -717,19 +704,6 @@
       "published": "2026-11-25",
       "deadline": "",
       "url": "https://ted.europa.eu/en/notice/818173-2026/pdf"
-    },
-    {
-      "country": "LT",
-      "buyer": "Valstybės įmonė Ignalinos atominė elektrinė",
-      "title": "리투아니아 이그날리나 원전 — 고화처리 저준위폐기물 포장용기 방사선학적 특성평가 설비 소프트웨어 갱신 (730767-2026 재공고)",
-      "title_en": "",
-      "scope": "",
-      "scope_en": "",
-      "portal": "ted",
-      "notice_no": "818940-2026",
-      "published": "2026-11-25",
-      "deadline": "2026-12-08",
-      "url": "https://ted.europa.eu/en/notice/818940-2026/pdf"
     },
     {
       "country": "IT",
@@ -1029,6 +1003,19 @@
       "published": "2026-12-04",
       "deadline": "2027-01-14",
       "url": "https://ted.europa.eu/en/notice/845552-2026/pdf"
+    },
+    {
+      "country": "FR",
+      "buyer": "EDF SA",
+      "title": "EPR2 동측·남측 출입동 2동 신축 및 남측 주차장 도로·관로(VRD) 공사 (GR7212-B)",
+      "title_en": "Construction of two EPR2 site access buildings (east and south) and roads/utilities for the adjacent south car park (GR7212-B)",
+      "scope": "출입동 2동 신축과 주변 정비, 남측 주차장 조성에 필요한 도로·각종 관로(VRD) 공사. 두 건물은 직원·방문객·승용차·대형차·단체수송 차량의 출입 접수와 보안 통제, 동선 관리를 담당. 추정금액은 공고에 기재되지 않음.",
+      "scope_en": "Construction of two access buildings with their surroundings, plus the roads and utilities (VRD) for an adjacent south car park. The buildings handle reception and security screening and manage flows of staff, visitors, cars, heavy vehicles and group transport. No estimated value is stated in the notice.",
+      "portal": "ted",
+      "notice_no": "852148-2026",
+      "published": "2026-12-08",
+      "deadline": "2027-01-04",
+      "url": "https://ted.europa.eu/en/notice/852148-2026/pdf"
     }
   ]
 }

@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T09:40:00+09:00",
+  "period": {
+    "from": "2026-12-08",
+    "to": "2026-12-09"
+  },
+  "overview_ko": "프랑스가 EPR2 2단계 8기를 시농·노장쉬르센·크레이말비외·블레 4개 부지에 확정하고, 1단계 6기의 최종투자결정을 연내로 못박았다 — 원자력정책위원회가 1단계 산업 성숙도를 '충족'으로 판정했고 EDF에는 2단계 원가 20~30% 절감을 요구했다. 같은 날 EDF가 EPR2 부지 출입동 2동·남측 주차장 신축공사 참가신청 공고(접수 2027년 1월 4일)를 내면서, 정책 결정이 실제 부지 공사 발주로 내려오는 모습이 확인됐다. 미국에서는 센트러스가 피킷턴 농축 96캐스케이드 목표를 2033년으로 13년 앞당기고(에너지부 9억 달러 과업지시, 상업생산 2029년), 텍사스주가 3억 5,000만 달러 선진원자력 기금의 2년 전략계획을 공표했다 — 신청 78건이 16억 6,000만 달러를 요구해 예산의 약 5배였다. 반대 방향으로는 뉴멕시코주가 WIPP 유해폐기물 허가 취소·재발급 절차에 들어가 로스앨러모스 드럼 2,600개 반출을 명령했고, 러시아는 극동 첫 대형원전 프리모르스카야(VVER-1000 2기·2GW) 부지공사에 착수했다. 영업 관점: 유럽 대형원전이 '정책 선언'에서 '부지 공사 공고'로 넘어가는 국면이므로, EPR2의 선행 토목·건축 패키지 분할 단위와 자격요건을 2027년 4월 공고 예정인 체코 두코바니 신규 시공 입찰의 비교 기준으로 지금 정리해 둘 시점이다.",
+  "overview_en": "France confirmed a second EPR2 phase of eight reactors at Chinon, Nogent-sur-Seine, Creys-Mepieu and Le Blayais, and pinned the final investment decision on the first six units to the end of this year; its Nuclear Policy Council judged phase-1 industrial maturity satisfactory and asked EDF to cut phase-2 costs by 20-30%. On the same day EDF opened a call for candidates to build two EPR2 site access buildings and a south car park (submissions due 4 January 2027), showing the policy decision landing as actual site procurement. In the United States, Centrus pulled its target of 96 enrichment cascades at Piketon forward 13 years to 2033 (on a USD900 million DOE task order, with commercial output in 2029), and Texas published a two-year strategic plan for its USD350 million advanced nuclear fund - where 78 applicants requested USD1.66 billion, nearly five times the appropriation. Pulling the other way, New Mexico began revoking and reissuing WIPP's hazardous waste permit and ordered 2,600 drums removed from Los Alamos, while Russia started site works on Primorskaya, its first large plant in the Far East (two VVER-1000, 2 GW). Sales angle: European large nuclear is crossing from policy declarations into site works notices, so now is the moment to document how EPR2 slices its early civil and building packages and sets qualification requirements - as the benchmark for the Czech Dukovany construction re-tender expected in April 2027.",
+  "domestic_overview_ko": "국내는 수집기간 중 특이 동향이 적었다. 한수원이 겨울철 전력수급 대책기간 첫날인 12월 7일 월성원자력본부에서 사장 주관으로 전국 15개 원전 소장 회의를 열고, 대책기간 안전운전 계획과 한파·대설 대비, 주요 구역 화재예방, 본사-발전소 비상대응체계를 점검했다. 정책브리핑(korea.kr)·한전 보도자료에는 수집기간 내 원전 관련 신규 발표가 없었고, 해외 기사에서는 테서애토믹스의 선박용 원자로가 미 민간 원자력 수출규정 적용으로 정리되며 11월 체결된 삼성중공업·DNV·NTNU 4자 MOU가 함께 확인됐다(해외 항목 참조). 영업 관점: 해외 입찰에서 레퍼런스로 쓰는 동계 가동 실적은 이번 대책기간 운영 결과로 확정되므로, 대책기간 종료 후 가동률·불시정지 건수를 제안서용 지표로 미리 확보해 둘 것.",
+  "domestic_overview_en": "Domestic news was thin in this collection window. On 7 December, the first day of Korea's winter power supply contingency period, KHNP held a CEO-led meeting at its Wolsong headquarters with the directors of all 15 nuclear plants, reviewing safe-operation plans for the period, cold-wave and heavy-snow readiness, fire prevention in key areas and the headquarters-to-plant emergency response chain. Neither the government policy briefing portal (korea.kr) nor KEPCO issued new nuclear-related releases in the window; from overseas coverage, Tesser Atomics' marine reactor was placed under US civil nuclear export rules, which also confirmed the four-way MoU signed in November with Samsung Heavy Industries, DNV and NTNU (see the overseas section). Sales angle: winter operating performance, used as a bid reference abroad, will be set by how this contingency period runs, so capture capacity factor and unplanned-trip counts as bid metrics once it ends.",
+  "countries_pulse": [
+    {
+      "country": "FR",
+      "name_ko": "프랑스",
+      "name_en": "France",
+      "stance": "expanding",
+      "signal": "EPR2 2단계 8기(4개 부지)를 확정하고 1단계 6기 최종투자결정을 연내로 못박았다 — 같은 날 부지 출입동 신축 공사 공고까지 나와 정책이 실제 발주로 내려왔다",
+      "signal_en": "Confirmed a second EPR2 phase of eight reactors at four sites and pinned the six-unit phase-1 FID to year-end - and issued a site access-building works notice the same day, turning policy into actual procurement",
+      "article_ids": [
+        "2026-12-09-01",
+        "2026-12-09-03"
+      ]
+    },
+    {
+      "country": "US",
+      "name_ko": "미국",
+      "name_en": "United States",
+      "stance": "expanding",
+      "signal": "농축 증설이 13년 앞당겨지고(센트러스 2033년 96캐스케이드) 텍사스가 3억 5,000만 달러 기금의 2년 전략계획을 냈다 — 반면 WIPP 허가 분쟁으로 처분 쪽 제약이 먼저 드러났다",
+      "signal_en": "Enrichment expansion pulled forward 13 years (Centrus: 96 cascades by 2033) and Texas issued a two-year plan for its USD350 million fund - while the WIPP permit dispute exposed disposal as the nearer-term constraint",
+      "article_ids": [
+        "2026-12-09-02",
+        "2026-12-09-05",
+        "2026-12-09-06",
+        "2026-12-09-07",
+        "2026-12-09-08",
+        "2026-12-09-09"
+      ]
+    },
+    {
+      "country": "RU",
+      "name_ko": "러시아",
+      "name_en": "Russia",
+      "stance": "expanding",
+      "signal": "극동 첫 대형원전 프리모르스카야(VVER-1000 2기·2GW) 부지공사에 착수 — 1호기 최초 콘크리트 2027년 12월, 가동 2033년",
+      "signal_en": "Started site works on Primorskaya, its first large plant in the Far East (two VVER-1000, 2 GW) - first concrete December 2027, unit 1 online 2033",
+      "article_ids": [
+        "2026-12-09-04"
+      ]
+    },
+    {
+      "country": "UA",
+      "name_ko": "우크라이나",
+      "name_en": "Ukraine",
+      "stance": "steady",
+      "signal": "기조 유지 — 전시 중에도 우라늄 상류 재건을 추진해 독일 하데스리소시스와 채광 전략적 파트너십 MOU를 체결했다(계약은 내년 목표)",
+      "signal_en": "Unchanged stance - pressing ahead with uranium upstream reconstruction even in wartime, signing a mining partnership MoU with Germany's Hades Resources (contract targeted next year)",
+      "article_ids": [
+        "2026-12-09-10"
+      ]
+    },
+    {
+      "country": "KZ",
+      "name_ko": "카자흐스탄",
+      "name_en": "Kazakhstan",
+      "stance": "steady",
+      "signal": "기조 유지 — 카자톰프롬이 2026년 생산 가이던스 2만 7,500~2만 9,000톤을 제시했고, 2025년 미국 전력사 구매량의 약 28%가 카자흐산이었다",
+      "signal_en": "Unchanged stance - Kazatomprom guided to 27,500-29,000 tonnes in 2026, and Kazakh-origin material was about 28% of US utility purchases in 2025",
+      "article_ids": [
+        "2026-12-09-11"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-09-01",
+      "title": "France set to expand new nuclear programme",
+      "title_ko": "프랑스, EPR2 2단계 8기 4개 부지 확정 — 1단계 6기 최종투자결정은 연내, 2단계는 2030년",
+      "title_en": "France confirms second EPR2 phase: eight reactors at four sites",
+      "language": "en",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "FR"
+      ],
+      "importance": 3,
+      "summary_ko": "마크롱 대통령이 주재한 원자력정책위원회(CPN)가 EPR2 2단계로 시농·노장쉬르센·크레이말비외·블레에 각 2기씩 8기를 추가 건설하기로 하고, 최종투자결정 시점을 2030년으로 제시했다. 1단계 6기(팡리·그라블린·뷔제 각 2기)는 산업 성숙도가 '충족'으로 판정돼 2027년 착공 예정이며, EDF 이사회가 연내 최종투자결정을 내리고 예수금고(Caisse des Dépôts)와 함께 출자를 확정한다 — 사업비는 당초 517억 유로에서 2023년 674억 유로로 상향됐고, EU 집행위는 1단계 국가보조를 원칙적으로 승인해 2027년 초 공식 승인이 예상된다. CPN은 EDF에 2단계 원가 20~30% 절감을 요구했고, 3단계로 벨빌쉬르루아르·골페슈·트리카스탱의 대형로 검토도 지시했다.",
+      "summary_en": "France's Nuclear Policy Council (CPN), chaired by President Macron, approved a second EPR2 phase of eight reactors - two each at Chinon, Nogent-sur-Seine, Creys-Mepieu and Le Blayais - with a final investment decision targeted for 2030. The first phase of six reactors (Penly, Gravelines, Bugey) was judged industrially mature enough to start construction in 2027; EDF's board is to take the FID by the end of 2026, with Caisse des Depots confirming its commitment. Programme cost has risen from EUR51.7 billion to EUR67.4 billion (2023 revision), and the European Commission has agreed in principle to state aid for the first six units, with formal approval expected in early 2027. The council asked EDF to cut phase-2 costs by 20-30% and to study high-power reactors at Belleville-sur-Loire, Golfech and Tricastin as a possible third phase.",
+      "sales_note": "유럽 대형원전 발주 총량이 한 번 더 늘었다 — 2단계 8기는 EDF 자체 물량이지만, 1단계 착공이 2027년으로 확정되면 프랑스 공급망이 자국 물량에 묶이므로 체코·폴란드 등 역내 타 사업의 유럽계 기자재·시공 자원 경합이 커진다. 2단계 원가 20~30% 절감 요구는 EDF가 설계 표준화·물량 반복으로 단가를 내리려는 것이고, 이는 APR1000·AP1000 제안서의 '반복 건설 단가' 논리와 직접 비교 대상이 된다.",
+      "sales_note_en": "Europe's large-reactor order book has grown again. The eight phase-2 units are EDF's own volume, but a confirmed 2027 construction start for phase 1 ties up French supply-chain capacity, tightening competition for European equipment and construction resources on other regional projects such as Czechia and Poland. The 20-30% cost-reduction target for phase 2 reflects EDF's bet on design standardisation and series build - directly comparable to the series-cost arguments used in APR1000 and AP1000 bids."
+    },
+    {
+      "id": "2026-12-09-02",
+      "title": "Centrus accelerates enrichment expansion plans",
+      "title_ko": "美 센트러스, 피킷턴 농축 96캐스케이드 목표를 2033년으로 13년 앞당김 — 에너지부 9억 달러 과업지시",
+      "title_en": "Centrus pulls Piketon enrichment target forward 13 years to 2033",
+      "language": "en",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/centrus-accelerates-enrichment-expansion-plans",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "US"
+      ],
+      "importance": 3,
+      "summary_ko": "센트러스가 오하이오주 피킷턴 농축설비의 96캐스케이드 목표 달성 시점을 2033년으로 제시했다 — 종전 전망보다 13년 빠르다. 근거는 6월 선정된 에너지부 9억 달러 과업지시(상업규모 HALEU 생산 포함)이며, 상업생산 개시는 2029년을 목표로 한다. 공정 일정은 2027년 1분기 오하이오주 잭슨에서 모듈 제작 착수, 2~3분기 원심분리기 케이싱 전량 제작 개시, 3분기 NRC에 최종설계 인허가 변경 신청, 연내 첫 캐스케이드 제작 완료다. 원심분리기는 테네시주 오크리지에서 제작해 피킷턴으로 보내며, 10월에는 원심분리기 부품업체 웨스터먼을 약 1억 1,600만 달러에 인수했다. 2023년 가동한 AC-100M 캐스케이드는 U-235 20%까지 HALEU 생산을 실증하도록 건설됐다.",
+      "summary_en": "Centrus says it can reach 96 enrichment cascades at Piketon, Ohio by 2033 - 13 years earlier than previously estimated - on the back of a USD900 million Department of Energy task order awarded in June that includes commercial-scale HALEU production. Commercial output is targeted for 2029. Milestones include modular construction starting in Jackson, Ohio in Q1 2027, full-scale centrifuge casing fabrication in Q2-Q3, final design licence amendments to the NRC in Q3, and completion of the first cascade's manufacturing by year-end. Centrifuges are built at Oak Ridge, Tennessee and shipped to Piketon; in October Centrus bought centrifuge component maker Westerman for about USD116 million. Its AC-100M cascade, operational since 2023, was built to demonstrate HALEU production up to 20% U-235.",
+      "sales_note": "농축 공급 병목이 2030년대 초로 당겨진다는 뜻이고, HALEU를 쓰는 선진로(Xe-100·Natrium 등)의 연료 리스크 논거가 약해진다. 반면 저농축(LEU) 기준 노형을 제안할 때 '연료 조달 안정성'을 차별점으로 쓰기 어려워지므로, APR1400·APR1000 제안의 연료 논거는 가격·장기계약 조건 쪽으로 옮겨 두는 것이 안전하다.",
+      "sales_note_en": "The enrichment bottleneck is being pulled forward into the early 2030s, weakening the fuel-risk argument against HALEU-fuelled advanced reactors such as Xe-100 and Natrium. Conversely, 'fuel supply security' becomes a weaker differentiator for LEU-based designs, so the fuel case in APR1400/APR1000 bids should shift toward price and long-term contract terms."
+    },
+    {
+      "id": "2026-12-09-03",
+      "title": "EPR2 - GR7212-B - Marche ordinaire pour la construction du poste d'acces EST et du poste d'acces SUD et de son parking adjacent SUD",
+      "title_ko": "프랑스 EDF, EPR2 동측·남측 출입동 2동 및 남측 주차장 신축공사 참가신청 공고 — 접수 2027년 1월 4일",
+      "title_en": "EDF tenders construction of two EPR2 access buildings and adjacent south car park",
+      "language": "fr",
+      "source": "TED (EU 공공조달)",
+      "url": "https://ted.europa.eu/en/notice/852148-2026/pdf",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "FR"
+      ],
+      "importance": 2,
+      "summary_ko": "EDF가 EPR2 사업의 동측·남측 출입동 2동 신축과 주변 정비, 남측 주차장 조성에 필요한 도로·각종 관로(VRD) 공사의 참가신청을 받는다(공고번호 852148-2026, 접수 2027년 1월 4일). 두 건물은 직원·방문객·승용차·대형차·단체수송 차량의 출입 접수와 보안 통제, 동선 관리를 담당한다. 공고 구조화 데이터에 추정금액은 기재되지 않았다.",
+      "summary_en": "EDF has opened a call for candidates to build two EPR2 site access buildings - east and south - together with their surroundings and the roads and utilities (VRD) for an adjacent south car park (notice 852148-2026, submissions due 4 January 2027). The buildings will handle reception and security screening and manage flows of staff, visitors, cars, heavy vehicles and group transport. No estimated value is given in the notice's structured data.",
+      "sales_note": "프랑스 EPR2가 정책 결정과 같은 날 실제 부지 공사 공고로 내려왔다는 점이 핵심이다 — 출입동·주차장 같은 선행 부대공사부터 개별 패키지로 쪼개 공개 발주하는 방식이 확인됐다. 체코 두코바니 신규 시공 입찰이 2027년 4월 공고 예정인 만큼, 유럽 발주처의 선행공사 패키지 분할 단위와 자격요건을 EPR2 사례로 미리 비교해 둘 가치가 있다.",
+      "sales_note_en": "The significant point is that EPR2 moved from a policy decision to an actual site works notice on the same day - confirming that even early ancillary works such as access buildings and car parks are split into individual publicly tendered packages. With the Czech Dukovany construction re-tender expected in April 2027, the EPR2 case is a useful benchmark for how European owners slice early-works packages and set qualification requirements."
+    },
+    {
+      "id": "2026-12-09-04",
+      "title": "Work begins for Russian Far East's first large nuclear power plant",
+      "title_ko": "러시아, 극동 첫 대형원전 프리모르스카야(VVER-1000 2기·2GW) 부지공사 착수 — 1호기 최초 콘크리트 2027년 12월",
+      "title_en": "Site works start on Primorskaya, Russia's first large plant in the Far East",
+      "language": "en",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/work-begins-for-russias-far-easts-first-large-nuclear-power-plant",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "RU"
+      ],
+      "importance": 2,
+      "summary_ko": "로사톰과 자회사 아톰스트로이엑스포르트가 블라디보스토크 북쪽 프리모르스키 지방 우수리스크 구역에 건설하는 프리모르스카야 원전의 부지 준비공사를 시작했다 — 수목 제거, 임시 차량 진입로 설치, 전주 설치 단계다. 노형은 VVER-1000 2기로 합계 2GW이며, 부속 건물 공사는 내년, 1호기 최초 콘크리트는 2027년 12월로 예정됐다. 가동 목표는 1호기 2033년·2호기 2035년이고, 계통 연계는 500kV 송전선 2회선(합계 200km)으로 계획됐다.",
+      "summary_en": "Rosatom and its subsidiary Atomstroyexport have begun site preparation for the Primorskaya nuclear plant in the Ussuriysk urban district north of Vladivostok - clearing trees, building a temporary vehicle ramp and installing power poles. The plant will have two VVER-1000 units totalling 2 GW. Support buildings are due in the coming year and first concrete for unit 1 in December 2027, with commissioning planned for 2033 (unit 1) and 2035 (unit 2). Grid connection is to be via two 500 kV lines totalling 200 km.",
+      "sales_note": "로사톰이 수출 수주 외에 자국 신규 부지를 계속 늘리고 있다는 신호로, 중장기적으로 러시아 원전 공급망(VVER 주기기·시공 인력)의 자국 물량 점유가 커진다. 러시아가 경쟁 벤더로 들어오는 중앙아시아·중동 입찰에서 '본국 물량 과부하'를 공기 리스크 논거로 쓸 근거가 되므로 부지별 착공 시점을 누적 관리할 가치가 있다.",
+      "sales_note_en": "A signal that Rosatom keeps adding domestic new-build sites alongside its export order book, which over time increases the share of Russian supply-chain capacity (VVER main components, construction labour) committed at home. That is usable as a schedule-risk argument where Rosatom competes in Central Asian and Middle Eastern tenders, so it is worth tracking construction starts site by site."
+    },
+    {
+      "id": "2026-12-09-05",
+      "title": "Texas makes two-year strategic plan for new nuclear development",
+      "title_ko": "美 텍사스주, 선진원자로 2년 전략계획 공표 — 3억 5,000만 달러 기금에 신청 78건·16억 6,000만 달러 몰려",
+      "title_en": "Texas issues two-year advanced nuclear strategic plan",
+      "language": "en",
+      "source": "ANS Nuclear Newswire",
+      "url": "https://www.ans.org/news/2026-12-08/article-8646/texas-makes-twoyear-strategic-plan-for-new-nuclear-development/",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "summary_ko": "텍사스 선진원자력에너지청(TANEO)이 '2026 텍사스 선진원자력 전략계획'을 내고 향후 2년 우선순위를 ①지역사회 소통 ②선행 핵연료주기 ③신규 원자로 배치 ④제조기반 ⑤인력으로 제시했다. 텍사스 선진원자력개발기금(TANDF) 총 3억 5,000만 달러 중 약 2억 7,600만 달러가 선진원자력 건설비 보전사업, 약 6,900만 달러가 사업개발·공급망 보전사업에 배정됐다 — 올해 봄 접수에 78개 신청자가 합계 16억 6,000만 달러를 요구해 예산의 약 5배였고, 11월 지원 대상 권고안이 제출됐으나 기사 시점까지 선정 결과는 공표되지 않았다. 주 차원의 인허가 경로·감독 권한을 따지는 규제 연구와 텍사스 공급망 지도·공급사 목록 작성도 계획에 들어 있다.",
+      "summary_en": "The Texas Advanced Nuclear Energy Office (TANEO) released its 2026 Texas Advanced Nuclear Strategic Plan, setting five two-year priorities: community outreach, the front-end fuel cycle, new reactor deployment, the manufacturing base and workforce. Of the USD350 million Texas Advanced Nuclear Development Fund, about USD276 million goes to the Advanced Nuclear Construction Reimbursement Program and about USD69 million to the Project Development and Supply Chain Reimbursement Program. Seventy-eight applicants requested a combined USD1.66 billion - nearly five times the appropriation - and award recommendations were submitted in November, with no recipients announced as of publication. The plan also includes a state regulatory study of permitting pathways and oversight roles, plus a Texas nuclear supply-chain map and supplier list.",
+      "sales_note": "주정부 보전금이 '텍사스산 제품 구매 신청자 우대'와 '역내 제조·고용 유도'를 명시한 점이 요주의다 — 미국 선진로 사업에 기자재로 들어갈 때 주 단위 현지화 요건이 연방 요건 위에 추가로 붙는 구조다. 신청 수요가 예산의 5배라는 사실은 미국 내 사업 파이프라인이 자금보다 많다는 뜻이므로, 발주처 선별 시 주정부 지원 확보 여부를 선행 지표로 쓸 수 있다.",
+      "sales_note_en": "Note that the state reimbursement programmes explicitly favour applicants buying Texas products and encourage in-state manufacturing and hiring - meaning state-level localisation requirements stack on top of federal ones for anyone supplying equipment into US advanced reactor projects. Demand running at five times the appropriation also shows the US project pipeline exceeds available funding, so securing state support is a useful leading indicator when screening prospective owners."
+    },
+    {
+      "id": "2026-12-09-06",
+      "title": "New Mexico begins process to revoke, reissue WIPP license",
+      "title_ko": "美 뉴멕시코주, WIPP 유해폐기물 허가 취소·재발급 절차 착수 — 로스앨러모스 드럼 2,600개 반출 명령, 2031년까지 전량 처분",
+      "title_en": "New Mexico moves to revoke and reissue WIPP's hazardous waste permit",
+      "language": "en",
+      "source": "ANS Nuclear Newswire",
+      "url": "https://www.ans.org/news/2026-12-08/article-8644/new-mexico-begins-process-to-revoke-reissue-wipp-license/",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "summary_ko": "뉴멕시코주 환경부(NMED)가 12월 4일 에너지부를 상대로 두 가지 조치를 취했다 — 칼즈배드 인근 WIPP(초우라늄폐기물 처분장)의 유해폐기물시설 허가를 취소·재발급하겠다는 의향 공표, 그리고 로스앨러모스국립연구소(LANL)의 폐기물 드럼 2,600개 반출과 2031년까지 LANL 유존폐기물 전량 처분을 요구하는 '급박·중대 위험' 명령이다. 근거로 11월 28일 기준 WIPP가 LANL보다 아이다호국립연구소에서 4배 넘는 반입을 받았고, 운영사의 수수료 구조가 주외 반입에 유리했으며, 12번 처분패널 공사가 2033년 허가만료 이후로 밀렸고, LANL 저장구역 점검에서 드럼 부식·천막 구멍 등이 확인된 점을 들었다. 주정부가 새 허가를 작성하는 동안 WIPP 운영은 계속될 수 있고, 에너지부는 같은 날 WIPP 1만 5,000번째 반입을 기념했다.",
+      "summary_en": "On 4 December the New Mexico Environment Department (NMED) took two enforcement actions against the Department of Energy: a notice of intent to revoke and reissue the hazardous waste facility permit for the Waste Isolation Pilot Plant (WIPP) near Carlsbad, and an Imminent and Substantial Endangerment Order requiring removal of 2,600 waste drums from Los Alamos National Laboratory (LANL) and disposal of all LANL legacy waste by 2031. NMED cites that as of 28 November WIPP had taken more than four times as many shipments from Idaho National Laboratory as from LANL, that the contractor's fee structure favoured out-of-state shipments, that construction of disposal Panel 12 slipped past the permit's 2033 expiry, and that inspections of LANL storage areas found rusted drums and holes in tent structures. WIPP may keep operating while the state drafts a new permit; DOE marked WIPP's 15,000th shipment on the same day.",
+      "sales_note": "미국 선진로·신규 건설 확대의 후방 제약이 처분 쪽에서 먼저 드러난 사례다 — 주정부가 연방 처분장 허가를 지렛대로 쓰는 구조가 확인됐으므로, 미국 사업 제안 시 사용후핵연료·방폐물 처리 경로를 발주처 리스크 항목으로 명시하는 것이 유리하다. 당사 시공·기자재 범위에 직접 걸리는 건은 아니다.",
+      "sales_note_en": "An early example of disposal, rather than generation, constraining US nuclear expansion - and confirmation that states will use federal repository permits as leverage. For US bids it is worth making spent fuel and radwaste pathways an explicit owner-risk item. There is no direct overlap with construction or equipment scope."
+    },
+    {
+      "id": "2026-12-09-07",
+      "title": "Oklo Signs First Major Isotope Supply Contracts With Zeno Power To Fuel Space Nuclear Batteries",
+      "title_ko": "美 오클로, 제노파워에 아메리슘-241 공급계약 체결 — 우주용 방사성동위원소 전원계통(RPS) 연료, 수백만 달러 규모",
+      "title_en": "Oklo signs first major Am-241 supply contracts with Zeno Power",
+      "language": "en",
+      "source": "NucNet",
+      "url": "https://www.nucnet.org/news/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries-12-2-2026",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "summary_ko": "미 선진원자로 기업 오클로가 제노파워에 아메리슘-241(Am-241)을 공급하는 협약을 체결했다 — 제노파워의 우주용 방사성동위원소 전원계통(RPS, 이른바 우주 원자력 배터리) 연료용이다. NucNet은 이 건이 오클로 아이소토프스의 첫 대형 상업 인수계약(offtake)이며 규모는 수백만 달러대라고 전했다. Am-241은 반감기가 400년을 넘어 수십 년간 안정적인 열을 내므로 우주 전원에 쓸 수 있다. (NucNet 본문은 유료로, 제목과 공개 리드만 확인했다.)",
+      "summary_en": "US advanced reactor developer Oklo has signed agreements to supply Zeno Power with americium-241 to fuel Zeno's space radioisotope power systems (RPS), or space nuclear batteries. NucNet describes the multi-million-dollar project as Oklo Isotopes' first set of major commercial offtake agreements. Am-241 has a half-life of over 400 years, producing steady heat for decades that can be harnessed for space power. (NucNet's full text is paywalled; only the headline and public lead were used.)",
+      "sales_note": "선진로 개발사가 전력 판매 이전에 동위원소 판매로 현금흐름을 만드는 사업모델이 실제 계약으로 굳어지고 있다 — 발주처·투자사의 선진로 사업 신용도 평가에 영향을 주는 변수다. 당사 시공·기자재 범위와 직접 관계는 없다.",
+      "sales_note_en": "Advanced reactor developers are hardening a business model that generates cash from isotope sales before any electricity is sold - a factor in how owners and investors assess the creditworthiness of advanced reactor ventures. No direct overlap with construction or equipment scope."
+    },
+    {
+      "id": "2026-12-09-08",
+      "title": "Missouri S&T, NuScale explore microreactor development partnership",
+      "title_ko": "美 미주리 S&T 대학·뉴스케일, 2MWt 실증 마이크로원자로·연료취급시설 공동개발 MOU",
+      "title_en": "Missouri S&T and NuScale sign MOU on a 2-MWt demonstration microreactor",
+      "language": "en",
+      "source": "ANS Nuclear Newswire",
+      "url": "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "smr",
+      "countries": [
+        "US"
+      ],
+      "importance": 2,
+      "summary_ko": "미주리 과학기술대학교(Missouri S&T)와 뉴스케일파워가 대학 캠퍼스에 열출력 2MWt 실증 마이크로원자로와 연료취급시설을 공동개발하는 타당성 검토 MOU를 맺었다. 양측은 기술요건·기반시설 소요·성능목표·건설비와 생애주기비용·재원조달 방안을 함께 평가한다. 대학은 기존 연구로 MSTR(열출력 200kW, NRC 인허가 수조형)을 현대화·확장해 왔고, 이 사업은 두 번째 연구로가 된다. 금액·일정·구속력 있는 약정은 공표되지 않았다.",
+      "summary_en": "Missouri University of Science and Technology and NuScale Power have signed a memorandum of understanding to assess the feasibility of jointly developing a 2-MWt demonstration microreactor and fuel handling facility on campus. The parties will evaluate technical requirements, infrastructure needs, performance goals, capital and life-cycle costs and funding options. The university has been modernising and expanding its existing 200-kW NRC-licensed pool-type research reactor (MSTR); this would be its second research reactor. No dollar figures, schedule or binding commitments were announced.",
+      "sales_note": "뉴스케일이 77MWe 모듈 외에 2MWt급 마이크로로 제품군을 넓히려는 신호이고, 대학 캠퍼스를 실증 부지로 쓰는 경로가 미국에서 반복되고 있다(앞서 다수 대학 사례). 마이크로 실증은 물량이 작아 당사 시공 범위로는 의미가 작으나, 노형 개발사별 제품군 확장은 SMR 경쟁 구도 추적 항목이다.",
+      "sales_note_en": "A sign that NuScale is broadening beyond its 77-MWe module into the 2-MWt microreactor class, and further evidence that US developers are using university campuses as demonstration sites. Micro-scale demonstrations are too small to matter for construction scope, but product-line expansion by design is worth tracking in the SMR competitive picture."
+    },
+    {
+      "id": "2026-12-09-09",
+      "title": "Tesser maritime technology placed under civil nuclear export rules",
+      "title_ko": "美 국무부, 테서애토믹스 선박용 원자로 '트라이톤'을 군수 수출통제 대상에서 제외 — 민간 원자력 수출규정 적용, 삼성중공업과 LNG선 실증 MOU",
+      "title_en": "US places Tesser's marine reactor under civil nuclear export rules",
+      "language": "en",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/tesser-maritime-technology-placed-under-civil-nuclear-export-rules",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "smr",
+      "countries": [
+        "US",
+        "KR",
+        "NO"
+      ],
+      "importance": 2,
+      "summary_ko": "미 국무부 국방교역통제국(DDTC)이 11월 25일 테서애토믹스(텍사스)의 선박용 소형원자로 '트라이톤'과 그 주변계통(balance of plant)·관련 기술이 군수 수출통제 대상이 아니라고 판정했다 — 수출은 NRC·에너지부·상무부가 관장하는 민간 상업원자력 규정을 따른다. 적용 범위는 원자로, 중간 열전달 루프, 선박용 증기터빈에 증기를 공급하는 증기발생기까지 동력계통 전체다. 트라이톤은 불화염 냉각 고온로로 TRISO 연료와 저압 용융염 냉각재, 온라인 재장전을 쓴다. 테서는 11월 삼성중공업·DNV·노르웨이과학기술대(NTNU)와 원자력추진 LNG운반선 실증사업(DP1) 4자 MOU를 체결했고, 통제 기술을 해외 파트너와 공유하려면 여전히 민간 원자력 수출허가가 필요하다고 밝혔다.",
+      "summary_en": "On 25 November the US State Department's Directorate of Defense Trade Controls determined that Tesser Atomics' marine small reactor Triton, its balance-of-plant systems and related technology are not subject to military export controls; exports instead fall under US civil commercial nuclear rules administered by the NRC and the Departments of Energy and Commerce. The ruling covers the whole marine power system - the reactor, its intermediate heat transfer loop and the steam generators feeding marine steam turbines. Triton is a fluoride-salt-cooled high-temperature reactor using TRISO fuel, low-pressure molten salt coolant and online refuelling. In November Tesser signed a four-way MoU with Samsung Heavy Industries, DNV and NTNU for its nuclear-powered LNG carrier demonstration project (DP1); it says civil nuclear export licences will still be required before sharing controlled technology with foreign partners.",
+      "sales_note": "국내 조선사가 미국 선박용 원자로 실증에 파트너로 들어간 건이 수출통제상 '민간' 트랙으로 정리됐다는 뜻으로, 한-미 선박원자력 협력의 기술이전 경로가 ITAR가 아닌 10 CFR 810/NRC 허가 체계로 확정됐다. 선박용 원자로는 당사 육상 시공 범위와 다르지만, 주변계통(BOP) 설계·기자재가 통제 범위에 포함된 점은 BOP 역무를 맡을 때 수출허가 요건을 선제 확인해야 한다는 실무 시사점이다.",
+      "sales_note_en": "A Korean shipbuilder's role in a US marine reactor demonstration has been routed into the civil export track, fixing the technology-transfer path for Korea-US maritime nuclear cooperation under 10 CFR 810 and NRC licensing rather than ITAR. Marine reactors sit outside onshore construction scope, but the fact that balance-of-plant design and equipment fall inside the controlled perimeter is a practical reminder to clear export-licence requirements up front when taking BOP work."
+    },
+    {
+      "id": "2026-12-09-10",
+      "title": "Ukraine signs uranium extraction agreement with Germany's Hades",
+      "title_ko": "우크라이나 국영 스히드GZK, 독일 하데스리소시스와 우라늄 채광 전략적 파트너십 MOU — 계약은 내년 체결 목표",
+      "title_en": "Ukraine's SkhidGZK signs uranium mining partnership with Germany's Hades",
+      "language": "en",
+      "source": "World Nuclear News",
+      "url": "https://www.world-nuclear-news.org/articles/ukraine-signs-agreement-for-uranium-mining-with-germanys-hades",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "UA",
+        "DE"
+      ],
+      "importance": 2,
+      "summary_ko": "우크라이나 국영 동부광업제련공장(스히드GZK)과 독일 하데스리소시스가 우라늄 채광 사업에 국제 투자·현대 기술·엔지니어링 역량을 끌어오는 전략적 파트너십 양해각서를 온라인으로 체결했다 — 독일 경제에너지부 악셀 브레와 우크라이나 에너지부 발렌티나 모스칼렌코 차관이 입회했다. 하데스는 채굴 대신 시추 방식을 쓰고 레이저 기술로 비용을 절반 이상 줄일 수 있다는 입장이며(로이터 보도), 계약 체결은 내년을 목표로 한다. 2026년 OECD NEA·IAEA 'Red Book' 기준 우크라이나의 회수가능 우라늄 자원은 kgU당 130달러 미만 18만 4,474톤U(80달러 미만 5,630톤U 포함)이고, 저비용 자원은 대부분 드니프로 분지 키로보그라드 블록의 메타소마타이트 광상으로 지하채광이 필요하다. 전쟁 전 생산량은 연 약 800톤으로 자국 수요의 약 30%였다.",
+      "summary_en": "Ukraine's state-owned Eastern Mining and Processing Plant (SkhidGZK) and Germany's Hades Resources signed a memorandum of strategic partnership online to attract international investment, modern technology and engineering expertise to Ukrainian uranium mining, witnessed by Axel Bree of Germany's economics and energy ministry and Deputy Energy Minister Valentyna Moskalenko. Hades plans to drill for rather than mine uranium and says its laser technology could more than halve costs (per Reuters); it aims to sign a contract next year. The 2026 OECD NEA/IAEA Red Book puts Ukraine's recoverable uranium resources at 184,474 tU below USD130/kgU, including 5,630 tU below USD80/kgU, mostly in metasomatite deposits in the Kirovograd block of the Dniprovski Basin that require underground mining. Pre-war output was about 800 tonnes a year, roughly 30% of national needs.",
+      "sales_note": "유럽이 러시아 외 우라늄 상류를 전시 우크라이나에서까지 확보하려는 움직임으로, 유럽 발주 사업의 연료 공급망 '탈러시아' 요건이 더 구체화된다. 체코·폴란드·슬로바키아 제안에서 연료 조달 계획을 제시할 때 러시아계 비중을 명시적으로 배제한 구성이 점점 기본 요건이 될 것으로 보는 것이 타당하다.",
+      "sales_note_en": "Europe is reaching for non-Russian uranium upstream even in wartime Ukraine, sharpening the de-Russification requirement in European fuel supply chains. It is reasonable to expect that fuel procurement plans for Czech, Polish and Slovak bids will increasingly be required to exclude Russian-origin material explicitly."
+    },
+    {
+      "id": "2026-12-09-11",
+      "title": "Securing Uranium Supply to Support Future Nuclear Power",
+      "title_ko": "[기고] 카자톰프롬 CEO, 2026년 생산목표 2만 7,500~2만 9,000톤 제시 — 2025년 미국 구매량의 약 28%가 카자흐산",
+      "title_en": "[Commentary] Kazatomprom CEO sets out 2026 output guidance and US market share",
+      "language": "en",
+      "source": "POWER Magazine",
+      "url": "https://www.powermag.com/securing-uranium-supply-to-support-future-nuclear-power/",
+      "published": "2026-12-08",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "KZ",
+        "US"
+      ],
+      "importance": 1,
+      "summary_ko": "카자톰프롬 메이르잔 유수포프 CEO의 기고. 세계원자력협회 기준안으로 원자로 우라늄 수요가 2025년 약 6만 9,000톤에서 2040년 15만 톤 이상으로 늘고, 카자흐스탄이 세계 1차 생산의 약 40%, 카자톰프롬이 약 20%를 차지한다고 밝혔다. 2025년 생산량은 지분 100% 기준 2만 5,839톤, 2026년 가이던스는 2만 7,500~2만 9,000톤(카자톰프롬 귀속분 1만 4,500~1만 5,500톤)이다. 미 에너지정보청 자료로 2025년 미국 전력사 구매량의 약 28%가 카자흐산으로 캐나다에 이어 2위였고, 2025년 서방행 물량의 48%가 트랜스카스피해 경로를 이용했다. (생산사 CEO 기고문이므로 수치는 회사 공표치로만 인용했다.)",
+      "summary_en": "Commentary by Kazatomprom CEO Meirzhan Yussupov. He cites the World Nuclear Association reference scenario in which reactor uranium demand rises from about 69,000 tonnes in 2025 to over 150,000 tonnes by 2040, with Kazakhstan supplying about 40% of global primary production and Kazatomprom about 20%. Output in 2025 was 25,839 tonnes on a 100% basis; 2026 guidance is 27,500-29,000 tonnes (14,500-15,500 tonnes attributable to Kazatomprom). Per US EIA data, Kazakh-origin material was about 28% of US utility purchases in 2025, second only to Canada, and 48% of westbound shipments in 2025 used the Trans-Caspian route. (As a producer CEO's bylined commentary, the figures are cited as company-published values only.)",
+      "sales_note": "우라늄 상류의 지리적 집중(카자흐 40%)과 수송 경로 전환(트랜스카스피해 48%)이 같이 확인된다 — 유럽·미국 발주처가 요구하는 '공급원 다원화' 논거를 쓸 때 카자흐 의존이 러시아 의존 다음의 쟁점이 될 수 있음을 염두에 둘 것.",
+      "sales_note_en": "The piece confirms both geographic concentration upstream (Kazakhstan at 40%) and the shift in transport routes (48% Trans-Caspian). When arguing supply diversification to European and US owners, bear in mind that Kazakh dependence can become the next issue after Russian dependence."
+    },
+    {
+      "id": "2026-12-09-12",
+      "title": "[보도] 한국수력원자력, CEO 주관 겨울철 전력수급 대비 원전 안전 점검 시행",
+      "title_ko": "[보도] 한국수력원자력, CEO 주관 겨울철 전력수급 대비 원전 안전 점검 시행",
+      "title_en": "KHNP holds CEO-led winter safety review of all 15 nuclear plants",
+      "language": "ko",
+      "source": "한국수력원자력",
+      "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78130",
+      "published": "2026-12-08",
+      "region": "domestic",
+      "category": "large",
+      "countries": [
+        "KR"
+      ],
+      "importance": 1,
+      "summary_ko": "한수원이 겨울철 전력수급 대책기간 첫날인 12월 7일 월성원자력본부에서 김회천 사장과 전국 15개 원자력발전소 소장이 참석하는 겨울철 원전 안전운영 회의를 열었다. 대책기간 중 발전소 안전운전 계획과 설비 관리, 한파·대설 등 동절기 자연재해 대비 태세, 주요 구역 화재예방, 본사-발전소 비상대응체계를 점검했다. 김 사장은 회의 후 월성 2호기의 동절기 설비·재난대비 상태를 현장 확인했다. 설비용량·가동률 수치는 공표되지 않았다.",
+      "summary_en": "On 7 December, the first day of Korea's winter power supply contingency period, KHNP held a winter nuclear safe-operation meeting at its Wolsong headquarters with CEO Kim Hoe-cheon and the directors of all 15 nuclear plants. The review covered safe-operation plans and equipment management for the period, readiness for cold waves and heavy snow, fire prevention in key areas, and the emergency response chain between headquarters and the plants. Kim then inspected winter equipment and disaster preparedness at Wolsong unit 2. No installed-capacity or capacity-factor figures were released.",
+      "sales_note": "해외 입찰에서 레퍼런스로 쓰는 동계 가동 실적은 이 대책기간 운영 결과로 확정된다 — 불시정지 0건·고가동률을 유지하면 '온 타임 온 버짓' 논거에 운영 실적을 덧붙일 수 있으므로, 대책기간 종료 후 가동률·불시정지 건수를 제안서용 지표로 확보해 둘 가치가 있다.",
+      "sales_note_en": "Winter operating performance, which doubles as a bid reference, is set during this contingency period. Zero unplanned trips and a high capacity factor would let the 'on time, on budget' pitch be reinforced with operating data, so it is worth capturing capacity factor and unplanned-trip counts as bid metrics once the period ends."
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T08:19:55+09:00",
+ "period": {
+  "from": "2026-12-09",
+  "to": "2026-12-10"
+ },
+ "overview_ko": "사우디와 루마니아에서 같은 날 노형 경쟁 구도가 움직였다. 웨스팅하우스 이사회가 사우디 두와이헤인 원자력회사에 AP1000 2기(약 2.3GW) 공급 제안을 승인했는데, 2022년 이후 낙찰 없이 멈춰 있던 이 사업의 승인 입찰자는 중국핵공업집단·EDF·한국전력·로사톰 4곳이었고 미·사우디 원자력협력협정이 없던 웨스팅하우스는 애초 초청받지 못했던 쪽이다 — 7월 서명된 123협정이 미 의회 심사를 통과하느냐가 전제다. 루마니아에서는 유럽에서 가장 앞서 있던 SMR 사업의 노형이 되돌아갔다: 누클레아렐렉트리카가 뉴스케일이 위험분담 기본협정 체결과 모듈 구매 확약이라는 '필수 조건'을 못 채웠다며 탈락시키고 다른 미국 노형을 다시 찾겠다고 밝혔다(77MWe 모듈 6기·462MWe, 올해 2월 조건부 최종투자결정, 미 수출입은행 9,800만 달러 차관 확보 상태였다). 조달 쪽에서는 폴란드 첫 원전의 EPC 원도급사 벡텔 폴스카가 공사용 배수계통(방류관·완충지·펌프장)의 예비설계 검토부터 본설계·상세시공도·시공·시운전·준공도서까지를 한 계약자에게 묶어 공개 발주했고(해상물류·선박 동원 포함, 마감일 미확인), 프랑스에서는 EPR2 2단계 확정 이틀 뒤 1단계 부지의 건설 안전보건조정 기본협약 5,940만 유로가 아파브로 넘어갔다. 캐나다 원자력안전위원회는 차세대 캔두 Monark-D(순 925MW)의 예비규제설계평가를 마치고 규제요건 충족의 신뢰할 수 있는 경로가 있다고 결론 냈다. 영업 관점: 한전이 승인 입찰자였던 사우디에 미국 벤더가 정부 협정을 업고 들어온 것은 경쟁 조건의 직접적 악화이므로 123협정 의회 심사 일정을 선행지표로 걸어 두고, 루마니아 사례에서 드러난 '위험분담 협정·공급 확약'이 발주처의 탈락 사유가 된다는 점을 우리 제안 조항 점검에 반영할 필요가 있다.",
+ "overview_en": "Vendor competition moved in Saudi Arabia and Romania on the same day. Westinghouse's board approved an offer of two AP1000 units, about 2.3 GW, to Saudi Arabia's Duwaiheen Nuclear Energy Company - a programme that has sat without an award since 2022 and whose approved bidders were CNNC, EDF, KEPCO and Rosatom, with Westinghouse never invited because no US-Saudi cooperation agreement then existed. Whether the 123 Agreement signed in July clears Congress is the precondition. In Romania, the technology choice on Europe's most advanced SMR project was reversed: Nuclearelectrica dropped NuScale for failing to meet essential conditions - no binding risk-sharing framework agreement and no firm commitment on a commercial module purchase option - and will seek another US design, on a project of six 77 MWe modules totalling 462 MWe that took a conditional FID in February and holds a USD 98 million US Exim loan. On the procurement side, Bechtel Polska, EPC contractor for Poland's first plant, publicly tendered a construction water discharge system as one contract running from preliminary-design review through permanent design, detailed drawings, construction, commissioning and as-built documentation, including offshore logistics and vessels, with no confirmable deadline; and in France, two days after the second EPR2 phase was confirmed, a EUR 59.4 million health-and-safety coordination framework for the first-phase sites went to APAVE. Canada's CNSC completed its preliminary regulatory design assessment of the next-generation Candu Monark-D, 925 MW net, and found a credible path to meeting requirements. Sales angle: a US vendor entering Saudi Arabia on a government agreement, in a tender where KEPCO was an approved bidder, is a direct worsening of our competitive position, so the congressional review timetable should be tracked as a leading indicator - and Romania's lesson, that risk-sharing agreements and supply commitments are what owners drop vendors over, belongs in a review of our own proposal clauses.",
+ "domestic_overview_ko": "한수원이 언론 보도 설명자료 형식으로 두코바니 신규 시공 입찰의 설계 조건을 처음 명확히 밝혔다 — 공종 간 간섭 조정과 통합 공정관리 때문에 시공 역무 분할은 어렵고, 신규 시공사는 원전 시공실적과 통합 공사관리 역량을 갖춘 업체를 대상으로 한 입찰로 뽑으며, 체코 현지업체 활용·협력관계 구축 계획을 입찰 평가요소에 반영한다. 대우건설이 계약 전 수행한 설계·시공 준비 역무는 실적과 증빙을 검증한 뒤 정산하기로 하고 실무 협의 중이며, 현지화 목표는 변함이 없고 증기터빈과 터빈건물 보조기기 일부는 두산스코다파워를 통해 공급한다. 같은 날 한수원은 한전기술·한전KPS·한전원자력연료 등 참여 공공기관 사장단과 체코 원전 팀코리아 CEO 간담회를 열어 협력방안을 논의했다. 민간 쪽에서는 현대건설이 뉴욕에서 미국 터너·독일 호흐티프와 북미·유럽 원전 공동 추진 양해각서를 체결했고(비독점, 구체 사업·노형 미지정), 엑스에너지 CEO는 다우가 텍사스 시드리프트 Xe-100 4기(320MW) 사업의 예비 투자결정 절차를 내년 하반기에 시작할 것이라고 밝혀 두산에너빌리티의 16기분 주기기 계약과 DL이앤씨의 표준설계 계약 실적 시점이 이 일정에 묶였다. 영업 관점: 두코바니 입찰 자격이 '원전 시공실적+통합 공사관리 역량'으로 좁혀지고 현지 협력 구도가 배점이 된 만큼, 2027년 1월 사전설명회·4월 공고 이전에 체코 현지 시공·기자재사와의 협력관계를 확보하는 것이 그대로 점수가 된다.",
+ "domestic_overview_en": "In a clarification responding to press coverage, KHNP set out for the first time the design conditions of the Dukovany construction re-tender: splitting construction scope is impractical given interface coordination and integrated programme management, the new contractor will be selected through a tender open to firms with a nuclear construction record and integrated construction management capability, and plans for using Czech local firms and building partnerships will be a scoring factor. The design and construction-preparation work Daewoo E&C performed before contract signature will be settled after its performance and evidence are verified, with working-level talks under way; the localisation target is unchanged, and the steam turbine and some turbine-building auxiliaries will be supplied through Doosan Skoda Power. The same day, KHNP convened a Team Korea CEO meeting on the Czech project with KEPCO E&C, KEPCO KPS and KEPCO Nuclear Fuel. On the private side, Hyundai E&C signed a non-exclusive MoU in New York with Turner and Hochtief to pursue nuclear work in North America and Europe, naming no project or reactor design, while X-energy's chief executive said Dow will begin a preliminary investment decision on the four-unit, 320 MW Xe-100 project at Seadrift, Texas in the second half of next year - tying the timing of Doosan Enerbility's 16-unit equipment contract and DL E&C's standardised design contract to that schedule. Sales angle: with Dukovany qualification narrowed to nuclear construction record plus integrated construction management capability and local partnership plans carrying marks, securing relationships with Czech construction and equipment firms ahead of the January 2027 briefing and April notice converts directly into evaluation marks.",
+ "countries_pulse": [
+  {
+   "country": "SA",
+   "name_ko": "사우디아라비아",
+   "name_en": "Saudi Arabia",
+   "stance": "expanding",
+   "signal": "웨스팅하우스 이사회가 두와이헤인 원자력회사에 AP1000 2기(약 2.3GW) 공급 제안을 승인 — 2022년 이후 낙찰 없이 멈춰 있던 신규 원전에 미국 벤더가 정부 123협정을 들고 들어왔다(협정은 미 의회 심사 중)",
+   "signal_en": "Westinghouse's board approved an offer of two AP1000 units, about 2.3 GW, to Duwaiheen Nuclear Energy Company - a US vendor entering a programme that has sat without an award since 2022, on the back of the government 123 Agreement now before Congress",
+   "article_ids": [
+    "2026-12-10-01"
+   ]
+  },
+  {
+   "country": "RO",
+   "name_ko": "루마니아",
+   "name_en": "Romania",
+   "stance": "cautious",
+   "signal": "도이체슈티 SMR의 노형 선정이 되돌아갔다 — 뉴스케일이 위험분담 기본협정과 모듈 구매 확약을 못 채워 탈락하고 다른 미국 노형을 다시 찾는다(조건부 최종투자결정은 올해 2월에 이미 있었다)",
+   "signal_en": "The technology choice for the Doicesti SMR has been reversed: NuScale was dropped for failing to conclude a risk-sharing framework agreement or commit to a module purchase option, and another US design will be sought - even though a conditional FID was taken in February",
+   "article_ids": [
+    "2026-12-10-02"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "EPC 원도급사 벡텔 폴스카가 공사용 배수계통(방류관·완충지·펌프장)의 설계와 시공을 한 계약자에게 묶어 공개 발주 — 해상물류·선박 동원까지 역무에 포함됐다(마감일 미확인)",
+   "signal_en": "Bechtel Polska, the EPC contractor, has publicly tendered the design and construction of a construction water discharge system - outfall pipe, buffer pond and pumping station - as a single contract including offshore logistics and vessel mobilisation; the deadline could not be confirmed",
+   "article_ids": [
+    "2026-12-10-03"
+   ]
+  },
+  {
+   "country": "CA",
+   "name_ko": "캐나다",
+   "name_en": "Canada",
+   "stance": "expanding",
+   "signal": "원자력안전위원회가 차세대 캔두 Monark-D(순 925MW, 1,000MW 증강 가능)의 예비규제설계평가를 마치고 규제요건 충족의 신뢰할 수 있는 경로가 있다고 결론 — 경쟁 대형로가 하나 더 인허가 궤도에 올랐다",
+   "signal_en": "The CNSC completed its preliminary regulatory design assessment of the next-generation Candu Monark-D (925 MW net, upgradeable to 1,000 MW) and found a credible path to meeting requirements, putting another competing large reactor on a licensing track",
+   "article_ids": [
+    "2026-12-10-04"
+   ]
+  },
+  {
+   "country": "SK",
+   "name_ko": "슬로바키아",
+   "name_en": "Slovakia",
+   "stance": "steady",
+   "signal": "기조 유지 — 보후니체 3·4호기와 모호브체 1~4호기의 전기·계측제어 기기 동등교체 설계도서를 105만 유로 다년 기본협약으로 묶어 공고했다(접수 2027-01-29)",
+   "signal_en": "Unchanged stance - design documentation for equivalent electrical and I&C component replacements across Bohunice 3-4 and Mochovce 1-4 has been bundled into a EUR1.05 million multi-year framework, with tenders due 29 January 2027",
+   "article_ids": [
+    "2026-12-10-05"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "EPR2 2단계 확정 이틀 뒤 1단계 부지의 건설 안전보건조정(CSPS)·예방 기술지원이 5,940만 유로 기본협약으로 아파브에 넘어갔다 — 본공사보다 발주처 지원 용역이 먼저 자리를 잡는 순서가 드러난다",
+   "signal_en": "Two days after confirming the second EPR2 phase, health-and-safety coordination and technical prevention assistance for the first-phase sites went to APAVE on a EUR59.4 million framework - showing owner's-support services being locked in ahead of the main works",
+   "article_ids": [
+    "2026-12-10-06",
+    "2026-12-10-07",
+    "2026-12-10-10"
+   ]
+  },
+  {
+   "country": "NL",
+   "name_ko": "네덜란드",
+   "name_en": "Netherlands",
+   "stance": "expanding",
+   "signal": "토리존이 용융염로 실증기 Pioneer(페턴, 2028년 착공 목표)의 1차 펌프를 프랑스 옵티멕스와 공동 개발하기로 하고 고온·누설차단·원자력안전 요건 정의와 인증 경로 설정에 들어갔다",
+   "signal_en": "Thorizon will develop the primary pump for its Pioneer molten salt demonstrator at Petten, targeted to start construction in 2028, jointly with France's Optimex, beginning with requirements for high temperature, leak tightness and nuclear safety and a qualification route",
+   "article_ids": [
+    "2026-12-10-07"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "수출 쪽에서는 웨스팅하우스가 사우디 AP1000 제안을 이사회 승인까지 밀어 올렸고, 국내 쪽에서는 중단됐던 BWXT mPower 설계인증을 되살려 쓰는 신규 진입(어플라이드 애토믹스)이 나왔다",
+   "signal_en": "On exports, Westinghouse pushed its Saudi AP1000 proposal through board approval; at home, a new entrant (Applied Atomics) is reviving the dormant BWXT mPower design certification as its route in",
+   "article_ids": [
+    "2026-12-10-01",
+    "2026-12-10-08"
+   ]
+  },
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "steady",
+   "signal": "기조 유지 — ČEZ가 계측 교체와 전기보호계전기 재구축 2개 사업을 설계+일괄공급으로 묶어 현지 계측제어사 I&C 에네르고에 2억 750만 코루나로 부여했다",
+   "signal_en": "Unchanged stance - CEZ bundled instrumentation replacement and electrical protection reconstruction into one design-and-packaged-supply contract, awarded to local I&C specialist I&C Energo for CZK207.5 million",
+   "article_ids": [
+    "2026-12-10-09"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "steady",
+   "signal": "기조 유지 — 원자력복원서비스 둔레이가 수직구·사일로 굴착 폐기물관리계획을 기존 마켓플레이스 등재 공급사 경쟁으로 사이클라이프 UK에 부여했다(금액 미공표)",
+   "signal_en": "Unchanged stance - Nuclear Restoration Services Dounreay awarded the shaft and silo excavation waste management plan to Cyclife UK through a competition among suppliers already on its marketplace, with no value published",
+   "article_ids": [
+    "2026-12-10-11"
+   ]
+  },
+  {
+   "country": "INT",
+   "name_ko": "국제기구",
+   "name_en": "International",
+   "stance": "steady",
+   "signal": "기조 유지 — OECD NEA의 P2M 연료용융 시험이 2차 자격시험을 통과해(BR2에서 연료 내부 1,000℃, 누설 없음) 2028~2029년 본시험으로 넘어간다",
+   "signal_en": "Unchanged stance - the OECD NEA's P2M fuel melting project cleared its second qualification irradiation (1,000C in-fuel, leaktight, in BR2) and moves to the melting tests themselves in 2028 and 2029",
+   "article_ids": [
+    "2026-12-10-10"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "title": "Westinghouse ready to make reactor offer to Saudi Arabia",
+   "title_ko": "美 웨스팅하우스 이사회, 사우디 AP1000 2기 공급 제안 승인 — 두와이헤인 원자력회사 대상 약 2.3GW, 123협정은 미 의회 심사 중",
+   "title_en": "Westinghouse board approves an AP1000 offer to Saudi Arabia",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "SA",
+    "US"
+   ],
+   "importance": 3,
+   "summary_ko": "웨스팅하우스 이사회가 사우디 원자력지주회사(Saudi Nuclear Energy Holding Company)의 자회사 두와이헤인 원자력회사(Duwaiheen Nuclear Energy Company)에 AP1000 2기를 공급하는 제안을 승인했다. 회사는 설비용량 약 2.3GW의 기저부하 전원으로 사우디 '비전 2030'을 뒷받침한다고 밝혔고, 댄 섬너 사장 겸 CEO는 123협정이 AP1000 수출의 길을 열 것이라며 의회 지지를 요청했다. 미국과 사우디는 2026년 7월 123협정과 양자 안전조치협정에 서명했으나 123협정은 아직 미 의회 심사 대상이며, 당초 두와이헤인 입찰의 승인 입찰자는 중국핵공업집단(CNNC)·프랑스 EDF·한국전력(KEPCO)·러시아 로사톰 4곳이었고 미·사우디 원자력협력협정이 없던 웨스팅하우스는 초청받지 못했다.",
+   "summary_en": "Westinghouse's board has approved a proposal to supply two AP1000 units to Duwaiheen Nuclear Energy Company, a subsidiary of the Saudi Nuclear Energy Holding Company. The company says the project would deliver about 2.3 GW of firm baseload power in support of Saudi Vision 2030, and president and CEO Dan Sumner urged Congress to back the 123 Agreement, which he expects to pave the way for AP1000 exports. The United States and Saudi Arabia signed a 123 Agreement and a bilateral safeguards agreement in July 2026, but the 123 Agreement is still before Congress. The approved bidders in the earlier Duwaiheen tender were CNNC, EDF, KEPCO and Rosatom; Westinghouse was not invited because no US-Saudi nuclear cooperation agreement existed at the time.",
+   "sales_note": "사우디 신규 원전의 경쟁 구도가 '승인 입찰자 4곳' 체제에서 미국 벤더가 정부 협정을 등에 업고 들어오는 구도로 바뀌었다 — 한전(KEPCO)이 승인 입찰자였다는 점에서 이는 우리 쪽 경쟁 조건의 직접적 악화다. 다만 123협정이 미 의회 심사를 통과하지 못하면 제안 자체가 성립하지 않으므로, 의회 심사 일정과 결과가 사우디 영업의 선행지표가 된다. 노형이 AP1000으로 굳어지는 흐름이면 시공·BOP 패키지에서는 웨스팅하우스 진영(벡텔 등)의 조달 체계를 전제로 접근 경로를 다시 잡아야 한다.",
+   "sales_note_en": "The competitive picture in Saudi Arabia has shifted from a field of four approved bidders to a US vendor entering on the back of a government-to-government agreement - and since KEPCO was one of those approved bidders, that is a direct worsening of our competitive position. The offer only stands if the 123 Agreement clears Congress, so the congressional review timetable is the leading indicator for Saudi business development. If the technology settles on AP1000, access routes for construction and balance-of-plant packages must be rebuilt around the procurement system of the Westinghouse camp, Bechtel included.",
+   "related": [
+    "https://www.ans.org/news/2026-12-09/article-8650/action-on-ussaudi-nuclear-deal-westinghouse-proposes-ap1000s-for-saudi-arabia/",
+    "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5350779-%D9%88%D8%B3%D8%AA%D9%8A%D9%86%D8%BA%D9%87%D8%A7%D9%88%D8%B3-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%B9%D8%B1%D8%B6-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D9%86-%D9%86%D9%88%D9%88%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+   ],
+   "id": "2026-12-10-01"
+  },
+  {
+   "title": "Romania set to restart technology search for SMR project",
+   "title_ko": "루마니아, 도이체슈티 SMR 노형 선정을 다시 시작 — 뉴스케일이 '필수 조건' 미충족으로 탈락, 다른 미국 노형 검토",
+   "title_en": "Romania reopens the technology choice for its Doicesti SMR project after dropping NuScale",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "RO",
+    "US"
+   ],
+   "importance": 3,
+   "summary_ko": "루마니아 국영 누클레아렐렉트리카가 뉴스케일이 도이체슈티 SMR 사업의 '필수 조건'을 충족하지 못했다고 밝히고, 사업을 미국 기술과 미국 파트너로 계속 추진하되 다른 미국 파트너를 선정하겠다고 발표했다. 미충족 조건은 ① 위험분담에 관한 구속력 있는 기본협정(Framework Agreement) 미체결 ② 전력모듈 구매의 상업적 선택지에 대한 확정 약속 부재 두 가지다. 누클레아렐렉트리카는 11월 초 30일 기한을 통보했고 뉴스케일이 요청한 6개월 연장을 거부했으며 기한은 이미 지났다. 사업은 폐화력 부지에 77MWe 모듈 6기(설비용량 462MWe)를 두는 구상으로, 올해 2월 조건부 최종투자결정이 있었고 미 수출입은행 9,800만 달러 차관과 DFC·수출입은행의 최대 10억·30억 달러 관심서한을 확보한 상태였다.",
+   "summary_en": "Romania's state-owned Nuclearelectrica says NuScale failed to meet essential conditions for the Doicesti SMR project and will select another US partner, keeping the project on American technology and US support. Two conditions went unmet: a binding risk-sharing Framework Agreement was never concluded, and NuScale made no firm commitment on a commercial option for purchasing the power modules. Nuclearelectrica served a 30-day deadline in early November and rejected NuScale's request for a six-month extension; that deadline has now passed. The project, on a former coal plant site about 90 km north-west of Bucharest, was configured as six 77 MWe modules for 462 MWe installed, took a conditional final investment decision in February and had secured a USD 98 million US Exim loan for pre-project services plus letters of interest from DFC and Exim of up to USD 1 billion and USD 3 billion.",
+   "sales_note": "유럽에서 최종투자결정까지 간 SMR 선도사업의 노형이 되돌려졌다 — 이미 FEED 2단계까지 수행된 사업에서 '구속력 있는 위험분담 협정'과 '모듈 구매 확약'이 발주처의 탈락 사유가 됐다는 점이 중요하다. 노형 재선정은 FEED·기본설계·종합설계 용역이 다시 열릴 가능성을 뜻하므로, 미국 노형 중 어디로 가는지와 재선정 절차 공표 시점을 추적할 가치가 있다. 동시에 우리 제안서의 위험분담·공급 확약 조항이 발주처 눈에 어떻게 읽히는지를 점검하는 사례로도 쓸 수 있다.",
+   "sales_note_en": "Europe's furthest-advanced SMR project has had its technology choice reversed. What matters is why: a binding risk-sharing agreement and a firm module-purchase commitment were the grounds on which the owner dropped a vendor from a project that had already run through FEED phase 2. Re-selecting the technology implies that FEED, basic design and general design services may reopen, so it is worth tracking which US design is chosen and when the re-selection procedure is published. It is also a useful case for reviewing how our own risk-sharing and supply-commitment clauses read from an owner's side.",
+   "id": "2026-12-10-02"
+  },
+  {
+   "title": "Poland – Primary water systems – Construction Water Discharge System",
+   "title_ko": "폴란드 벡텔, 공사용 배수계통(방류관·완충지·펌프장) 설계+시공 일괄 공고 — 예비설계 검토부터 상세시공도·해상물류·시운전·준공도서까지, 마감일 미확인",
+   "title_en": "Bechtel Polska tenders design-and-build of a construction water discharge system - outfall pipe, buffer pond and pumping station",
+   "language": "en",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/856795-2026/pdf",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "PL"
+   ],
+   "importance": 3,
+   "summary_ko": "벡텔 폴스카(BECHTEL POLSKA Sp. z o.o.)가 방류관·완충지(buffer pond)·펌프장의 설계와 시공을 한 계약자에게 일괄 부여하는 공고를 냈다(공고종류 cn-standard). 역무는 벡텔 폴스카가 제공한 예비설계와 취득 인허가 검토, 적용 법규·규격 검토, 최적 시공방법·공법 선정, 안전·환경·품질·인허가·시공성·원가·공정을 고려한 가설 및 본설계 수행, 상세시공도·시방서와 숍드로잉 작성, 자재·공법 제출물과 시공계획·공정표 작성, 노무·자재·장비·선박 등 자원 공급, 육상 및 해상 물류·운송, 시공 전후 부지 측량·조사와 현장 측설, 가설 및 본공사 시공, 시험·시운전·인계, 품질보증·관리, 인허가기관 승인 취득과 조건 이행, 부적합·하자 시정, 준공도서(as-built) 제출과 종결까지다. 공고 구조화 데이터에 접수 마감일시와 추정금액이 없고 공고문 PDF·HTML·XML이 모두 빈 응답(HTTP 202)을 반환해 마감일은 확인하지 못했다.",
+   "summary_en": "Bechtel Polska has issued a contract notice (cn-standard) bundling design and construction of a discharge pipe, buffer pond and pumping station into a single contract. The scope runs from reviewing Bechtel Polska's preliminary design and the permits it has obtained, through review of applicable codes and standards, selection of construction methodology and technology, development of temporary and permanent design against safety, environmental, quality, permitting, constructability, cost and schedule requirements, detailed construction drawings, specifications and shop drawings, submittals for materials and means-and-methods, an execution plan and a schedule aligned to the overall project, supply of labour, materials, equipment and vessels, onshore and offshore logistics and transportation, pre- and post-construction survey, investigation and setting out, construction of temporary and permanent works, testing, commissioning and handover, quality assurance and control, obtaining authority approvals and implementing their conditions, correction of non-conformances and defects, and as-built documentation and close-out. The notice's structured data carries no deadline or estimated value, and the notice document itself returned empty responses (HTTP 202) in PDF, HTML and XML, so the deadline could not be confirmed.",
+   "sales_note": "발주처가 발주처(PEJ)가 아니라 EPC 원도급사인 벡텔이라는 점이 핵심이다 — 설계와 시공을 쪼개지 않고 '예비설계 검토 → 본설계 → 상세시공도 → 시공 → 시운전 → 준공도서'를 한 계약자에게 묶어 내리는 방식이며, 해상물류·선박 동원이 역무에 포함돼 연안 부지 토목의 전형을 보여준다. 신규 건설 사업에서 BOP·부대 토목 패키지가 원도급 EPC 밖으로 공개 발주될 때 어느 수준까지 설계책임이 함께 넘어오는지를 보여주는 실측 표본이므로, 유사 패키지 제안 시 설계책임 경계와 하자·부적합 시정 범위를 어디까지 받을지 판단하는 기준으로 쓸 수 있다.",
+   "sales_note_en": "The telling detail is that the buyer is not the owner but Bechtel, the EPC contractor. Design and construction are not split: one contractor takes preliminary-design review, permanent design, detailed construction drawings, construction, commissioning and as-built documentation, and the scope includes offshore logistics and vessel mobilisation - the signature of coastal-site civils. It is a measured sample of how much design responsibility transfers when balance-of-plant and supporting civils packages are tendered outside the main EPC on a new-build project, and so a useful yardstick for deciding how far to accept the design-responsibility boundary and defect-correction obligations when bidding similar packages.",
+   "id": "2026-12-10-03"
+  },
+  {
+   "title": "Canada's next-gen Candu reactor gets regulator's encouragement",
+   "title_ko": "캐나다 원자력안전위원회, 차세대 캔두 'Monark-D' 예비규제설계평가 완료 — '캐나다 규제요건 충족의 신뢰할 수 있는 경로' 결론",
+   "title_en": "CNSC concludes Candu Monark-D has a credible path to meeting Canadian requirements",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/canadas-next-gen-candu-reactor-gets-regulators-encouragement",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CA"
+   ],
+   "importance": 2,
+   "summary_ko": "캐나다 원자력안전위원회(CNSC)가 앳킨스레알리스 자회사 캔두에너지의 Monark-D 설계에 대한 예비규제설계평가(PRDA)를 마치고 '캐나다 규제요건을 충족할 신뢰할 수 있는 경로가 있다'고 결론 냈다. 평가는 캔두에너지가 고른 6개 주제(공유격납, 비상노심냉각수 주입과 발전동, 안전계통 신뢰도, 내진설계, 안전목표, 화재방호와 비상열제거)를 대상으로 2026년 2월 시작됐다. Monark-D는 중수 냉각·감속로로 연료채널 480개, 순 전기출력 925MW(1,000MW까지 증강 가능)이며 2023년 11월 공개된 Monark의 국내형으로, 개보수를 마친 다링턴 원전의 노심 구성과 운전경험을 유지하면서 현행 요건에 맞춘 설계다. PRDA는 선택적·예비 절차여서 실제 건설에는 별도 인허가가 필요하고, 설계는 아직 예비 엔지니어링 단계다. 온타리오발전(OPG)과 브루스파워가 설계를 지지한다.",
+   "summary_en": "The Canadian Nuclear Safety Commission has completed a pre-licensing preliminary regulatory design assessment of Candu Energy's Monark-D and concluded the design has a credible path toward meeting Canadian regulatory requirements. The assessment, begun in February 2026, covered six topics chosen by the vendor: shared containment, emergency coolant injection and the powerhouse, reliability of safety systems, seismic design, safety goals, and fire protection and emergency heat removal. Monark-D is a heavy-water cooled and moderated reactor with 480 fuel channels and a net output of 925 MW, upgradeable to 1,000 MW. It is the domestic variant of the Monark unveiled in November 2023 and keeps the core configuration and operating experience of the refurbished Darlington plant while updating it to current requirements. The PRDA is an optional preliminary step and any build application would still go through CNSC licensing; the design remains in preliminary engineering. Ontario Power Generation and Bruce Power support it.",
+   "sales_note": "캔두 계열 대형로가 규제 선행평가를 통과해 경쟁 노형 목록에 하나 더 올라섰다 — 특히 '개보수 완료 부지의 운전경험을 그대로 끌고 간다'는 설계 논리는 신규 건설 입찰에서 APR1400·APR1000이 쓰는 '반복 건설 실적' 논거와 같은 축에서 경쟁한다. 루마니아 체르나보다 3·4호기처럼 캔두 완공·개보수 수요가 있는 시장에서는 앳킨스레알리스의 입지가 더 굳어질 수 있으므로, 중수로 시장과 경수로 시장을 분리해 보던 전제를 재점검할 필요가 있다.",
+   "sales_note_en": "A large Candu-family design has cleared a pre-licensing review and joins the list of competing technologies. Its central pitch - carrying over the operating experience of an already-refurbished station - competes on the same ground as the series-build track record that APR1400 and APR1000 bids rely on. In markets with Candu completion or refurbishment demand, such as Cernavoda 3 and 4 in Romania, AtkinsRealis's position may harden further, which is reason to re-examine any assumption that the heavy-water and light-water markets can be treated separately.",
+   "id": "2026-12-10-04"
+  },
+  {
+   "title": "Slovakia – Engineering-design services for industrial process and production – Projektová dokumentácia pre typové zámeny komponentov elektro, SKR technologických zariadení jadrových elektrární",
+   "title_ko": "슬로바키아 SE, 보후니체 3·4호기와 모호브체 1~4호기 전기·계측제어 기기 동등교체용 설계도서 작성 기본협약 공고 — 105만 유로, 접수 2027년 1월 29일",
+   "title_en": "Slovenske elektrarne tenders a design-documentation framework for equivalent electrical and I&C component replacements at Bohunice 3-4 and Mochovce 1-4",
+   "language": "sk",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/857037-2026/pdf",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "SK"
+   ],
+   "importance": 2,
+   "summary_ko": "슬로벤스케 엘렉트라르네(Slovenské elektrárne)가 보후니체 3·4호기(EBO 3,4)와 모호브체 1~4호기(EMO 1,2,3,4)의 전기 기기 및 계측제어계통(SKR) 동등교체를 위한 표준설계도서와 실시설계도서 작성 용역을 기본협약으로 공고했다. 추정금액은 105만 유로이며, 계약기간 중 발주처의 운전·투자·보수 필요에 따라 부분 발주(čiastkové objednávky)로 수시 수행하고 설계계획과 운전 현장 요구에 따라 개별 과업을 부여한다. 접수 마감은 2027년 1월 29일 14시(중앙유럽시간)다.",
+   "summary_en": "Slovenske elektrarne has tendered a framework agreement for preparing type and detailed design documentation for equivalent replacements of electrical components and instrumentation and control systems at Bohunice units 3 and 4 and Mochovce units 1 to 4. The estimated value is EUR 1.05 million. Work will be ordered incrementally through partial orders as the operator's operational, investment and refurbishment needs arise, with individual tasks assigned according to the design plan and requirements arising at the plants. Tenders are due by 14:00 Central European Time on 29 January 2027.",
+   "sales_note": "가동 중 VVER 설비의 '동등교체 설계'를 단건 발주가 아니라 다년 기본협약으로 묶는 방식이 또 확인됐다 — 개보수·계속운전 시장에서는 기기 공급보다 설계도서 작성 권한을 선점한 설계사가 후속 교체물량을 계속 받는 구조가 되므로, 유럽 개보수 시장 진입 시 기자재 단품 입찰보다 설계 기본협약 등재를 먼저 노리는 편이 유효하다. 금액은 작지만 6개 호기의 교체 설계를 묶는 창구라는 점에서 영향 범위가 금액보다 크다.",
+   "sales_note_en": "Another confirmation that owners are bundling equivalent-replacement design for operating VVER plant into multi-year frameworks rather than one-off awards. In the refurbishment and long-term-operation market this means the design house that secures the documentation role keeps receiving the follow-on replacement volume, so entering the European refurbishment market is better approached by getting onto design frameworks than by bidding single equipment packages. The value is small, but the reach is larger than the value: it is the single channel for replacement design across six units.",
+   "id": "2026-12-10-05"
+  },
+  {
+   "title": "France – Health and safety consultancy services – PIAT24-230 Accord-Cadre de prestations Coordonnateur Sécurité et Protection de la Santé (CSPS) et Assistance Technique Préventeur pour les sites EPR2 BDM2 et BDR1",
+   "title_ko": "프랑스 EDF, EPR2 부지(BDM2·BDR1) 안전보건조정자(CSPS)·예방 기술지원 기본협약 5,940만 유로 낙찰 — 아파브(APAVE)에 12월 4일 체결, 공표 로트는 뷔제 부지",
+   "title_en": "EDF awards a EUR59.4 million health-and-safety coordination framework for its EPR2 sites to APAVE",
+   "language": "fr",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/856179-2026/pdf",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "FR"
+   ],
+   "importance": 2,
+   "summary_ko": "EDF가 EPR2 사업의 BDM2·BDR1 부지를 대상으로 하는 안전보건조정자(CSPS, Coordonnateur Sécurité et Protection de la Santé) 용역과 예방 기술지원(Assistance Technique Préventeur) 기본협약(사업번호 PIAT24-230)을 아파브 인프라스트럭처·콩스트뤽시옹 프랑스(APAVE Infrastructures et Construction France)에 부여했다. 계약 총액은 5,940만 유로이고 계약체결일은 2026년 12월 4일이며, 공고에 실린 로트는 뷔제(Bugey) 부지를 대상으로 하는 지역 로트다.",
+   "summary_en": "EDF has awarded a framework agreement (reference PIAT24-230) for health and safety coordination services and technical prevention assistance covering its EPR2 sites BDM2 and BDR1 to APAVE Infrastructures et Construction France. The total value is EUR 59.4 million and the contract was concluded on 4 December 2026. The lot published in the notice is a geographic lot covering the Bugey site.",
+   "sales_note": "EPR2 2단계 부지 확정(12월 8일) 직후에 1단계 부지의 건설안전 관리 체계가 6천만 유로급 기본협약으로 묶여 나왔다 — 본공사 발주 이전에 안전·보건 조정, 측량, 인허가 지원 같은 '발주처 지원 용역'이 먼저 대형 기본협약으로 자리를 잡는 순서를 보여준다. 두코바니 신규 시공 입찰(2027년 1월 사전설명회·4월 공고)에서도 같은 순서를 전제로, 시공 입찰보다 앞서 열리는 발주처 지원 용역 창구를 별도로 확인해 둘 필요가 있다.",
+   "sales_note_en": "Days after France confirmed the second EPR2 phase on 8 December, construction health-and-safety management for the first-phase sites has been locked into a framework worth around EUR 60 million. It illustrates the sequence: owner's-support services such as safety coordination, survey and permitting assistance are consolidated into large frameworks before the main works are tendered. The same sequence should be assumed for the Dukovany construction re-tender, with its pre-bid briefing in January 2027 and notice in April, which argues for separately identifying the owner's-support service channels that open ahead of the construction tender.",
+   "id": "2026-12-10-06"
+  },
+  {
+   "title": "Thorizon enlists Optimex to develop pump for demo MSR",
+   "title_ko": "네덜란드 토리존, 프랑스 옵티멕스와 용융염로 실증기 'Pioneer' 1차 펌프 개발 MOU — 무누설 캔드모터펌프로 연료염 순환, 페턴 착공 2028년 목표",
+   "title_en": "Thorizon signs an MoU with France's Optimex to develop the primary pump for its Pioneer molten salt demonstrator",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/thorizon-enlists-optimex-to-develop-pump-for-demo-msr",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "NL",
+    "FR"
+   ],
+   "importance": 2,
+   "summary_ko": "네덜란드·프랑스 용융염로 개발사 토리존(NRG 스핀오프)이 12월 8일 프랑스 리옹 근교의 무누설(seal-less) 캔드모터펌프 제조사 옵티멕스(Optimex)와 양해각서를 체결했다. 양사는 옵티멕스의 캔드모터펌프 기술로 실증기 'Pioneer'의 연료염을 순환시킬 수 있는지 평가하고, 고온·누설차단·원자력안전 요건을 정의한 뒤 펌프 인증 경로를 설정한다. Pioneer는 전력 생산 없이 노심을 검증하는 비상업용 축소 실증기로 페턴(Petten) 착공은 2028년 예정이며, 상용기 Thorizon One(열출력 250MWt·전기출력 100MWe)은 2034년 완공이 목표다. 옵티멕스는 1998년 설립돼 2002년부터 원자력 분야에 공급해 왔고 최고 450℃ 용융염용 캔드모터펌프를 공급한 실적이 있다.",
+   "summary_en": "Dutch-French molten salt reactor developer Thorizon, an NRG spin-off, signed a memorandum of understanding on 8 December with Optimex, a manufacturer of seal-less canned motor pumps based near Lyon. The two will assess whether Optimex's canned motor pump technology can circulate the fuel salt in Pioneer, define requirements for high temperature, leak tightness and nuclear safety, and set a route to qualifying the pump. Pioneer is a smaller, non-commercial demonstrator intended to validate the reactor core without producing electricity; construction at Petten is expected to begin in 2028. The commercial Thorizon One, rated 250 MWt and 100 MWe, is targeted for completion by 2034. Optimex was founded in 1998, has supplied the nuclear sector since 2002 and has delivered a canned motor pump for molten salt service at temperatures up to 450C.",
+   "sales_note": "선진로 개발사가 노심 설계보다 먼저 '부품 인증 경로'를 기존 원자력 공급사와 묶기 시작했다는 신호다 — 용융염·고온 환경에서는 밸브·펌프 같은 기계기기의 인증이 공정 리스크의 핵심이므로, 개발사-기자재사 MOU는 향후 공급망 진입 창구가 어디서 열리는지를 미리 보여준다. 국내 주기기·기계기기 업체가 선진로 공급망에 들어가려면 노형 선정 이전 단계인 '요건 정의·인증 경로 설정' 국면에 붙는 것이 유효하다는 점을 뒷받침한다.",
+   "sales_note_en": "A signal that advanced reactor developers are tying up component qualification routes with established nuclear suppliers before the core design is finalised. In molten salt and high-temperature service, qualifying mechanical equipment such as valves and pumps is the core schedule risk, so developer-supplier MoUs show in advance where supply-chain entry points will open. It supports the view that Korean primary-equipment and mechanical suppliers aiming at advanced reactor supply chains should attach themselves at the requirement-definition and qualification-route stage, before technology selection.",
+   "id": "2026-12-10-07"
+  },
+  {
+   "title": "From Theoretical to Physical: SMR Nuclear Startup Applied Atomics Setting HQ in New Orleans",
+   "title_ko": "美 어플라이드 애토믹스, 뉴올리언스에 820만 달러 본사·기술운영센터 개소 — BWXT mPower 미국 독점 실시권으로 1~100MW SMR 추진, NRC 설계인증 재개 협의",
+   "title_en": "SMR startup Applied Atomics opens an USD8.2 million headquarters in New Orleans, built on a BWXT mPower licence",
+   "language": "en",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/from-theoretical-to-physical-smr-nuclear-startup-applied-atomics-setting-hq-in-new-orleans/",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "어플라이드 애토믹스가 뉴올리언스 바이워터 지구에 820만 달러를 들인 글로벌 본사 겸 기술운영센터를 열었고, 본사 인력을 40명 이상까지 늘릴 수 있다고 밝혔다. 회사는 상업·산업 수요처를 대상으로 1~100MW급 SMR을 개발·건설·운영하겠다는 구상이며, 지난 6월 BWX테크놀로지스(BWXT)와 육상 사업용 mPower 원자로의 미국 독점 실시계약을 체결했고 중단됐던 mPower 설계인증 작업을 재개하기 위해 미 원자력규제위원회(NRC)와 협의 중이다. 2026년 초 프리시드 단계에서 벗어나며 830만 달러 이상을 조달했고 투자자는 Transition·Morpheus·Alpaca VC다. 약 2개월 전에는 위스콘신주 제노아 부지의 SMR 검토를 위해 데어리랜드 파워 코퍼러티브와 의향서(LOI)를 맺었다.",
+   "summary_en": "Applied Atomics has opened an USD 8.2 million global headquarters and technical operations centre in the Bywater neighbourhood of New Orleans and says it may hire more than 40 staff there. The company intends to develop, build and operate small modular reactors of 1 to 100 MW for commercial and industrial customers. In June it signed an exclusive US licensing agreement with BWX Technologies covering the BWXT mPower reactor for land-based projects, and it is engaging the Nuclear Regulatory Commission to resume the dormant mPower design certification work. It emerged from pre-seed stealth in early 2026 having raised more than USD 8.3 million from Transition, Morpheus and Alpaca VC, and about two months ago signed a letter of intent with Dairyland Power Cooperative to evaluate an SMR at its Genoa, Wisconsin site.",
+   "sales_note": "중단된 설계인증을 되살려 쓰는 방식이 신규 SMR 진입의 현실적 경로로 자리잡고 있다 — 설계를 새로 올리는 대신 기존 인증 이력을 승계하면 인허가 기간이 줄어들기 때문이다. 다만 조달 규모가 수천만 달러급이고 아직 LOI 단계여서 영업 대상으로는 이르며, BWXT가 mPower 실시권을 외부에 넘긴 것이 BWXT 자신의 사업 우선순위 변화를 뜻하는지가 더 중요한 관전 지점이다.",
+   "sales_note_en": "Reviving a dormant design certification is becoming a practical route into the SMR market, because inheriting an existing licensing record is faster than putting a new design through from scratch. The company is still at letter-of-intent stage with funding in the tens of millions of dollars, so it is too early as a sales target; the more significant question is whether BWXT licensing out mPower signals a shift in BWXT's own priorities.",
+   "id": "2026-12-10-08"
+  },
+  {
+   "title": "Czechia – Electricity distribution and control apparatus – 8750 - SKŘE-ED - výměna instrumentace + 8553 - Rekonstrukce elektrických ochran RNVS",
+   "title_ko": "체코 ČEZ, 계측 교체(8750)와 전기보호계전기 재구축(8553) 2개 사업 묶음 설계+시공 일괄을 I&C 에네르고에 2억 750만 코루나로 낙찰 — 11월 19일 체결",
+   "title_en": "CEZ awards a bundled design-and-build contract for instrumentation replacement and electrical protection reconstruction to I&C Energo for CZK207.5 million",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/856843-2026/pdf",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "ČEZ가 설계도서 작성과 기계·설비 일괄공급(vyšší kompletovaná dodávka) 방식의 시공, 그에 따라 필요한 기존 설비·구조물·계통 개조까지를 묶은 계약을 I&C 에네르고(I&C Energo a.s.)에 2억 750만 코루나로 부여했다. 계약은 두 개 지명사업으로 구성되며 8750은 SKŘE-ED 계통을 수명주기상 활성 단계의 새 계통으로 교체해 예비품 1:1 조달이 보장되도록 하는 것이고, 8553은 RNVS 전기보호계전기 재구축이다. 계약체결일은 2026년 11월 19일이다.",
+   "summary_en": "CEZ has awarded I&C Energo a.s. a CZK 207.5 million contract covering design documentation and execution as a single packaged supply of machinery and equipment, including all consequential modifications to affected equipment, structures and systems, with testing and commissioning. The contract comprises two designated projects: 8750 replaces the SKRE-ED system with a new system in an active lifecycle phase so that one-for-one spare parts remain available, and 8553 reconstructs the RNVS electrical protection relays. The contract was concluded on 19 November 2026.",
+   "sales_note": "체코에서 '설계+일괄공급+연쇄 개조'를 한 계약자에게 묶는 발주가 또 확인됐고 수주사는 현지 계측제어 전문사다 — 두코바니 신규 시공 입찰에서 체코 현지기업 활용이 평가요소가 되는 상황이므로, 이런 반복 수주사가 현지 협력 대상 후보군에 어떻게 들어오는지 파악해 둘 가치가 있다.",
+   "sales_note_en": "Another Czech award bundling design, packaged supply and consequential modifications into one contract, won by a local I&C specialist. With use of Czech local firms becoming a scoring factor in the Dukovany construction re-tender, it is worth mapping how such repeat winners fit into the pool of candidate local partners.",
+   "id": "2026-12-10-09"
+  },
+  {
+   "title": "Qualification testing advances NEA fuel melting project",
+   "title_ko": "OECD NEA 'P2M' 연료용융 시험 2차 자격시험 완료 — 벨기에 BR2에서 계측 연료봉 재조사, 연료 내부 1,000℃ 기록·누설 없음, 본시험 2028~2029년",
+   "title_en": "Second qualification irradiation clears the way for the OECD NEA's fuel melting tests",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-09/article-8649/qualification-testing-advances-nea-fuel-melting-project/",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "INT",
+    "BE",
+    "FR"
+   ],
+   "importance": 1,
+   "summary_ko": "OECD 원자력기구(NEA)가 조사시험 2차 기본틀(FIDES-II)로 운영하는 'Power to Melt and Maneuverability(P2M)' 사업에서 두 번째 자격시험 P2M-Q1을 마쳤다. 계측 연료봉(rodlet)을 벨기에 BR2 원자로에서 재조사한 시험으로, 연료봉은 끝까지 누설 없이 유지됐고 연료 내부 열전대가 작동해 최고 1,000℃를 기록했으며 장전 중 압력센서 케이블 1개가 손상됐다. 재조사 중 평균 선출력은 기저조사 종료 시 약 120W/cm에서 약 180W/cm로 올랐고 국부 최대는 약 210~250W/cm였다. 2025년에는 모의 연료봉 조사시험을 했고, 후속으로 SCK CEN과 프랑스 CEA가 고연소도 이산화우라늄 연료의 핵분열 기체 방출을 중심으로 조사후시험(PIE)을 수행한다. 목표인 부분 연료용융 조건까지 올리는 본시험은 케이블 고정·장전 절차 개선을 반영해 2028년과 2029년에 예정됐다. 참여기관은 SCK CEN·EDF·CEA와 사업을 주도하는 NEA다.",
+   "summary_en": "The OECD Nuclear Energy Agency has completed P2M-Q1, the second qualification experiment in its Power to Melt and Maneuverability project, run under the Second Framework for Irradiation Experiments. An instrumented fuel rodlet was re-irradiated in Belgian Reactor 2; it remained leaktight throughout, its in-fuel thermocouple worked and recorded temperatures up to 1,000C, and one pressure sensor cable failed during loading. Average linear heat rate during re-irradiation rose from about 120 W/cm at the end of base irradiation to about 180 W/cm, with a maximum local rate of about 210 to 250 W/cm. A dummy rod irradiation was carried out in 2025. SCK CEN and France's CEA will now perform post-irradiation examination focused on fission gas release in high-burnup uranium dioxide fuel. The melting tests themselves, which aim to reach partial fuel melting conditions during slow, long-duration, high-power transients, are planned for 2028 and 2029 with improved cable attachment and loading procedures. Participants are SCK CEN, EDF, CEA and the NEA, which leads the project.",
+   "sales_note": "",
+   "id": "2026-12-10-10"
+  },
+  {
+   "title": "Shaft & Silo Excavation Waste Management Plan",
+   "title_ko": "영국 NRS 둔레이, 수직구·사일로 굴착 폐기물관리계획 용역을 사이클라이프 UK에 낙찰 — 기술·사업용역 마켓플레이스 경쟁 경유, 계약금액 미공표",
+   "title_en": "Nuclear Restoration Services awards the Dounreay shaft and silo excavation waste management plan to Cyclife UK",
+   "language": "en",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07ce97",
+   "published": "2026-12-09",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "영국 원자력복원서비스(Nuclear Restoration Services) 둔레이가 '수직구·사일로 굴착 폐기물관리계획(Shaft & Silo Excavation Waste Management Plan)' 용역을 사이클라이프 UK(Cyclife UK)에 부여했다. 기술·사업용역 마켓플레이스(Business & Technical Services Marketplace)를 통한 경쟁 결과이며, 공고에 계약금액은 공표되지 않았다.",
+   "summary_en": "Nuclear Restoration Services Dounreay has awarded the Shaft and Silo Excavation Waste Management Plan to Cyclife UK, following a competition through its Business and Technical Services Marketplace. The notice publishes no contract value.",
+   "sales_note": "영국 해체 발주처가 본공사 전 단계의 폐기물관리계획 수립을 기존 마켓플레이스 등재 공급사 경쟁으로 처리하는 방식이 확인됐다 — 둔레이 수직구·사일로는 인출암(SWORD)·공정셀 등 설비 발주가 이어지는 사업이므로, 영국 해체 시장은 개별 공고 대응보다 프레임워크·마켓플레이스 등재가 선행조건이라는 점을 다시 보여준다.",
+   "sales_note_en": "Confirmation that UK decommissioning owners handle pre-works waste management planning as a competition among suppliers already on their marketplace. Since the Dounreay shaft and silo programme continues into equipment procurements such as the silo retrieval arm and process cells, it is a further reminder that in the UK decommissioning market, getting onto frameworks and marketplaces is the precondition rather than responding to individual notices.",
+   "id": "2026-12-10-11"
+  },
+  {
+   "title": "대한경제(2026.12.08.)의 보도와 관련한 설명자료",
+   "title_ko": "한수원, 두코바니 신규 시공사는 '원전 시공실적+통합 공사관리 역량' 보유사 대상 입찰로 선정 — 시공 분할은 불가, 체코 현지기업 활용계획을 배점에 반영·대우건설 선투입비는 실적 검증 후 정산",
+   "title_en": "KHNP sets out the Dukovany construction re-tender: one contractor, Czech local-content plans scored, Daewoo's pre-contract costs to be settled after verification",
+   "language": "ko",
+   "source": "한국수력원자력",
+   "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78207",
+   "published": "2026-12-09",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR",
+    "CZ"
+   ],
+   "importance": 3,
+   "summary_ko": "한수원이 대한경제 12월 8일 보도(체코 건설협회장의 '현지화 60% 달성에는 시공 참여가 필수', '체코 업체가 관리주체로 참여하기를 원한다', '대우건설을 믿고 선투입한 비용은 누가 부담하나' 발언)에 대한 설명자료를 냈다. 한수원은 ① 현지화 목표는 변함이 없으며 증기터빈과 터빈건물 보조기기 일부를 체코 업체 두산스코다파워를 통해 공급한다 ② 시공 역무를 여러 업체로 나누는 것은 공종 간 간섭 조정, 공기 준수, 통합 공정관리 때문에 현실적으로 어렵고, 신규 시공사는 원전 시공실적과 통합 공사관리 역량을 갖춘 업체를 대상으로 한 입찰로 선정하며 체코 현지업체 활용·협력관계 구축 계획을 입찰 평가요소에 반영한다 ③ 대우건설이 시공계약 체결 전 수행한 설계·시공 준비 역무는 실제 실적과 증빙을 검증한 뒤 적정하게 정산하며 현재 실무 협의 중이라고 밝혔다.",
+   "summary_en": "KHNP has issued a clarification responding to a 8 December report in Daehan Economy, which carried the Czech construction association chair's claims that participating in construction is essential to reach the 60% localisation target, that Czech contractors want to take part in Dukovany as a managing party, and that someone must cover the costs Czech firms incurred up front relying on Daewoo E&C. KHNP says, first, that the localisation target is unchanged and that the steam turbine and some turbine-building auxiliary equipment will be supplied through the Czech company Doosan Skoda Power; second, that splitting construction among several contractors is impractical given the need to coordinate interfaces between work areas, hold the schedule and manage an integrated programme, so the new contractor will be selected through a tender open to firms with nuclear construction track record and integrated construction management capability, with plans for using Czech local firms and building partnerships included as a scoring factor; and third, that the design and construction-preparation work Daewoo E&C performed before the construction contract was signed will be settled appropriately once its actual performance and supporting evidence are verified, with working-level talks under way.",
+   "sales_note": "신규 시공 입찰의 두 가지 설계 조건이 발주 주체의 입으로 확정됐다 — 시공 분할 없음(단일 원도급)과 체코 현지기업 활용계획의 배점 반영이다. 전자는 입찰 참가 요건이 '원전 시공실적 + 통합 공사관리 역량'으로 좁혀진다는 뜻이고, 후자는 가격·공기만으로는 변별이 안 되며 현지 협력 구도를 미리 짜 둔 쪽이 유리하다는 뜻이다. 2027년 1월 사전설명회·4월 입찰공고 일정을 전제로, 체코 현지 시공·기자재사와의 협력관계를 공고 이전에 확보해 두는 것이 평가에서 직접 점수가 된다. 대우건설 선투입비가 '실적 검증 후 정산'으로 처리된다는 점은 신규 입찰 참가 시 계약 전 투입 역무의 정산 근거를 어떻게 남겨야 하는지에 대한 선례가 된다.",
+   "sales_note_en": "Two design conditions of the re-tender have now been fixed by the contracting party itself: no split of construction scope, meaning a single main contractor, and Czech local-content plans carrying marks. The first narrows qualification to firms with both a nuclear construction record and integrated construction management capability; the second means price and schedule alone will not separate bidders and that whoever has arranged local partnerships in advance is favoured. Against the published timetable of a pre-bid briefing in January 2027 and a tender notice in April, securing relationships with Czech construction and equipment firms before the notice converts directly into evaluation marks. KHNP's treatment of Daewoo's pre-contract costs - settlement after verification of actual performance and evidence - also sets a precedent for how to document scope performed before contract signature when bidding.",
+   "related": [
+    "https://www.seoul.co.kr/news/newsView.php?id=20261030029003"
+   ],
+   "id": "2026-12-10-12"
+  },
+  {
+   "title": "Construction firms team up for nuclear projects",
+   "title_ko": "현대건설, 美 터너·獨 호흐티프와 글로벌 원전 협력 MOU — 북미·유럽 공동 추진, 비독점·구체 사업 미지정",
+   "title_en": "Hyundai E&C signs a non-exclusive nuclear cooperation MoU with Turner and Hochtief",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/construction-firms-team-up-for-nuclear-projects",
+   "published": "2026-12-09",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR",
+    "US",
+    "DE"
+   ],
+   "importance": 3,
+   "summary_ko": "현대건설이 미국 터너 컨스트럭션(Turner Construction Company)과 독일 호흐티프(Hochtief)와 글로벌 원전 협력 양해각서를 체결했다. 서명은 12월 8일(현지시간) 뉴욕 터너 본사에서 이한우 현대건설 사장, 피터 다보렌 터너 회장, 이반 볼드윈 호흐티프 글로벌 원자력사업 책임자가 참석해 이뤄졌다. MOU는 비독점(non-exclusive)이며 정식 합작법인이 아니라 향후 협력의 틀로, 북미·유럽에서 원전·인프라 사업을 공동 추진하며 합작법인 등 사업수행 방식도 함께 검토한다. 역할은 현대건설이 원전 시공 경험, 호흐티프가 글로벌 인프라·엔지니어링, 터너가 미국 내 대형 복합공사 수행으로 제시됐다. 터너와 호흐티프는 스페인 ACS그룹 계열이며 호흐티프는 올해 롤스로이스 SMR 사업에 참여했다. 구체적 원전 사업이나 노형은 지정되지 않았다.",
+   "summary_en": "Hyundai E&C has signed a memorandum of understanding on global nuclear cooperation with Turner Construction Company of the United States and Germany's Hochtief. It was signed on 8 December local time at Turner's New York headquarters by Hyundai E&C chief executive Lee Han-woo, Turner chairman Peter Davoren and Ivan Baldwin, head of Hochtief's global nuclear business. The MoU is non-exclusive and is a framework for future collaboration rather than a formal joint venture: the three will pursue nuclear and infrastructure projects together in North America and Europe and will also evaluate joint ventures and other delivery approaches. Hyundai E&C brings nuclear construction experience, Hochtief global infrastructure and engineering expertise, and Turner delivery of large complex construction in the United States. Turner and Hochtief both belong to Spain's ACS Group, and Hochtief joined the Rolls-Royce SMR programme earlier this year. No specific nuclear project or reactor design is named.",
+   "sales_note": "국내 시공사가 해외 원전 시장에서 현지 메이저 시공사와 팀을 짜는 방식으로 움직이기 시작했다 — 북미·유럽은 발주처가 현지 시공실적과 현지 인력·장비 동원력을 요구하는 시장이어서, 단독 진출보다 현지사와의 컨소시엄이 자격요건을 메우는 현실적 경로다. 특히 호흐티프가 롤스로이스 SMR에 이미 들어가 있어 ACS 계열이 영국·유럽 SMR과 북미 대형 복합공사를 동시에 깔아 두는 구도가 되며, 두코바니 신규 시공 입찰이 '원전 시공실적+통합 공사관리 역량'으로 자격을 좁힌 상황에서 국내 경쟁사의 자격 보강 움직임으로도 읽어야 한다.",
+   "sales_note_en": "Korean contractors have begun moving into overseas nuclear markets by teaming with incumbent local majors. North America and Europe are markets where owners demand local construction track record and the ability to mobilise local labour and plant, so a consortium with a local firm is the practical way to meet qualification requirements rather than going in alone. Because Hochtief is already inside the Rolls-Royce SMR programme, the ACS group is now positioned across UK and European SMR work and large complex construction in North America at the same time. With the Dukovany construction re-tender narrowing qualification to nuclear construction record plus integrated construction management capability, this should also be read as a domestic competitor strengthening its qualifications.",
+   "related": [
+    "https://www.theguru.co.kr/news/article.html?no=110841"
+   ],
+   "id": "2026-12-10-13"
+  },
+  {
+   "title": "한국수력원자력, ‘체코 원전 사업 팀코리아 CEO 간담회’ 개최",
+   "title_ko": "한수원, 체코 원전 팀코리아 CEO 간담회 개최 — 한전기술·한전KPS·한전원자력연료 등 참여 공공기관 사장단이 두코바니 협력방안 논의",
+   "title_en": "KHNP convenes a Team Korea CEO meeting on the Czech nuclear project",
+   "language": "ko",
+   "source": "한국수력원자력",
+   "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78205",
+   "published": "2026-12-09",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR",
+    "CZ"
+   ],
+   "importance": 2,
+   "summary_ko": "한수원이 12월 8일 방사선보건원에서 '체코 원전 사업 팀코리아 CEO 간담회'를 열었다. 체코 두코바니 원전 사업에 참여하는 공공기관 사장단과 주요 임원이 모여 사업 성공을 위한 의견을 나누고 두코바니 신규 원전 사업 협력방안을 논의했으며, 유기적 협업체계와 긴밀한 소통으로 팀코리아 역량을 결집하고 기관 간 신뢰를 강화해 각 분야 전문성을 사업 품질로 연결하기로 했다. 참여 기관으로 한수원·한국전력기술·한전KPS·한전원자력연료가 명시됐다. 김회천 한수원 사장은 팀코리아의 '원팀 정신'을 바탕으로 긴밀히 소통하고 협력을 강화해 사업이 성공적으로 추진되도록 하겠다고 말했다. 일정·계약구조에 관한 언급은 없다.",
+   "summary_en": "KHNP held a Team Korea CEO meeting on the Czech nuclear project at its Radiation Health Institute on 8 December. Chief executives and senior officers of the public companies taking part in the Dukovany project exchanged views on delivering the project successfully and discussed cooperation arrangements for the new-build, agreeing to consolidate Team Korea's capabilities through an organic collaboration system and close communication, to strengthen trust between the organisations and to translate each field's expertise into project quality. The named participants are KHNP, Korea Electric Power Engineering and Construction, KEPCO KPS and KEPCO Nuclear Fuel. KHNP president Kim Hoe-cheon said the company would communicate closely and strengthen cooperation on the basis of Team Korea's one-team spirit. The release mentions no schedule or contract-structure detail.",
+   "sales_note": "시공계약 협상 결렬 이후 팀코리아의 결속을 공개적으로 재확인하는 성격의 자리이며, 참여 기관으로 발전공기업 계열(한전기술·한전KPS·한전원자력연료)만 명시돼 민간 시공사는 들어가지 않았다 — 신규 시공사 선정 이전 단계라는 점이 그대로 드러난다. 체코 측에 '팀코리아는 흔들리지 않는다'는 신호를 보내는 것이 당면 목적으로 보이므로, 민간 시공사 입장에서는 입찰공고 이전에 팀코리아 체계 안에서 어떤 역무 경계가 그려지는지가 관심사다.",
+   "sales_note_en": "This reads as a public reaffirmation of Team Korea's cohesion after the construction contract talks collapsed, and the named participants are all KEPCO-group public companies - KEPCO E&C, KEPCO KPS and KEPCO Nuclear Fuel - with no private contractor present, which itself shows the project is still ahead of selecting a new construction contractor. The immediate purpose appears to be signalling to the Czech side that Team Korea is intact, so for private contractors the question of interest is what scope boundaries are being drawn inside the Team Korea structure before the tender notice.",
+   "id": "2026-12-10-14"
+  },
+  {
+   "title": "두산에너빌·DL이앤씨, 엑스에너지발 수혜 현실화...美 다우, 텍사스 SMR 투자 결정 검토",
+   "title_en": "Dow to start a preliminary investment decision on the Texas Xe-100 project in late 2027, with Doosan and DL E&C already contracted",
+   "title_ko": "美 다우, 엑스에너지 텍사스 SMR 예비 투자결정 절차를 2027년 하반기 착수 — 시드리프트 Xe-100 4기 320MW, 두산에너빌리티 주기기·DL이앤씨 표준설계 계약 보유",
+   "language": "ko",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=110788",
+   "published": "2026-12-09",
+   "region": "domestic",
+   "category": "smr",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "엑스에너지 최고경영자가 다우(Dow)가 텍사스 SMR 사업의 예비 투자결정 절차를 내년 하반기에 시작할 것이라고 밝혔고, 긍정적 결정이 나오면 몇 달 안에 최종 건설 승인으로 이어질 수 있다고 전했다. 사업은 다우의 텍사스 시드리프트 부지에 Xe-100 80MW 4기(합계 320MW)를 두는 구상으로 2030년 전 착공, 2030년대 초 가동이 목표이며 미 원자력규제위원회 건설허가는 지난달 승인됐다. 국내 기업 중 두산에너빌리티는 2026년 3월 SMR 16기분 주기기 공급 구속력 있는 계약을 체결했고 스웨덴 알레이마(Alleima)와 Xe-100 증기발생기 튜브 공급을 합의해 알레이마가 만든 고온합금 튜브를 두산이 헬리컬 코일로 가공하며 이 코일이 텍사스 사업에 들어간다. DL이앤씨는 2026년 3월 엑스에너지와 SMR 표준설계 계약을 맺었고, 계열사 DL에너지가 개발·투자, DL이앤씨가 EPC, 이후 DL에너지가 운영을 맡는 구도로 시공을 넘어 사업개발까지 확장하려 한다.",
+   "summary_en": "X-energy's chief executive said Dow will begin a preliminary investment decision process for its Texas SMR project in the second half of next year, and that a positive decision could be followed by final construction approval within months. The project would place four 80 MW Xe-100 units, 320 MW in total, at Dow's Seadrift site in Texas, with construction targeted before 2030 and operation in the early 2030s; the US Nuclear Regulatory Commission approved the construction permit last month. Among Korean suppliers, Doosan Enerbility signed a binding contract in March 2026 to supply key equipment for 16 SMRs and has agreed with Sweden's Alleima on Xe-100 steam generator tubes, with Alleima producing the high-temperature alloy tubing that Doosan forms into helical coils for the Texas project. DL E&C signed a standardised SMR design contract with X-energy in March 2026 and intends to move beyond construction into project development, with affiliate DL Energy handling development and investment, DL E&C acting as EPC contractor and DL Energy then operating the plant.",
+   "sales_note": "국내 공급망이 미국 선진로 1호 상업사업의 투자결정 일정에 직접 묶여 있다는 점이 확인됐다 — 두산에너빌리티의 16기분 주기기 계약과 DL이앤씨의 표준설계 계약이 모두 다우의 예비 투자결정(2027년 하반기)과 최종 건설승인에 연동되므로, 이 일정이 미끄러지면 국내 SMR 공급망 실적 확보 시점도 함께 밀린다. 반대로 결정이 나면 'HTGR 주기기 제작 실적'과 '선진로 표준설계 수행 실적'이라는 해외 입찰용 레퍼런스가 생긴다. DL이앤씨가 EPC에서 개발·투자·운영까지 내려가는 구도는 국내 시공사의 해외 원전 사업모델 변화로 함께 봐야 한다.",
+   "sales_note_en": "Korean supply-chain positions are now directly tied to the investment timetable of the first commercial advanced reactor project in the United States. Doosan Enerbility's 16-unit equipment contract and DL E&C's standardised design contract both depend on Dow's preliminary investment decision in the second half of 2027 and the final construction approval that would follow, so a slip in that timetable pushes back when Korean suppliers book this experience. If the decision lands, it creates two references usable in overseas bids: HTGR primary-equipment manufacturing and advanced-reactor standardised design. DL E&C's move from EPC down into development, investment and operation should also be read as a shift in how Korean contractors structure overseas nuclear business.",
+   "id": "2026-12-10-15"
+  },
+  {
+   "title": "한국수력원자력, 신한울 1,2호기 운전지원시스템 구축 완료",
+   "title_ko": "한수원, 신한울 1·2호기 운전기술지침서 운전원지원시스템(TOSS) 구축 완료 — 운전제한조건 미충족 자동 감지·조치사항 제시, 2027년까지 9개 발전소 18기 확대",
+   "title_en": "KHNP completes its technical specifications operator support system at Shin-Hanul 1 and 2",
+   "language": "ko",
+   "source": "한국수력원자력",
+   "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78186",
+   "published": "2026-12-09",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR"
+   ],
+   "importance": 1,
+   "summary_ko": "한수원이 신한울 1·2호기 운전기술지침서 운전원지원시스템(TOSS, Technical specifications Operator Support System) 구축을 마치고 12월 9일 신한울 1호기에서 준공 행사를 열었다. TOSS는 발전소 운전상태를 실시간 감시해 운전제한조건(LCO) 미충족을 자동 감지하고 운전원에게 알려 조치사항을 제시하는 웹 기반 시스템으로, 발전소 업무 시스템과 연계해 필요한 정보를 쉽게 찾게 하고 감시 논리에 더 세분화된 디지털 신호를 써 정확도와 신뢰도를 높였으며 운전원 의견과 선행 호기 경험을 반영한 사용자 기능을 추가했다. 한수원은 2027년까지 9개 발전소 18기에 TOSS 구축을 완료할 계획이다. 구축비용과 정량적 성능지표는 공표되지 않았다.",
+   "summary_en": "KHNP has completed construction of its Technical specifications Operator Support System for Shin-Hanul units 1 and 2 and held a completion event at unit 1 on 9 December. TOSS is a web-based system that monitors plant status in real time, automatically detects when limiting conditions for operation are not met, alerts operators and presents the corrective actions to take. It links to plant work systems so operators can locate the information they need, uses more granular digital signals in its monitoring logic to improve accuracy and reliability, and adds user features drawn from operator feedback and experience at earlier units. KHNP plans to complete TOSS installation at nine stations covering 18 units by 2027. Neither cost nor quantitative performance metrics were published.",
+   "sales_note": "해외 입찰에서 쓸 수 있는 운영 역량 자료가 하나 늘었다 — APR 노형이 수출 노형이라는 점에서 운전제한조건 관리 자동화 실적은 '운영 신뢰도' 항목의 근거가 된다. 다만 발표는 해외 진출 '기대'까지만 밝혔고 실제 계약은 없으므로, 제안서에 쓸 때는 국내 적용 실적(2027년까지 18기)까지만 사실로 쓰는 것이 맞다.",
+   "sales_note_en": "One more operations-capability item usable in overseas bids: since the APR design is the export platform, a record of automating limiting-condition-for-operation management supports claims about operating reliability. The release goes only as far as an expectation of overseas uptake with no actual contract, so when used in a proposal the factual claim should be limited to domestic application - 18 units at nine stations by 2027.",
+   "id": "2026-12-10-16"
+  }
+ ]
+}

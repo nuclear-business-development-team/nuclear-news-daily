@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-10",
+ "run_started": "2026-12-10T08:03:50+09:00",
+ "run_finished": "2026-12-10T08:26:56+09:00",
+ "run_minutes": 23.1,
+ "articles": 16,
+ "by_region": {
+  "overseas": 11,
+  "domestic": 5
+ },
+ "by_importance": {
+  "3": 5,
+  "2": 7,
+  "1": 4
+ },
+ "by_category": {
+  "large": 10,
+  "smr": 4,
+  "fuel": 2
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 23.06,
+  "min": 23.06,
+  "n": 16
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS)",
+  "POWER Magazine (RSS)",
+  "ANS Nuclear Newswire (목록 페이지)",
+  "IAEA Top News (RSS, 기간 내 신규 0건)",
+  "UK DESNZ gov.uk (Atom, 기간 내 신규 0건)",
+  "더구루 (RSS)",
+  "TED 검색 API (발주처명 질의 73건 + FT~ 20개 용어)",
+  "UK Find a Tender (OCDS API, tender·award·planning)",
+  "CanadaBuys (공개 CSV)",
+  "정책브리핑 korea.kr (원전·SMR 키워드)",
+  "한국수력원자력 보도자료 게시판",
+  "아샤르크 알아우사트 (사우디 현지 매체)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — HTTP 200이나 전 항목 2026-06-16자. 3회차 연속 사용 불가"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "301 — 설정 주소가 리다이렉트. thetracker.co.kr(www 없음)로 재수신 성공, sources.yaml 갱신 3회차 연속 필요"
+  },
+  {
+   "name": "TED 공고 본문 (PDF·HTML·XML)",
+   "reason": "HTTP 202 빈 응답 — 4회차 연속. 856795-2026의 마감일시·추정금액 확인 불가"
+  },
+  {
+   "name": "정책브리핑 korea.kr (원자력 키워드)",
+   "reason": "503 — 원전·SMR 키워드로 대체 확인"
+  },
+  {
+   "name": "한국전력 보도·설명자료 게시판",
+   "reason": "기간 내 원자력 항목 없음 (접근 자체는 정상)"
+  }
+ ],
+ "languages": {
+  "en": 9,
+  "sk": 1,
+  "fr": 1,
+  "cs": 1,
+  "ko": 4
+ },
+ "notes": "기사 16건(해외 11·국내 5). 금차 ★★★는 5건으로 reports/docx 에 report.json·docx 를 생성했다. detection_lag 는 게재일 09:00(KST 기준)을 게재 시각으로 간주해 계산했고, 전 기사가 12-09자여서 분포가 좁다. 사우디는 직전 회차 지적사항(§Ⅴ-5, Etimad·SPPC 조회 실패 2회차 연속)에 따라 포털 대신 현지 매체로 경로를 바꿨고 아샤르크 알아우사트에서 웨스팅하우스 이사회 승인 보도를 확인해 경로 변경이 유효했다 — 지적사항 해소. TED 본문 열람 불가가 4회차 연속이어서 벡텔 폴스카 공고(856795-2026)의 마감일시·추정금액을 비워 뒀다(추정하지 않음). NEI 피드는 3회차 연속, 더트래커 주소는 3회차 연속 미해결로 sources.yaml 수정이 필요하다."
+}

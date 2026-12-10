@@ -1,21 +1,8 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
  "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
  "tenders": [
-  {
-   "country": "CZ",
-   "buyer": "ČEZ, a. s.",
-   "title": "체코 ČEZ — 두코바니(EDU)→브르노 열수송 9503 OB05: 탈염수 저장탱크 2기 (실시설계+공급+설치+시운전 일괄)",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
-   "portal": "ted",
-   "notice_no": "777114-2026",
-   "published": "2026-11-09",
-   "deadline": "2026-12-10",
-   "url": "https://ted.europa.eu/en/notice/777114-2026/pdf"
-  },
   {
    "country": "SK",
    "buyer": "Jadrová energetická spoločnosť Slovenska, a. s.",
@@ -240,7 +227,7 @@
   {
    "country": "",
    "buyer": "",
-   "title": "프랑스 EDF — EPR2 1·2호기 부지 팡리(Penly) '롬바르디 MEH' 구역 예방 고고학 발굴 [범위 밖, EPR2 부지 선행역무 일정 신호]",
+   "title": "프랑스 EDF — EPR2 1·2호기 부지 팡리(Penly) '롬바르디 MEH' 구역 예방 고고학 발굴",
    "title_en": "",
    "scope": "",
    "scope_en": "",
@@ -1068,6 +1055,58 @@
    "published": "2026-12-09",
    "deadline": null,
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07ce97"
+  },
+  {
+   "country": "GB",
+   "buyer": "Sellafield Ltd",
+   "title": "영국 셀라필드 — 해체 중준위폐기물용기(DCC) 콘크리트 본체 500개 제작역량 사전시장조사(RFI)",
+   "title_en": "Sellafield Ltd — market engagement on manufacturing capacity for 500 Decommissioning Contact Handleable Intermediate Level Waste Containers",
+   "scope": "2020년대 후반부터 2030년대 초까지 공급할 콘크리트 본체 해체 중준위폐기물용기 약 500개(본체·뚜껑 변형). 제작·용접, 정밀가공, 부품제작, 조립·통합, 검사·시험·품질보증. 추정금액 부가세 별도 2,000만 파운드(포함 2,400만). 회신은 아타미스 C33724.",
+   "scope_en": "About 500 concrete-body decommissioning contact handleable intermediate level waste containers, in box body and box lid variants, for supply from the late 2020s into the early 2030s, covering fabrication and welding, precision machining, component manufacture, assembly and integration, and inspection, testing and quality assurance. Estimated at GBP 20 million excluding VAT, GBP 24 million gross. Responses via Atamis record C33724.",
+   "portal": "uk_fts",
+   "notice_no": "116974-2026",
+   "published": "2026-12-10",
+   "deadline": "2027-01-15",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116974-2026"
+  },
+  {
+   "country": "GB",
+   "buyer": "International Nuclear Services Ltd",
+   "title": "영국 국제원자력서비스(INS) — 필드페어 일회용 라이너 제작·공급 4년",
+   "title_en": "International Nuclear Services Ltd — Fieldfare disposable liners, four-year supply",
+   "scope": "필드페어 일회용 라이너의 제작·검사·시험·문서화·포장·분할납품 4년. 사업계획 기준 3구획 노심형 약 35개와 단일구획 노심형 최대 6개. 추정금액 부가세 별도 50만 파운드(포함 60만).",
+   "scope_en": "Four years of manufacture, inspection, testing, documentation, packing and phased delivery of Fieldfare disposable liners, on a planning assumption of about 35 three chamber core configuration liners and up to six single chamber core configuration liners. Estimated at GBP 500,000 excluding VAT, GBP 600,000 gross.",
+   "portal": "uk_fts",
+   "notice_no": "ocds-h6vhtk-06e23a",
+   "published": "2026-12-10",
+   "deadline": "2027-01-18",
+   "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-06e23a"
+  },
+  {
+   "country": "PL",
+   "buyer": "Polskie Elektrownie Jądrowe Sp. z o.o.",
+   "title": "폴란드 PEJ — 포모제주 시설 인원·자산 경비 및 기술보안 용역",
+   "title_en": "Polskie Elektrownie Jadrowe — physical security and technical protection services, Pomerania",
+   "scope": "그단스크·카르토쉰·호체보 사무소, 기상탑·소다·15kV 변전설비 등 기술시설, 투자 시행구역의 인원·자산 직접 경비와 기술보안.",
+   "scope_en": "Physical security and technical protection of people and assets at offices in Gdansk, Kartoszyno and Choczewo, technical installations including the meteorological mast, sodar and 15 kV transformer stations, and the investment implementation area.",
+   "portal": "ted",
+   "notice_no": "859162-2026",
+   "published": "2026-12-10",
+   "deadline": "2027-01-21",
+   "url": "https://ted.europa.eu/en/notice/859162-2026/pdf"
+  },
+  {
+   "country": "SK",
+   "buyer": "Jadrová a vyraďovacia spoločnosť, a.s. (JAVYS)",
+   "title": "슬로바키아 JAVYS — 공조설비 정비·서비스",
+   "title_en": "JAVYS — air conditioning repair, maintenance and servicing",
+   "scope": "계획정비, 실내·실외 공조기 서비스, 창하형·천장카세트형 팬코일 서비스, 냉매 누설량 측정·점검. 추정금액 44만 5,000유로.",
+   "scope_en": "Planned repairs, servicing of indoor and outdoor air conditioning units, servicing of under-window and ceiling cassette fan coils, and checking of refrigerant leakage measurements. Estimated at EUR 445,000.",
+   "portal": "ted",
+   "notice_no": "859377-2026",
+   "published": "2026-12-10",
+   "deadline": "2026-12-15",
+   "url": "https://ted.europa.eu/en/notice/859377-2026/pdf"
   }
  ]
 }

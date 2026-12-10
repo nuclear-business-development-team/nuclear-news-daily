@@ -1,0 +1,731 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T10:05:00+09:00",
+ "period": {
+  "from": "2026-12-10",
+  "to": "2026-12-11"
+ },
+ "overview_ko": "체코 제1부총리 하블리첵의 방한으로 두코바니가 하루 만에 양쪽에서 숫자로 정리됐다 — 1호기 착공 2029년·완공 2036년, 2기 사업비 지난해 가격 4,070억 코루나, 체코 기업 공급 비중 60%, 그리고 10월 말 결렬된 시공 계약의 신규 시공사 선정 기한은 2027년 7월이다. 하블리첵은 요건을 충족할 업체로 현대건설·삼성물산과 재응모 가능한 대우건설 3곳을 거론하면서도 시간 여유가 크게 줄어 '이미 한계'라고 인정했고, 같은 날 체코 기업 약 10건의 협약으로 두산스코다파워가 터빈·터빈건물을, 슈코다JS가 원자로 주기기·1차계통을 사실상 선점했다. 루마니아에서는 전날 탈락한 뉴스케일이 하청공급자 의무를 모두 이행했다며 반박하고 도이체슈티 부지의 자연재해 적합성과 발주처의 '비표준 상업조건'을 결렬 원인으로 지목했다 — 유럽에서 가장 앞섰던 SMR 사업이 노형이 아니라 위험분담에서 깨졌다는 뜻이다. 그 밖에 카자흐스탄 발하슈는 부지조사 99%를 마쳐 2027년 토목 착공·2029년 최초 콘크리트로 들어가고, 러시아는 3년 우라늄 탐사예산을 9억에서 60억 루블로 올려 2050년까지 매장량 22만 5,000톤 추가를 목표로 걸었으며, 영국 셀라필드는 해체 중준위용기 500개(2,000만 파운드) 시장조사를 새로 내면서 3m³ 용기 14억 파운드 조사의 회신기한을 1월 18일로 2주 연장했다. 영업 관점: 두코바니는 노형이 아니라 시공·BOP 패키지가 열려 있는 사업이고 체코 측이 공급 60%와 주요 기자재를 이미 묶어둔 만큼, 자격요건이 처음 공개되는 입찰 공고문 시점이 실질적 참여 판단 지점이다.",
+ "overview_en": "Havlicek's visit to Seoul put Dukovany into numbers from both sides in a single day: first concrete on unit 1 in 2029, completion in 2036, CZK 407 billion in last year's prices for the two units, 60% Czech content, and a July 2027 deadline for choosing the contractor to replace the consortium whose talks collapsed in late October. The Czech minister named Hyundai E&C, Samsung C&T and a possibly re-bidding Daewoo as the three firms able to qualify while conceding the schedule buffer has shrunk to the edge of what is manageable, and about ten Czech agreements signed the same day effectively locked Doosan Skoda Power into the turbine and turbine hall and Skoda JS into main reactor components and the primary circuit. In Romania, NuScale hit back a day after being dropped from Doicesti, saying it met every subsupplier obligation and blaming natural-hazard site suitability at Doicesti and the client's non-standard commercial requirements - Europe's most advanced SMR project broke on risk-sharing, not on technology. Elsewhere Kazakhstan's Balkhash site surveys are 99% done ahead of civil works in 2027 and first concrete in 2029, Russia raised its three-year uranium exploration budget from RUB 900 million to RUB 6 billion with a target of 225,000 tonnes of added reserves by 2050, and Sellafield opened a new GBP 20 million market exercise for 500 decommissioning waste containers while extending the response deadline on its GBP 1.4 billion 3m3 box exercise by two weeks to 18 January. Sales angle: Dukovany is open at the construction and balance-of-plant level rather than the reactor level, and with the Czech side having already tied up 60% of supply and the main components, the publication of the tender notice, where qualification criteria appear for the first time, is the real decision point on bidding.",
+ "domestic_overview_ko": "산업통상부는 제4차 두코바니 이행점검 협의체에서 공동선언을 내고 2027년 4월 건설허가 신청 일정을 지킬 수 있다고 확인했으며, 협의체를 분기에서 월 1회로 바꿨다 — 한·체코 기업 협약 13건이 체결됐지만 구체 내용이 담긴 것은 의향서 등 5건(예상 규모 약 1조 1,500억 원)이다. 한수원은 같은 날 두코바니 5·6호기 시공사 선정 1차 사전설명회를 열어 삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 6개사에 절차와 입찰·심사 일정을 설명하고 한전기술·두산에너빌리티가 APR1000 설계와 주요 시공범위를 공유했으며, 한전KPS와는 시운전 정비 협력계약을 따로 체결했다. 규제 쪽에서는 원안위가 월성 4호기 임계를 허용(중수 누설 899.94kg 원인 규명, 배관지지대 7,983개 중 529개 형상불일치 조치)하고 경주 표면처분시설 변경허가를 조정 후 의결했으며, 전력수급기본계획 원전 공론화위원회는 12월 11~13일 시민참여단 숙의토론회를 열어 다음 주 권고안을 낸다. 영업 관점: 시공사 선정이 사전설명회 3회를 거치는 구조여서 입찰 공고문 공개까지 수개월이 남았고, 그 사이 국내 원전 적정 비중 권고안이 수출 레퍼런스의 전제를 바꿀 수 있다.",
+ "domestic_overview_en": "The Ministry of Trade, Industry and Energy issued a joint declaration at the fourth Dukovany implementation review council, confirmed the construction licence application can still be filed in April 2027 and moved the council from quarterly to monthly meetings; thirteen Korea-Czech company agreements were signed but only five, including letters of intent, carry concrete content, with an estimated combined value of KRW 1.15 trillion. The same day KHNP held the first pre-bid briefing on the Dukovany 5 and 6 construction re-tender, setting out the process and the bid and review schedule to Samsung C&T, Hyundai E&C, GS E&C, Daewoo E&C, DL E&C and Doosan Enerbility, with KEPCO E&C and Doosan Enerbility sharing the APR1000 design and main construction scope, and separately signed a commissioning and maintenance cooperation contract with KEPCO KPS. On the regulatory side the NSSC cleared Wolsong 4 for criticality, having established the cause of an 899.94 kg heavy water leak and dealt with 529 of 7,983 mismatched pipe supports, and approved with changes a permit amendment for the Gyeongju surface disposal facility, while the nuclear public deliberation committee for the basic electricity plan runs its citizen panel session from 11 to 13 December and reports next week. Sales angle: with contractor selection routed through three pre-bid briefings, the tender notice is still months away, and in the meantime a recommendation on nuclear's appropriate share at home could change the premises of Korea's export reference.",
+ "countries_pulse": [
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "expanding",
+   "signal": "두코바니가 시공사 공백 속에서도 일정은 유지됐다 — 1호기 착공 2029년·완공 2036년, 사업비 4,070억 코루나, 체코 기업 공급 60%, 신규 시공사 선정 기한 2027년 7월이 처음 명시되고 체코 기업 약 10건의 협약으로 터빈·1차계통 패키지가 선점됐다",
+   "signal_en": "Dukovany holds its schedule despite having no construction contractor: first concrete 2029, completion 2036, CZK 407 billion, 60% Czech content, and for the first time a July 2027 deadline to pick the replacement - while about ten Czech agreements locked up the turbine and primary-circuit packages",
+   "article_ids": [
+    "2026-12-11-01",
+    "2026-12-11-19",
+    "2026-12-11-20"
+   ]
+  },
+  {
+   "country": "RO",
+   "name_ko": "루마니아",
+   "name_en": "Romania",
+   "stance": "cautious",
+   "signal": "뉴스케일이 탈락에 반박하며 도이체슈티 부지의 자연재해 적합성이 아직 최종투자결정 조건으로 남아 있었고 발주처가 '비표준 상업조건'을 요구했다고 주장 — 노형 교체 재입찰의 전제 자체가 흔들린다",
+   "signal_en": "NuScale's rebuttal says natural-hazard site suitability at Doicesti was still an open FID condition and that the client demanded non-standard commercial terms, unsettling the premises of the re-run technology selection",
+   "article_ids": [
+    "2026-12-11-03",
+    "2026-12-11-18"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "expanding",
+   "signal": "셀라필드가 해체 중준위용기 500개(2,000만 파운드) 시장조사를 새로 내고 3m³ 용기 14억 파운드 조사 회신기한을 1월 18일로 연장 — '공급사가 제작역량을 신설·확장해야 할 수 있다'는 문구가 두 공고에 연속 등장",
+   "signal_en": "Sellafield opened a new GBP20m exercise for 500 decommissioning waste containers and pushed the GBP1.4bn 3m3 box response deadline to 18 January, using the same line about suppliers possibly having to build or expand manufacturing capacity in both notices",
+   "article_ids": [
+    "2026-12-11-07",
+    "2026-12-11-08",
+    "2026-12-11-12",
+    "2026-12-11-13",
+    "2026-12-11-14"
+   ]
+  },
+  {
+   "country": "KZ",
+   "name_ko": "카자흐스탄",
+   "name_en": "Kazakhstan",
+   "stance": "expanding",
+   "signal": "발하슈 부지조사 현장단계 99% 완료 — 2027년 토목 착공·2029년 1호기 최초 콘크리트, 정부는 카자흐 기업 참여 확대와 2026~2030년 국산화 계획 이행을 압박",
+   "signal_en": "The field stage of Balkhash site surveys is 99% complete ahead of civil works in 2027 and first concrete in 2029, with the government pressing for more Kazakh firms and delivery of the 2026-2030 localisation plan",
+   "article_ids": [
+    "2026-12-11-02"
+   ]
+  },
+  {
+   "country": "FI",
+   "name_ko": "핀란드",
+   "name_en": "Finland",
+   "stance": "steady",
+   "signal": "포르툼 의뢰 연구가 신규 2,400MWe의 연 GDP 약 13억 유로 효과를 제시하며 '국가의 사업위험 분담'을 전제로 걸었다 — 논의가 필요성에서 위험분담 구조로 이동",
+   "signal_en": "A Fortum-commissioned study puts 2,400 MWe of new nuclear at about EUR1.3bn a year in GDP but makes state risk-sharing the precondition, shifting the debate from whether to build to who carries the risk",
+   "article_ids": [
+    "2026-12-11-05"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "뉴클리오가 공론화 결과로 LFR 실증로 부지를 시농에서 노장쉬르센으로 옮겨 MOX 공장과 한 부지에 집약 — 공론화가 민간 선진로 부지를 실제로 바꾼 사례",
+   "signal_en": "Newcleo moved its lead-cooled demonstrator from Chinon to Nogent-sur-Seine after the public debate, co-locating it with its MOX plant - a case of public consultation actually changing a private advanced-reactor site",
+   "article_ids": [
+    "2026-12-11-04"
+   ]
+  },
+  {
+   "country": "RU",
+   "name_ko": "러시아",
+   "name_en": "Russia",
+   "stance": "expanding",
+   "signal": "3년 우라늄 탐사예산을 9억→60억 루블로 올리고 2050년까지 경제성 매장량 22만 5,000톤 추가를 목표로 제시 — 로사톰은 2040년대까지 자국 수십 기 수요와 연결",
+   "signal_en": "Three-year uranium exploration funding rises from RUB900m to RUB6bn with a target of adding 225,000 tonnes of economically viable reserves by 2050, which Rosatom ties to a need for several dozen domestic units by the 2040s",
+   "article_ids": [
+    "2026-12-11-06",
+    "2026-12-11-02"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "NRC가 올해 마지막 2차 계속운전 신청(프레리아일랜드 1·2호기, 2053·2054년까지)을 접수 — 올해 5건 중 3건 심사 중, 2027년 6건 추가 예상으로 심사 적체가 쌓인다",
+   "signal_en": "The NRC received the year's last subsequent renewal application, for Prairie Island 1 and 2 out to 2053 and 2054; three of this year's five are under review and six more are expected in 2027, building a review queue",
+   "article_ids": [
+    "2026-12-11-09",
+    "2026-12-11-25"
+   ]
+  },
+  {
+   "country": "CA",
+   "name_ko": "캐나다",
+   "name_en": "Canada",
+   "stance": "expanding",
+   "signal": "브루스 5호기 연료인출 19.5일로 자체 기록 단축, 4호기 증기발생기·증기드럼 20회 양중 완료 — 130억 캐나다달러 6기 개보수가 공정 기록을 계속 줄이고 있다",
+   "signal_en": "Bruce 5 was defuelled in 19.5 days, beating its own record, and unit 4 finished 20 steam generator and steam drum lifts, as the CAD13bn six-unit refurbishment keeps cutting durations",
+   "article_ids": [
+    "2026-12-11-10"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "PEJ가 루비아토보-코팔리노 수문 모니터링을 낙찰하고 포모제 부지 경비·기술보안을 공고 — EPC 계약이 매듭지어지지 않은 상태에서도 부지 부대역무 발주가 계속된다",
+   "signal_en": "PEJ awarded inland water hydrological monitoring at Lubiatowo-Kopalino and tendered site security for Pomerania, with ancillary site packages still flowing even before the EPC contract closes",
+   "article_ids": [
+    "2026-12-11-15"
+   ]
+  },
+  {
+   "country": "CN",
+   "name_ko": "중국",
+   "name_en": "China",
+   "stance": "expanding",
+   "signal": "창장 4호기 외부돔 12월 1일 완료로 원자로건물 주요구조 마무리, 장저우 4호기는 내부돔과 증기발생기 3기 설치 — 호기별 공정 기록 공표가 수출 논거로 축적된다",
+   "signal_en": "Changjiang 4's outer dome was completed on 1 December, finishing its main nuclear island structures, and Zhangzhou 4 has its inner dome and all three steam generators in, with unit-by-unit milestones accumulating into an export argument",
+   "article_ids": [
+    "2026-12-11-11"
+   ]
+  },
+  {
+   "country": "SK",
+   "name_ko": "슬로바키아",
+   "name_en": "Slovakia",
+   "stance": "steady",
+   "signal": "JAVYS가 공조설비 정비 44만 5,000유로를 접수기한 12월 15일로 공고 — 해체·방폐물 기관의 소액 정비까지 TED로 나가는 패턴 유지",
+   "signal_en": "JAVYS tendered EUR445,000 of air conditioning maintenance with bids due 15 December, keeping to its pattern of routing even small maintenance for decommissioning and waste bodies through TED",
+   "article_ids": [
+    "2026-12-11-17"
+   ]
+  },
+  {
+   "country": "AR",
+   "name_ko": "아르헨티나",
+   "name_en": "Argentina",
+   "stance": "steady",
+   "signal": "코누아르가 한수원 공급업체 등록을 신청해 현장실사를 받았다 — 캔두 계열 연료·부품 역량을 갖춘 중남미 공급원이 한국 조달망에 들어오는 첫 단계",
+   "signal_en": "CONUAR applied to join KHNP's supplier register and hosted an on-site audit, a first step for a Latin American source with Candu-family fuel and component capability to enter Korea's procurement network",
+   "article_ids": [
+    "2026-12-11-24"
+   ]
+  },
+  {
+   "country": "INT",
+   "name_ko": "국제기구·다국가",
+   "name_en": "International",
+   "stance": "steady",
+   "signal": "EU 퓨전포에너지가 원자력 계측제어 설계·통합 용역 1,800만 유로를 프라마톰 스페인법인에 낙찰 — 경쟁사의 I&C 레퍼런스가 핵융합 쪽에서도 쌓인다",
+   "signal_en": "Fusion for Energy awarded EUR18m of nuclear I&C design and integration services to Framatome SLU, adding to a competitor's I&C references on the fusion side as well",
+   "article_ids": [
+    "2026-12-11-16"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-11-01",
+   "title": "Dukovany běží podle plánu, ujistil Havlíček. Češi podepsali nové dohody",
+   "title_ko": "체코 하블리첵 부총리, 서울서 두코바니 일정 재확인 — 1호기 착공 2029년·완공 2036년, 체코 기업 공급 비중 60%, 신규 시공사 선정은 2027년 7월까지",
+   "title_en": "Havlicek says Dukovany is on schedule after Seoul talks: first concrete in 2029, completion 2036, 60% Czech content, new contractor by July 2027",
+   "language": "cs",
+   "source": "oEnergetice.cz (ČTK)",
+   "url": "https://oenergetice.cz/jaderne-elektrarny/dukovany-bezi-podle-planu-ujistil-havlicek-cesi-podepsali-nove-dohody",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ",
+    "KR"
+   ],
+   "importance": 3,
+   "summary_ko": "체코 제1부총리 겸 산업통상부 장관 카렐 하블리첵(Karel Havlíček)이 서울에서 두코바니 신규 호기 준비가 일정대로 진행되고 있으며 한국 정부로부터 공기와 사업비 모두 위험하지 않다는 확인을 받았다고 밝혔다. 1호기는 2029년 착공해 2036년 완공, 2기 사업비는 지난해 가격 기준 4,070억 코루나이며 체코 기업의 공급 비중은 60%다. 10월 말 대우건설·두산에너빌리티 컨소시엄과의 시공 협상이 결렬된 뒤 신규 시공사 선정은 2027년 7월까지 마치기로 했고, 요건을 충족할 수 있는 업체는 현대건설·삼성물산과 재응모가 가능한 대우건설 3곳으로 거론됐다. 같은 날 체코 기업 약 10건의 협약이 체결돼 두산스코다파워가 터빈과 터빈건물 공급사로 확정됐고, 호흐티프는 하이브리드 냉각탑 협력 의향, 슈코다JS는 원자로 주기기·1차계통 기자재 공급 관심(개별 계약은 2029년 말까지 가능), 에네르고프로옉트는 터빈아일랜드 역무 협상(2027년 봄 수천만 유로 규모 후속계약 전망), 시그마·비트코비츠도 양해각서를 맺었다.",
+   "summary_en": "Czech First Deputy Prime Minister and Industry Minister Karel Havlicek said after talks in Seoul that preparation of the new Dukovany units is on schedule and that the Korean government had assured him neither the timeline nor the budget is at risk. First concrete on unit 1 is due in 2029 with completion in 2036, the two reactors are costed at CZK 407 billion in last year's prices, and Czech firms are to supply 60% of the project. After KHNP's construction talks with the Daewoo E&C and Doosan Enerbility consortium ended without agreement in late October, the replacement contractor is to be chosen by July 2027, with Hyundai E&C, Samsung C&T and a possibly re-bidding Daewoo cited as the three firms able to meet the requirements. About ten Czech agreements were signed the same day: Doosan Skoda Power was confirmed as supplier of the turbine and turbine hall, Hochtief agreed an intent to cooperate on hybrid cooling towers, Skoda JS confirmed interest in main reactor components and primary-circuit equipment with separate contracts possible by end-2029, Energoprojekt is negotiating turbine-island work with follow-on contracts worth tens of millions of euros expected in spring 2027, and Sigma and Witkowitz signed memoranda.",
+   "sales_note": "체코 측이 처음으로 신규 시공사 선정 기한(2027년 7월)과 후보 3사를 공개 거론했다. 체코 기업 공급 60%와 두산스코다파워·슈코다JS·에네르고프로옉트의 패키지 선점은 한국 시공사가 들어갈 자리가 주기기·터빈 외 시공·BOP 쪽으로 좁혀진다는 뜻이고, 2029년 착공을 '양보 불가 한계'로 못박은 발언은 입찰 일정이 더 밀리기 어렵다는 신호다.",
+   "sales_note_en": "The Czech side has for the first time put a date on choosing the replacement contractor, July 2027, and named the three firms it believes can qualify. A 60% Czech supply share, with Doosan Skoda Power, Skoda JS and Energoprojekt already holding the turbine and primary-circuit packages, narrows what is left for a Korean contractor towards construction and balance-of-plant scope, and calling a 2029 construction start the non-negotiable limit signals the bid timetable cannot slip much further.",
+   "related": [
+    "https://www.echo24.cz/a/Hishq/zpravy-domov-dukovany-havlicek-khnp-korea-soul-daewoo-doosan-energetika-jadro-elektrarna-vystavba-dodavatele-harmonogram",
+    "https://www.respekt.cz/informacni-servis/priprava-dukovan-bezi-podle-planu-rekl-havlicek-v-soulu-2026-12-10-09-13"
+   ]
+  },
+  {
+   "id": "2026-12-11-02",
+   "title": "Site survey work '99% completed' for Kazakhstan's nuclear plant",
+   "title_ko": "카자흐스탄 발하슈 원전 부지조사 99% 완료 — 2027년 토목 착공·2029년 1호기 최초 콘크리트, 2기 약 144억 달러",
+   "title_en": "Site surveys 99% complete at Kazakhstan's Balkhash plant, with civil works due in 2027",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/site-survey-work-99-completed-for-kazakhstans-nuclear-plant",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "KZ",
+    "RU"
+   ],
+   "importance": 2,
+   "summary_ko": "2025년 8월 시작된 발하슈 원전 부지조사의 현장 단계가 99% 완료됐다 — 토양시료 1,079점과 심도 30~120m 시추를 수행했고 기술문서 작성은 80% 진척이다. 로사톰과 카자흐스탄원자력발전소(Kazakhstan Nuclear Power Plants)는 9월 VVER-1200 2기 EPC 계약을 체결했으며, 조사는 2027년 초 종료, 토목공사는 2027년 착수, 1호기 최초 콘크리트는 2029년으로 예정됐다. 카진포름 보도 기준 2기 사업비는 약 144억 달러에 물리적방호·사회기반시설 약 20억 달러가 더해진다. 올자스 벡테노프 총리는 합의 일정 준수와 카자흐 기업 참여 확대를, 로사톰 리하체프 사장은 2027년 초기 공사 착수를 강조했다.",
+   "summary_en": "The field stage of site surveys for the Balkhash nuclear plant, begun in August 2025, is 99% complete, covering 1,079 soil samples and boreholes 30 to 120 metres deep, with the technical documentation 80% done. Rosatom and Kazakhstan Nuclear Power Plants signed an EPC contract for two VVER-1200 units in September; surveys are to finish in early 2027, civil construction is to begin in 2027 and first concrete on unit 1 is expected in 2029. Kazinform puts the cost of the two units at about USD 14.4 billion, plus some USD 2 billion for physical security systems and social infrastructure. Prime Minister Olzhas Bektenov pressed for the agreed timelines and more Kazakh firms in construction, while Rosatom's Alexey Likhachev stressed starting initial construction in 2027.",
+   "sales_note": "로사톰이 EPC를 쥔 사업이라 직접 진입 여지는 작지만, 카자흐 정부가 '현지 기업 참여 확대'와 2026~2030년 국산화 계획을 공개적으로 압박하는 국면은 기자재·용역 협력 창구가 열리는 구간이다. 인접 부지 2호 사업은 중국핵공업집단이 거론돼 러·중 분할 구도가 굳어지는지 지켜볼 필요가 있다.",
+   "sales_note_en": "With Rosatom holding the EPC, direct entry is limited, but the government's public push for more Kazakh participation and its 2026-2030 localisation plan opens a window for equipment and services partnerships. CNNC is reported as lined up for a second plant on an adjacent site, so it is worth watching whether a Russian-Chinese split hardens.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-03",
+   "title": "NuScale 'remains committed to finding path forward' for Romania SMR project",
+   "title_ko": "[새 사실] 뉴스케일, 도이체슈티 탈락에 반박 — '하청공급자 의무는 모두 이행', 부지 자연재해 적합성과 '비표준 상업조건'을 발주처 책임으로 지목",
+   "title_en": "NuScale pushes back on Romania's decision, blaming unmet FID conditions and 'non-standard' commercial demands",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "RO",
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "누클레아렐렉트리카(SNN)가 도이체슈티 SMR 노형 선정을 되돌린 다음 날, 뉴스케일은 '루마니아와 뉴스케일 모두에 맞는 길을 계속 찾겠다'며 하청공급자로서 계약상 의무를 모두 이행하고 기본설계(FEED)를 완료했다고 반박했다. 회사는 SNN과 로파워(RoPower)가 루마니아 정부가 정한 최종투자결정 조건을 여러 건 충족하지 못했고 그중 하나가 도이체슈티 부지의 자연재해 관련 적합성 문제였다고 지적하면서, 상대가 제시한 '비표준 상업조건'이 적절한 보호 없이 과도한 위험을 전가했다고 주장했다. 사업은 77MWe 모듈 6기·462MWe 규모로 올해 2월 조건부 최종투자결정을 받았고, 미 수출입은행이 2024년 사전용역에 9,800만 달러 대출을 승인했으며 배치 단계용으로 국제개발금융공사 최대 10억 달러·수출입은행 최대 30억 달러의 관심서한이 나와 있었다. SNN은 11월 초 30일 기한을 줬고 뉴스케일의 6개월 연장 요청은 거부됐다.",
+   "summary_en": "A day after Nuclearelectrica reversed the technology choice for the Doicesti SMR, NuScale said it 'remains committed to finding a path forward that works for Romania and for NuScale', insisting it had met every contractual obligation as a subsupplier and completed front-end engineering and design. It blamed SNN and RoPower for failing to satisfy several of the Romanian government's final investment decision conditions, one of them site suitability issues tied to natural hazards at Doicesti, and said the partners' proposed non-standard commercial requirements would have placed substantial risk on NuScale without adequate protection. The project is sized at 462 MWe from six 77 MWe modules and took a conditional FID in February; US Exim approved a USD 98 million loan for pre-project services in 2024, and letters of interest covered up to USD 1 billion from DFC and up to USD 3 billion from Exim for deployment. SNN gave NuScale 30 days at the start of November and rejected its request for a six-month extension.",
+   "sales_note": "유럽에서 가장 앞서 있던 SMR 사업이 노형이 아니라 위험분담 조건에서 깨졌다는 점이 핵심이다. 발주처가 요구한 조건을 벤더가 '비표준'이라 부를 만큼 격차가 컸다는 사실은 SMR 입찰에서 가격보다 보증·책임 범위가 승부처임을 보여주며, 부지 자연재해 적합성이 FID 조건으로 남아 있었다는 점도 유사 사업 제안 시 점검할 항목이다.",
+   "sales_note_en": "What broke Europe's most advanced SMR project was not the technology but the risk-sharing terms. That the vendor called the client's demands non-standard shows how wide the gap was, and in SMR bids guarantees and liability scope now decide the outcome more than price; the unresolved natural-hazard site suitability condition is another item to check when proposing comparable projects.",
+   "related": [
+    "https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/"
+   ]
+  },
+  {
+   "id": "2026-12-11-04",
+   "title": "Newcleo to build both MOX plant and demonstration reactor at Nogent",
+   "title_ko": "뉴클리오, 공론화 결과로 LFR 실증로 부지를 시농에서 노장으로 변경 — MOX 공장과 한 부지에 집약, 2030년대 초 가동 목표",
+   "title_en": "Newcleo moves its lead-cooled demonstrator from Chinon to Nogent, co-locating it with its MOX plant",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/newcleo-to-build-both-mox-plant-and-demonstration-reactor-at-nogent",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "FR",
+    "IT"
+   ],
+   "importance": 2,
+   "summary_ko": "뉴클리오(newcleo)가 납냉각 고속로 실증기 LFR-AS-30을 당초 선정했던 시농(Chinon) 대신 MOX 연료공장 예정지인 노장쉬르센(Nogent-sur-Seine)에 짓기로 했다. 회사는 4월 2일~7월 30일 프랑스 국가공론화위원회(CNDP) 공론화에서 '시농의 잠재적 교란을 제한할 필요'가 제기된 점을 이유로 들었고, 노장 부지는 이미 개발·산업용지로 지정된 40헥타르 이상 연접 부지로 2025년 7월 오브(Aube) 도의회가 MOX 공장용 토지 매각에 합의했다. 이 부지는 뒤에 상용로 LFR-AS-200을 수용할 수 있다. 비핵 선행 시제기는 이탈리아에 건설하고, 첫 원자로는 2030년대 초 프랑스에서 가동, 첫 상용 호기 최종투자결정은 2029년 전후로 예상된다.",
+   "summary_en": "Newcleo will build its LFR-AS-30 lead-cooled fast reactor demonstrator at Nogent-sur-Seine, the site of its planned MOX fuel plant, instead of Chinon as originally chosen. The company cited the French National Commission for Public Debate's process, which ran from 2 April to 30 July and highlighted the need to limit potential disturbances at Chinon; the Nogent site offers a contiguous area of more than 40 hectares already developed and zoned for industrial use, and the Aube department council agreed in July 2025 to sell the land for the MOX plant. The site could later host a commercial LFR-AS-200. A non-nuclear precursor prototype is to be built in Italy, the first reactor is expected to operate in France in the early 2030s, and a final investment decision on the first commercial plant is expected around 2029.",
+   "sales_note": "프랑스에서 공론화 절차가 민간 선진로의 부지를 실제로 바꾼 사례다. 연료공장과 실증로를 한 부지에 묶는 '연료-노형 집약' 모델은 선진로 사업의 부지 확보 논리를 바꿀 수 있어, 유럽 선진로 사업 참여 검토 시 부지 수용성 리스크를 설계 단계 변수로 봐야 한다.",
+   "sales_note_en": "This is a case where a French public debate actually moved a private advanced-reactor site. Co-locating a fuel plant and a demonstrator changes the siting logic for advanced-reactor projects, so site acceptability belongs among the design-stage variables when weighing participation in European advanced-reactor work.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-05",
+   "title": "Study highlights economic benefits of new nuclear in Finland",
+   "title_ko": "핀란드 포르툼 의뢰 연구, 신규 원전 2,400MWe의 경제효과 제시 — 연 GDP 약 13억 유로·일자리 1,800개, '국가가 사업위험을 분담해야'",
+   "title_en": "AFRY study for Fortum puts 2,400 MWe of new Finnish nuclear at EUR1.3bn a year in GDP - and says the state must share the risk",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/study-highlights-economic-benefits-of-new-nuclear-in-finland",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "FI"
+   ],
+   "importance": 2,
+   "summary_ko": "핀란드 국가가 지분 51.26%를 보유한 포르툼(Fortum)의 의뢰로 AFRY 매니지먼트 컨설팅이 수행한 연구는 신규 원전 2,400MWe를 건설하는 경우를 같은 전력수요를 시장기반 재생에너지로 충족하는 경우와 비교해, 연평균 GDP 약 13억 유로 증가, 일자리 약 1,800개, 국가 세수 약 1억 5,000만 유로 증가를 제시했다. 추가 산업투자로 전력수요가 연 최대 19TWh 늘어나는 경우에는 GDP 연 약 18억 유로, 고용 연 약 5,800인년으로 커진다. 주된 비용은 장기 가격보증이며, 추가 산업투자가 없으면 국가는 지원금을 온전히 회수하지 못하지만 투자가 따라오면 국가의 투자 타당성이 플러스로 돌아설 수 있다고 봤다. 포르툼은 현 시장조건에서 '신규 원전 건설은 국가가 사업위험을 분담해야 한다'는 입장을 재확인했다. 앞서 AFRY가 고용경제부에 제출한 보고서는 같은 2,400MWe가 2040~2060년 평균 전력가격을 MWh당 약 5~7유로 낮추고, 대형 원전의 경우 연간 차액계약 비용 3억 3,000만~8억 2,000만 유로와 약 110억 유로의 대출보증이 필요하다고 추정했다.",
+   "summary_en": "A study by AFRY Management Consulting for Fortum, 51.26% state-owned, compares building 2,400 MWe of new nuclear with meeting the same demand through market-based renewables and finds an average annual GDP gain of about EUR 1.3 billion, some 1,800 extra jobs and about EUR 150 million more in state tax revenue. If additional industrial investment lifts electricity demand by up to 19 TWh a year, the gains rise to about EUR 1.8 billion of GDP and some 5,800 person-years of employment annually. The main cost is a long-term price guarantee: without the extra industrial investment the state would not fully recover its support, but with it the state's investment case could turn positive. Fortum restated that under current market conditions building new nuclear requires the state to share project risks. An earlier AFRY report for the Ministry of Economic Affairs and Employment estimated the same 2,400 MWe would cut average power prices by about EUR 5-7/MWh in 2040-2060 and would need annual contract-for-difference costs of EUR 330-820 million and loan guarantees of around EUR 11 billion for a conventional large-scale project.",
+   "sales_note": "핀란드는 아직 노형·발주 방식이 정해지지 않은 시장이고, 논의의 축이 '원전이 필요한가'에서 '국가가 위험을 얼마나 분담하나'로 넘어갔다. 차액계약·대출보증 규모가 공론장에 숫자로 올라온 만큼, 수출금융과 가격보증 구조를 함께 제시하는 제안이 유리해지는 국면이다.",
+   "sales_note_en": "Finland has not yet settled on a technology or a procurement route, and the debate has shifted from whether to build to how much risk the state will carry. With contract-for-difference costs and loan guarantees now public numbers, offers that come packaged with export finance and a price-guarantee structure gain ground.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-06",
+   "title": "Russia outlines expanded uranium exploration plans",
+   "title_ko": "러시아, 우라늄 탐사 확대 계획 공표 — 2050년까지 경제성 확보 매장량 22만 5,000톤 추가, 3년 탐사예산 9억→60억 루블",
+   "title_en": "Russia sets out an expanded uranium exploration programme, targeting 225,000 tonnes of new reserves by 2050",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/russia-outlines-expanded-uranium-exploration-plans",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "RU"
+   ],
+   "importance": 2,
+   "summary_ko": "천연자원부 장관 알렉산드르 코즐로프가 푸틴 대통령 면담 후 우라늄 탐사 확대 계획을 공개했다. 천연자원부·로사톰·로사톰 광업부문 네드라(Nedra)가 함께 수립한 계획은 현재 약 65만 톤 기반 위에 2050년까지 경제성 있는 우라늄 매장량 22만 5,000톤을 상업광구에 추가하고, 2100년까지 채굴 가능한 매장량을 확인하는 것을 목표로 한다. 탐사 대상 403곳이 기존 광산 인근에 있어 자바이칼·부랴티야·쿠르간에서 7,000개 넘는 일자리를 지킬 수 있다고 코즐로프는 밝혔다. 부처의 3년간 우라늄 탐사 예산은 9억 루블에서 60억 루블(약 1,100만→7,300만 달러)로 늘었다. 전략에는 해외 광산사업, 재활용 물질 회수 우라늄, 핵연료주기 완성도 포함되며, 로사톰 리하체프 사장은 2040년대까지 러시아 내 수십 기 원자로가 필요하다는 전망과 연결해 이 계획을 설명했다.",
+   "summary_en": "Natural Resources Minister Alexander Kozlov set out an expanded uranium exploration programme after meeting President Putin. Drawn up by the ministry, Rosatom and Rosatom's Nedra mining division, it aims to add 225,000 tonnes of economically viable uranium to commercial deposits by 2050 on top of a base of about 650,000 tonnes, and to identify reserves exploitable to 2100. Kozlov said 403 of the exploration sites lie near existing mines and would preserve more than 7,000 jobs in Transbaikalia, Buryatia and Kurgan. The ministry's three-year uranium exploration funding rose from RUB 900 million to RUB 6 billion, about USD 11 million to USD 73 million. The strategy also covers international mining projects, uranium recovered from recycled materials and closing the fuel cycle, and Rosatom Director General Alexey Likhachev linked it to a need for several dozen nuclear units in Russia by the 2040s.",
+   "sales_note": "우라늄 장기계약가가 100달러선을 노리는 국면에서 러시아가 자국 탐사를 6배 넘게 늘리는 것은 공급을 늘리기보다 자국·수출사업용 연료를 묶어두려는 움직임으로 읽힌다. 러시아 외 공급원 확보가 중요한 발주처에 서방 연료주기와 묶은 제안을 내는 쪽이 유리하다.",
+   "sales_note_en": "With long-term uranium contract prices pressing towards USD 100, Russia multiplying its domestic exploration budget sixfold reads less as adding supply than as locking in fuel for its own fleet and export projects. For clients that need non-Russian supply, offers bundled with a Western fuel cycle gain an edge.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-07",
+   "title": "Market Development for Decommissioning Contact Handleable Intermediate Level Waste Containers",
+   "title_ko": "영국 셀라필드, 해체 중준위폐기물용기(DCC) 500개 제작역량 사전시장조사 — 2,000만 파운드(부가세 포함 2,400만), 회신기한 2027년 1월 15일",
+   "title_en": "Sellafield opens a GBP20m RFI for 500 decommissioning intermediate level waste containers, responses due 15 January 2027",
+   "language": "en",
+   "source": "UK Find a Tender (116974-2026)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116974-2026",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 2,
+   "summary_ko": "셀라필드가 2020년대 후반부터 2030년대 초까지 공급할 콘크리트 본체 해체 중준위폐기물용기(DCC) 500개의 제작역량·시장개발 사전시장조사(RFI)를 공고했다. 추정금액은 부가세 별도 2,000만 파운드(포함 2,400만)이고, 대상은 DCC 본체(box bodies)와 뚜껑(box lids) 등 복수 변형이며 제작 범위에는 제작·용접, 정밀가공, 부품제작, 조립·통합, 검사·시험·품질보증이 들어간다. 공고문은 초기 시장분석에서 제작능력·전문역량·인력 가용성의 제약 가능성이 확인됐다고 적고, 계약자가 설비·장비·기술·인력 투자로 제작역량을 신설하거나 확장해야 할 수 있다고 명시했다. 질의 항목은 현재 제작역량과 여유, 투자·전략적 제휴를 통한 증설 가능성, 동원 요건·인력·리드타임, 대안적 계약·이행 모델의 타당성, 시장 진입장벽과 장기 공급 지속가능성이며 회신은 아타미스(Atamis) C33724로 2027년 1월 15일까지다.",
+   "summary_en": "Sellafield has published a market engagement notice seeking information on manufacturing capacity for 500 concrete-body Decommissioning Contact Handleable Intermediate Level Waste Containers to be supplied from the late 2020s into the early 2030s, estimated at GBP 20 million excluding VAT or GBP 24 million gross. The requirement covers multiple variants including DCC box bodies and box lids, and manufacturing activities span fabrication and welding, precision machining, component manufacture, assembly and integration, and inspection, testing and quality assurance. The notice states that initial market analysis indicates potential constraints in manufacturing capacity, specialist capability and workforce availability, and that the contract may require suppliers to establish or expand manufacturing capability through investment in facilities, equipment, technology and workforce development. It asks about existing capability and spare capacity, scope to add capacity through investment or strategic partnerships, mobilisation requirements, workforce and lead times, alternative contracting and delivery models, barriers to market entry and long-term supply sustainability, with responses due via Atamis record C33724 by 15 January 2027.",
+   "sales_note": "셀라필드가 3m³ 용기 14억 파운드 조사에 이어 같은 '제작역량 부족' 문구를 두 번째 공고에 그대로 썼다. 영국 방폐물 용기 물량이 한 번의 예외가 아니라 연속된 발주군으로 가는 신호이며, 제작설비 투자를 전제로 한 장기계약 구조라면 한국 기자재 업체의 진입 논리를 세울 수 있는 구간이다.",
+   "sales_note_en": "After the GBP1.4 billion 3m3 box exercise, Sellafield has now used the same manufacturing-shortfall language in a second notice. That points to a continuing series of UK waste container packages rather than a one-off, and a long-term contract premised on investment in manufacturing capacity is the kind of structure where a Korean equipment supplier can build an entry case.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-08",
+   "title": "Future Manufacturing Capacity, Capability and Market Development for 3m³ Major Box Procurement (update)",
+   "title_ko": "[일정 변경] 영국 셀라필드 3m³ 방폐물 용기 14억 파운드 시장조사, 회신기한 2027년 1월 4일 → 1월 18일로 연장",
+   "title_en": "Sellafield extends the response deadline on its GBP1.4bn 3m3 waste box RFI from 4 to 18 January 2027",
+   "language": "en",
+   "source": "UK Find a Tender (117241-2026)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117241-2026",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 2,
+   "summary_ko": "셀라필드가 3m³ 방폐물 용기 7,400~8,500개(부가세 별도 14억 파운드, 포함 16억 8,000만) 조달전략 사전시장조사의 질의서 회신기한을 2027년 1월 4일에서 1월 18일로 연장하는 변경공고를 냈다. 대상 용기에는 매그녹스 스워프 저장사일로(MSSS)용, 파일 연료피복 사일로(PFCS)용, 레거시 폐기물 용기 등 복수 변형이 포함되고, 제작 범위는 제작·용접, 정밀가공, 부품제작, 조립·통합, 검사·시험·품질보증이며 공고문은 계약자가 설비·장비·기술·인력 투자로 제작역량을 신설·확장해야 할 수 있다고 적고 있다. 참여는 임의이며 향후 조달 절차에 대한 약속은 아니라고 명시됐다.",
+   "summary_en": "Sellafield has issued an update extending the questionnaire response deadline on its market engagement for the 3m3 waste box procurement strategy, covering roughly 7,400-8,500 boxes worth GBP 1.4 billion excluding VAT or GBP 1.68 billion gross, from 4 January to 18 January 2027. The box variants include Magnox Swarf Storage Silo, Pile Fuel Cladding Silo and legacy waste containers; manufacturing activities span fabrication and welding, precision machining, component manufacture, assembly and integration, and inspection, testing and quality assurance; and the notice states the contract may require suppliers to establish or expand manufacturing capability through investment in facilities, equipment, technology and workforce development. Participation is voluntary and implies no commitment to a future procurement.",
+   "sales_note": "2주 연장은 회신이 충분히 모이지 않았거나 물량을 감당할 제작사를 더 찾으려는 쪽으로 읽힌다. 어느 쪽이든 아직 들어갈 시간이 남아 있다는 뜻이고, DCC 500개 조사와 합쳐 보면 영국 방폐물 용기 조달은 공급사 부족을 전제로 설계되는 중이다.",
+   "sales_note_en": "A two-week extension reads either as too few responses or as a hunt for more manufacturers able to carry the volume. Either way there is still time to engage, and read together with the 500-unit DCC exercise it shows UK waste container procurement being designed around a shortage of suppliers.",
+   "related": [
+    "https://www.find-tender.service.gov.uk/Notice/117239-2026"
+   ]
+  },
+  {
+   "id": "2026-12-11-09",
+   "title": "NRC receives SLR application for Minnesota's Prairie Island",
+   "title_ko": "미 NRC, 프레리아일랜드 1·2호기 2차 계속운전(SLR) 신청 접수 — 2033·2034년 만료를 2053·2054년까지, 2026년 마지막 신청",
+   "title_en": "NRC receives the year's last subsequent licence renewal application, for Prairie Island 1 and 2",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-10/article-8653/nrc-receives-slr-application-for-minnesotas-prairie-island/",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "US"
+   ],
+   "importance": 1,
+   "summary_ko": "엑셀에너지 자회사 노던스테이츠파워(Northern States Power)가 프레리아일랜드 1·2호기의 운전기간 연장을 NRC에 신청했고, 접수 사실은 12월 8일 연방관보에 공표됐다. 현 운영허가는 각각 2033년과 2034년 만료되며 승인되면 2053년·2054년까지 운전할 수 있다. NRC는 이것이 2026년에 예상했던 마지막 2차 계속운전 신청이라고 밝혔고, 올해 접수한 5건 중 3건이 현재 심사 중이며 2027년에는 6건이 더 접수될 것으로 보고 있다. 신청서는 듀크의 브런즈윅 건과 마찬가지로 완전성 검토를 거친 뒤 심사 등록된다.",
+   "summary_en": "Northern States Power, an Xcel Energy subsidiary, has applied to the NRC to extend operation of Prairie Island units 1 and 2, with notice of receipt published in the Federal Register on 8 December. The current licences expire in 2033 and 2034 and, if approved, would run to 2053 and 2054. The NRC says this was the last subsequent licence renewal application expected in 2026; three of the five it received this year are under review, and it expects another six in 2027. As with Duke's Brunswick application, this one will be checked for completeness before being docketed.",
+   "sales_note": "미국 계속운전 신청이 올해 5건·내년 6건 예상으로 쌓이면서 NRC 심사 적체가 신규 노형 인허가 일정에도 영향을 줄 수 있다. 미 신규 건설 참여를 보는 쪽에서는 규제 처리능력 자체를 일정 리스크로 봐야 한다.",
+   "sales_note_en": "With five applications this year and six expected next, the US subsequent renewal queue could crowd the NRC's review capacity and bleed into new-design licensing schedules. Anyone weighing US new build should treat regulatory throughput itself as a schedule risk.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-10",
+   "title": "New milestones for Bruce 4 and 5 refurbishments",
+   "title_ko": "캐나다 브루스 5호기 연료인출 19.5일로 자체 기록 단축, 4호기는 증기발생기·증기드럼 20회 양중 완료 — 130억 캐나다달러 6기 개보수",
+   "title_en": "Bruce 5 defuelled in 19.5 days, beating its own record, as unit 4 completes 20 steam generator lifts",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/new-milestones-bruce-4-5-refurbnishments",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CA"
+   ],
+   "importance": 1,
+   "summary_ko": "브루스파워는 11월 1일 주기기교체(MCR) 정비에 들어간 브루스 5호기의 연료인출을 19.5일에 마쳐 4호기에서 세운 24일 기록을 단축했다고 밝혔다. 4호기는 증기드럼과 증기발생기를 건물 상부로 들어 올리는 20회 양중 작업을 완료했다. 온타리오 부지 8기 중 6기를 대상으로 하는 130억 캐나다달러(90억 달러) 민간재원 개보수 사업에서 4·5호기는 3·6호기에 이어 세 번째·네 번째 대상이며, 증기발생기·압력관·칼란드리아관·피더관을 교체해 호기당 운전수명을 30~35년 늘린다. 중첩 정비는 2033년까지 이어지고 7호기는 2028년, 8호기는 2030년에 착수하며 사업과 부지 운영은 연 2만 2,000개의 직·간접 일자리와 약 40억 캐나다달러의 경제효과를 뒷받침한다.",
+   "summary_en": "Bruce Power says it defuelled unit 5 in 19.5 days after the reactor went offline on 1 November for its major component replacement outage, beating the 24-day record it set on unit 4. Unit 4 has completed a campaign of 20 lifts of large steam drums and steam generators through the roof. In the CAD 13 billion (USD 9 billion) privately funded programme covering six of the eight Candu units at the Ontario site, units 4 and 5 are the third and fourth to be refurbished after units 3 and 6, with steam generators, pressure tubes, calandria tubes and feeder tubes replaced to add 30 to 35 years to each reactor's life. Overlapping outages run to 2033, with unit 7 starting in 2028 and unit 8 in 2030, and the programme and site operations support 22,000 direct and indirect jobs a year and about CAD 4 billion in annual economic benefit.",
+   "sales_note": "캔두 개보수의 공정 기록이 계속 단축되는 것은 중수로 계속운전 시장에서 캐나다 팀이 쌓는 실적이 공기·비용 근거로 굳어진다는 뜻이다. 루마니아 체르나보다나 월성 계통 개보수 제안에서 비교 기준으로 쓰일 숫자다.",
+   "sales_note_en": "Candu refurbishment durations keep falling, which hardens the Canadian team's record into a schedule and cost benchmark in the heavy-water life-extension market. These are the numbers that will be cited against bids on Cernavoda-type or Wolsong-type refurbishment work.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-11",
+   "title": "China Announces Milestones For Hualong One Nuclear Plant Projects",
+   "title_ko": "중국 화룽원 건설 진척 — 창장 4호기 외부돔 12월 1일 완료(원자로건물 주요구조 완성), 장저우 4호기는 내부돔과 증기발생기 3기 설치",
+   "title_en": "China reports Hualong One progress: Changjiang 4's outer dome complete and Zhangzhou 4's inner dome and three steam generators installed",
+   "language": "en",
+   "source": "NucNet",
+   "url": "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CN"
+   ],
+   "importance": 1,
+   "summary_ko": "중국 내 화룽원(HPR1000) 2개 호기 건설이 진척됐다. 하이난성 창장 부지에서는 12월 1일 4호기 외부돔이 완료돼 원자로건물 주요구조가 마무리됐고, 이는 이후 냉간·온간 기능시험의 기반이 된다. 장저우 4호기는 내부돔과 증기발생기 3기 전량 설치를 마쳤다. (NucNet 본문은 유료이므로 제목과 리드만 사용)",
+   "summary_en": "Construction of two domestic Hualong One units in China has advanced. At the Changjiang site in Hainan province the outer dome of unit 4 was completed on 1 December, finishing the unit's main nuclear island structures and providing the basis for subsequent cold and hot functional testing. At Zhangzhou, unit 4 has had its inner dome and all three steam generators installed. (NucNet's full text is paywalled, so only the headline and lead are used here.)",
+   "sales_note": "중국은 호기별 공정 기록을 계속 공표해 공기 경쟁력을 수출 논거로 쌓고 있다. 사우디 두와이헤인에서 중국핵공업집단이 승인 입찰자였던 만큼, 제3국 입찰에서 '공기 실적' 비교가 들어올 가능성을 전제로 해야 한다.",
+   "sales_note_en": "China keeps publishing unit-by-unit construction milestones, building a schedule-performance case for export. With CNNC among the approved bidders at Saudi Arabia's Duwaiheen, bids in third markets should assume a build-time comparison will be put on the table.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-12",
+   "title": "Inspection & Quality Assurance (update)",
+   "title_ko": "영국 셀라필드 5개 기관 공동 검사·품질보증 5,000만 파운드 조달, 주관기관 표기 변경 — 12월 21일까지 아타미스에 사전 자료 공개",
+   "title_en": "Sellafield amends the lead organisation on its GBP50m five-body inspection and QA procurement",
+   "language": "en",
+   "source": "UK Find a Tender (117235-2026)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117235-2026",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "셀라필드가 주관하는 용접·기계·도장·CE&I 검사와 비파괴검사(NDT) 통합 조달(부가세 별도 5,000만 파운드, 포함 6,000만)의 공고에 적힌 주관 조달기관 표기를 변경하는 수정공고가 나왔다. 참여기관은 셀라필드, 방폐물청(NWS), 원자력복원서비스(NRS-매그녹스·둔레이), 원자력수송서비스(NTS)이고, 셀라필드는 2026년 12월 21일까지 자체 전자조달시스템 아타미스에 참조번호 C33459로 조달요건 사전자료를 공개하며 질의와 RFI 회신은 아타미스 메시지 기능으로 받는다.",
+   "summary_en": "An amendment notice changes the lead procurement organisation stated on Sellafield's collaborative procurement for inspection and quality assurance services covering welding, mechanical, industrial coating and CE&I inspection plus non-destructive testing, worth GBP 50 million excluding VAT or GBP 60 million gross. The participating entities are Sellafield, Nuclear Waste Services, Nuclear Restoration Services at Magnox and Dounreay, and Nuclear Transport Services. Sellafield will publish supporting procurement information on its Atamis e-procurement system under reference C33459 by 21 December 2026, with queries and RFI responses handled through Atamis messaging.",
+   "sales_note": "영국 원자력 기관들이 검사·품질보증을 한 계약으로 묶는 흐름은 계속된다. 등록(아타미스)이 선행조건이고 사전자료 공개가 12월 21일이므로, 영국 공급망 진입을 보는 쪽은 등록 시점을 놓치지 않아야 한다.",
+   "sales_note_en": "UK nuclear bodies keep bundling inspection and quality assurance into single contracts. Registration on Atamis is the gate and the supporting information lands on 21 December, so anyone eyeing the UK supply chain should not miss the registration window.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-13",
+   "title": "Fieldfare Disposable Liners",
+   "title_ko": "영국 국제원자력서비스(INS), 필드페어 일회용 라이너 제작·공급 4년 계약 공고 — 3구획형 약 35개·단일구획형 최대 6개, 50만 파운드, 접수 2027년 1월 18일",
+   "title_en": "International Nuclear Services tenders four years of Fieldfare disposable liners, GBP500,000, bids by 18 January 2027",
+   "language": "en",
+   "source": "UK Find a Tender (ocds-h6vhtk-06e23a)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-06e23a",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "국제원자력서비스(International Nuclear Services)가 필드페어(Fieldfare) 일회용 라이너의 제작·검사·시험·문서화·포장·분할납품을 4년간 수행할 계약을 공고했다. 사업계획 기준 수량은 3구획 노심형(Three Chamber Core Configuration) 약 35개와 단일구획 노심형(Single Chamber Core Configuration) 최대 6개이고, 추정금액은 부가세 별도 50만 파운드(포함 60만), 접수기한은 2027년 1월 18일 14시다.",
+   "summary_en": "International Nuclear Services has tendered a four-year contract for the manufacture, inspection, testing, documentation, packing and phased delivery of Fieldfare disposable liners. The current planning assumption is about 35 Three Chamber Core Configuration liners and up to six Single Chamber Core Configuration liners, estimated at GBP 500,000 excluding VAT or GBP 600,000 gross, with bids due at 14:00 on 18 January 2027.",
+   "sales_note": "금액은 작지만 사용후핵연료 수송 분야의 영국 공급사 자격을 확보하는 입구 성격의 계약이다. 셀라필드·NTS 계열 발주가 같은 등록 체계를 공유하므로 소형 계약으로 실적을 쌓는 경로를 검토할 수 있다.",
+   "sales_note_en": "The value is small but this is an entry-level route to qualifying as a UK supplier in spent fuel transport. Sellafield and NTS awards share the same registration system, so small contracts can serve as a track-record path.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-14",
+   "title": "Silo Waste Skip Tipping Prototype Trials / Provision of Gamma Excavation Monitors",
+   "title_ko": "영국 NRS 둔레이, 사일로 폐기물 스킵 전도 시제시험을 페니엔지니어링에 경쟁 낙찰 — 같은 날 감마 굴착물 측정기 2대 공급과 정화조 정비 수의계약도 공표",
+   "title_en": "NRS Dounreay awards silo waste skip tipping prototype trials to Penny Engineering, with gamma excavation monitors and a septic tank contract the same day",
+   "language": "en",
+   "source": "UK Find a Tender (ocds-h6vhtk-07cf9a)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07cf9a",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "원자력복원서비스(NRS) 둔레이가 사일로 폐기물 스킵 전도(Silo Waste Skip Tipping) 시제시험을 경쟁입찰로 페니엔지니어링(Penny Engineering Limited)에 낙찰했다. 같은 날 포장하지 않은 굴착물(토사·석재)과 분리 콘크리트의 현장 클리어런스용 감마 굴착물 측정기(GEM) 2대 공급 계약, 둔레이 부지 내외 정화조 비움 정비 수의계약(Denholm Environmental)도 공표됐다. 세 건 모두 계약금액은 공표되지 않았다.",
+   "summary_en": "Nuclear Restoration Services at Dounreay has awarded silo waste skip tipping prototype trials to Penny Engineering Limited through a competitive process. Published the same day were a contract for two Gamma Excavation Monitors for in-field clearance of unbagged excavation material, soil and stone, and segregated concrete, and a direct award to Denholm Environmental for emptying septic tanks on and off the Dounreay site. None of the three notices discloses a contract value.",
+   "sales_note": "둔레이 사일로 인출은 사전시장조사 단계의 대형 패키지(공정셀·인출암·진입플랫폼)가 이미 걸려 있는 사업이다. 시제시험 발주가 경쟁으로 나가는 단계라면 본공사 사양이 아직 열려 있다는 뜻이므로 사전시장조사 회신 시점을 함께 봐야 한다.",
+   "sales_note_en": "Dounreay's silo retrievals already have large pre-market packages in play for process cells, retrieval arms and entry platforms. Prototype trials still going out competitively suggests the main works specification is not yet fixed, so the pre-market response windows are worth tracking alongside.",
+   "related": [
+    "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07ceeb"
+   ]
+  },
+  {
+   "id": "2026-12-11-15",
+   "title": "Monitoring hydrologiczny wód śródlądowych w lokalizacji Lubiatowo-Kopalino / Świadczenie usług ochrony osób i mienia (Pomorze)",
+   "title_ko": "폴란드 PEJ, 루비아토보-코팔리노 내륙수 수문 모니터링을 PM에콜로지에 329만 3,940즈워티로 낙찰 — 같은 날 포모제 부지 경비·기술보안 용역도 공고(접수 2027년 1월 21일)",
+   "title_en": "Poland's PEJ awards inland water hydrological monitoring at Lubiatowo-Kopalino for PLN3.29m and tenders site security for Pomerania",
+   "language": "pl",
+   "source": "TED (859360-2026 / 859162-2026)",
+   "url": "https://ted.europa.eu/en/notice/859360-2026/pdf",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "PL"
+   ],
+   "importance": 1,
+   "summary_ko": "폴란드 원전사업자 PEJ(Polskie Elektrownie Jądrowe)가 루비아토보-코팔리노 부지의 내륙수 수문 모니터링 용역을 PM에콜로지(PM Ecology Sp. z o.o.)에 329만 3,940즈워티로 낙찰했다. 같은 날 PEJ는 포모제주 소재 자사 시설(그단스크·카르토쉰·호체보 사무소, 기상탑·소다·15kV 변전설비 등 기술시설, 투자 시행구역)의 인원·자산 직접 경비와 기술보안 용역을 공고했으며 접수기한은 2027년 1월 21일 12시다.",
+   "summary_en": "Polish nuclear developer PEJ has awarded inland water hydrological monitoring at the Lubiatowo-Kopalino site to PM Ecology Sp. z o.o. for PLN 3,293,940. The same day PEJ tendered physical security and technical protection services for its facilities in Pomerania, covering offices in Gdansk, Kartoszyno and Choczewo, technical installations such as the meteorological mast, sodar and 15 kV transformer stations, and the investment implementation area, with bids due at 12:00 on 21 January 2027.",
+   "sales_note": "부지 환경·보안 용역이 잇따라 나가는 것은 호체보 본공사 동원이 임박했다는 생활 신호다. EPC 계약이 아직 매듭지어지지 않은 상태에서도 부지 부대역무는 계속 발주되므로, 폴란드 BOP·부대공사 패키지 공고 흐름을 끊지 말고 봐야 한다.",
+   "sales_note_en": "A run of site environmental and security services is a practical sign that mobilisation for the main Choczewo works is close. Even with the EPC contract not yet closed, supporting site packages keep going out, so the flow of Polish balance-of-plant and ancillary notices is worth continuous watching.",
+   "related": [
+    "https://ted.europa.eu/en/notice/859162-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-11-16",
+   "title": "Instrumentation and Control systems development and integration services",
+   "title_ko": "EU 퓨전포에너지(F4E), 원자력 계측제어 설계·개발·통합 용역 1,800만 유로를 프라마톰 스페인법인에 낙찰",
+   "title_en": "Fusion for Energy awards EUR18m of I&C design and integration services to Framatome SLU",
+   "language": "en",
+   "source": "TED (858637-2026)",
+   "url": "https://ted.europa.eu/en/notice/858637-2026/pdf",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "INT",
+    "ES"
+   ],
+   "importance": 1,
+   "summary_ko": "ITER 사업을 담당하는 EU 공동사업체 퓨전포에너지(F4E)가 계측제어(I&C) 계통 설계·개발·통합 용역을 프라마톰 스페인법인(Framatome SLU)에 1,800만 유로로 낙찰했다. 범위는 산업계통과 ITER 중앙제어계통 간 인터페이스 구현부터 계측제어 계통 설계·개발까지다. 같은 날 F4E는 원자력 환경(중성자·감마)에서 작동하고 방사선유발 감쇠를 보정하는 광섬유 기반 화재감지계통(복귀형 선형 열감지기) 개발 과업의 기술개발프로그램 2025 공모 결과도 공표했다.",
+   "summary_en": "Fusion for Energy, the EU joint undertaking for ITER, has awarded instrumentation and control systems design, development and integration services to Framatome SLU for EUR 18 million. The scope runs from implementing the interface between industrial systems and the ITER central control system to the design and development of I&C systems. The same day F4E published the outcome of its Technology Development Programme Call 2025 for a fibre-optic fire detection system, a resettable line-type heat detector able to operate in neutron and gamma environments and compensate for radiation-induced attenuation.",
+   "sales_note": "프라마톰이 핵융합 쪽 계측제어 통합까지 수임하면서 유럽 I&C 공급 구도에서 입지를 넓히고 있다. 유럽 신규 원전에서 계측제어는 노형 공급사와 별개로 발주되는 경우가 많아, 경쟁사의 I&C 레퍼런스 축적은 중장기 입찰에서 되돌아온다.",
+   "sales_note_en": "Framatome taking on I&C integration on the fusion side widens its position in the European I&C supply picture. In European new build, I&C is often procured separately from the reactor vendor, so a competitor's accumulating I&C references come back round in later bids.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-17",
+   "title": "Opravy, údržba a servis klimatizačných zariadení",
+   "title_ko": "슬로바키아 JAVYS, 공조설비 정비·서비스 44만 5,000유로 공고 — 접수 2026년 12월 15일, 팬코일·냉매누설 점검 포함",
+   "title_en": "Slovakia's JAVYS tenders EUR445,000 of air conditioning maintenance, bids by 15 December 2026",
+   "language": "sk",
+   "source": "TED (859377-2026)",
+   "url": "https://ted.europa.eu/en/notice/859377-2026/pdf",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "SK"
+   ],
+   "importance": 1,
+   "summary_ko": "슬로바키아 해체·방폐물 관리 공기업 JAVYS가 공조설비 정비·서비스 계약을 추정금액 44만 5,000유로로 공고했다. 범위는 계획정비, 실내·실외 공조기 서비스, 창하형·천장카세트형 팬코일 서비스, 냉매 누설량 측정·점검이며 접수기한은 2026년 12월 15일 13시다.",
+   "summary_en": "Slovakia's decommissioning and waste management company JAVYS has tendered air conditioning repair, maintenance and servicing with an estimated value of EUR 445,000. The scope covers planned repairs, servicing of indoor and outdoor units, servicing of under-window and ceiling cassette fan coils, and checking refrigerant leakage measurements, with bids due at 13:00 on 15 December 2026.",
+   "sales_note": "범위 자체는 설비 유지보수로 우리 역무와 무관하지만, JAVYS가 소액 정비까지 TED로 내보내는 패턴은 슬로바키아 해체·방폐물 발주를 TED 한 축으로 추적할 수 있다는 뜻이다.",
+   "sales_note_en": "The scope is facility maintenance and outside our own work, but JAVYS routing even small maintenance through TED means Slovak decommissioning and waste procurement can be tracked on that single axis.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-18",
+   "title": "Proiectare si executie extindere sisteme apa de racire si alimentare cu energie electrica pentru acceleratori de electroni",
+   "title_ko": "루마니아 IFIN-HH, 전자가속기용 냉각수·전력공급 계통 증설 설계+시공 일괄 409만 6,301레이 — 선진로 연구 인프라 발주처군의 건축·설비 공사",
+   "title_en": "Romania's IFIN-HH lets a RON4.1m design-and-build for cooling water and power supply extensions for its electron accelerators",
+   "language": "ro",
+   "source": "TED (857198-2026)",
+   "url": "https://ted.europa.eu/en/notice/857198-2026/pdf",
+   "published": "2026-12-10",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "RO"
+   ],
+   "importance": 1,
+   "summary_ko": "루마니아 호리아 훌루베이 국립핵물리공학연구개발원(IFIN-HH)이 전자가속기용 냉각수계통과 전력공급계통 증설의 설계용역과 시공공사를 묶은 계약을 409만 6,301레이로 공표했다. 역무는 과업지시서와 관련 문서에 따른 설계와 시공 이행이다.",
+   "summary_en": "Romania's Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering (IFIN-HH) has published a RON 4,096,301 contract combining design services and construction works to extend the cooling water and electrical power supply systems for its electron accelerators, to be delivered in line with the terms of reference and associated documents.",
+   "sales_note": "루마니아는 RATEN의 납냉각로 실증(4ALFRED)과 IFIN-HH를 중심으로 연구 인프라 공사 발주가 이어지는 축이다. 금액대는 작아도 '설계+시공 일괄'로 나가는 관행이 확인되는 사례이고, 체르나보다 3·4호기 건설재개를 보는 입장에서 현지 발주 관행의 참고점이 된다.",
+   "sales_note_en": "Romania keeps a steady flow of research-infrastructure works around RATEN's lead-cooled ALFRED demonstrator and IFIN-HH. The sums are small, but it confirms a habit of letting work as combined design-and-build, a useful reference point on local procurement practice for anyone watching the Cernavoda 3 and 4 completion.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-19",
+   "title": "한국과 체코, 굳건한 신뢰를 기반으로 원전 및 첨단산업 파트너십 강화",
+   "title_ko": "산업통상부, 제4차 두코바니 이행점검 협의체에서 공동선언 — 한·체코 원전기업 협약 13건(실질 5건 약 1조 1,500억 원), 2027년 4월 건설허가 신청·협의체 월 1회 전환",
+   "title_en": "Korea and Czechia issue a joint declaration at the fourth Dukovany review council, with 13 company agreements and the construction licence application set for April 2027",
+   "language": "ko",
+   "source": "정책브리핑(산업통상부 원전수출협력과)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793076",
+   "published": "2026-12-10",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR",
+    "CZ"
+   ],
+   "importance": 3,
+   "summary_ko": "산업통상부 김정관 장관과 방한한 카렐 하블리첵 체코 제1부총리 겸 산업통상부 장관이 12월 10일 서울에서 제4차 두코바니 이행점검 협의체를 열고 공동선언을 발표했다. 발주처 EDU II와 한수원이 참여해 신규 시공사 선정 계획과 인허가 준비 현황을 점검했고, 양국은 2027년 4월 건설허가 신청 일정을 지킬 수 있다고 확인했다. 같은 자리에서 한·체코 기업·기관 간 협약 13건이 체결됐는데 구체 협력내용이 담긴 의향서(LOI) 등은 5건이며 그 예상 규모가 약 1조 1,500억 원으로, 대부분 양국 원전 공급망 강화를 겨냥한다. 하블리첵 장관은 분기별이던 협의체를 매달 열자고 밝혔고 김 장관은 2027년 2월과 4월 회의를 제안했다. 한수원은 한전KPS와 두코바니 시운전 정비 협력계약을 따로 체결했으며, 양국은 제3시장 공동진출과 테멜린 후속 호기 협력을 계속 논의하기로 했다.",
+   "summary_en": "Trade and Industry Minister Kim Jung-kwan and visiting Czech First Deputy Prime Minister and Industry Minister Karel Havlicek held the fourth Dukovany implementation review council in Seoul on 10 December and issued a joint declaration. With the client EDU II and KHNP taking part, they reviewed the plan for selecting a new construction contractor and the state of licensing preparations, and both sides confirmed the construction licence application can still be filed in April 2027. Thirteen agreements were signed between Korean and Czech companies and institutions; five of them, including letters of intent, carry concrete business content worth an estimated KRW 1.15 trillion, mostly aimed at strengthening both countries' nuclear supply chains. Havlicek said the council, previously quarterly, should now meet monthly, and Kim proposed sessions in February and April 2027. KHNP separately signed a cooperation contract with KEPCO KPS for Dukovany commissioning and maintenance, and the two governments agreed to keep discussing joint entry into third markets and cooperation on follow-on units at Temelin.",
+   "sales_note": "시공사 공백 상태에서도 2027년 4월 건설허가 신청 일정과 협의체 월 1회 전환을 공개로 못박았다는 점이 중요하다. 협약 13건 중 구속력 있는 내용이 5건뿐이라는 점은 공급망 협력이 아직 의향 단계라는 뜻이고, 제3시장 공동진출과 테멜린 후속이 공동선언에 들어간 것은 체코 기업과 팀을 짜 두면 다음 사업에서 자리가 생길 수 있다는 신호다.",
+   "sales_note_en": "What matters is that the April 2027 licence application date and a monthly review cadence were put on the record even with no construction contractor in place. That only five of the thirteen agreements carry concrete content shows supply-chain cooperation is still at the intent stage, while putting third-market entry and follow-on Temelin units into the joint declaration signals that teaming with Czech firms now could create a position in the next project.",
+   "related": [
+    "https://www.etoday.co.kr/news/view/2659045",
+    "https://biz.heraldcorp.com/article/10965000"
+   ]
+  },
+  {
+   "id": "2026-12-11-20",
+   "title": "한국수력원자력, 체코 두코바니 원전 시공사 선정 착수... 시운전 정비 계약 체결",
+   "title_ko": "[새 사실] 한수원, 두코바니 5·6호기 시공사 선정 1차 사전설명회 개최 — 삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 6개사 참석, 제한경쟁입찰 전 설명회 3회 계획",
+   "title_en": "KHNP holds the first pre-bid briefing for the Dukovany 5 and 6 construction re-tender, with six Korean contractors attending",
+   "language": "ko",
+   "source": "한국수력원자력 보도자료",
+   "url": "https://www.khnp.co.kr/main/selectBbsNttView.do?key=2289&bbsNo=71&nttNo=78214",
+   "published": "2026-12-10",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR",
+    "CZ"
+   ],
+   "importance": 3,
+   "summary_ko": "한수원은 제한경쟁입찰 공고에 앞서 방사선보건원에서 두코바니 5·6호기 신규 시공사 선정을 위한 1차 사전설명회를 열었다. 참석사는 삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 6개사이며, 한수원은 사업현황과 시공사 선정 절차, 입찰·심사 일정을 설명했고 한전기술과 두산에너빌리티가 APR1000 설계와 주요 시공범위, 원자로·터빈발전기 설계 기술정보를 공유했다. 설명회는 모두 3회로 2차는 체코 현지에서 부지답사와 함께, 3차는 입찰 준비를 다루며, 자격요건과 종합평가 기준은 입찰 공고문에 공개하고 공고 전후 공식 질의응답으로 모든 입찰자에게 동일한 입찰준비 정보를 제공한다. 같은 날 한수원은 한전KPS와 두코바니 시운전 정비 협력계약을 체결해 KPS가 시운전·정비 역무와 현지 인력교육을 수행하도록 했고, 하블리첵 체코 제1부총리 방한에 맞춰 롯데호텔 서울에서 제4차 이행점검 협의체와 기업 간 비즈니스 미팅·LOI·MOU 체결식을 함께 진행했다.",
+   "summary_en": "Ahead of issuing the restricted competitive tender, KHNP held the first pre-bid briefing on selecting a new contractor for Dukovany units 5 and 6 at its Radiation Health Institute. Samsung C&T, Hyundai E&C, GS E&C, Daewoo E&C, DL E&C and Doosan Enerbility attended; KHNP set out the project status, the contractor selection process and the bid and review schedule, while KEPCO E&C and Doosan Enerbility shared technical information on the APR1000 design, the main construction scope and the reactor and turbine-generator design. Three briefings are planned in all: the second in the Czech Republic with a site visit and the third on bid preparation. Qualification criteria and the comprehensive evaluation criteria will be published in the tender notice, with identical bid-preparation information given to every bidder through official Q&A before and after it. The same day KHNP signed a cooperation contract with KEPCO KPS covering Dukovany commissioning and maintenance work and local staff training, and held the fourth implementation review council alongside business meetings and LOI and MOU signings at the Lotte Hotel Seoul during Havlicek's visit.",
+   "sales_note": "전날 공개된 입찰 설계조건에 이어 실제 참가 후보가 6개사로 확인됐다 — 체코 측이 '요건 충족 가능'이라 본 3사(현대건설·삼성물산·대우건설)보다 넓다. 설명회가 3회로 설계되고 2차에 부지답사가 붙는다는 것은 입찰까지 수개월이 더 걸린다는 뜻이고, 자격요건·종합평가 기준이 공고문에서 처음 공개되므로 그 시점이 실질적 참여 판단 지점이다.",
+   "sales_note_en": "After the design conditions disclosed the day before, the actual candidate field is now confirmed at six firms, wider than the three the Czech side believes can qualify. A three-stage briefing plan with a site visit at stage two implies several more months before bids, and since qualification and evaluation criteria appear for the first time in the tender notice, that publication is the real decision point on participation.",
+   "related": [
+    "https://thetracker.co.kr/View.aspx?No=4352743"
+   ]
+  },
+  {
+   "id": "2026-12-11-21",
+   "title": "월성 4호기, 정기검사 중 임계 허용",
+   "title_ko": "원안위, 월성 4호기 임계 허용 — 검사항목 92개 중 임계 전 83개 완료, 중수 누설 899.94kg 원인은 유황 잔류물 부식, 배관지지대 7,983개 중 529개 형상불일치 조치",
+   "title_en": "Regulator clears Wolsong 4 for criticality after a heavy water leak and 529 mismatched pipe supports",
+   "language": "ko",
+   "source": "정책브리핑(원자력안전위원회)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793192",
+   "published": "2026-12-10",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR"
+   ],
+   "importance": 2,
+   "summary_ko": "원자력안전위원회는 12월 10일 월성 4호기의 임계를 허용했다. 2025년 7월 18일 시작된 정기검사의 전체 92개 항목 중 임계 전 완료해야 하는 83개를 확인한 결과다. 검사 중 2026년 7월 1일 원자로건물 내 중수 누설이 발생했는데, 중수저장탱크의 공기압에 밀린 중수가 파열판을 터뜨려 약 899.94kg이 건물 집수조로 흘렀고 주민 피폭선량은 6.07×10⁻⁵ mSv(연간 일반인 한도 1mSv의 약 0.0061%)로 평가됐다. 원인은 2023년 1월 교체한 파열판 표면의 유황 잔류물과 습한 환경에 따른 부식으로 설계압력 미만에서 파단한 것이며, 한수원은 파열판 교체와 방사선영향평가를 마치고 부식 방지 정비절차 개선과 교체주기 평가를 대책으로 채택했다. 감속재·냉각재 계통의 유사 파열판 전수점검에서는 이상이 없었다. 배관지지대 형상불일치는 월성 3호기와 같은 방법으로 점검해 안전관련 7,983개 중 529개가 설계도면과 다르게 설치된 것을 확인하고 472개는 건전성평가로 현 상태의 안전성을 확인, 나머지 57개는 보수했다. 출력상승시험을 포함한 후속검사 9개가 남았다.",
+   "summary_en": "The Nuclear Safety and Security Commission cleared Wolsong unit 4 for criticality on 10 December, after confirming the 83 of 92 periodic inspection items that must be completed before criticality; the inspection began on 18 July 2025. During it, a heavy water leak occurred inside the reactor building on 1 July 2026, when heavy water driven by air pressure from the storage tank burst a rupture disc and about 899.94 kg flowed into the building sump, with the estimated resident dose put at 6.07x10-5 mSv, roughly 0.0061% of the 1 mSv annual public limit. The cause was corrosion of the disc, replaced in January 2023, from sulphur residue on its surface in humid conditions, causing it to burst below design pressure; KHNP replaced the disc, completed a radiological impact assessment and adopted improved maintenance procedures against corrosion plus an evaluation of replacement intervals, while a full check of similar discs in the moderator and coolant systems found no anomalies. For pipe supports, a check using the same method as at Wolsong 3 found 529 of 7,983 safety-related supports installed differently from the design drawings; 472 were confirmed safe as installed through integrity evaluation and the remaining 57 were repaired. Nine follow-up inspections remain, including the power ascension test.",
+   "sales_note": "배관지지대 형상불일치가 월성 3호기에 이어 4호기에서도 수백 건 확인됐다는 사실은 국내 가동원전의 시공·형상관리 기록이 해외 입찰에서 질의 대상이 될 수 있음을 뜻한다. 반대로 전수점검과 건전성평가로 처리한 절차 자체는 계속운전 심사 경험으로 제시할 수 있는 근거다.",
+   "sales_note_en": "Hundreds of mismatched pipe supports turning up at Wolsong 4 after Wolsong 3 means construction and configuration-management records at Korea's operating fleet can become a question in overseas bids. Conversely, the process of a full survey followed by integrity evaluation is itself evidence of licensing experience that can be put forward on life-extension work.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-22",
+   "title": "제2026-20회 원자력안전위원회 개최",
+   "title_ko": "원안위, 경주 중·저준위 방폐물 표면처분시설 건설·운영 변경허가 '조정 후 의결' — 처분 배치계획 변경 사유 보완과 작업자 미대피 지진 시나리오 반영 요구",
+   "title_en": "Korea's regulator approves, with changes, a permit amendment for the Gyeongju surface disposal facility",
+   "language": "ko",
+   "source": "정책브리핑(원자력안전위원회)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793232",
+   "published": "2026-12-10",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR"
+   ],
+   "importance": 2,
+   "summary_ko": "원자력안전위원회는 12월 10일 제2026-20회 회의에서 한국원자력환경공단이 신청한 중·저준위 방사성폐기물 표면처분시설 건설·운영 변경허가안을 조정 후 의결했다. 이 시설은 2022년 7월 건설·운영 허가를 받고 2026년 3월 사용전검사를 마쳤다. 변경 범위는 안전성분석보고서, 방사선환경영향평가서, 건설·운영에 관한 설계 및 공사방법 서류, 폐기물 종류·수량 서류 등 4종에 걸친 처분 배치계획 갱신이며, 주요 변경사항은 운영 시작·종료 시점, 처분셀별 핵종 방사능량·포장·배치·재고량, 정상·이상 운영 및 폐쇄 후 안전성 재평가, 농도·가스누출 제한치·드럼 표면선량률·충전율을 포함한 폐기물 인수기준이다. 원안위는 신청자에게 배치계획 변경 사유를 더 구체적으로 기술하고 작업자가 대피할 수 없는 지진 시나리오를 안전성평가에 반영하도록 요구했으며, 보완이 이뤄진 뒤 변경허가를 확정한다.",
+   "summary_en": "At its 2026-20th meeting on 10 December the Nuclear Safety and Security Commission approved, subject to adjustment, an amendment to the construction and operation licence for the surface disposal facility for low- and intermediate-level radioactive waste, applied for by the Korea Radioactive Waste Agency. The facility was licensed in July 2022 and completed its pre-use inspection in March 2026. The amendment updates the disposal placement plan across four permit documents: the safety analysis report, the radiological environmental impact assessment, the construction and operation design and method documents, and the waste types and quantities documents. The main changes cover the operation start and end timing, nuclide-specific radioactivity, packaging, placement and inventory per disposal cell, safety reassessment for normal and abnormal operation and after closure, and waste acceptance criteria including concentration and gas leakage limits, drum surface dose rate and fill rate. The commission told the applicant to describe the reasons for the placement plan change in more detail and to include a seismic scenario in which workers cannot evacuate, and will finalise the amended permit once those changes are made.",
+   "sales_note": "규제기관이 '작업자가 대피할 수 없는 지진 시나리오'를 추가로 요구한 것은 국내 방폐물 처분 안전성평가의 보수성 기준이 한 단계 올라간 사례다. 해외 방폐물·해체 사업 제안에서 한국의 처분시설 인허가 경험을 제시할 때 이 수준의 심사 이력을 함께 쓸 수 있다.",
+   "sales_note_en": "The regulator demanding a scenario in which workers cannot evacuate raises the conservatism bar in Korean waste disposal safety assessment. When citing Korea's disposal facility licensing experience in overseas waste or decommissioning proposals, this level of review history can be used alongside it.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-23",
+   "title": "(참고) 원전 공론화위원회, 사흘간 시민참여단 숙의토론회 개최",
+   "title_ko": "전력수급기본계획 원전 공론화위원회, 12월 11~13일 천안서 시민참여단 숙의토론회 — '원전 적정 비중'이 마지막 날 핵심 의제, 권고안은 다음 주 발표",
+   "title_en": "Korea's nuclear public deliberation committee holds a three-day citizen panel session, with recommendations due next week",
+   "language": "ko",
+   "source": "정책브리핑(기후에너지환경부)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793118",
+   "published": "2026-12-10",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR"
+   ],
+   "importance": 2,
+   "summary_ko": "전력수급기본계획을 위한 원전 공론화위원회(위원장 은재호)가 12월 11일(금)부터 13일(일)까지 천안 MG인재개발원에서 시민참여단 숙의토론회를 연다. 참여단은 10명 안팎의 분임조 약 30개로 나뉘어 하루에 한 주제씩 ①향후 전력공급 시 고려요소 ②원자력의 역할 ③원전의 적정 비중 범위를 다루고, 마지막 날 비중 논의에 가장 많은 시간을 배정한다. 분임조별로 대표 질문 3개를 뽑아 전문가 패널에 제시하는 방식이며, 전력계통·재생에너지 분야 중립 전문위원을 추가 위촉해 중립 전문위원은 3명에서 5명으로 늘었다. 참여단은 개회식 전과 마지막 날 두 차례 설문에 응답해 숙의 전후 의견 변화를 측정하고, 위원회는 다음 주 권고안을 발표할 예정이며 위원장은 '어느 쪽의 결론도 미리 정해 두지 않고' 진행한다고 밝혔다.",
+   "summary_en": "The Nuclear Public Deliberation Committee for the electricity supply and demand basic plan, chaired by Eun Jae-ho, holds a citizen panel deliberation session from Friday 11 to Sunday 13 December at the MG Human Resources Development Institute in Cheonan. Panelists are split into about 30 groups of roughly ten and take one topic a day: factors to consider for future power supply, the role of nuclear power, and the appropriate range for nuclear's share, with the most time given to the share question on the final day. Each group selects three representative questions to put to an expert panel, and neutral experts in power grid and renewable energy were added, taking the neutral expert panel from three to five. Panelists complete a survey before the opening ceremony and another on the final day to measure how views shift through deliberation. The committee plans to announce its recommendations next week, and the chair said it is proceeding without any conclusion predetermined on either side.",
+   "sales_note": "국내 원전 비중이 공론화 권고안으로 다음 주 정리되면 전력수급기본계획의 신규 원전 물량과 계속운전 전제가 따라 움직인다. 해외 발주처가 보는 '자국 내 원전 지속 확대 의지'가 레퍼런스이므로 권고안 방향은 수출 논거에 직접 영향을 준다.",
+   "sales_note_en": "Once the deliberation produces its recommendation next week, the new-build volume and life-extension assumptions in the basic electricity plan will follow. Overseas clients read a vendor's domestic commitment to nuclear as part of its reference, so the direction of the recommendation feeds straight into the export case.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-24",
+   "title": "한수원, 중남미 원전 기자재 빗장 연다…아르헨티나 코누아르 현장 실사",
+   "title_ko": "한수원, 아르헨티나 코누아르(CONUAR) 신규 공급업체 등록 현장실사 — 품질보증체계·생산능력 확인, 중남미 기자재 조달 다각화 포석",
+   "title_en": "KHNP audits Argentina's CONUAR for supplier registration, opening a Latin American equipment channel",
+   "language": "ko",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=110843",
+   "published": "2026-12-10",
+   "region": "domestic",
+   "category": "fuel",
+   "countries": [
+    "KR",
+    "AR"
+   ],
+   "importance": 2,
+   "summary_ko": "한수원이 아르헨티나 원자력 기업 코누아르(CONUAR)에 대해 신규 공급업체 등록 절차의 현장 실사를 진행했다. 코누아르가 한수원에 원자력 관련 기자재를 공급하겠다고 신청한 데 따른 것으로, 한수원은 품질·사업관리 인력을 보내 설비와 품질관리 기준을 직접 확인했으며 등록에는 품질보증체계와 생산능력 검토가 함께 요구된다. 코누아르는 이번 방문을 자사 소셜미디어로 알리고 기술교류를 함께 했다고 밝혔다. 코누아르는 1982년 아르헨티나 국가원자력위원회(CNEA)와 민간 페레스 콤팡크 그룹의 합작으로 설립돼 핵연료와 부품을 전문으로 하며, 아투차 1·2호기와 엠발세를 포함한 자국 전체 원전에 핵연료집합체를 공급하고 해외에도 원자력 부품을 수출해 왔다. 실사 일정과 결과, 계약 여부는 공개되지 않았다.",
+   "summary_en": "KHNP has carried out an on-site audit of Argentina's nuclear company CONUAR as part of its new supplier registration process, after CONUAR applied to supply nuclear-related equipment. KHNP sent quality and project management staff to check the facility's equipment and quality control standards directly, and registration also requires review of the quality assurance system and production capacity. CONUAR disclosed the visit on its social media and said the two sides held a technical exchange. Founded in 1982 as a joint venture between Argentina's National Atomic Energy Commission and the private Perez Companc group, CONUAR specialises in nuclear fuel and components, supplies fuel assemblies for all of Argentina's nuclear plants including Atucha 1 and 2 and Embalse, and has exported nuclear parts abroad. The audit dates, outcome and any contract were not disclosed.",
+   "sales_note": "공급업체 등록 실사는 조달 다각화의 가장 앞단 신호다. 아르헨티나는 캔두 계열 운영·연료 역량을 갖춘 나라여서 중수로 기자재·연료 쪽 대체 공급원이 생기는 의미가 있고, 누클레오엘렉트리카가 캔두에너지와 체결한 협정(11월 27일)과 함께 보면 중남미 중수로 권역이 다시 움직이는 국면이다.",
+   "sales_note_en": "A supplier registration audit is the earliest signal of procurement diversification. Argentina has Candu-family operating and fuel capability, so this opens an alternative source for heavy-water reactor equipment and fuel, and read with Nucleoelectrica's agreement with Candu Energy on 27 November it suggests the Latin American heavy-water segment is moving again.",
+   "related": []
+  },
+  {
+   "id": "2026-12-11-25",
+   "title": "삼성重, '원자력 LNG선' 상용화 탄력...美 파트너사 투자유치 성공",
+   "title_ko": "[새 사실] 삼성중공업 원자력 LNG선 파트너 테서애토믹스, DCVC 주도 시드 약 500만 달러 유치 — 11월 25일 ITAR 제외 판정에 이어 자금 확보",
+   "title_en": "Tesser Atomics, Samsung Heavy's reactor partner for a nuclear LNG carrier, raises about USD5m seed led by DCVC",
+   "language": "ko",
+   "source": "더트래커",
+   "url": "https://thetracker.co.kr/View.aspx?No=4353398",
+   "published": "2026-12-11",
+   "region": "domestic",
+   "category": "smr",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "삼성중공업의 원자력 추진 LNG선 사업 파트너인 미국 테서애토믹스(Tesser Atomics)가 DCVC 주도로 약 500만 달러(약 67억 원) 규모 시드 투자를 유치했다. 지난해 설립된 휴스턴 기반 회사로, 선박용 원자로 '트라이톤(Triton)'은 대형 화물선용 소형 고온로로 TRISO 연료와 저압 용융염 냉각재를 쓰고 운전 중 정지 없이 연료 교체가 가능하다. 미 국무부 국방교역통제국(DDTC)은 11월 25일 트라이톤 관련 장비·기술을 ITAR 적용대상이 아니라고 판정해 NRC·에너지부·상무부의 민간 원자력 수출규정이 적용되게 했다. 삼성중공업과 테서는 11월 19일 독점 양해각서를 체결했고, 삼성중공업이 선박 설계·원자로 계통 통합·건조를, 테서가 원자로 기술개발과 인허가를 맡아 개념설계·기술검증·실증을 거쳐 미국-유럽 대서양 항로용 세계 첫 원자력 LNG선을 목표로 한다.",
+   "summary_en": "Tesser Atomics, the US partner on Samsung Heavy Industries' nuclear-powered LNG carrier project, has raised a seed round of about USD 5 million led by DCVC. The Houston-based company, founded last year, is developing Triton, a small high-temperature marine reactor for large cargo ships using TRISO fuel and a low-pressure molten salt coolant, with refuelling possible during operation without shutting down. On 25 November the US State Department's Directorate of Defense Trade Controls ruled that Triton-related equipment and technology falls outside ITAR, so civilian nuclear export rules from the NRC, the Department of Energy and the Commerce Department apply instead. Samsung Heavy and Tesser signed an exclusive memorandum of understanding on 19 November, with Samsung Heavy handling ship design, reactor system integration and construction and Tesser leading reactor technology development and licensing, working through concept design, technology verification and demonstration towards what would be the world's first nuclear-powered LNG carrier on the US-Europe transatlantic route.",
+   "sales_note": "수출통제 제외 판정에 이어 자금까지 들어온 것은 선박용 원자로가 기술시연 단계로 실제 이동한다는 뜻이다. 시드 500만 달러는 실증 건조비에 비해 작아 조선사 쪽 투입 비중이 커질 구조이고, 선박용 SMR은 미 해양혁신센터의 규제경로·항만 준비도 연구(12월 7일)와 묶어 봐야 할 축이다.",
+   "sales_note_en": "Funding arriving on top of the export-control exemption means marine reactors are actually moving into technology demonstration. A USD 5 million seed is small against demonstration shipbuilding costs, so the shipbuilder's share of the spend is likely to grow, and marine SMRs should be read together with the US Center for Maritime Innovation's regulatory pathway and port readiness studies from 7 December.",
+   "related": [
+    "https://www.theguru.co.kr/news/article.html?no=110864"
+   ]
+  }
+ ]
+}

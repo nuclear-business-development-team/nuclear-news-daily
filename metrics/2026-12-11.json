@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-11",
+ "run_started": "2026-12-11T08:03:48+09:00",
+ "run_finished": "2026-12-11T08:27:24+09:00",
+ "run_minutes": 24,
+ "articles": 25,
+ "by_region": {
+  "overseas": 18,
+  "domestic": 7
+ },
+ "by_importance": {
+  "3": 3,
+  "2": 12,
+  "1": 10
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 23.06,
+  "n": 25
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS, 제목·리드만)",
+  "POWER Magazine (RSS)",
+  "IAEA Top News (RSS — 제목·날짜만, 본문 불가)",
+  "UK DESNZ gov.uk (Atom, 신규 없음)",
+  "ANS Nuclear Newswire (목록 페이지)",
+  "oEnergetice.cz",
+  "Echo24.cz",
+  "이투데이",
+  "정책브리핑 korea.kr (curl 우회 + m.korea.kr 본문)",
+  "한국수력원자력 보도자료",
+  "한국전력 보도자료(원자력 항목 없음)",
+  "더구루 (RSS)",
+  "더트래커 (RSS, 리다이렉트 주소)",
+  "TED Search API v3 (발주처명 74건 + FT~ 18개 용어)",
+  "UK Find a Tender OCDS API (6페이지 516건)",
+  "CanadaBuys 공개 CSV"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (neimagazine.com/feed)",
+   "reason": "301 → -L 수신 후에도 lastBuildDate 2026-06-16, 수집기간 내 항목 0건 (4회차 연속)"
+  },
+  {
+   "name": "IAEA 기사 본문 (iaea.org/newscenter)",
+   "reason": "402"
+  },
+  {
+   "name": "TED 공고 본문 (ted.europa.eu/en/notice/<번호>[/pdf])",
+   "reason": "202 빈 응답 (5회차 연속) — 검색 API 구조화 필드로 대체"
+  },
+  {
+   "name": "UK Find a Tender 공고 페이지 (find-tender.service.gov.uk/Notice/<번호>)",
+   "reason": "403 — OCDS API로 대체"
+  },
+  {
+   "name": "정책브리핑 목록 (korea.kr, WebFetch)",
+   "reason": "503 — curl로 대체"
+  },
+  {
+   "name": "정책브리핑 본문 (korea.kr/briefing/pressReleaseView.do)",
+   "reason": "본문 미제공(첨부파일만) — m.korea.kr 모바일 주소로 대체"
+  },
+  {
+   "name": "더트래커 설정 주소 (www.thetracker.co.kr/RSS/RSS.aspx)",
+   "reason": "301 (4회차 연속) — thetracker.co.kr/RSS/RSS.aspx로 대체"
+  }
+ ],
+ "languages": {
+  "en": 14,
+  "ko": 7,
+  "cs": 1,
+  "pl": 1,
+  "sk": 1,
+  "ro": 1
+ }
+}

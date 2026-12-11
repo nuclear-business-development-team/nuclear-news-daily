@@ -1,21 +1,8 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
  "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
  "tenders": [
-  {
-   "country": "SK",
-   "buyer": "Jadrová energetická spoločnosť Slovenska, a. s.",
-   "title": "슬로바키아 JESS — 부동산·농지·산림 감정평가 및 보상액 산정 감정인 선정 (DNS, 4개 카테고리)",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
-   "portal": "ted",
-   "notice_no": "787403-2026",
-   "published": "2026-11-12",
-   "deadline": "2026-12-11",
-   "url": "https://ted.europa.eu/en/notice/787403-2026/pdf"
-  },
   {
    "country": "",
    "buyer": "",
@@ -1107,6 +1094,84 @@
    "published": "2026-12-10",
    "deadline": "2026-12-15",
    "url": "https://ted.europa.eu/en/notice/859377-2026/pdf"
+  },
+  {
+   "country": "GB",
+   "buyer": "United Kingdom National Nuclear Laboratory",
+   "title": "영국 국립원자력연구소(NNL) — 제작·기계가공 및 부대 공급·용역 상시가입(open) 기본협약 [1,500만 파운드]",
+   "title_en": "UK National Nuclear Laboratory - open framework for fabrication, machining and associated supplies and services [GBP15 million]",
+   "scope": "제작·기계가공 및 부대 공급·용역. 개별계약은 제한적 신속견적·공개 신속견적·소규모 경쟁·직접낙찰 4개 방식으로 발주되고 고정금액 또는 실비정산 모두 가능. 소규모 경쟁은 전자입찰 포털 경유.",
+   "scope_en": "Fabrication, machining and associated supplies and services. Call-off contracts are awarded through restricted quick quotes, open quick quotes, mini-competition and direct award, and may be fixed cost or cost reimbursable; mini-competitions run through the e-tender portal.",
+   "portal": "uk_fts",
+   "notice_no": "117436-2026",
+   "published": "2026-12-11",
+   "deadline": "2026-12-18",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117436-2026"
+  },
+  {
+   "country": "PL",
+   "buyer": "BECHTEL POLSKA Sp. z o.o.",
+   "title": "폴란드 벡텔 — 안전등급 가공철근 약 2만 5,000톤 상세도면·자재공급·가공·납품",
+   "title_en": "Bechtel Polska - detailing, supply, fabrication and delivery of about 25,000 tonnes of safety-related reinforcing steel",
+   "scope": "안전등급 철근의 상세도면 작성(배근도·철근물량표, 발주자 검토·승인용 제출물 일체), 밀시트·히트 추적성 구비 자재공급, 절단·절곡·태깅·번들링, 복수 회차 분할납품. 총량 약 25,000톤(약 16,000톤 + 추후 약 9,000톤 편입 가능). 철근 #3~#14 ASTM A706 Gr.60, 커플러 #4~#14. 수량·치수는 공고가 개략치임을 명시.",
+   "scope_en": "Detailing of safety-related reinforcing steel (placement drawings and bar lists with a full suite of submittals for review and approval), supply of material with mill certification and heat traceability, cutting, bending, tagging and bundling, and delivery in multiple releases. Approximate total 25,000 tonnes (about 16,000 tonnes plus an estimated 9,000 tonnes that may be added later). Rebar #3 to #14 in ASTM A706 Gr. 60, couplers #4 to #14. The notice states quantities and dimensions are approximate.",
+   "portal": "ted",
+   "notice_no": "862299-2026",
+   "published": "2026-12-11",
+   "deadline": "2026-12-30",
+   "url": "https://ted.europa.eu/en/notice/862299-2026/pdf"
+  },
+  {
+   "country": "GB",
+   "buyer": "Atomic Weapons Establishment / AWE Nuclear Securities Ltd",
+   "title": "영국 원자력무기연구소(AWE) — 상·하수·가스·난방 네트워크 자본개선 기본협약 사전공고 [3억 파운드]",
+   "title_en": "UK Atomic Weapons Establishment - planning notice for a water, gas and heating networks capital improvement framework [GBP300 million]",
+   "scope": "부지 상·하수·가스·난방 네트워크 자본개선 기본협약. 공고는 2024년 3월 25일 국방부가 발간한 「국방원자력사업 정책문서」에 따라 부지·제조 기반시설을 재자본화하는 과업의 일부라고 밝힘. 사전공고 단계로 마감일 미설정.",
+   "scope_en": "A capital improvement framework agreement for site water, gas and heating networks. The notice states this forms part of a programme to re-capitalise the estate and manufacturing infrastructure, as set out in the Ministry of Defence's Defence Nuclear Enterprise Command Paper of 25 March 2024. Planning stage, with no deadline set.",
+   "portal": "uk_fts",
+   "notice_no": "117560-2026",
+   "published": "2026-12-11",
+   "deadline": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117560-2026"
+  },
+  {
+   "country": "GB",
+   "buyer": "Nuclear Restoration Services Limited",
+   "title": "영국 NRS 윈프리스 — D60 천장주행크레인 개보수·수명연장 [140만 파운드]",
+   "title_en": "UK Nuclear Restoration Services - refurbishment and life extension of the D60 overhead travelling crane at Winfrith [GBP1.4 million]",
+   "scope": "윈프리스 부지 D60 천장주행크레인의 개보수 및 수명연장. 신뢰성 회복, 노후·단절 부품 대응, 법정 검사요건 적합성 유지, 운전수명 연장을 목적으로 함.",
+   "scope_en": "Refurbishment and life extension of the D60 overhead travelling crane at the Winfrith site, intended to restore reliability, address obsolescence, maintain compliance with statutory inspection requirements and extend operational life.",
+   "portal": "uk_fts",
+   "notice_no": "117528-2026",
+   "published": "2026-12-11",
+   "deadline": "2027-03-12",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117528-2026"
+  },
+  {
+   "country": "CZ",
+   "buyer": "Elektrárna Dukovany II, a. s.",
+   "title": "체코 두코바니II(EDU II) — 두코바니 부지 투자자 지원시설(OZI) 물리경비·안내·열쇠관리 용역 [4,000만 코루나]",
+   "title_en": "Czechia's Dukovany II - physical security, reception and key management services for the investor support facilities at the Dukovany site [CZK40 million]",
+   "scope": "두코바니(EDU) 부지 내 투자자 지원시설(OZI) 물리경비, OZI 내 자산 경비, 열쇠관리·방문자 기록을 포함한 안내 업무, 비상상황 대응 시 집결조·화재신고소 운영, 감시·점검 활동.",
+   "scope_en": "Physical guarding of the investor support facilities (OZI) at the Dukovany (EDU) site and of assets within them, reception duties including key management and visitor records, operation of the assembly team and fire reporting point during emergencies, and supervisory and inspection activity.",
+   "portal": "ted",
+   "notice_no": "861553-2026",
+   "published": "2026-12-11",
+   "deadline": "2027-01-15",
+   "url": "https://ted.europa.eu/en/notice/861553-2026/pdf"
+  },
+  {
+   "country": "BG",
+   "buyer": "АЕЦ КОЗЛОДУЙ ЕАД",
+   "title": "불가리아 코즐로두이 — 취수펌프 ОПВ5-110Э 5대 대정비 및 전동기 회전자 5대 일반정비 [133만 5,000유로]",
+   "title_en": "Bulgaria's Kozloduy - major overhaul of five OPV5-110E shore water pumps and routine repair of five motor rotors [EUR1,335,000]",
+   "scope": "취수펌프 ОПВ5-110Э 5대 대정비(BPS-2,3 계열 3대는 정비지침 60.ТВ.00.ИР.007, BPS-1 계열 2대는 60.ТВ.00.ИР.001)와 ДВДА 173-49-12-16К(400/800kW) 전동기 회전자 5대 일반정비. 정비에 투입되는 자재·소모품은 수급자가 공급.",
+   "scope_en": "Major overhaul of five OPV5-110E shore water pumps - three of the BPS-2,3 variant under overhaul instruction 60.TV.00.IR.007 and two of the BPS-1 variant under 60.TV.00.IR.001 - plus routine repair of five rotors for DVDA 173-49-12-16K motors rated 400/800 kW. The contractor supplies all materials and consumables used.",
+   "portal": "ted",
+   "notice_no": "862501-2026",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11",
+   "url": "https://ted.europa.eu/en/notice/862501-2026/pdf"
   }
  ]
 }

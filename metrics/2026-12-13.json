@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-13",
+ "run_started": "2026-12-13T08:03:47+09:00",
+ "run_finished": "2026-12-13T08:22:29+09:00",
+ "run_minutes": 19,
+ "articles": 8,
+ "by_region": {
+  "overseas": 7,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 1,
+  "2": 1,
+  "1": 6
+ },
+ "detection_lag_hours": {
+  "median": 47.06,
+  "max": 119.06,
+  "n": 8
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS — 최신 2026-12-12 01:27 KST, 기간 내 신규 없음)",
+  "NucNet (RSS, 제목·리드만 — 기간 내 신규 없음)",
+  "POWER Magazine (RSS — 12-12자 3건 모두 비원자력)",
+  "IAEA Top News (RSS — 최신 12-11, 기간 내 신규 없음)",
+  "UK DESNZ gov.uk (Atom — 최신 12-04, 기간 내 신규 없음)",
+  "ANS Nuclear Newswire (목록 페이지 — 최신 12-11)",
+  "미 상원 투표기록 senate.gov (S.J.Res.221 vote 298, 1차 출처)",
+  "JNS (사우디 123협정 보류 보도)",
+  "ESG경제 (수출입은행 SMR 보고서)",
+  "forbes.cz / aktualne.cz / denik.cz (체코 냉각탑 입찰 — 10월 기존 건으로 확인)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어, curl 재시도 성공 — 최신 12-11)",
+  "한국수력원자력 보도자료 (최신 12-11, 홍보성 단신으로 제외)",
+  "한국전력 보도·설명자료 (최신 12-11, 수상 단신으로 제외)",
+  "더구루 (RSS — 12-12자 원자력 항목 없음)",
+  "더트래커 (RSS, 리다이렉트 주소 — 12-12자 원자력 항목 없음)",
+  "TED Search API v3 (12-11 FT~ 50개 용어 101건 회수 / 12-12·12-13 공고 0건 확인)",
+  "UK Find a Tender OCDS API (6페이지 515건, 원자력 25건)",
+  "CanadaBuys 개방공고 CSV (986건, 원자력 관련 신규 없음)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (neimagazine.com/feed)",
+   "reason": "설정 주소 0바이트 (6회차 연속). /feed/ 로는 200이나 최신 항목이 2026-06-16 — stale_feed"
+  },
+  {
+   "name": "TED 공고 본문 (ted.europa.eu/en/notice/863407-2026/pdf)",
+   "reason": "빈 응답 (7회차 연속) — 검색 API 구조화 필드로 대체"
+  },
+  {
+   "name": "TED 공고 XML (ted.europa.eu/en/notice/863407-2026/xml)",
+   "reason": "HTTP 202 본문 0바이트 — 검색 API로 대체"
+  },
+  {
+   "name": "UK Find a Tender 공고 페이지 (find-tender.service.gov.uk/Notice/<번호>)",
+   "reason": "403 — OCDS API로 대체"
+  },
+  {
+   "name": "정책브리핑 목록 srchWord=원전 (korea.kr, WebFetch)",
+   "reason": "503 — curl 재시도로 성공"
+  },
+  {
+   "name": "더트래커 설정 주소 (www.thetracker.co.kr/RSS/RSS.aspx)",
+   "reason": "301 (6회차 연속) — thetracker.co.kr/RSS/RSS.aspx로 대체"
+  },
+  {
+   "name": "forbes.cz 기사 본문",
+   "reason": "제목만 노출(유료) — 같은 사건 무료 출처(aktualne.cz·denik.cz)로 확인"
+  }
+ ],
+ "languages": {
+  "en": 6,
+  "bg": 1,
+  "ko": 1
+ },
+ "method_changes": [
+  "TED Search API v3 의 fields 목록에 비존재 필드(deadline-receipt-request·notice-type·total-value·estimated-value)를 넣으면 전 질의가 HTTP 400 으로 떨어진다. 유효 필드는 publication-number·notice-title·buyer-name·buyer-country·publication-date·notice-type·procedure-type·classification-cpv·description-lot·deadline-receipt-tender-date-lot·estimated-value-lot·estimated-value-cur-lot·total-value·total-value-cur 이며, 금액·마감은 -lot 접미 필드로만 회수된다. limit 은 100 이 상한.",
+  "주말 공백 확인 방법을 정형화: TED 는 publication-date=YYYYMMDD 질의의 totalNoticeCount 로 당일 공고 유무를 1회 호출로 판정한다(12-12·12-13 모두 0건). UK FTS 는 OCDS updatedFrom/To 기간 질의로 판정한다."
+ ]
+}

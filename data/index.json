@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "article_count": 8,
+   "headline_ko": "미·사우디 123협정이 상원 불승인 결의안 부결(49-50, 12월 8일)로 의회 관문을 통과해 12월 14일 발효 예정이 됐으나, 트럼프 대통령이 사우디의 아브라함 협정 가입과 이스라엘 수교를 전제로 최종 절차를 보류하고 있다 — 12월 10일 회차에서 '미 의회 심사 중'으로 남겨 둔 웨스팅하우스의 두와이헤인 AP1000 2기(약 2.3GW) 제안 조건은 의회 쪽만 해소됐고, 두와이헤인 승인 입찰자 4곳(중국핵공업집단·EDF·한국전력·로사톰)에 없던 웨스팅하우스의 합류 시점이 원자력과 무관한 중동 외교 일정에 묶였다. TED는 12월 12~13일 공고 0건, 영국 FTS도 12월 12일 이후 신규 1건으로 주말 공백이 수치로 확인됐고, 국내 공식 발표는 정책브리핑·한수원·한전 모두 12월 11일이 최신이다.",
+   "headline_en": "The US-Saudi 123 Agreement cleared Congress when the Senate rejected the disapproval resolution 49-50 on 8 December and is due to enter into force on 14 December - but President Trump is withholding the final step, conditioning it on Saudi Arabia joining the Abraham Accords and normalising relations with Israel. The condition attached in the 10 December briefing to Westinghouse's offer of two AP1000 units, about 2.3 GW, to Duwaiheen is therefore resolved only on the congressional side, and the entry of Westinghouse - absent from the four approved bidders CNNC, EDF, KEPCO and Rosatom - is now tied to a Middle East diplomatic calendar with nothing to do with nuclear energy. TED published no notices on 12-13 December and UK FTS only one after 12 December, putting a number on the weekend gap, while Korean official announcements stop at 11 December across the policy briefing, KHNP and KEPCO."
+  },
+  {
    "date": "2026-12-12",
    "article_count": 20,
    "headline_ko": "EDF 이사회가 EPR2 1단계 6기 최종투자결정을 의결했다 — 사업비가 517억에서 727억 유로로 약 41% 오른 상태에서, 국가보증 대출 60%와 호기당 40년 100유로/MWh CfD로 재원을 짰다",

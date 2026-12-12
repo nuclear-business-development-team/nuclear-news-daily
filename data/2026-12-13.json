@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:21:21+09:00",
+  "period": {
+    "from": "2026-12-12",
+    "to": "2026-12-13"
+  },
+  "overview_ko": "주말 사이 해외 원자력 시장의 유일한 중대 변화는 사우디에서 나왔다. 미 상원이 12월 8일 미·사우디 원자력협력협정(123협정) 불승인 결의안을 찬성 49·반대 50으로 부결시켜 의회 관문이 열렸고 7월 서명된 30년 협정은 12월 14일 발효 예정이지만, 월스트리트저널 보도에 따르면 트럼프 대통령이 사우디의 아브라함 협정 가입과 이스라엘 수교를 전제로 최종 절차를 보류하고 있다. 이로써 12월 10일 회차에서 '미 의회 심사 중'으로 남겨 둔 웨스팅하우스의 두와이헤인 AP1000 2기(약 2.3GW) 제안 조건은 의회 쪽은 해소됐고 외교 쪽만 남았다. 나머지 발주 흐름은 영국이 주말에도 끊기지 않은 것이 전부다 — 셀라필드가 내방사선 카메라 개량을, 국제원자력서비스가 페가수스 수송용기 규제 낙하시험을, 원자력해체청이 수잔나 사업 2단계 연구를 각각 낙찰했고, 신규원전 사업주체 GBE-N은 EPRI 선진원자로기술 프로그램 가입을 30만 달러 수의계약으로 체결했다. 불가리아에서는 코즐로두이 7·8호기가 올라가는 같은 부지권에서 기존 방폐물 구역의 규제해제 개념검토가 38만 유로 용역으로 시작됐다. TED는 12월 12~13일 공고 0건, 영국 FTS도 12월 12일 이후 신규 1건으로 주말 공백이 그대로 확인됐다. 영업 관점: 사우디는 '협정 발효일'과 '외교각서 교환'을 분리해 추적해야 하며, 발효 즉시 승인 입찰자 4곳(중국핵공업집단·EDF·한국전력·로사톰) 구도가 AP1000 대 APR1400 정면 대결로 바뀔 수 있다는 전제로 제안 전략을 준비해 두는 것이 맞다.",
+  "overview_en": "The only material change in overseas nuclear markets over the weekend came from Saudi Arabia. The US Senate rejected the resolution disapproving the US-Saudi civil nuclear cooperation agreement on 8 December by 49 votes to 50, clearing the congressional hurdle, and the 30-year agreement signed in July is due to enter into force on 14 December - but according to a Wall Street Journal report, President Trump is withholding the final step, conditioning it on Saudi Arabia joining the Abraham Accords and normalising relations with Israel. The condition attached in the 10 December briefing to Westinghouse's offer of two AP1000 units, about 2.3 GW, to Duwaiheen - that it awaited congressional review - is therefore resolved on the congressional side, leaving only the diplomatic one. Beyond that, the only continuing flow of contracts was British: Sellafield awarded a radiation-tolerant camera modification, International Nuclear Services the regulatory drop testing of the PEGASUS transport package, and the Nuclear Decommissioning Authority phase 2 studies for Project Susannah, while new-build body GBE-N placed a USD 300,000 direct award for membership of EPRI's Advanced Nuclear Technology programme. In Bulgaria, a EUR 380,000 study began on releasing the existing waste area from regulation in the same site complex where Kozloduy units 7 and 8 are going up. TED published no notices at all on 12-13 December and UK FTS only one after 12 December, confirming the weekend gap. Sales angle: Saudi Arabia should be tracked as two separate signals - the date of entry into force and the exchange of diplomatic notes - and proposal strategy should assume that the moment it takes effect, the four-bidder field of CNNC, EDF, KEPCO and Rosatom could turn into a head-to-head contest between AP1000 and APR1400.",
+  "domestic_overview_ko": "국내는 주말로 공식 발표가 멈췄다 — 정책브리핑(korea.kr)의 원전·SMR·원자력 검색 최신 게재일은 12월 11일, 한수원 보도자료도 12월 11일 재난안전관리 워크숍이 마지막이며 12월 12~13일 신규 발표는 없다. 대신 지난 회차에서 빠진 수출입은행 해외경제연구소 보고서('SMR의 기회와 도전', 12월 3일)를 보완해 담았다. 보고서는 국내 기업의 해외 SMR 협력 다수가 MOU·생산능력 예약계약·우선협상권 단계에 머물러 있고 설계·제작 본계약에 이른 것은 일부라고 평가하면서, 주기기·모듈 제작과 EPC는 강점이나 농축·재처리 역량 제한으로 핵연료는 하류에 머물고 해외 승인 설계·운전 실적이 없어 국내 실증이 필요하다고 지적했다. 영업 관점: 정책금융기관이 '예약계약과 본계약을 구분하라'고 공개 문서로 못박았으므로, 해외 제안서의 레퍼런스를 MOU 건수가 아니라 본계약·납품 실적 기준으로 재정리하고 '운전 실적 없는 노형' 질문에는 i-SMR 기장군 실증 일정과 기자재 양산 실적을 묶어 답하는 구성을 준비해야 한다.",
+  "domestic_overview_en": "Domestic official announcements stopped for the weekend: the latest items in the korea.kr policy briefing under the search terms for nuclear power, SMR and atomic energy are dated 11 December, KHNP's last press release was an 11 December disaster-safety management workshop, and nothing new was issued on 12-13 December. In its place this edition backfills a report missed in earlier runs - \"Opportunities and Challenges of SMRs\", issued on 3 December by the Overseas Economic Research Institute of the Korea Eximbank. It finds that most overseas SMR tie-ups by Korean firms remain at the stage of MOUs, capacity reservation agreements and preferred negotiation rights, with only some reaching firm design or manufacturing contracts, and notes that while Korea is strong in main components, module manufacturing and EPC, limited enrichment and reprocessing capacity leaves it downstream in the fuel chain, and the absence of an overseas-approved design or operating record makes a domestic demonstration unit necessary. Sales angle: with a policy financier stating in a public document that reservation agreements must be distinguished from firm contracts, references in overseas proposals should be reorganised around firm contracts and deliveries rather than a count of MOUs, and the question about a design with no operating record should be answered by pairing the i-SMR demonstration schedule at Gijang-gun with component mass-production experience.",
+  "countries_pulse": [
+    {
+      "country": "SA",
+      "name_ko": "사우디아라비아",
+      "name_en": "Saudi Arabia",
+      "stance": "expanding",
+      "signal": "123협정이 상원 불승인 결의안 부결(49-50)로 의회 관문을 통과해 12월 14일 발효 예정이 됐으나, 최종 절차가 사우디-이스라엘 수교라는 원자력 외부 조건에 걸려 보류됐다 — 웨스팅하우스의 승인 입찰자 합류 시점이 외교 일정에 종속된다",
+      "signal_en": "The 123 Agreement cleared Congress when the disapproval resolution failed 49-50 and is due to enter into force on 14 December, but the final step is held hostage to a condition outside nuclear policy - Saudi-Israel normalisation - making the timing of Westinghouse's entry into the bidder field dependent on a diplomatic calendar",
+      "article_ids": [
+        "2026-12-13-01"
+      ]
+    },
+    {
+      "country": "US",
+      "name_ko": "미국",
+      "name_en": "United States",
+      "stance": "expanding",
+      "signal": "상원이 미·사우디 123협정 불승인 결의안을 부결시켜 행정부의 원자력 수출 협정을 그대로 통과시켰다 — 의회가 농축권·안전조치 문제를 제기했으나 1표 차로 막지 못했다",
+      "signal_en": "The Senate rejected the resolution disapproving the US-Saudi 123 Agreement, letting the administration's nuclear export agreement stand - Congress raised enrichment rights and safeguards concerns but fell one vote short of blocking it",
+      "article_ids": [
+        "2026-12-13-01"
+      ]
+    },
+    {
+      "country": "GB",
+      "name_ko": "영국",
+      "name_en": "United Kingdom",
+      "stance": "expanding",
+      "signal": "기조 유지 — 주말에도 해체·수송·신규원전 환경조사 발주가 이어졌고, 신규원전 사업주체 GBE-N은 자체 기술기반 대신 EPRI 선진원자로기술 프로그램 가입으로 설계검토 역량을 조달했다",
+      "signal_en": "Stance unchanged - decommissioning, transport and new-build environmental survey contracts continued over the weekend, and new-build body GBE-N procured design-review capability by joining EPRI's Advanced Nuclear Technology programme rather than building its own technical base",
+      "article_ids": [
+        "2026-12-13-02",
+        "2026-12-13-04",
+        "2026-12-13-05",
+        "2026-12-13-06",
+        "2026-12-13-07"
+      ]
+    },
+    {
+      "country": "BG",
+      "name_ko": "불가리아",
+      "name_en": "Bulgaria",
+      "stance": "expanding",
+      "signal": "기조 유지 — 코즐로두이 7·8호기 신규 건설과 병행해 같은 부지권 기존 방폐물 구역의 규제해제·장래관리 개념검토가 38만 유로 용역으로 시작됐다",
+      "signal_en": "Stance unchanged - alongside construction of new units 7 and 8, a EUR 380,000 study has begun on releasing the existing waste area in the same site complex from regulation and determining its future management",
+      "article_ids": [
+        "2026-12-13-03"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-13-01",
+      "title": "Trump's demand to normalize ties with Israel stalls US civil nuclear deal with Riyadh",
+      "title_ko": "[지난 회차 누락 보완 + 새 사실] 사우디 123협정, 상원 불승인 결의안 부결로 12월 14일 발효 예정 — 그러나 트럼프가 이스라엘 수교를 조건으로 최종 절차를 보류",
+      "title_en": "Trump's demand to normalize ties with Israel stalls US civil nuclear deal with Riyadh",
+      "language": "en",
+      "source": "JNS (Jewish News Syndicate)",
+      "url": "https://jns.org/news/u-s-news/trumps-demand-to-normalize-ties-with-israel-stalls-us-civil-nuclear-deal-with-riyadh",
+      "published": "2026-12-12",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "SA",
+        "US"
+      ],
+      "importance": 3,
+      "summary_ko": "미 상원은 12월 8일 17시 43분 미·사우디 원자력협력협정(123협정) 불승인 공동결의안(S.J.Res.221)의 의사진행 동의를 찬성 49·반대 50(불참 1)으로 부결시켜 의회 관문을 통과시켰고, 7월 22일 서명된 30년 협정은 12월 14일 발효 예정이다. 그러나 월스트리트저널 12월 11일 보도를 인용한 JNS는 트럼프 대통령이 사우디의 아브라함 협정 가입과 이스라엘 수교를 전제로 최종 절차를 보류하고 있다고 전했다. 앞서 12월 9일 웨스팅하우스 이사회는 사우디 원자력지주회사 자회사 두와이헤인 원자력회사를 상대로 AP1000 2기(약 2.3GW) 공급 제안을 승인했으나, 이는 계약 낙찰이 아니며 투자금액·금융·현지화·공기는 미공개다.",
+      "summary_en": "On 8 December at 17:43 the US Senate rejected the motion to proceed to S.J.Res. 221, the joint resolution disapproving the US-Saudi civil nuclear cooperation agreement, by 49 yeas to 50 nays with one not voting, clearing the congressional hurdle; the 30-year agreement signed on 22 July is due to enter into force on 14 December. JNS, citing a Wall Street Journal report of 11 December, says President Trump is withholding the final step, conditioning it on Saudi Arabia joining the Abraham Accords and normalising relations with Israel. Westinghouse's board had approved on 9 December an offer of two AP1000 units, about 2.3 GW, to Duwayhin Nuclear Energy Company, a subsidiary of the Saudi Nuclear Energy Holding Company - board approval is not a contract award, and investment value, financing, local content and schedule remain undisclosed.",
+      "sales_note": "두와이헤인 승인 입찰자 4곳(중국핵공업집단·EDF·한국전력·로사톰)에 없던 웨스팅하우스가 정부 협정을 들고 진입하는 경로가 제도적으로는 열렸으나, 발효의 마지막 단추가 원자력과 무관한 중동 외교 조건에 걸려 있다는 점이 오늘의 핵심이다. 한전으로서는 (ㄱ) 123협정 발효가 지연되는 동안에는 기존 4개 승인 입찰자 구도가 유지되고, (ㄴ) 발효 즉시 웨스팅하우스가 합류하면 노형 경쟁이 AP1000 대 APR1400 정면 대결로 바뀌므로, 발효 시점(12월 14일 또는 그 이후)과 외교각서 교환 여부를 분리해 추적할 필요가 있다. 한미 원전 프레임워크상 웨스팅하우스와의 타협협정 개정 협의가 진행 중인 점을 감안하면, 사우디에서의 양사 관계를 경쟁이 아닌 공동 진출 구도로 설계할 수 있는지도 함께 검토할 사안이다.",
+      "sales_note_en": "The institutional path is now open for Westinghouse - which was not among the four approved Duwaiheen bidders (CNNC, EDF, KEPCO and Rosatom) - to enter on the back of a government agreement, but the decisive point today is that the last step of entry into force hangs on a Middle East diplomatic condition unrelated to nuclear energy. For KEPCO: (a) while entry into force is delayed, the existing four-bidder field holds; (b) the moment it takes effect and Westinghouse joins, the technology contest becomes a head-to-head between AP1000 and APR1400. The date of entry into force (14 December or later) and the exchange of diplomatic notes should therefore be tracked as separate signals. Given that revision of the licensing settlement agreement with Westinghouse is under discussion under the Korea-US nuclear framework, it is also worth examining whether the Saudi relationship can be structured as a joint approach rather than a contest.",
+      "related": [
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.htm",
+        "https://www.ans.org/news/article-8650/action-on-ussaudi-nuclear-deal-westinghouse-proposes-ap1000s-for-saudi-arabia/",
+        "https://meobserver.news/energy/2026/12/12/westinghouse-targets-2-3-gw-saudi-nuclear-project-as-us-senate-rejects-bid-to-block-cooperation/"
+      ]
+    },
+    {
+      "id": "2026-12-13-02",
+      "title": "Modification of radiation tolerant camera",
+      "title_ko": "영국 셀라필드, 내방사선 카메라 개량 설계를 미리온테크놀로지스(IST)에 3만 2,000파운드로 낙찰 — 양중 배치도 포함, 2027년 3월 31일까지",
+      "title_en": "Sellafield awards radiation-tolerant camera modification to Mirion Technologies (IST)",
+      "language": "en",
+      "source": "UK Find a Tender (Sellafield Limited)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117875-2026",
+      "published": "2026-12-12",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "GB"
+      ],
+      "importance": 1,
+      "summary_ko": "셀라필드가 내방사선 카메라의 개념설계를 확정하고 개량하는 용역(아타미스 C33829)을 미리온테크놀로지스(IST)에 부가세 별도 3만 2,000파운드(포함 3만 8,400파운드)로 부여했다. 역무에는 하중·무게중심 계산과 전체 조립 배치·양중 방식을 담은 하이페리온 중간점 전용 도면 작성이 포함된다. 계약기간은 2026년 10월 19일부터 2027년 3월 31일까지다.",
+      "summary_en": "Sellafield has awarded the finalisation of design and modification of a radiation-tolerant camera (Atamis reference C33829) to Mirion Technologies (IST) Ltd for GBP 32,000 excluding VAT, or GBP 38,400 including it. The scope covers load and centre-of-mass calculations and a bespoke Hyperion midpoint drawing detailing the full assembly layout and lifting arrangements. The contract runs from 19 October 2026 to 31 March 2027.",
+      "sales_note": "금액은 작지만 해체 현장의 원격감시 기자재가 '개념 → 상세설계 → 양중 배치'까지 한 계약자에게 묶여 나가는 영국식 발주 패턴을 보여준다. 국내 기자재 업체가 영국 해체시장에 들어갈 때는 단품 공급이 아니라 설계·양중 검토를 함께 낼 수 있는지가 자격 요건이 된다.",
+      "sales_note_en": "The value is small, but it illustrates the British pattern of bundling remote-monitoring equipment for decommissioning sites into a single contract running from concept through detailed design to lifting arrangements. For Korean equipment suppliers entering the UK decommissioning market, the qualifying question is whether they can offer design and lifting assessment alongside the hardware, not hardware alone.",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-03",
+      "title": "Анализ на възможни концептуални варианти, определящи бъдещото управление на обособени обекти на площадка „Варово стопанство“",
+      "title_ko": "불가리아 국영 방폐물기업(DP RAO), 코즐로두이 '바로보 스토판스트보' 부지 장래관리 개념대안 분석 및 규제해제 과업지시서 작성 용역 공고 — 38만 유로, 접수 2027년 1월 11일",
+      "title_en": "Bulgaria's State Enterprise Radioactive Waste tenders conceptual-options analysis for the future management of the Varovo Stopanstvo site at Kozloduy",
+      "language": "bg",
+      "source": "TED (ДП „Радиоактивни отпадъци“)",
+      "url": "https://ted.europa.eu/en/notice/863407-2026/pdf",
+      "published": "2026-12-11",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "BG"
+      ],
+      "importance": 1,
+      "summary_ko": "불가리아 국영기업 '방사성폐기물'(DP RAO)이 코즐로두이 방폐물 전문사업부 소속 '바로보 스토판스트보'(석회 저장소) 부지의 개별 시설별 장래관리 개념대안을 분석하고, 해당 활동·물질을 원자력안전법(ZBIYAE) 규제에서 해제하는 사업의 과업지시서를 작성하는 용역을 공개입찰로 공고했다. 추정금액은 38만 유로, 접수기한은 2027년 1월 11일이다. 과업은 자료수집 → 현장조사·실사 → 대안 도출 → 분석·비교평가 → 최종보고서 → 다음 설계단계 과업지시서 작성의 6단계로 구성된다.",
+      "summary_en": "Bulgaria's State Enterprise Radioactive Waste (DP RAO) has issued an open tender for an analysis of conceptual options determining the future management of discrete facilities at the Varovo Stopanstvo (lime storage) site of its Kozloduy radioactive waste division, together with the drafting of a technical specification for releasing those activities and materials from regulation under the Act on the Safe Use of Nuclear Energy. The estimated value is EUR 380,000 and the deadline for receipt of tenders is 11 January 2027. The work runs in six stages: data collection, surveys and inspections, development of options, analysis and comparative assessment, a final report, and the technical specification for the next design stage.",
+      "sales_note": "코즐로두이 7·8호기 신규 건설이 진행되는 같은 부지권에서 기존 방폐물 구역의 규제해제·용도전환 검토가 함께 돌아간다는 뜻이다. 부지 재활용 여력이 늘면 신규 호기의 부대시설 배치에도 영향을 주므로, 7·8호기 설계용역에 참여하는 국내 업체는 이 검토의 결론 시점을 공정 전제로 확인해 둘 필요가 있다.",
+      "sales_note_en": "It means that, in the same site complex where new units 7 and 8 are being built, a parallel review of releasing the existing waste area from regulation and repurposing it is under way. More reusable land can affect the layout of ancillary facilities for the new units, so Korean firms working on the units 7 and 8 design should treat the timing of this review's conclusions as a schedule assumption to verify.",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-04",
+      "title": "CEFAS26-168 - BEEMS Subtidal Sabellaria Reef Monitoring Surveys HPC",
+      "title_ko": "영국 CEFAS, 힝클리포인트C 조하대 사벨라리아 암초 모니터링 조사 용역 공고 — 30만 파운드, EDF 신규원전회사 재원, 접수 2027년 1월 5일",
+      "title_en": "Cefas tenders subtidal Sabellaria reef monitoring surveys for Hinkley Point C",
+      "language": "en",
+      "source": "UK Find a Tender (Centre for Environment, Fisheries and Aquaculture Science)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117657-2026",
+      "published": "2026-12-11",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "GB"
+      ],
+      "importance": 1,
+      "summary_ko": "영국 환경·수산·양식과학센터(CEFAS)가 힝클리포인트C 신규 원전 주변 해역의 조하대 사벨라리아속 암초 모니터링 조사 용역(CEFAS26-168)을 공고했다. 추정금액은 부가세 별도 30만 파운드(포함 36만), 접수기한은 2027년 1월 5일 12시다. 이 조사는 EDF의 신규원전회사(New Nuclear Build Generation Company (HPC) Ltd)가 재원을 대는 힝클리 BEEMS(영국 EDF 하구·해양연구) 프로그램의 일부로, 신규 원전 후보 부지 주변 해양·전이수역에 대한 과학적 근거를 제공한다.",
+      "summary_en": "The UK's Centre for Environment, Fisheries and Aquaculture Science has tendered subtidal Sabellaria spp. reef monitoring surveys around the Hinkley Point C new-build site (reference CEFAS26-168), estimated at GBP 300,000 excluding VAT or GBP 360,000 including it, with tenders due at 12:00 on 5 January 2027. The surveys form part of the Hinkley BEEMS (British EDF Estuarine and Marine Studies) programme, funded by New Nuclear Build Generation Company (HPC) Ltd, which provides authoritative scientific information on marine and transitional waters near potential new nuclear sites.",
+      "sales_note": "발주처가 EDF가 아니라 정부 연구기관이고 재원은 사업주가 대는 구조로, 신규 원전의 해양환경 모니터링이 운영 단계까지 장기 용역으로 이어진다는 점을 보여준다. 해안 입지 신규 사업(폴란드·네덜란드·사우디)의 입찰 비용 산정 시 인허가 후에도 지속되는 환경 모니터링 비용을 사업주 부담 항목으로 반영해야 한다는 참고 사례다.",
+      "sales_note_en": "The buyer is a government research institute rather than EDF, with the developer providing the funding - a structure showing that marine environmental monitoring for a new build continues as a long-term service into the operating phase. It is a useful reference when pricing bids for coastal new-build projects in Poland, the Netherlands or Saudi Arabia: environmental monitoring costs persist after licensing and sit with the developer.",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-05",
+      "title": "GBE-N EPRI Membership ANT Programme",
+      "title_ko": "영국 GBE-N, EPRI 선진원자로기술(ANT) 프로그램 회원 가입 30만 달러 수의계약 — 전 세계 민간 원자로 83% 이상의 연구개발에 공동 접근",
+      "title_en": "Great British Energy - Nuclear buys EPRI Advanced Nuclear Technology membership for USD 300,000",
+      "language": "en",
+      "source": "UK Find a Tender (Great British Energy - Nuclear)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117731-2026",
+      "published": "2026-12-11",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "importance": 1,
+      "summary_ko": "영국 정부 신규원전 사업주체인 그레이트브리티시에너지-뉴클리어(GBE-N)가 미국 전력연구소(EPRI)의 선진원자로기술(ANT) 프로그램 회원 가입을 EPRI 인터내셔널에 30만 달러 수의계약으로 체결했다(12월 11일 낙찰). 공고문은 EPRI 회원 자격이 전 세계 민간 원자로 83% 이상의 연구개발에 공동 접근할 수 있게 하고 운전경험을 통해 ANT 성과물에 반영되며 신규 건설 사업주체들을 한데 모으는 점을 사유로 들었고, IAEA·INPO·WANO 가입은 사업 생애주기의 후속 단계에서 검토하겠다고 밝혔다.",
+      "summary_en": "Great British Energy - Nuclear, the UK government's new-build delivery body, has placed a USD 300,000 direct award with EPRI International for membership of the Electric Power Research Institute's Advanced Nuclear Technology programme, awarded on 11 December. The notice justifies it on the grounds that EPRI membership gives collaborative access to R&D covering more than 83% of the world's civil nuclear reactors, feeds operating experience into the ANT products and brings new-build organisations together, adding that GBE-N will consider joining IAEA, INPO and WANO at a later stage of the programme lifecycle.",
+      "sales_note": "발주처가 자체 기술기반을 갖추기 전에 국제 연구 컨소시엄으로 설계검토 역량을 조달하는 단계임을 보여준다. 영국 SMR·신규 대형원전 입찰에서 발주처 기술심사 기준이 EPRI ANT 문서체계를 준용할 가능성이 있으므로, 제안서의 설계근거를 EPRI 가이드라인과 매핑해 두는 것이 평가 대응에 유리하다.",
+      "sales_note_en": "It shows a buyer procuring design-review capability through an international research consortium before building its own technical base. Technical evaluation criteria in UK SMR and large new-build tenders may well follow the EPRI ANT document framework, so mapping the design basis in proposals to EPRI guidance would help in responding to evaluation.",
+      "related": [
+        "https://www.find-tender.service.gov.uk/Notice/117724-2026"
+      ]
+    },
+    {
+      "id": "2026-12-13-06",
+      "title": "Pegasus Drop Testing Regime",
+      "title_ko": "영국 국제원자력서비스(INS), 페가수스 수송용기 규제 낙하시험 용역을 이니티보컨설턴시에 14만 1,016파운드로 낙찰",
+      "title_en": "International Nuclear Services awards Pegasus transport package drop testing to Initivo Consultancy",
+      "language": "en",
+      "source": "UK Find a Tender (International Nuclear Services Limited)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117630-2026",
+      "published": "2026-12-11",
+      "region": "overseas",
+      "category": "fuel",
+      "countries": [
+        "GB"
+      ],
+      "importance": 1,
+      "summary_ko": "영국 국제원자력서비스(INS)가 페가수스(PEGASUS) 수송용기의 규제 낙하시험 수행 용역을 이니티보컨설턴시에 부가세 별도 14만 1,016파운드(포함 16만 9,219파운드)로 부여했다. 수송용기 설계승인을 받기 위한 규제 요구 시험 과정이다.",
+      "summary_en": "International Nuclear Services has awarded the regulatory drop testing campaign for the PEGASUS transport package to Initivo Consultancy Limited for GBP 141,016 excluding VAT, or GBP 169,219 including it. The campaign is the regulator-required testing needed to secure design approval for the package.",
+      "sales_note": "사용후연료·방사성물질 수송용기의 설계승인 시험이 전문 컨설팅사에 분리 발주된다는 점은, 용기 제작사가 시험역무를 반드시 자체 보유할 필요가 없다는 뜻이다. 국내 용기·기자재 업체가 유럽 인증을 추진할 때 시험 파트너를 분리 조달하는 방식을 검토할 수 있다.",
+      "sales_note_en": "That design-approval testing for spent fuel and radioactive material transport packages is let separately to a specialist consultancy means package manufacturers need not hold the testing capability in-house. Korean cask and component makers pursuing European certification could consider procuring a testing partner separately.",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-07",
+      "title": "C29663.019 - Project Susannah Strategic Support Phase 2 Studies",
+      "title_ko": "영국 원자력해체청(NDA), '수잔나 사업' 전략지원 2단계 연구를 TÜV SÜD에 9만 7,048파운드로 낙찰 — 전략 기본협약 C29663 차수계약",
+      "title_en": "NDA awards Project Susannah strategic support phase 2 studies to TUV SUD",
+      "language": "en",
+      "source": "UK Find a Tender (Nuclear Decommissioning Authority)",
+      "url": "https://www.find-tender.service.gov.uk/Notice/117576-2026",
+      "published": "2026-12-11",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "GB"
+      ],
+      "importance": 1,
+      "summary_ko": "영국 원자력해체청(NDA)이 '수잔나 사업'(Project Susannah) 전략지원 2단계 연구를 TÜV SÜD에 부가세 별도 9만 7,048파운드(포함 11만 6,458파운드)로 부여했다(아타미스 C33858). 전략 기본협약 C29663에서 나가는 차수계약이며 수행기간은 2026년 12월 1일부터 2027년 3월 31일까지다.",
+      "summary_en": "The UK Nuclear Decommissioning Authority has awarded phase 2 strategic support studies for Project Susannah to TUV SUD Ltd for GBP 97,048 excluding VAT, or GBP 116,458 including it (Atamis reference C33858). It is a call-off from strategy framework C29663 and runs from 1 December 2026 to 31 March 2027.",
+      "sales_note": "NDA가 전략 기본협약 한 건으로 개별 연구를 계속 차수 발주하는 구조로, 기본협약에 등재되지 않으면 단건 입찰 기회 자체가 생기지 않는다. 영국 해체시장 진입은 개별 공고 대응이 아니라 기본협약 등재를 선행 과제로 봐야 한다.",
+      "sales_note_en": "The NDA keeps letting individual studies as call-offs from a single strategy framework, so a firm not on the framework never sees a standalone bidding opportunity. Entering the UK decommissioning market should therefore be treated as a problem of getting onto frameworks first, not of responding to individual notices.",
+      "related": []
+    },
+    {
+      "id": "2026-12-13-08",
+      "title": "\"韓 SMR, 실증·핵연료 확보 못하면 단순 기자재 공급국 그칠 수도\"",
+      "title_ko": "[지난 회차 누락 보완] 수출입은행 해외경제연구소 'SMR의 기회와 도전' — 국내 기업 해외 SMR 협력 다수가 MOU·예약계약 단계, 핵연료·실증 부재가 구조적 약점",
+      "title_en": "Korea Eximbank report: without a demonstration unit and fuel capability, Korea risks staying a component supplier in SMRs",
+      "language": "ko",
+      "source": "ESG경제",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17685",
+      "published": "2026-12-08",
+      "region": "domestic",
+      "category": "smr",
+      "countries": [
+        "KR",
+        "US"
+      ],
+      "importance": 2,
+      "summary_ko": "한국수출입은행 해외경제연구소가 12월 3일 낸 'SMR의 기회와 도전 — 국내외 동향 및 정책적 시사점'은 국내 기업의 해외 SMR 협력 다수가 MOU·생산능력 예약계약·우선협상권·공동개발협약 등 사업개발 단계에 머물러 있고 설계·제작 본계약에 이른 것은 일부라고 평가했다. 확정 사례로 두산에너빌리티의 테라파워 나트륨 원자로 보호용기·내부구조물 계약, HD현대중공업·태웅의 기자재 공급망 참여, 현대건설·삼성물산·DL이앤씨의 해외 개발사 설계·시공 협력을 들었다. 보고서는 주기기·모듈 제작과 EPC는 강점이나 농축·재처리 역량 제한으로 핵연료는 하류에 머물고 HALEU 상업공급이 제한적이며, 해외 승인 설계와 운전 실적이 없어 국내 실증이 필요하다고 지적했다(1호기 후보지는 6월 부산 기장군 선정). 원자로급 흑연·고온 특수합금 등 소재도 취약 고리로 꼽았다.",
+      "summary_en": "A report issued on 3 December by the Overseas Economic Research Institute of the Korea Eximbank, \"Opportunities and Challenges of SMRs\", finds that most overseas SMR tie-ups by Korean firms remain at the business-development stage - MOUs, capacity reservation agreements, preferred negotiation rights and joint development agreements - with only some reaching firm design or manufacturing contracts. It cites as firm Doosan Enerbility's contract for the reactor guard vessel and internals of TerraPower's Natrium, supply-chain participation by HD Hyundai Heavy Industries and Taewoong, and design and construction cooperation by Hyundai E&C, Samsung C&T and DL E&C with overseas developers. Korea is strong in main components, module manufacturing and EPC, the report says, but limited enrichment and reprocessing capacity leaves it downstream in the fuel chain with little commercial HALEU supply, and the absence of an overseas-approved design or operating record makes a domestic demonstration unit necessary - Gijang-gun in Busan was chosen in June as the candidate site for the first i-SMR. Reactor-grade graphite and high-temperature special alloys are flagged as further weak links.",
+      "sales_note": "정책금융기관이 공개 보고서로 '예약계약과 본계약을 구분하라'고 못박은 것은 해외 입찰에서 우리 실적을 제시하는 방식에 직접 영향을 준다. 제안서의 레퍼런스는 MOU 건수가 아니라 본계약·납품 실적으로 정리하고, 발주처가 묻는 '운전 실적 없는 노형' 질문에는 i-SMR 국내 실증 일정(기장군 부지)과 기자재 양산 실적을 묶어 답하는 구성이 필요하다. 보고서가 제안한 정책금융 조기 참여와 개발사 지분-기자재 공급권 연계는 수출금융 협상 카드로 활용할 여지가 있다.",
+      "sales_note_en": "A policy financier stating publicly that reservation agreements must be distinguished from firm contracts bears directly on how we present our track record in overseas bids. References in proposals should be organised around firm contracts and deliveries rather than a count of MOUs, and the buyer's inevitable question about a design with no operating record is best answered by pairing the i-SMR domestic demonstration schedule (the Gijang-gun site) with component mass-production experience. The report's proposals - early policy-finance participation and linking equity stakes in developers to equipment supply rights - offer usable levers in export finance negotiations.",
+      "related": []
+    }
+  ]
+}

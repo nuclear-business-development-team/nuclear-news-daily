@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
  "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
  "tenders": [
@@ -1172,6 +1172,19 @@
    "published": "2026-12-11",
    "deadline": "2027-01-11",
    "url": "https://ted.europa.eu/en/notice/862501-2026/pdf"
+  },
+  {
+   "country": "BG",
+   "buyer": "ДП „Радиоактивни отпадъци“ (DP RAO) — СП „РАО-Козлодуй“",
+   "title": "불가리아 DP RAO — 코즐로두이 '바로보 스토판스트보' 부지 장래관리 개념대안 분석 및 원자력안전법 규제해제 과업지시서 작성 [개방입찰, 추정금액 38만 유로]",
+   "title_en": "Bulgaria DP RAO - analysis of conceptual options for the future management of the Varovo Stopanstvo site and drafting of a technical specification for release from regulation [open procedure, estimated EUR 380,000]",
+   "scope": "'바로보 스토판스트보'(석회 저장소) 부지의 개별 시설별 장래관리 개념대안 도출·비교평가와, 해당 활동·물질을 원자력안전법(ЗБИЯЕ) 규제에서 해제하는 후속 사업의 과업지시서 작성. 자료수집 → 현장조사·실사 → 대안 도출 → 분석·비교평가 → 최종보고서 → 다음 설계단계 과업지시서의 6단계.",
+   "scope_en": "Development and comparative assessment of conceptual options for the future management of individual facilities at the Varovo Stopanstvo (lime storage) site, and drafting of the technical specification for a follow-on project releasing those activities and materials from regulation under the Act on the Safe Use of Nuclear Energy. Six stages: data collection, surveys and inspections, development of options, analysis and comparative assessment, final report, and the technical specification for the next design stage.",
+   "portal": "ted",
+   "notice_no": "863407-2026",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11",
+   "url": "https://ted.europa.eu/en/notice/863407-2026/pdf"
   }
  ]
 }

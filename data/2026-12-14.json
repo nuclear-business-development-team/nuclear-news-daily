@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:19:00+09:00",
+  "period": {
+    "from": "2026-12-13",
+    "to": "2026-12-14"
+  },
+  "overview_ko": "주말을 낀 이번 회차는 1차 출처가 사실상 멈춘 축소 수집 회차다 — World Nuclear News·NucNet·IAEA·ANS 모두 12월 11일 이후 신규 기사가 없고, TED는 12월 12~14일 공표 공고가 0건(12월 11일 3,716건 대비), 영국 FTS도 12월 12일 이후 원자력 공고가 전날 보고한 셀라필드 카메라 건 1건뿐이며, Nuclear Engineering International 피드는 게재일이 6월 16일로 고정돼 사용 불가 상태다. 그 속에서 확인된 변화는 중앙아시아와 우크라이나 두 곳이다. 로사톰 리하초프 사장이 아스타나에서 카자흐스탄 발하슈 원전(VVER-1200 2기·2.4GW)의 대규모 본공사를 2027년 여름에 시작하겠다고 밝히고 9월 주계약에 이은 잔여 계약의 연내 마무리를 예상했으며, 같은 자리에서 우즈베키스탄 지자크 첫 원전의 기초공사가 이달 중 일정보다 앞서 끝난다고 말해 중앙아 2개 시장이 로사톰 단독 수행으로 굳어지는 속도를 보여 줬다. 우크라이나에서는 자포리자가 12월 9일 약 2시간 동안 29번째 외부전원을 잃었다 — 12월 5일 국지 휴전으로 되살린 단일 선로가 나흘 만에 드니프로강 북안 변전소 손상으로 다시 끊긴 것으로, IAEA는 12월 11일부터 변전소 8곳을 점검하는 10차 임무로 감시 범위를 발전소 구내에서 외부 전력망으로 넓혔다. 영국에서는 원자력청(UKAEA)이 사이버 사고로 마이크로소프트 서비스 일부를 차단하고 국가사이버보안센터와 대응 중이며, 운영 부지는 안전하다고 밝혔다. 영업 관점: 발하슈는 주계약까지 끝나 노형 경쟁이 닫힌 만큼 중앙아 접점은 신규 발주가 아니라 로사톰 컨소시엄 내 기자재·시공 하도급으로 좁혀 보고, 자포리자의 반복된 전원상실은 유럽 신규 원전 입찰에서 외부전원 다중화·비상디젤·변전소 이격이 평가항목으로 올라올 전제로 설계 레퍼런스를 미리 묶어 두는 것이 맞다.",
+  "overview_en": "Falling across a weekend, this round is a reduced-collection round in which the primary sources effectively stopped: World Nuclear News, NucNet, the IAEA and ANS have published nothing new since 11 December; TED published zero notices on 12-14 December against 3,716 on 11 December; UK Find a Tender has carried just one nuclear notice since 12 December, the Sellafield camera award already reported yesterday; and the Nuclear Engineering International feed is unusable, with every item stamped 16 June. Within that, change was confirmed in two places - Central Asia and Ukraine. In Astana, Rosatom chief Alexey Likhachev said large-scale construction of Kazakhstan's Balkhash plant (two VVER-1200s, 2.4 GW) will begin in summer 2027 and that the agreements remaining after September's main contract should be closed by year-end; at the same appearance he said foundation work at Uzbekistan's first plant in Jizzakh will finish this month, ahead of schedule - showing how fast both Central Asian markets are consolidating around Rosatom as sole implementer. In Ukraine, Zaporizhzhia lost off-site power for nearly two hours on 9 December, its 29th such loss: the single line restored under a localised ceasefire on 5 December was severed again four days later when a substation on the northern bank of the Dnipro was damaged, and from 11 December the IAEA widened its monitoring from the plant site to the external grid with a 10th mission covering eight substations. In Britain, the UK Atomic Energy Authority closed some Microsoft services after a cyber incident and is responding with the National Cyber Security Centre, while stating that its operational sites remain safe. Sales angle: with Balkhash's main contract signed, reactor competition there is closed, so the Central Asian opening narrows to equipment and construction subcontracts inside the Rosatom consortium; and Zaporizhzhia's repeated outages argue for packaging design references on off-site power redundancy, emergency diesel and substation separation now, on the assumption these harden into bid evaluation criteria for European new build.",
+  "domestic_overview_ko": "국내는 전력수급기본계획 원전 공론화가 분수령에 섰다. 공론화위원회가 12월 11~13일 천안에서 시민참여단 350명의 숙의토론을 마치고 권고안을 12월 17일 발표해 기후에너지환경부에 제출하며, 기후부는 이를 제12차 전력수급기본계획에 반영한다. 참여단은 2040년 원전 비중과 2041년 이후 이용 방향 두 문항에 숙의 전후로 응답했는데, 확대측이 제시한 2040년 39~48%와 축소측 16~25% 사이 격차가 최대 32%p이고 현행 제11차 계획의 2038년 비중은 35.2%다. 환경단체의 전문가 추천 거부, 확대측 3명의 11월 23일 이탈과 12월 9일 복귀, 뒤이은 축소측 1명 불참으로 절차 대표성 논란이 남았고 위원회는 중립 전문가를 3명에서 5명으로 늘렸다. 공식 발표 쪽은 조용했다 — 정책브리핑(korea.kr)·한수원·한전 게시판 모두 12월 11일 이후 원전 관련 신규 자료가 없고, 한수원 12월 11일 재난안전 워크숍과 한전 12월 10~11일 수상 소식은 홍보성 단신으로 제외했다. 영업 관점: 발주국 심사에서 공급국의 내수 원전 지속성이 레퍼런스 신뢰도와 공급망·인력 논거로 직접 인용되는 만큼 17일 권고안의 구간이 체코·폴란드·중동 제안서의 '지속적 내수 기반' 논거를 좌우하되, 양측이 번갈아 이탈한 절차 논란 탓에 권고안 자체의 구속력이 다퉈질 수 있으므로 제안서에는 확정된 제12차 계획 본문을 인용하는 편이 안전하다.",
+  "domestic_overview_en": "Domestically, the public deliberation on nuclear power for the Basic Plan for Electricity Supply and Demand has reached its pivot. The committee closed three days of deliberation by 350 randomly selected citizens in Cheonan on 11-13 December and will publish its recommendations on 17 December for submission to the Ministry of Climate, Energy and Environment, which will reflect them in the 12th Basic Plan. Participants answered two questions before and after deliberating - the nuclear share in 2040 and the direction of nuclear use from 2041 - with the expansion camp proposing 39-48% for 2040 against the reduction camp's 16-25%, a gap of up to 32 points; the current 11th plan sets 35.2% for 2038. Questions over representativeness remain after environmental groups refused to nominate experts, three expansion-side experts withdrew on 23 November and returned on 9 December, and a reduction-side expert then skipped the deliberation; the committee raised its neutral experts from three to five. Official channels were quiet: korea.kr's policy briefing and the KHNP and KEPCO boards have carried nothing new on nuclear since 11 December, and KHNP's 11 December disaster-safety workshop and KEPCO's 10-11 December awards were excluded as promotional items. Sales angle: because host-country evaluations cite a vendor country's domestic nuclear continuity as evidence of reference credibility, supply chain and workforce, the range in the 17 December recommendation will shape the 'sustained domestic base' argument in Czech, Polish and Middle East proposals - but with both camps having walked out at different points, the recommendation's binding force may itself be contested, so proposals are safer citing the finalised text of the 12th Basic Plan.",
+  "countries_pulse": [
+    {
+      "country": "KZ",
+      "name_ko": "카자흐스탄",
+      "name_en": "Kazakhstan",
+      "stance": "expanding",
+      "signal": "로사톰이 발하슈 본공사 착수 시점을 2027년 여름으로 못 박고 주계약(9월 체결)에 이어 잔여 계약도 연내 마무리를 예상한다고 밝혔다 — 부지조사 단계에서 계약·착공 단계로 넘어갔다",
+      "signal_en": "Rosatom pinned the start of main construction at Balkhash to summer 2027 and said the remaining agreements should be finalised by year-end on top of the main contract signed in September - the project has moved from site survey into contracting and construction",
+      "article_ids": [
+        "2026-12-14-01"
+      ]
+    },
+    {
+      "country": "UZ",
+      "name_ko": "우즈베키스탄",
+      "name_en": "Uzbekistan",
+      "stance": "expanding",
+      "signal": "지자크주 첫 원전의 기초공사를 이달 중 완료 예정이며 일정보다 앞서 있다고 로사톰 사장이 밝혔다",
+      "signal_en": "Rosatom's chief said foundation work at the country's first plant in the Jizzakh region will be completed this month and is running ahead of schedule",
+      "article_ids": [
+        "2026-12-14-01"
+      ]
+    },
+    {
+      "country": "RU",
+      "name_ko": "러시아",
+      "name_en": "Russia",
+      "stance": "expanding",
+      "signal": "기조 유지 — 자금난 보도에도 중앙아 2개 사업(발하슈·지자크) 일정을 같은 자리에서 동시에 앞당겨 제시하며 우선순위를 재확인했다",
+      "signal_en": "Stance unchanged - despite reports of financial strain, Rosatom used one appearance to bring forward the timetables of both Central Asian projects, Balkhash and Jizzakh, reaffirming their priority",
+      "article_ids": [
+        "2026-12-14-01"
+      ]
+    },
+    {
+      "country": "UA",
+      "name_ko": "우크라이나",
+      "name_en": "Ukraine",
+      "stance": "cautious",
+      "signal": "자포리자가 12월 9일 29번째 외부전원 상실 — 국지 휴전으로 복구한 단일 선로가 나흘 만에 다시 끊기며 전원상실이 상시 조건으로 굳어졌다",
+      "signal_en": "Zaporizhzhia suffered its 29th loss of off-site power on 9 December - the single line restored under a localised ceasefire was cut again four days later, entrenching loss of power as a standing condition",
+      "article_ids": [
+        "2026-12-14-02"
+      ]
+    },
+    {
+      "country": "INT",
+      "name_ko": "국제기구",
+      "name_en": "International",
+      "stance": "steady",
+      "signal": "IAEA가 12월 11일부터 변전소 8곳을 점검하는 10차 임무에 착수 — 발전소 구내가 아니라 외부 전력망 쪽으로 감시 범위를 넓혔다",
+      "signal_en": "The IAEA began a 10th mission on 11 December covering eight substations, widening its monitoring from the plant site itself to the external grid",
+      "article_ids": [
+        "2026-12-14-02"
+      ]
+    },
+    {
+      "country": "GB",
+      "name_ko": "영국",
+      "name_en": "United Kingdom",
+      "stance": "steady",
+      "signal": "기조 유지 — UKAEA가 사이버 사고로 마이크로소프트 서비스 일부를 차단하고 국가사이버보안센터와 대응 중이나, 운영 부지와 활동은 안전하다고 밝혔다",
+      "signal_en": "Stance unchanged - UKAEA closed some Microsoft services after a cyber incident and is responding with the National Cyber Security Centre, while stating that its operational sites and activity remain safe and secure",
+      "article_ids": [
+        "2026-12-14-03"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "2026-12-14-01",
+      "title": "Foreign media on Kazakhstan: construction of 1st nuclear plant to begin in summer 2027",
+      "title_ko": "[새 사실] 로사톰, 카자흐스탄 발하슈 원전 본공사 2027년 여름 착수 제시 — 주계약 9월 체결·잔여 계약 연내 마무리, 우즈베키스탄 지자크는 기초공사 이달 완료",
+      "title_en": "Rosatom targets summer 2027 for start of main construction at Kazakhstan's Balkhash plant; Uzbekistan's Jizzakh foundation work to finish this month",
+      "language": "en",
+      "source": "Kazinform (JIJI 제휴, 아나돌루 통신 인용)",
+      "url": "https://jen.jiji.com/partners/kazinform/20261213KAZ-e379389c-201a-406b-a/",
+      "published": "2026-12-13",
+      "region": "overseas",
+      "category": "large",
+      "countries": [
+        "KZ",
+        "UZ",
+        "RU"
+      ],
+      "importance": 2,
+      "summary_ko": "로사톰 알렉세이 리하초프 사장이 아스타나에서 올자스 벡테노프 카자흐스탄 총리를 만난 뒤, 카자흐스탄 첫 원전의 대규모 본공사를 2027년 여름에 시작하겠다고 밝혔다. 주계약은 9월에 체결됐고 잔여 계약은 연내 마무리를 예상하며, 로사톰과 카자흐 하도급사는 울켄 마을 인근 부지에 봄에 투입된다. 같은 자리에서 리하초프는 우즈베키스탄 첫 원전(지자크주)의 기초공사를 이달 중 완료할 예정이며 일정보다 앞서 있다고 말했다. 발하슈 원전은 VVER-1200 2기·합계 2.4GW로 로사톰이 국제 컨소시엄을 주도하며, 첫 전력의 계통 투입 목표는 2030년대 중반이다. 12월 11일 회차에서 '부지조사 99% 완료·2027년 토목 착공·2029년 최초 콘크리트'로 전한 데 이어, 이번에는 본공사 시점과 계약 진척이 새로 제시됐다.",
+      "summary_en": "After meeting Kazakh Prime Minister Olzhas Bektenov in Astana, Rosatom chief Alexey Likhachev said large-scale construction of Kazakhstan's first nuclear plant will begin in summer 2027. The main contract was signed in September and the remaining agreements are expected to be finalised by year-end, with Rosatom and a Kazakh subcontractor due on the site near the village of Ulken in spring. Likhachev also said foundation work at Uzbekistan's first plant, in the Jizzakh region, should be completed this month and is running ahead of schedule. Balkhash will have two Russian-designed VVER-1200 units totalling 2.4 GW, built by a Rosatom-led international consortium, with first power targeted to reach the grid by the mid-2030s. This adds construction timing and contract progress to the 11 December briefing, which reported site surveys 99% complete, civil works from 2027 and first concrete in 2029.",
+      "sales_note": "중앙아시아 2개 신규 시장이 모두 로사톰 단독 수행으로 굳어지는 속도가 빨라지고 있다는 신호다. 발하슈는 주계약까지 끝났으므로 원자로 공급 경쟁은 사실상 닫혔고, 남는 접점은 국제 컨소시엄 안의 기자재·시공 하도급과 2기 이후 증설분이다. 우즈베키스탄이 일정을 앞서 간다는 점은 로사톰의 자금난 보도에도 불구하고 중앙아 사업만은 우선순위를 유지하고 있다는 뜻으로 읽히므로, 같은 권역에서 한국형 노형의 진입 창구는 신규 발주보다 공급망 참여 쪽으로 좁혀 보는 것이 현실적이다.",
+      "sales_note_en": "The signal is that both new Central Asian markets are consolidating around Rosatom as sole implementer, and faster than before. With Balkhash's main contract already signed, competition on reactor supply is effectively closed; what remains are equipment and construction subcontracts inside the international consortium, and any expansion beyond the first two units. Uzbekistan running ahead of schedule suggests Rosatom is protecting its Central Asian priorities despite reports of financial strain, so for Korean vendors the realistic opening in this region is supply-chain participation rather than a new tender.",
+      "related": [
+        "https://www.world-nuclear-news.org/articles/site-survey-work-99-completed-for-kazakhstans-nuclear-plant"
+      ]
+    },
+    {
+      "id": "2026-12-14-02",
+      "title": "IAEA to assess damage at key substations after Zaporizhzhia nuclear plant outage",
+      "title_ko": "[지난 회차 누락 보완] 자포리자 원전, 12월 9일 29번째 외부전원 상실(약 2시간) — IAEA는 12월 11일부터 변전소 8곳 점검 10차 임무 착수",
+      "title_en": "Zaporizhzhia suffers 29th loss of off-site power on 9 December; IAEA launches 10th mission to assess eight substations",
+      "language": "en",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261212/1c9fc3e8801745d19cf6dee990819c04/c.html",
+      "published": "2026-12-12",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "UA",
+        "INT"
+      ],
+      "importance": 2,
+      "summary_ko": "자포리자 원전이 12월 9일 약 2시간 동안 외부전원을 잃었다. IAEA 집계로 2022년 전면전 이후 29번째 전원상실이며, 12월 5일 국지 휴전으로 페로스플라브나-1(330kV)을 되살린 지 나흘 만에 드니프로강 북안 변전소가 군사활동으로 손상되면서 단 하나 남은 외부 선로가 다시 끊겼다. 6개 호기는 모두 정지 상태지만 핵연료 냉각에 외부전원이 필요하다. IAEA는 12월 11일부터 우크라이나 원전 전력공급의 손상·복구·회복력을 평가하는 10차 임무로 변전소 8곳을 점검한다. 라파엘 그로시 사무총장은 \"신뢰할 수 있는 전력 공급은 모든 원자력 시설에 필수\"라고 밝혔다. 12월 1일 경유 100톤이 반입됐으나 IAEA는 비축분을 \"커지는 우려\"로 표현했다.",
+      "summary_en": "Zaporizhzhia lost off-site power for nearly two hours on 9 December - the 29th such loss since the full-scale invasion in 2022 by the IAEA's count. It came four days after the 330 kV Ferosplavna-1 line was restored under a localised ceasefire, when military activity damaged a substation on the northern bank of the Dnipro and again severed the plant's sole remaining external line. All six units are shut down but still need off-site power to cool nuclear fuel. From 11 December the IAEA is running a 10th mission, visiting eight substations to assess damage, restoration work and the resilience of power supplies to Ukraine's nuclear plants. Director General Rafael Grossi said \"a reliable electricity supply is essential for every nuclear facility.\" One hundred tonnes of diesel arrived on 1 December, but the IAEA calls reserves a growing concern.",
+      "sales_note": "단일 선로 의존이 구조적으로 고착되면서 전원상실이 '사고'가 아니라 상시 운전조건이 되고 있다. 유럽 신규 원전 발주에서 외부전원 다중화·비상디젤 용량·변전소 이격이 설계요건과 입찰 평가항목으로 강화될 개연성이 높아지는 대목이므로, 전원계통 신뢰도 관련 설계·기자재 레퍼런스를 제안서에 명시적으로 묶어 두는 편이 유리하다.",
+      "sales_note_en": "With dependence on a single line now structurally entrenched, loss of off-site power is becoming a standing operating condition rather than an incident. That raises the likelihood that redundancy of off-site power, emergency diesel capacity and substation separation harden into design requirements and bid evaluation criteria for new build in Europe, so it is worth packaging design and equipment references on electrical system reliability explicitly into proposals.",
+      "related": [
+        "https://www.kyivpost.com/post/92670"
+      ]
+    },
+    {
+      "id": "2026-12-14-03",
+      "title": "Temporary IT disruption: update",
+      "title_ko": "[지난 회차 누락 보완] 영국 원자력청(UKAEA), 사이버 사고로 마이크로소프트 서비스 일부 차단 — 국가사이버보안센터와 공동 대응, 운영 부지는 안전",
+      "title_en": "UK Atomic Energy Authority closes some Microsoft services after cyber incident, working with the National Cyber Security Centre",
+      "language": "en",
+      "source": "UKAEA (공식 공지)",
+      "url": "https://www.ukaea.org/news/incident-update/",
+      "published": "2026-12-11",
+      "region": "overseas",
+      "category": "policy",
+      "countries": [
+        "GB"
+      ],
+      "importance": 2,
+      "summary_ko": "영국 원자력청(UKAEA)이 12월 11일 공지에서 사이버 사고를 겪고 있으며 예방 조치로 마이크로소프트 서비스 일부를 폐쇄했다고 밝혔다. 국가사이버보안센터(NCSC) 및 외부 전문가와 공동으로 사고를 수습하고 전체 영향을 평가 중이며, 복구는 \"단계적이고 관리된 정상화\"로 진행한다고 설명했다. UKAEA는 \"모든 운영 부지와 활동은 안전하고 안정적으로 유지된다\"고 명시했으며, 어떤 서비스가 중단됐는지와 자료 유출 여부는 공지에 적지 않았다. 사고 발생 시점·원인·데이터 영향은 UKAEA가 확인하지 않았으므로 여기에 적지 않는다.",
+      "summary_en": "In a notice dated 11 December the UK Atomic Energy Authority said it is experiencing a cyber incident and has closed some of its Microsoft services as a precaution. It is working with the National Cyber Security Centre and external experts to resolve the incident and assess its full impact, and describes recovery as a carefully managed, phased return to normal operations. UKAEA states that all its operational sites and activity remain safe and secure. The notice does not name the services closed or say whether any data was affected, and UKAEA has not confirmed the start date or cause, so none is asserted here.",
+      "sales_note": "UKAEA는 컬햄 중심의 핵융합·연구시설 발주처이자 영국 원자력 조달에서 상시 공고가 나오는 기관이다. 조달 포털 외 업무계통이 멎으면 진행 중 입찰의 질의응답·제출 창구 일정이 밀릴 수 있으므로, 영국 건을 들고 있는 경우 회신기한 연장 공지를 따로 확인할 필요가 있다. 더 길게 보면 발주처의 사이버보안 요구사항이 공급망 계약조건으로 내려오는 흐름이 강화될 수 있다.",
+      "sales_note_en": "UKAEA is the buyer behind the Culham fusion and research estate and a steady source of UK nuclear notices. When business systems rather than the procurement portal go down, clarification and submission timetables on live tenders can slip, so anyone holding a UK bid should watch separately for deadline-extension notices. Over a longer horizon, this is likely to push buyers' cyber security requirements further down into supply-chain contract terms.",
+      "related": [
+        "https://www.ukaea.org/news/temporary-it-disruption/"
+      ]
+    },
+    {
+      "id": "2026-12-14-04",
+      "title": "원전 공론화 17일 권고안…'번갈아 이탈' 대표성 논란 불가피",
+      "title_ko": "[새 사실] 원전 공론화위 권고안 12월 17일 발표 확정 — 시민참여단 350명 숙의 종료, 확대측 39~48% 대 축소측 16~25%로 32%p 격차",
+      "title_en": "Korea's nuclear public deliberation committee to issue recommendations on 17 December, with expansion and reduction camps 32 points apart on the 2040 nuclear share",
+      "language": "ko",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612131210170661",
+      "published": "2026-12-13",
+      "region": "domestic",
+      "category": "policy",
+      "countries": [
+        "KR"
+      ],
+      "importance": 3,
+      "summary_ko": "전력수급기본계획 원전 공론화위원회가 12월 11~13일 충남 천안에서 시민참여단 350명의 숙의토론을 마치고, 권고안을 12월 17일 발표해 기후에너지환경부에 제출한다. 기후부는 이를 제12차 전력수급기본계획에 반영할 방침이다. 참여단은 사흘간 미래 전력수급·원전의 역할·원전 비중 범위를 하루씩 다뤘고, 2040년 원전 비중과 2041년 이후 원전 이용 방향(확대·유지·축소) 두 문항에 숙의 전후 두 차례 응답했다. 확대측은 2040년 비중 39~48%를, 축소측은 16~25%를 제시해 최대 32%p 차이가 났으며, 현행 제11차 계획의 2038년 비중은 35.2%다. 절차를 둘러싼 이탈도 이어졌다 — 환경단체가 전문가 추천을 거부해 위원회가 축소측 3명을 직접 위촉했고, 확대측 3명은 11월 23일 2050년 포함을 요구하며 이탈했다가 위원회가 12월 9일 2041년 이후를 범위에 넣자 복귀했으며, 그 뒤 축소측 1명이 숙의에 불참했다. 위원회는 중립 전문가를 3명에서 5명으로 늘렸다.",
+      "summary_en": "The public deliberation committee for Korea's Basic Plan for Electricity Supply and Demand wrapped up three days of deliberation by 350 randomly selected citizens in Cheonan on 11-13 December, and will publish its recommendations on 17 December for submission to the Ministry of Climate, Energy and Environment, which plans to reflect them in the 12th Basic Plan. Participants took one topic per day - future power supply, the role of nuclear power, and the range of the nuclear share - and answered two questions before and after deliberation: the nuclear share in 2040, and the direction of nuclear use from 2041 (expand, maintain or reduce). The expansion camp proposes a 2040 share of 39-48% against the reduction camp's 16-25%, a gap of up to 32 percentage points; the current 11th plan sets a 35.2% share for 2038. Walkouts dogged the process: environmental groups refused to nominate experts, so the committee appointed three from the reduction side itself; three expansion-side experts withdrew on 23 November demanding that 2050 be covered and returned after the committee added the post-2041 period on 9 December; one reduction-side expert then skipped the deliberation. Neutral experts were increased from three to five.",
+      "sales_note": "17일 권고안은 국내 원전 비중의 숫자를 넘어 해외 영업의 근거 자료를 바꾼다. 발주국 심사에서 공급국의 자국 내 원전 지속성은 레퍼런스 신뢰도·공급망 유지·인력 확보의 근거로 직접 인용되므로, 권고안이 현행 35.2%보다 낮은 구간으로 기울 경우 체코·폴란드·중동 제안서의 '지속적 내수 기반' 논거를 다시 써야 한다. 반대로 확대 구간이면 신규 부지와 계속운전 물량이 동시에 열려 국내 공급망 가동률 논거가 강해진다. 다만 확대·축소 양측이 번갈아 이탈한 절차 논란이 남아 권고안의 구속력 자체가 다퉈질 수 있으므로, 제안서에는 권고안 수치보다 확정된 제12차 계획 본문을 인용하는 편이 안전하다.",
+      "sales_note_en": "The 17 December recommendation changes more than a domestic number - it changes the evidence base for export bids. Host-country evaluations cite a vendor country's own nuclear continuity as proof of reference credibility, supply-chain maintenance and workforce availability, so if the recommendation leans below the current 35.2% the 'sustained domestic base' argument in Czech, Polish and Middle East proposals will need rewriting. A higher range would instead open new sites and continued-operation volume together, strengthening arguments about domestic supply-chain utilisation. Because both camps walked out at different points, however, the binding force of the recommendation itself may be contested, so proposals are safer citing the finalised text of the 12th Basic Plan rather than the recommendation's figures.",
+      "related": [
+        "https://biz.heraldcorp.com/article/10965352",
+        "https://nppd.go.kr/"
+      ]
+    }
+  ]
+}

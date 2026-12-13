@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-14",
+ "run_started": "2026-12-14T08:03:44+09:00",
+ "run_finished": "2026-12-14T08:19:00+09:00",
+ "run_minutes": 15,
+ "articles": 4,
+ "by_region": {
+  "overseas": 3,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 1,
+  "2": 3,
+  "1": 0
+ },
+ "detection_lag_hours": {
+  "median": 35.06,
+  "max": 71.06,
+  "n": 4
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS 52건 + 홈페이지 교차확인 — 최신 2026-12-11, 기간 내 신규 없음)",
+  "NucNet (RSS 15건, 제목·리드만 — 최신 2026-12-11, 기간 내 신규 없음)",
+  "IAEA Top News (RSS 15건 — 최신 2026-12-11, 기간 내 신규 없음)",
+  "POWER Magazine (RSS 10건 — 최신 12-11자 3건 모두 비원자력)",
+  "UK DESNZ gov.uk (Atom 20건 — 최신 2026-12-04, 기간 내 신규 없음)",
+  "ANS Nuclear Newswire (목록 페이지 — 최신 2026-12-11)",
+  "UKAEA 공식 공지 ukaea.org/news/incident-update (1차 출처)",
+  "Xinhua English (자포리자 29번째 전원상실·IAEA 10차 임무)",
+  "Kyiv Post (자포리자 전원상실 세부 — 교차확인)",
+  "Kazinform / JIJI 제휴 (아나돌루 통신 인용, 발하슈·지자크)",
+  "파이낸셜뉴스 (원전 공론화위 권고안)",
+  "정책브리핑 korea.kr (원전·SMR 검색어 — 최신 2026-12-11)",
+  "한국수력원자력 보도자료 (최신 2026-12-11, 홍보성 단신으로 제외)",
+  "한국전력 보도·설명자료 (최신 2026-12-11, 수상 단신으로 제외)",
+  "더구루 (RSS 50건 — 기간 내 원자력 항목 없음)",
+  "더트래커 (RSS 50건, 리다이렉트 주소 — 기간 내 신규는 코즐로두이 ESC+ 1건으로 전날 보고분)",
+  "TED Search API v3 (발주처명 76개 전수 질의, 오류 0건 / publication-date 질의로 12-12·12-13·12-14 각 0건 확인)",
+  "UK Find a Tender OCDS API (6페이지 522건, 12-12 이후 갱신 13건 중 원자력 1건)",
+  "CanadaBuys 개방공고 CSV (988건, 원자력 관련 신규 없음)",
+  "전기신문 원자력 섹션 (최신 12-13자 코즐로두이 ESC+ — 전날 보고분)",
+  "ČT24 (체코 시공 후보 보도 — 11-28자로 확인, 기간 밖)",
+  "Fortune (X-에너지 롱모트 — 허가일 11-09로 확인, 기간 밖)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (neimagazine.com/feed)",
+   "reason": "설정 주소 0바이트 (7회차 연속). -L 리다이렉트로는 200이나 전 항목 pubDate 가 2026-06-16 고정 — stale_feed"
+  },
+  {
+   "name": "더트래커 설정 주소 (www.thetracker.co.kr/RSS/RSS.aspx)",
+   "reason": "301 (7회차 연속) — thetracker.co.kr/RSS/RSS.aspx(www 없음)로 대체"
+  },
+  {
+   "name": "Power Engineering 원자력 목록 (power-eng.com/nuclear)",
+   "reason": "최신 기사 4건에 게재일이 표시되지 않음 — 날짜 확정 불가로 미사용"
+  },
+  {
+   "name": "nuclearnewsnetwork.com/news",
+   "reason": "본문 124,900자로 1회 조회 범위 초과, offset 조회 시 6~7월 구간 반환 — 12월 항목은 첫 조회분으로만 확인"
+  }
+ ],
+ "languages": {
+  "en": 3,
+  "ko": 1
+ },
+ "method_changes": [
+  "TED 공고 유무 판정을 질의 설계 점검보다 먼저 한다. publication-date=YYYYMMDD 질의의 totalNoticeCount 가 0 이면 그날은 공표 자체가 없으므로, 발주처명 전수 질의와 FT~ 보조축을 모두 돌릴 필요가 없다. 금차는 12-12·12-13·12-14 가 모두 0건(12-11 은 3,716건)이어서 FT~ 보조축을 의도적으로 생략했다 — 회수 대상이 구조적으로 존재하지 않기 때문이며, 수집률 하락이 아니라 공표 공백이다.",
+  "피드의 게재일이 고정·오류인 출처(NEI)는 제목만으로 판단하지 말고 대표 기사 1건의 본문 게재일을 확인해 stale 여부를 확정한다. 금차는 'Studsvik seeks state aid for SMRs' 제목을 본문 확인해 2026-06-16 자로 판정하고 제외했다.",
+  "검색으로 올라온 건은 '사건 발생일'과 '기사 게재일'을 분리해 본다. 금차 제외 3건(ČT24 체코 시공 후보 11-28, 폴란드 파트누프 UOKiK 12-09, X-에너지 롱모트 허가 11-09)은 모두 기사 게재일이 기간에 가깝거나 안에 들어왔으나 사건 자체가 기간 밖이거나 기보고분이었다."
+ ]
+}

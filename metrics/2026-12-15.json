@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-15",
+ "run_started": "2026-12-15T08:03:45+09:00",
+ "run_finished": "2026-12-15T08:27:00+09:00",
+ "run_minutes": 23.2,
+ "articles": 17,
+ "by_region": {
+  "overseas": 16,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 1,
+  "2": 7,
+  "1": 9
+ },
+ "detection_lag_hours": {
+  "median": 23.1,
+  "max": 23.1,
+  "n": 17
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS)",
+  "IAEA Top News (RSS)",
+  "POWER Magazine (RSS)",
+  "UK DESNZ gov.uk (Atom)",
+  "ANS Nuclear Newswire (목록 WebFetch)",
+  "더구루 (RSS)",
+  "더트래커 (RSS, -L 리다이렉트 처리)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "TED 검색 API (발주처명 75개 전수 + FT~ 17개 보조축)",
+  "UK Find a Tender OCDS API",
+  "CanadaBuys 개방공고 CSV"
+ ],
+ "sources_failed": [
+  {
+   "name": "IAEA 보도자료 본문 (iaea.org/newscenter)",
+   "reason": "402"
+  },
+  {
+   "name": "ANS RSS (ans.org/news/rss/)",
+   "reason": "404 — 목록 페이지 WebFetch로 대체"
+  },
+  {
+   "name": "Nuclear Engineering International RSS",
+   "reason": "0바이트 응답 (8회차 연속)"
+  },
+  {
+   "name": "UK Find a Tender 공고 본문 페이지 (find-tender.service.gov.uk/Notice/...)",
+   "reason": "403 — OCDS API로 대체(상시)"
+  }
+ ],
+ "languages": {
+  "en": 11,
+  "cs": 1,
+  "fr": 1,
+  "pl": 1,
+  "es": 1,
+  "de": 2
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-16",
+ "run_started": "2026-12-16T08:03:46+09:00",
+ "run_finished": "2026-12-16T08:32:16+09:00",
+ "run_minutes": 28.5,
+ "articles": 17,
+ "by_region": {
+  "overseas": 16,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 2,
+  "2": 9,
+  "1": 6
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 47.06,
+  "n": 17
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS, 52건)",
+  "NucNet (RSS 15건 + 목록 페이지 5건, 제목·게재일만)",
+  "IAEA Top News (RSS, 15건)",
+  "POWER Magazine (RSS, 10건)",
+  "UK DESNZ gov.uk (Atom, 20건)",
+  "ANS Nuclear Newswire (목록 페이지)",
+  "TED 검색 API (발주처명 75개 + FT~ 23개 용어)",
+  "UK Find a Tender (OCDS API, 11페이지 1,025건)",
+  "CanadaBuys (개방공고 CSV 990건)",
+  "더구루 (RSS 50건)",
+  "더트래커 (RSS 50건, -L 필요)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3회 조회)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "현지어 검색: PL·CZ·SK·SI·NL·SE·TR·SA/AE·KZ/UZ·VN·FR"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "301 → -L 후에도 최신 항목이 2026-06-16에 정지, 9회차 연속 사용 불가"
+  },
+  {
+   "name": "TED 공고 PDF (ted.europa.eu/en/notice/<번호>/pdf)",
+   "reason": "HTTP 202 + 0바이트 (비동기 생성) — 검색 API 단건 질의로 대체"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr pressReleaseView)",
+   "reason": "조회 페이지에 본문 없음, HWPX·PDF 첨부 전용 — 같은 날 언론보도로 대체 확인"
+  },
+  {
+   "name": "wnp.pl 기사 본문",
+   "reason": "403 — 검색 색인·Energetyka24로 대체"
+  },
+  {
+   "name": "NucNet 기사 본문",
+   "reason": "유료 — 제목·게재일만 사용, 사실은 무료 출처에서 확인"
+  },
+  {
+   "name": "WebSearch allowed_domains 차단 도메인",
+   "reason": "hnonline.sk·pzc.nl·nu.nl·di.se·economictimes.indiatimes.com·thehindubusinessline.com·thehindu.com 에이전트 접근 불가 — 대체 매체로 재질의"
+  },
+  {
+   "name": "SAM.gov / UK Contracts Finder / Hilma / TenderNed",
+   "reason": "검색 색인 지연 — 유효 조회 불가 (이월)"
+  }
+ ],
+ "languages": {
+  "pl": 2,
+  "en": 10,
+  "fr": 3,
+  "de": 1,
+  "ko": 1
+ }
+}

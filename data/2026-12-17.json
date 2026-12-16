@@ -1,0 +1,564 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T09:05:00+09:00",
+ "period": {
+  "from": "2026-12-16",
+  "to": "2026-12-17"
+ },
+ "overview_ko": "프랑스가 1차계통 단조품의 자국 생산을 10억 유로로 못박았다 — EDF 이사회가 프라마톰 르크뢰조 신규 단조설비 'Forge+' 투자를 승인했고, 생산 품목에 EPR2 대형 단조품뿐 아니라 SMR 부품과 가동 호기 증기발생기·원자로용기 상부헤드 교체품까지 묶여 유럽 공급망 자립이 금액과 품목으로 구체화됐다. 미국에서는 래디언트 칼레이도스가 아이다호 DOME에서 최초 임계에 도달해 6월 이후 DOE 승인 선진로 임계가 여섯 번째가 된 반면, 뉴스케일은 루마니아 도이체슈티 결렬 뒤 웨드부시·UBS·뱅크오브아메리카가 목표주가를 2.50~3.00달러로 일제히 낮추며 '창사 이래 구속력 있는 계약 0건'이 지적됐다. 카자흐스탄은 카자톰프롬-카이로스파워 다년 우라늄 공급과 원자력청-미 국무부 MOU로 로사톰 발하슈와 별개의 미국 SMR 트랙을 열었고, 이탈리아에서는 뉴클리오가 납냉각 비핵 시제기 PRECURSOR의 1차계통 조립을 끝내고 납 용융에 들어갔다. 공고 축에서는 슬로바키아 보후니체 3·4호기 노내계측계통 개조(1,207만 유로)가 새로 열렸고, 폴란드에서는 벡텔 공급망 시스템을 경유하는 재료시험 용역 공고가 발주처명을 익명 처리한 채 게재됐다. 영업 관점: 유럽정책연구원이 같은 날 '한국 EPC는 필요하되 미 기술 의존이 구조적 약점'이라는 틀을 공개 논평으로 정리한 만큼, 두코바니 시공 입찰과 EU 산업가속화법 3자협의가 겹치는 구간에서 당사 제안의 축은 기술 보유가 아니라 시공·관리 실적과 유럽 현지 공급망 기여로 세워야 한다.",
+ "overview_en": "France has put a EUR1 billion figure on localising primary-circuit forgings: EDF's board approved Framatome's Forge+ investment at Le Creusot, and the product list spans not only large EPR2 forgings but SMR components and replacement steam generators and reactor vessel closure heads for the operating fleet, giving European supply-chain sovereignty concrete scope and cost. In the United States, Radiant's Kaleidos reached first criticality at Idaho's DOME facility, the sixth advanced reactor to do so under DOE authorisation since June, while NuScale saw Wedbush, UBS and Bank of America cut price targets to between USD2.50 and USD3.00 after the Doicesti collapse, with analysts noting it has signed no binding contract since its founding. Kazakhstan opened a US SMR track separate from Rosatom's Balkhash project through a multi-year Kazatomprom-Kairos Power uranium supply agreement and an agency-level memorandum with the US State Department, and in Italy newcleo finished assembling the primary system of its non-nuclear lead-cooled prototype PRECURSOR and began melting lead. On the tender axis, Slovakia opened a EUR12.08 million modification of in-core monitoring at Bohunice units 3 and 4, and in Poland a material testing services notice issued through Bechtel's supplier system was published with the buyer field anonymised. Sales angle: with the Centre for European Policy Studies setting out on the same day that Europe needs Korean nuclear EPC but its dependence on US technology is a structural weakness, our proposals in the window where the Dukovany construction tender overlaps the EU Industrial Accelerator Act trilogue should be built on construction and management track record and contribution to European local supply chains rather than on technology ownership.",
+ "domestic_overview_ko": "기후에너지환경부가 12월 16일 관계부처 합동으로 '석탄발전 폐지 및 지원 로드맵'을 발표해 2040년까지 가동 석탄발전 60기를 3단계로 폐지하기로 했고, 폐지 부지를 지역 수용성을 전제로 SMR 등 청정 발전시설로 전환하는 모델을 함께 제시했다. 기존 송전선로·취배수·냉각설비를 재활용할 수 있다는 점이 전환 근거로 적시됐으며, 대체사업에는 계통 우선접속권과 환경영향평가 간소화가 적용된다. 발전기별 폐지 일정과 대체 전원은 제12차 전력수급기본계획에서 확정되고, 그 입력이 될 원전 공론화위원회 권고안은 12월 17일 발표가 예정돼 있다(이번 회차 저장 시점까지 미공표). 한수원·한전 보도자료와 정책브리핑 원전·SMR·원자력 검색에서는 기간 내 신규 원전 관련 발표가 없었다. 영업 관점: 국내 SMR의 첫 상업 입지 경로가 신규 부지가 아닌 석탄 폐지 부지로 정부 문서에 명시된 만큼, 전환 1호 부지가 지정되면 그 공정·원가 자료를 해외 입찰의 i-SMR 레퍼런스로 확보해 둘 것.",
+ "domestic_overview_en": "On 16 December the Ministry of Climate, Energy and Environment published a joint coal phase-out and support roadmap retiring all 60 operating coal units by 2040 in three stages, and offered conversion of retired sites to clean generation including SMRs, subject to local acceptance. Reuse of existing transmission lines, intake and discharge works and cooling facilities is cited as the basis for conversion, and replacement projects receive priority grid connection rights and simplified environmental impact assessment. Unit-by-unit retirement dates and replacement sources will be fixed in the 12th Basic Plan for Electricity Supply and Demand, whose input - the nuclear public deliberation committee's recommendation - was due to be published on 17 December but had not appeared when this briefing was saved. No new nuclear announcements appeared within the period on the KHNP and KEPCO press boards or in the policy briefing searches for nuclear power, SMR and atomic energy. Sales angle: with a government document naming retired coal sites rather than greenfield sites as the first commercial siting route for domestic SMRs, the schedule and cost data from the first designated conversion site should be secured as an i-SMR reference for overseas bids.",
+ "countries_pulse": [
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "프라마톰 르크뢰조 단조설비 10억 유로 투자 승인 — 1차계통 단조품 자국 생산 및 EPR2 2단계 대비로 역내 공급망 자립을 금액으로 확정",
+   "signal_en": "Framatome's EUR1 billion forging investment at Le Creusot puts a figure on France's drive to localise primary-circuit forgings ahead of EPR2 Phase 2",
+   "article_ids": [
+    "2026-12-17-01",
+    "2026-12-17-14"
+   ]
+  },
+  {
+   "country": "KZ",
+   "name_ko": "카자흐스탄",
+   "name_en": "Kazakhstan",
+   "stance": "expanding",
+   "signal": "카자톰프롬-카이로스파워 다년 우라늄 공급과 원자력청-미 국무부 MOU로 미국 SMR 트랙이 로사톰 발하슈와 별도로 개설",
+   "signal_en": "A multi-year Kazatomprom-Kairos uranium deal and an agency-level MoU with the US State Department open a US SMR track separate from Rosatom's Balkhash project",
+   "article_ids": [
+    "2026-12-17-02"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "래디언트 칼레이도스가 DOME 첫 임계로 6월 이후 여섯 번째 선진로 임계 달성 — 반면 뉴스케일은 루마니아 결렬로 목표주가 일제 하향",
+   "signal_en": "Radiant's Kaleidos became the sixth advanced reactor to reach criticality since June and the first inside DOME, while NuScale's price targets were cut across the board after the Romanian collapse",
+   "article_ids": [
+    "2026-12-17-03",
+    "2026-12-17-05"
+   ]
+  },
+  {
+   "country": "IT",
+   "name_ko": "이탈리아",
+   "name_en": "Italy",
+   "stance": "expanding",
+   "signal": "뉴클리오 PRECURSOR 1차계통 조립 완료·납 용융 착수 — 브라시모네 연구 인프라에 1억 유로 이상 투입",
+   "signal_en": "newcleo completed assembly of the PRECURSOR primary system and began melting lead, with over EUR100 million invested in the Brasimone research infrastructure",
+   "article_ids": [
+    "2026-12-17-04"
+   ]
+  },
+  {
+   "country": "RO",
+   "name_ko": "루마니아",
+   "name_en": "Romania",
+   "stance": "cautious",
+   "signal": "도이체슈티 파트너십 종료의 후폭풍이 개발사 신용 문제로 확산 — 노형 재선정 절차는 아직 공표되지 않음",
+   "signal_en": "The fallout from ending the Doicesti partnership has widened into questions about the developer's creditworthiness, with no re-selection procedure yet announced",
+   "article_ids": [
+    "2026-12-17-05"
+   ]
+  },
+  {
+   "country": "SK",
+   "name_ko": "슬로바키아",
+   "name_en": "Slovakia",
+   "stance": "steady",
+   "signal": "보후니체 3·4호기 노내계측계통 개조 1,207만 유로 공고 — 12월에만 같은 발주처의 개보수 공고 4건째",
+   "signal_en": "A EUR12.08 million tender to modify in-core monitoring at Bohunice 3 and 4 is the same buyer's fourth refurbishment notice in December alone",
+   "article_ids": [
+    "2026-12-17-07",
+    "2026-12-17-13"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "벡텔 공급망 시스템 경유 재료시험 용역 공고가 발주처명 익명 처리로 게재 — 기초 공정 기자재 연속 발주 흐름의 연장으로 보이나 사업 귀속은 미확인",
+   "signal_en": "A material testing services notice issued through Bechtel's supplier system was published with the buyer field anonymised, apparently continuing the run of foundation-stage packages though its project attribution is unconfirmed",
+   "article_ids": [
+    "2026-12-17-08"
+   ]
+  },
+  {
+   "country": "RU",
+   "name_ko": "러시아",
+   "name_en": "Russia",
+   "stance": "expanding",
+   "signal": "레닌그라드 2-3호기 내부 격납 라이너 3단(180톤) 설치",
+   "signal_en": "The third 180-tonne tier of the inner containment liner was installed at Leningrad 2-3",
+   "article_ids": [
+    "2026-12-17-09"
+   ]
+  },
+  {
+   "country": "BE",
+   "name_ko": "벨기에",
+   "name_en": "Belgium",
+   "stance": "steady",
+   "signal": "SCK CEN이 BR2 연구로 가동중검사 2027~2032년 용역을 공고 — 기조 유지",
+   "signal_en": "SCK CEN tendered BR2 research reactor in-service inspection for 2027-2032; stance unchanged",
+   "article_ids": [
+    "2026-12-17-10"
+   ]
+  },
+  {
+   "country": "HU",
+   "name_ko": "헝가리",
+   "name_en": "Hungary",
+   "stance": "steady",
+   "signal": "파크시 1~4호기 1·2차계통 밸브 5년 공급 기본협약 982만 유로 낙찰 — 가동 호기 기자재 조달 기조 유지",
+   "signal_en": "Paks awarded a five-year, EUR9.8 million valve supply framework for the primary and secondary circuits of units 1-4; procurement stance for the operating fleet unchanged",
+   "article_ids": [
+    "2026-12-17-11"
+   ]
+  },
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "expanding",
+   "signal": "SÚRAO가 심층처분장 후보 4개 부지 생물조사를 6,200만 코루나로 낙찰 — 부지선정 환경영향평가 준비가 조사 발주 단계로 진입",
+   "signal_en": "SURAO awarded a CZK62 million biological survey across four deep repository candidate sites, moving siting-related environmental assessment into the survey procurement stage",
+   "article_ids": [
+    "2026-12-17-12"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "steady",
+   "signal": "셀라필드 SAP 라이선스 9,500만 파운드 수의계약과 구축 파트너 6,000만 파운드 사전공고 — 원자력 공사가 아닌 기간계 시스템 조달",
+   "signal_en": "Sellafield's GBP95 million direct award for SAP licences and GBP60 million implementation partner planning notice are core information systems procurement rather than nuclear works",
+   "article_ids": [
+    "2026-12-17-15",
+    "2026-12-17-16"
+   ]
+  },
+  {
+   "country": "DE",
+   "name_ko": "독일",
+   "name_en": "Germany",
+   "stance": "steady",
+   "signal": "EWN이 특수건물 북II 기상보호 가설물 정비 기본계약 40만 유로 낙찰 — 해체 부지 유지관리 기조 유지",
+   "signal_en": "EWN awarded a EUR400,000 framework for maintenance of the weather enclosure over Special Building North II; decommissioning site maintenance stance unchanged",
+   "article_ids": [
+    "2026-12-17-18"
+   ]
+  },
+  {
+   "country": "INT",
+   "name_ko": "국제",
+   "name_en": "International",
+   "stance": "expanding",
+   "signal": "유럽정책연구원(CEPS)이 '유럽은 한국 원전 EPC가 필요하나 미 기술 의존이 구조적 약점'이라는 틀을 공개 논평으로 정리",
+   "signal_en": "The Centre for European Policy Studies set out in a public commentary the frame that Europe needs Korean nuclear EPC but its dependence on US technology is a structural weakness",
+   "article_ids": [
+    "2026-12-17-06",
+    "2026-12-17-17"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "region": "overseas",
+   "category": "fuel",
+   "importance": 3,
+   "language": "en",
+   "title": "Framatome to invest in new forging capacity",
+   "title_en": "Framatome to invest in new forging capacity",
+   "title_ko": "프라마톰, 르크뢰조에 약 10억 유로 신규 단조설비 'Forge+' 투자 — EDF 이사회 승인, 1차계통 단조품 전량 자국 생산 목표",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/framatome-to-invest-in-new-forging-capacity",
+   "published": "2026-12-16",
+   "countries": [
+    "FR"
+   ],
+   "summary_ko": "EDF 이사회가 자회사 프라마톰의 르크뢰조(Le Creusot) 신규 단조설비 투자 'Forge+' 사업을 승인했다. 투자액은 약 10억 유로(11억 달러)이며, 원자로 1차계통에 필요한 단조품 전량을 프랑스 내에서 제작하는 것이 목표다. 생산 품목은 EPR2용 대형 단조품, SMR용 부품, 프랑스 군용 이동형 원자로 증기공급계통, 그리고 가동 호기의 증기발생기·원자로용기 상부헤드 등 계속운전용 교체품이다. 가동 시점은 EPR2 2단계(시농·노장쉬르센·크레이말비유·블레) 공정에 맞추는 것으로만 제시됐고 구체적 일자·생산능력·고용은 공표되지 않았다. 지난달 르크뢰조에 가동을 시작한 1억 유로 노내구조물 공장(초도 납품 2032년 예정)에 이은 투자다.",
+   "summary_en": "EDF's board has authorised its subsidiary Framatome to invest about EUR1 billion (USD1.1 billion) in Forge+, a new forging facility at Le Creusot, France, with the stated aim of making in France all the forged components required for reactor primary circuits. The plant will produce large forgings for EPR2 units, components for small modular reactors, nuclear steam supply systems for French military mobile units, and replacement parts such as steam generators and reactor vessel closure heads for lifetime extensions of the operating fleet. Framatome says it will come on line in time for EPR2 Phase 2 (Chinon, Nogent-sur-Seine, Creys-Mepieu and Le Blayais), with no date, capacity or headcount disclosed; it follows a EUR100 million internals workshop inaugurated at the same site last month, whose first deliveries are due in 2032.",
+   "sales_note": "유럽이 1차계통 단조품의 역내 자립을 10억 유로 규모로 못박은 신호다. EU 산업가속화법 3자협의(2027년 1분기)와 두코바니 시공사 선정이 겹치는 구간에서 '역내 공급망 보유'가 입찰 평가의 실질 가점으로 쓰일 가능성이 커지므로, 당사 유럽 제안의 현지 조달계획을 단조·주기기 층위까지 구체화할 필요. 동시에 프라마톰이 SMR·교체품까지 한 설비로 묶으면 두산에너빌리티 주기기 파운드리와 유럽 시장에서 정면 경합하는 구도가 된다.",
+   "sales_note_en": "This is a EUR1 billion signal that Europe intends to localise primary-circuit forgings. With the EU Industrial Accelerator Act trilogue (Q1 2027) overlapping the Dukovany contractor selection, demonstrating in-region supply chain is likely to carry real weight in bid scoring, so our European proposals should detail local sourcing down to the forging and major-component level. At the same time, bundling EPR2, SMR and replacement parts into one facility puts Framatome in direct competition with Doosan Enerbility's component foundry in the European market.",
+   "id": "2026-12-17-01"
+  },
+  {
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "en",
+   "title": "Kazakhstan, USA sign SMR agreements",
+   "title_en": "Kazakhstan, USA sign SMR agreements",
+   "title_ko": "카자흐스탄·미국, SMR 협약 2건 서명 — 카자톰프롬·카이로스파워 다년 우라늄 공급, 원자력청·미 국무부 MOU",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/kazakhstan-usa-sign-smr-agreements",
+   "published": "2026-12-16",
+   "countries": [
+    "KZ",
+    "US"
+   ],
+   "summary_ko": "토카예프 대통령의 마이애미 G20 정상회의 방문 계기에 협약 2건이 서명됐다. ① 카자톰프롬이 미 SMR 개발사 카이로스파워(Kairos Power)와 다년 우라늄 공급계약을 맺었고, 카이로스는 이 물량이 '첫 500MW 설비를 2037년까지 가동할 연료로 충분'하다고 밝혔다(물량·금액 미공개). ② 알마사담 사트칼리예프 원자력청장과 크리스토퍼 란다우 미 국무부 부장관이 미국 SMR 기술 검토·경제성 평가·공동연구·인력연수를 담은 MOU에 서명했다. 미 FIRST 프로그램 타당성평가에서 검토된 노형은 BWRX-300, 홀텍 SMR-300, 뉴스케일 파워모듈 3종이다.",
+   "summary_en": "Two agreements were signed during President Kassym-Jomart Tokayev's visit to the G20 summit in Miami. Kazatomprom signed a multi-year uranium supply agreement with US SMR developer Kairos Power, which says the volumes are sufficient to fuel its first 500 MW of capacity through 2037, though no tonnage or value was disclosed. Separately, Atomic Energy Agency chairman Almasadam Satkaliyev and US Deputy Secretary of State Christopher Landau signed a memorandum of understanding covering study of US SMR technologies, economic feasibility assessment for Kazakhstan, joint research and internships. The three designs assessed under the US FIRST programme are GE Vernova Hitachi's BWRX-300, Holtec's SMR-300 and the NuScale Power Module.",
+   "sales_note": "로사톰이 발하슈 대형원전 주계약을 쥔 나라에서 미국 SMR 트랙이 정부 간 문서로 별도 개설됐다. 카자흐스탄은 대형로(러시아)와 SMR(미국)을 분리 발주하는 구도로 굳어지는 중이어서, 한국 노형이 들어갈 자리는 3자 경쟁이 붙는 SMR 쪽보다 기자재·시공 하도급 층위일 가능성이 크다.",
+   "sales_note_en": "In a country where Rosatom holds the main contract for the large Balkhash plant, a separate US SMR track has now been opened through government-to-government documents. Kazakhstan is settling into a split structure - Russian large reactors, US SMRs - so the realistic opening for Korean suppliers is more likely in equipment and construction subcontracting than in the three-way SMR design contest.",
+   "id": "2026-12-17-02"
+  },
+  {
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "en",
+   "title": "Radiant's Kaleidos Microreactor Achieves Criticality at INL's DOME, Advancing Toward Full-Power Demonstration",
+   "title_en": "Radiant's Kaleidos microreactor achieves first criticality at INL's DOME",
+   "title_ko": "미 래디언트 '칼레이도스' 마이크로원자로, 아이다호국립연구소 DOME에서 최초 임계 — DOME 시설 첫 사례이자 DOE 승인 여섯 번째 선진로",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+   "published": "2026-12-16",
+   "countries": [
+    "US"
+   ],
+   "summary_ko": "래디언트(Radiant)의 칼레이도스 실증기(KDU)가 아이다호국립연구소 DOME 시설에서 최초 임계에 도달했다. 헬륨냉각 고온가스로(HTGR)로 TRISO 연료와 프리즘형 흑연 블록을 쓰며, 설계 열출력은 3.5MWt(상용기 전기출력 약 1MWe)이고 현재 DOE 승인 출력은 2.1MWt까지다. 2026년 6월 이후 DOE 승인으로 자기유지 임계에 도달한 여섯 번째 선진로이며 DOME 시설에서는 첫 사례다(앞선 5기는 안타레스·발라·디플로이어블에너지·알로·오클로). 향후 2주 내 1MWt 운전을 시도하고, 운전자료 축적 후 3.5MWt 승인을 신청하며, 이어 150시간 이상 무인개입 내구시험을 수행할 계획이다. DOE는 유효전출력일 기준 60일을 승인했고 DOME 사용권은 2027년 2분기까지다. 상용 초도기는 2028년 미군에 납품 목표다.",
+   "summary_en": "Radiant's Kaleidos Demonstration Unit has reached first criticality at Idaho National Laboratory's DOME facility. It is a helium-cooled high-temperature gas reactor using TRISO fuel in prismatic graphite blocks, rated 3.5 MWt by design - about 1 MWe for the commercial unit - with current DOE authorisation limited to 2.1 MWt. It is the sixth advanced reactor to achieve self-sustaining criticality under DOE authorisation since June 2026 and the first inside DOME, following Antares, Valar, Deployable Energy, Aalo and Oklo. Radiant plans to operate at 1 MWt within about two weeks, then seek DOE approval for 3.5 MWt, followed by an endurance test of at least 150 hours without operator intervention; DOE has authorised 60 effective full-power days and Radiant has DOME access through Q2 2027. First commercial units are to be delivered to the US military in 2028.",
+   "sales_note": "미국의 마이크로원자로 실증이 반년 만에 6기 임계로 가속하면서, 군·데이터센터 수요를 앞세운 선개발-후인허가 경로가 사실상 표준이 됐다. i-SMR이 표준설계인가(2028년 목표) 취득 뒤 미국에 들어갈 때 비교 기준이 되는 것은 설계 완성도가 아니라 '실증기 운전실적'이라는 뜻이므로, 국내 실증 일정을 수출 논거로 쓸 수 있게 정리해 둘 필요.",
+   "sales_note_en": "With six US microreactors reaching criticality in half a year, a build-then-license route driven by military and data-centre demand has effectively become the norm. When i-SMR enters the US market after its targeted 2028 standard design approval, the benchmark will be demonstrated operating experience rather than design maturity, so the domestic demonstration schedule should be framed as an export argument.",
+   "id": "2026-12-17-03"
+  },
+  {
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "en",
+   "title": "newcleo Launches Advanced Modular Reactor Demonstration in Italy",
+   "title_en": "newcleo launches advanced modular reactor demonstration in Italy",
+   "title_ko": "뉴클리오, 이탈리아 브라시모네에서 납냉각로 시제기 'PRECURSOR' 1차계통 조립 완료·납 용융 착수 — 2027년 3분기 전출력 목표",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/newcleo-launches-advanced-modular-reactor-demonstration-in-italy/",
+   "published": "2026-12-16",
+   "countries": [
+    "IT",
+    "FR"
+   ],
+   "summary_ko": "파리에 본사를 둔 뉴클리오(newcleo)가 12월 16일 볼로냐 인근 ENEA 브라시모네 연구센터에서 시제기 PRECURSOR의 1차계통 조립을 끝내고 납 냉각재 용융을 시작했다고 밝혔다. 열출력 10MWt 풀형 납냉각 비(非)핵 시제기로, 노심 대신 전기 가열 모의노심을 쓰고 용융납 100톤이 증기발생기 3기를 거쳐 터빈발전기를 돌린다. 첫 기자재 반입 후 약 9개월 만의 조립 완료로 공기·예산을 지켰다고 회사는 설명했다. 시운전을 거쳐 2027년 1분기 초기 시험, 2027년 3분기 전출력 운전이 목표이며, 프랑스·미국(이후 이탈리아) 규제기관 인허가 자료와 기기·계측 검증에 쓰인다. 브라시모네에는 지금까지 시험설비 16기에 1억 유로 이상이 투입됐다.",
+   "summary_en": "Paris-headquartered newcleo said on 16 December that it has completed assembly of the primary system of its PRECURSOR prototype at the ENEA Brasimone Research Centre near Bologna and has begun melting the lead coolant. PRECURSOR is a 10 MWt pool-type, lead-cooled, non-nuclear prototype in which an electric core simulator replaces the nuclear core and 100 tonnes of molten lead feed three steam generators driving a turbo-generator. Assembly was finished about nine months after the first component arrived on site, which the company says was on time and on budget, and the facility is now in commissioning, with initial experimental campaigns due in Q1 2027 and full-power operation in Q3 2027. The data will support licensing with French and US regulators, later Italy, and qualify components and instrumentation; newcleo has invested more than EUR100 million in 16 experimental facilities at Brasimone.",
+   "sales_note": "납냉각 고속로 진영이 '비핵 통합 시제기 → 인허가 자료'라는 경로로 유럽에서 선행 실적을 쌓고 있다. 당사 관점에서는 노형 경쟁보다 비핵 시제기·시험설비 건설이 반복 발주되는 시장(ENEA·CEA·RATEN 계열 연구 인프라)이 생긴다는 점이 실익이므로, 해당 발주처군의 건축·설비 공사 공고를 계속 추적할 가치가 있다.",
+   "sales_note_en": "The lead-cooled fast reactor camp is accumulating a European track record through a non-nuclear integrated prototype feeding into licensing files. For us the practical takeaway is less the design contest than the emergence of a recurring market in non-nuclear prototype and test-facility construction across the ENEA, CEA and RATEN research-infrastructure family, whose civil and installation tenders are worth continued tracking.",
+   "id": "2026-12-17-04"
+  },
+  {
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "ko",
+   "title": "美 뉴스케일파워, 루마니아 SMR 사업 무산 후폭풍…증권가 목표가 '줄하향'",
+   "title_en": "NuScale price targets slashed after Romanian SMR project collapse",
+   "title_ko": "[새 사실] 뉴스케일파워 목표주가 줄하향 — 웨드부시 5→2.5달러·UBS 6→2.8달러·BoA 4→3달러, '2007년 창사 이래 구속력 있는 계약 없음'",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111132",
+   "published": "2026-12-16",
+   "countries": [
+    "US",
+    "RO"
+   ],
+   "summary_ko": "루마니아 도이체슈티 SMR 사업 결렬(12월 9일 누클레아렐렉트리카 파트너십 종료) 후 미 증권사들이 뉴스케일파워 목표주가를 연달아 내렸다. 웨드부시는 5.00→2.50달러(투자의견 'underperform' 유지), UBS는 12월 10일 6.00→2.80달러('Sell' 유지), 뱅크오브아메리카는 4.00→3.00달러로 낮추며 투자의견을 중립에서 비중축소로 하향했다. 주가는 12월 15일 2.72달러로 12월 들어 27% 하락했다. 웨드부시는 '2007년 창사 이래 구속력 있는 계약을 한 건도 체결하지 못했다'는 점을, BoA는 도이체슈티가 가장 진전된 상업 기회였고 TVA 협력도 구속력이 없다는 점을 근거로 들었다. 도이체슈티는 기존 석탄발전 부지에 462MW SMR을 짓는 사업으로, 삼성물산·두산에너빌리티의 참여가 예정돼 있었다.",
+   "summary_en": "After Nuclearelectrica ended its SMR partnership on 9 December, US brokerages cut NuScale Power price targets in succession: Wedbush from USD5.00 to USD2.50 (maintaining underperform), UBS from USD6.00 to USD2.80 on 10 December (maintaining sell), and Bank of America from USD4.00 to USD3.00 while downgrading from neutral to underweight. The shares closed at USD2.72 on 15 December, down 27% for the month. Wedbush noted that NuScale has signed no binding contract since its founding in 2007, while BoA pointed out that Doicesti was its most advanced commercial opportunity and that its TVA partnership is non-binding. Doicesti would have placed a 462 MW SMR at an existing coal plant site, with Samsung C&T and Doosan Enerbility expected to take part.",
+   "sales_note": "SMR 개발사의 '구속력 없는 MOU 다수 + 구속력 있는 계약 0건' 구조가 자본시장에서 가격으로 징벌되기 시작했다는 신호다. 국내 기업이 참여를 예정했던 사업이 개발사 자금·계약 역량 때문에 무산된 사례이므로, 향후 SMR 참여 검토 시 노형 성능보다 발주처-개발사 간 구속력 있는 계약과 FID 조건 충족 여부를 선행 점검항목으로 둘 것.",
+   "sales_note_en": "Capital markets are starting to price in the structure of SMR developers holding many non-binding MOUs and no binding contracts. Since this is a project Korean firms expected to join that collapsed over the developer's financing and contracting capacity, future SMR participation reviews should put binding owner-developer contracts and FID condition compliance ahead of design performance as screening items.",
+   "id": "2026-12-17-05"
+  },
+  {
+   "region": "overseas",
+   "category": "policy",
+   "importance": 2,
+   "language": "ko",
+   "title": "EU 싱크탱크 \"유럽, 한국 원전 필요하지만 미국 지적재산권이 걸림돌\"",
+   "title_en": "EU think tank: Europe needs Korean nuclear EPC, but US intellectual property is the obstacle",
+   "title_ko": "유럽정책연구원(CEPS), '유럽은 한국 원전 EPC가 필요하지만 미 기술 의존이 구조적 약점' — 바라카 실적 인정, 고부가 전략부문 현지화가 관건",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111120",
+   "published": "2026-12-16",
+   "countries": [
+    "INT",
+    "KR"
+   ],
+   "summary_ko": "유럽정책연구원(CEPS)이 12월 16일 낸 논평에서 한국 기업의 설계·조달·시공(EPC) 통합 역량과 한전·한수원 주도 '팀코리아' 생태계를 높이 평가하고 UAE 바라카를 세계 경쟁력의 증거로 들었다. 다만 한국 APR 계열 설계가 1980년대 말 컴버스천엔지니어링(CE)에서 도입한 System 80에 뿌리를 두고 있고 2000년 웨스팅하우스의 CE 인수 이후 수출이 제약돼 왔다는 점을 들어, '설계 자립이 곧 기술주권은 아니다'라고 지적했다. 한국이 지난해 폴란드 사업에서 웨스팅하우스와의 관계 속에 철수하고 기술료 지급에 합의한 점도 근거로 들었다. CEPS는 한국 기업이 미국 파트너와 함께 유럽 사업을 추진하는 현황(현대건설-웨스팅하우스의 불가리아·핀란드·네덜란드·슬로베니아, 두산에너빌리티의 체코·영국 기자재 공급)을 정리하며, 유럽이 '자체 공급망 약화'와 '미국 중심 수출 생태계 심화' 사이에서 선택을 강요받지 않아야 한다고 주장했다.",
+   "summary_en": "In a commentary published on 16 December, the Centre for European Policy Studies rated Korean firms highly for integrated engineering, procurement and construction capability and for the KEPCO/KHNP-led Team Korea ecosystem, citing the UAE's Barakah plant as proof of global competitiveness. It argued, however, that design self-reliance does not equal technology sovereignty: Korea's APR-series design derives from System 80, licensed from Combustion Engineering in the late 1980s, and exports have been constrained since Westinghouse acquired CE in 2000, as shown by Korea's withdrawal from the Polish project last year and its agreement to pay technology fees. CEPS mapped the current pattern of Korean firms pursuing European projects alongside US partners - Hyundai E&C with Westinghouse in Bulgaria, Finland, the Netherlands and Slovenia, and Doosan Enerbility supplying components for Czech and UK projects - and said Europe should not be forced to choose between weakening its own supply chain and deepening a US-centred export ecosystem.",
+   "sales_note": "발주처가 아닌 EU 정책서클이 '한국 EPC는 필요하되 미 기술 의존은 문제'라는 틀을 공개 문서로 정리했다는 점이 중요하다. 두코바니 시공 입찰과 EU 산업가속화법 3자협의가 겹치는 구간에서 당사 제안의 설득 논거를 '기술 보유'가 아니라 '시공·관리 실적 + 유럽 현지 공급망 기여'로 세워야 하며, 고부가 전략부문(주기기 제작·설계 노하우) 현지화 요구가 평가항목으로 들어올 가능성에 대비할 것.",
+   "sales_note_en": "What matters is that an EU policy circle, not a client, has put in writing the frame that Korean EPC is needed but its dependence on US technology is a problem. With the Dukovany construction tender overlapping the EU Industrial Accelerator Act trilogue, our proposals should be argued on construction and management track record plus contribution to European local supply chains rather than on technology ownership, and we should prepare for localisation demands in high-value segments - component manufacturing and design know-how - to appear as scored criteria.",
+   "id": "2026-12-17-06"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "sk",
+   "title": "Modifikácia systému Komplexu vnútro-reaktorovej kontroly (KVRK) v EBO",
+   "title_en": "Slovakia: Bohunice units 3 and 4 in-core monitoring system (KVRK) modification tender, EUR12.08 million",
+   "title_ko": "슬로바키아 SE, 보후니체 3·4호기 노내계측계통(KVRK) 개조·현대화 공고 — 1,207만 8,000유로, 접수 2027년 1월 21일",
+   "source": "TED (EU 공공조달공고) 872939-2026",
+   "url": "https://ted.europa.eu/en/notice/872939-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "SK"
+   ],
+   "summary_ko": "슬로벤스케 엘렉트라르네(Slovenské elektrárne)가 보후니체 원전(EBO) 3·4호기 노내계측계통(KVRK) 개조 공고를 냈다. 추정금액 1,207만 8,000유로, 접수 마감 2027년 1월 21일 12시(+01:00), 절차는 공고 있는 경쟁(cn-standard)이다. 공고문은 설비 노후화와 예비품 조달 제약에 따른 현대화, 슬로바키아 원자력규제청(ÚJD) 고시 430/2011에 따른 안전등급 BT3 '선정설비' 편입 요건 충족, 계통 네트워크 보안 확보, 노심 감시와 핵안전 운전제한조건 준수 확인을 위한 장기 신뢰성 확보를 목적으로 명시했다.",
+   "summary_en": "Slovenske elektrarne has tendered the modification of the in-core monitoring complex (KVRK) at Bohunice units 3 and 4, with an estimated value of EUR12,078,000 and a deadline of 21 January 2027 at 12:00 (+01:00) under a competitive procedure with a call. The notice states the purpose as modernisation driven by obsolescence and limited spare-part availability, compliance with Slovak nuclear regulator decree 430/2011 on classification as selected equipment in safety class BT3, network security for the system, and long-term reliable operation in monitoring the core and verifying compliance with nuclear safety limits and conditions.",
+   "sales_note": "가동 중인 VVER-440 호기의 계측제어 현대화가 1,200만 유로급 단일 패키지로 열렸다. 슬로바키아는 같은 발주처가 12월에만 안전계통 현대화(830639-2026)·전기계측 설계도서(857037-2026)·비상디젤 자동화(823871-2026)를 연속 공고 중이어서, 중·동유럽 개보수 시장이 설계+공급+설치 일괄 발주로 상시화되는 흐름을 보여준다.",
+   "sales_note_en": "Instrumentation and control modernisation at operating VVER-440 units has opened as a single package of over EUR12 million. The same buyer has issued safety-system modernisation (830639-2026), electrical and I&C design documentation (857037-2026) and emergency diesel automation (823871-2026) within December alone, showing how the Central and Eastern European refurbishment market is settling into recurring design-plus-supply-plus-installation packages.",
+   "id": "2026-12-17-07"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "en",
+   "title": "Poland – Technical testing, analysis and consultancy services – Material Testing Services",
+   "title_en": "Poland: material testing services tendered through Bechtel's supplier system (buyer field anonymised)",
+   "title_ko": "폴란드 — 재료시험 용역 공고, 벡텔 공급망 시스템 경유(발주처명 'ORG-001'로 비표시) — 접수 2026년 12월 31일",
+   "source": "TED (EU 공공조달공고) 874548-2026",
+   "url": "https://ted.europa.eu/en/notice/874548-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "PL"
+   ],
+   "summary_ko": "폴란드 발주로 재료시험(Material Testing Services) 용역 공고가 12월 16일 게재됐다. 접수 마감은 2026년 12월 31일, 절차는 개방입찰이며 CPV 분류는 '기술시험·분석·자문 용역'이다. 공고문 역무설명은 입찰서류(RFQ)가 제안서 질의서·역무범위·시방서·도면·데이터시트·계약조건·평가기준·일정자료를 담으며 '벡텔의 디지털 공급망 시스템(Bechtel Digital Supply Chain System)으로 발행된다'고 명시하고 벡텔 공급사 안내 주소를 링크한다. 구조화 데이터상 발주처명은 'ORG-001'로 표기돼 기관명이 드러나지 않고, 추정금액과 대상 부지·호기는 공고에 기재되지 않았다.",
+   "summary_en": "A Polish notice for material testing services was published on 16 December, with a deadline of 31 December 2026, an open procedure and a CPV class of technical testing, analysis and consultancy services. The description states that the request for quotation - covering the proposal questionnaire, scope of works, specifications, drawings, datasheets, terms and conditions, award criteria and schedule data - will be issued through Bechtel's Digital Supply Chain System, and links to Bechtel's supplier registration guide. In the structured data the buyer name appears as ORG-001 rather than a named organisation, and no estimated value, site or unit is given in the notice.",
+   "sales_note": "벡텔 폴란드가 12월 들어 AP1000 기초 공정 기자재를 연속 공고해 온 흐름의 연장선으로 보이나, 공고 자체에 사업명·부지가 없어 귀속을 단정하지 않는다. 실무적으로 더 중요한 발견은 발주처명이 익명 처리돼 발주처명 질의축으로는 잡히지 않는다는 점으로, 벡텔 계열 공고는 역무 어휘 축을 함께 돌려야 누락되지 않는다.",
+   "sales_note_en": "This looks like a continuation of Bechtel Poland's run of AP1000 foundation-stage packages in December, but the notice names no project or site so the attribution is left open. The more practically important finding is that the buyer field is anonymised, so notices of this type are invisible to a buyer-name query axis and Bechtel-family notices require a parallel scope-vocabulary axis to avoid being missed.",
+   "id": "2026-12-17-08"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "en",
+   "title": "Third Tier Of Inner Containment Installed At Russia's Leningrad 2-3",
+   "title_en": "Third tier of inner containment installed at Russia's Leningrad 2-3",
+   "title_ko": "러시아 레닌그라드 2-3호기, 내부 격납 라이너 3단 설치 — 높이 12m·직경 44m·180톤",
+   "source": "NucNet",
+   "url": "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026",
+   "published": "2026-12-16",
+   "countries": [
+    "RU"
+   ],
+   "summary_ko": "로사톰은 핀란드만 연안에 건설 중인 레닌그라드 2-3호기에서 내부 격납 라이너 3단을 설치했다고 밝혔다. 해당 강재 구조물은 높이 12m, 직경 44m, 중량 180톤이다. (NucNet은 유료 매체로 공개된 제목·리드만 인용했으며, 세부 수치는 공고·무료 출처로 추가 확인하지 않았다.)",
+   "summary_en": "Rosatom said the third tier of the inner containment liner has been installed at Leningrad 2-3, under construction on the Gulf of Finland in north-western Russia. The steel component is 12 metres high, 44 metres in diameter and weighs 180 tonnes. (NucNet is paywalled; only the published headline and lead were used and the figures were not separately confirmed against a free source.)",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-09"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "en",
+   "title": "Belgium – Technical inspection services – RO BR2 - ISI 2027-2032",
+   "title_en": "Belgium: SCK CEN tenders BR2 in-service inspection for 2027-2032",
+   "title_ko": "벨기에 SCK CEN, BR2 연구로 가동중검사(ISI) 2027~2032년 용역 공고 — 접수 2027년 1월 11일",
+   "source": "TED (EU 공공조달공고) 874654-2026",
+   "url": "https://ted.europa.eu/en/notice/874654-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "BE"
+   ],
+   "summary_ko": "벨기에 원자력연구센터(SCK CEN)가 BR2 연구용 원자로의 가동중검사(ISI) 2027~2032년 용역을 공고했다. 접수 마감은 2027년 1월 11일 12시(+01:00), 절차는 공고 있는 경쟁이다. 공고문 역무설명은 제목과 같은 한 줄뿐이고 추정금액은 기재되지 않았다.",
+   "summary_en": "Belgium's nuclear research centre SCK CEN has tendered in-service inspection of the BR2 research reactor for 2027-2032, with a deadline of 11 January 2027 at 12:00 (+01:00) under a competitive procedure with a call. The notice's description repeats the title in a single line and no estimated value is given.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-10"
+  },
+  {
+   "region": "overseas",
+   "category": "fuel",
+   "importance": 1,
+   "language": "hu",
+   "title": "VALSERVE gy.VEL-PAK és RAMA típ.armatúrák és alk.",
+   "title_en": "Hungary: Paks awards five-year VALSERVE valve supply framework worth EUR9.8 million",
+   "title_ko": "헝가리 MVM 파크시 원전, VALSERVE 제작 VEL-PAK·RAMA 밸브 및 부품 공급 기본협약 낙찰 — 982만 3,252유로, 2026~2031년 60개월",
+   "source": "TED (EU 공공조달공고) 871435-2026",
+   "url": "https://ted.europa.eu/en/notice/871435-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "HU"
+   ],
+   "summary_ko": "MVM 파크시 원자력발전소가 VALSERVE 제작 VEL-PAK·RAMA 계열 밸브와 부품 공급 기본협약을 Flicorp Kereskedelmi és Szolgáltató Kft.에 낙찰했다. 총액 982만 3,252유로, 기간은 2026~2031년 60개월, 계약체결일은 2026년 12월 9일이다. 공고문은 VEL-PAK-01-20 계열 밸브가 파크시 1~4호기 1차·2차계통에 설치된 특수 부품으로 안전운전에 중요한 역할을 한다고 기재했다.",
+   "summary_en": "MVM Paks Nuclear Power Plant has awarded a framework agreement for the supply of VALSERVE VEL-PAK and RAMA type valves and parts to Flicorp Kereskedelmi es Szolgaltato Kft. for a total of EUR9,823,252 over 60 months covering 2026-2031, concluded on 9 December 2026. The notice states that VEL-PAK-01-20 assemblies are special components installed in the primary and secondary circuit systems of Paks units 1-4 with an important role in safe operation.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-11"
+  },
+  {
+   "region": "overseas",
+   "category": "policy",
+   "importance": 1,
+   "language": "cs",
+   "title": "Biologický průzkum povrchových areálů na lokalitách Březový potok, Hrádek, Horka a Janoch",
+   "title_en": "Czechia: SURAO awards biological survey of four deep repository candidate sites",
+   "title_ko": "체코 방폐물처분공사(SÚRAO), 심층처분장 후보 4개 부지 지상설비 구역 생물조사 낙찰 — 6,200만 코루나",
+   "source": "TED (EU 공공조달공고) 874327-2026",
+   "url": "https://ted.europa.eu/en/notice/874327-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "CZ"
+   ],
+   "summary_ko": "체코 방폐물처분공사(SÚRAO)가 브제조비포토크·흐라데크·호르카·야노흐 4개 부지의 종합 생물 모니터링 용역을 수자원연구원(VÚV T. G. Masaryka)에 6,200만 코루나로 낙찰했다(체결 2026년 12월 9일). 장래 환경영향평가(EIA) 자료 준비용으로, 지상설비 구역 예정지와 연결 교통로·잠재 영향구역의 동식물 분포 현지조사, 영향 생물서식지 식별·평가, 발견자료 확보가 역무다.",
+   "summary_en": "Czechia's radioactive waste repository authority SURAO has awarded comprehensive biological monitoring at the Brezovy potok, Hradek, Horka and Janoch sites to the T. G. Masaryk Water Research Institute for CZK62 million, concluded on 9 December 2026. The work prepares inputs for a future environmental impact assessment and covers field surveys of plant and animal species, identification and evaluation of affected biotopes, and collection of occurrence data across the planned surface-facility areas, their transport connections and other potentially affected land.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-12"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "sk",
+   "title": "Opravy a údržba žeriavov a kladkostrojov",
+   "title_en": "Slovakia: JAVYS awards crane and hoist maintenance to Skoda JS",
+   "title_ko": "슬로바키아 JAVYS, 원자력시설 크레인·호이스트 정비 낙찰 — 슈코다JS(Škoda JS), 37만 1,500유로",
+   "source": "TED (EU 공공조달공고) 871519-2026",
+   "url": "https://ted.europa.eu/en/notice/871519-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "SK"
+   ],
+   "summary_ko": "슬로바키아 원자력해체공사 JAVYS가 야슬로프스케보후니체(TSÚ RAO·MSVP·A1·V1·IS RAO·VBK)와 모호브체(RÚ RAO·FS KRAO) 원자력시설의 크레인·호이스트 수리·정비와 크레인 주행로 교정 용역을 슈코다JS(ŠKODA JS a.s.)에 37만 1,500유로로 낙찰했다(추정금액 37만 1,900유로, 체결 2026년 12월 8일).",
+   "summary_en": "Slovak decommissioning company JAVYS has awarded repair and maintenance of cranes and hoists, including crane runway rectification, at its nuclear facilities in Jaslovske Bohunice (TSU RAO, MSVP, A1, V1, IS RAO, VBK) and Mochovce (RU RAO, FS KRAO) to SKODA JS a.s. for EUR371,500 against an estimated EUR371,900, concluded on 8 December 2026.",
+   "sales_note": "체코 주기기 제작사 슈코다JS가 슬로바키아 해체시설 양중설비 정비까지 수주 범위를 넓히고 있다 — 중·동유럽에서 제작사가 정비·서비스로 수익원을 확장하는 흐름.",
+   "sales_note_en": "Czech component maker Skoda JS is extending its order book into lifting-equipment maintenance at Slovak decommissioning facilities, part of a wider pattern of Central and Eastern European manufacturers expanding into maintenance and services.",
+   "id": "2026-12-17-13"
+  },
+  {
+   "region": "overseas",
+   "category": "policy",
+   "importance": 1,
+   "language": "fr",
+   "title": "I110 - Suivi et maintenance du réseau écoute sismique CMHM",
+   "title_en": "France: Andra tenders monitoring and maintenance of the CMHM seismic network",
+   "title_ko": "프랑스 안드라(Andra), 뫼즈/오트마른 지하연구소(CMHM) 지진관측망 운영·정비 용역 공고 — 접수 2027년 1월 29일",
+   "source": "TED (EU 공공조달공고) 871762-2026",
+   "url": "https://ted.europa.eu/en/notice/871762-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "FR"
+   ],
+   "summary_ko": "프랑스 방사성폐기물관리청(Andra)이 뫼즈/오트마른 지하연구소(CMHM) 지진관측망의 운영·정비·기술지원 용역을 공고했다. 관측망은 트릴리움(Trillium) 계열 광대역 속도계 관측소로 구성되며, 역무는 현황 진단·전문자문(과업1)을 포함해 센서부터 자료취득·관리계통(SAGD)까지 측정 전 과정의 가동성·연속성·품질 확보다. 접수 마감 2027년 1월 29일 12시(+01:00), 추정금액은 기재되지 않았다.",
+   "summary_en": "France's radioactive waste management agency Andra has tendered monitoring, maintenance and technical assistance for the seismic network at the Meuse/Haute-Marne underground research laboratory. The network consists of Trillium-type broadband velocimeter stations, and the scope covers diagnosis of the existing installation and expert advice plus assurance of availability, continuity and quality across the whole measurement chain from sensors to the data acquisition and management system. The deadline is 29 January 2027 at 12:00 (+01:00) and no estimated value is given.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-14"
+  },
+  {
+   "region": "overseas",
+   "category": "policy",
+   "importance": 1,
+   "language": "en",
+   "title": "SAP Cloud Enterprise Resource Planning Licences / Implementation & Support Partner",
+   "title_en": "UK: Sellafield direct-awards GBP95 million SAP S/4HANA licences and plans a GBP60 million implementation partner competition",
+   "title_ko": "영국 셀라필드, SAP S/4HANA 라이선스 9,500만 파운드 수의계약 공표 + 구축·지원 파트너 6,000만 파운드 경쟁 검토 사전공고",
+   "source": "UK Find a Tender 119182-2026 / 119183-2026",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119182-2026",
+   "published": "2026-12-16",
+   "countries": [
+    "GB"
+   ],
+   "summary_ko": "셀라필드가 같은 날 두 건을 공표했다. ① 전사자원관리(ERP) S/4HANA와 전사자산관리(EAM) 등 소프트웨어 라이선스를 SAP UK에 수의계약(direct award)하겠다는 투명성 공고 — 9,500만 파운드(부가세 포함 1억 1,400만). ② 같은 체계의 구축·지원 파트너(ISP) 경쟁 공모를 검토 중이라는 사전공고 — 6,000만 파운드(부가세 포함 7,200만). 역무는 원자력 공사·기자재가 아닌 기간계 정보시스템이다.",
+   "summary_en": "Sellafield published two notices on the same day. The first is a transparency notice of its intention to make a direct award to SAP UK Ltd for S/4HANA enterprise resource planning and enterprise asset management software licences, worth GBP95 million (GBP114 million including VAT). The second is a planning notice that it is considering a call for competition for the Implementation and Support Partner for the same system, worth GBP60 million (GBP72 million including VAT). The scope is core information systems rather than nuclear works or equipment.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-15"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "en",
+   "title": "Low Level Waste Effluent Treatment Plant SCADA Software Upgrade",
+   "title_en": "UK: NRS Dounreay awards SCADA upgrade at the low level waste effluent treatment plant",
+   "title_ko": "영국 NRS 둔레이, 저준위폐기물 폐액처리설비 SCADA 소프트웨어 개량 낙찰 — ITI Operations, 44만 5,548파운드",
+   "source": "UK Find a Tender 119446-2026",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119446-2026",
+   "published": "2026-12-16",
+   "countries": [
+    "GB"
+   ],
+   "summary_ko": "영국 원자력복원서비스(NRS) 둔레이 부지가 저준위폐기물 폐액처리설비의 SCADA 소프트웨어 개량·이설계통 및 시뮬레이터 설치·시운전 용역을 ITI Operations Limited에 44만 5,548파운드(부가세 포함 53만 4,657.60)로 낙찰했다.",
+   "summary_en": "Nuclear Restoration Services' Dounreay site has awarded the upgrade, installation and commissioning of a migrated SCADA system and simulator at its low level waste effluent treatment plant to ITI Operations Limited for GBP445,548 (GBP534,657.60 including VAT).",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-16"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "en",
+   "title": "Installation of clean steam generator and circuit in B200",
+   "title_en": "EU: JRC issues a prior information notice for a clean steam generator and circuit in building B200",
+   "title_ko": "EU 공동연구센터(JRC), B200 건물 청정증기발생기·배관 설치 사전정보공고 — 60만 유로",
+   "source": "TED (EU 공공조달공고) 871687-2026",
+   "url": "https://ted.europa.eu/en/notice/871687-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "INT"
+   ],
+   "summary_ko": "유럽위원회 공동연구센터(DG JRC)가 B200 건물의 청정증기발생기 및 배관 설치 사전정보공고(pin-only)를 게재했다. 총액 60만 유로로 기재됐고, 공고문에 역무설명·마감일·수행 부지는 기재되지 않았다.",
+   "summary_en": "The European Commission's Joint Research Centre has published a prior information notice (pin-only) for the installation of a clean steam generator and circuit in building B200, stated at EUR600,000. The notice gives no description of the works, no deadline and no site of performance.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-17"
+  },
+  {
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "de",
+   "title": "Rahmenvertrag für Wartung, Prüfung, Inspektion und Reparatur der Wetterschutzeinhausung über dem Flachteil des Spezialgebäudes Nord II",
+   "title_en": "Germany: EWN awards a framework for maintenance of the weather enclosure over Special Building North II",
+   "title_ko": "독일 원자력시설처리공사(EWN), 특수건물 북II 평지붕부 기상보호 가설물 정비·검사 기본계약 낙찰 — Ostsee Gerüstbau, 40만 유로",
+   "source": "TED (EU 공공조달공고) 873381-2026",
+   "url": "https://ted.europa.eu/en/notice/873381-2026/pdf",
+   "published": "2026-12-16",
+   "countries": [
+    "DE"
+   ],
+   "summary_ko": "독일 연방 소유 해체사업자 EWN(Entsorgungswerk für Nuklearanlagen)이 특수건물 북II(Spezialgebäude Nord II) 평지붕부 위 기상보호 가설물의 유지·점검·검사·수리 기본계약을 Ostsee Gerüstbau GmbH에 40만 유로로 낙찰했다(체결 2026년 12월 10일).",
+   "summary_en": "Germany's federally owned decommissioning operator EWN has awarded a framework contract for the maintenance, testing, inspection and repair of the weather protection enclosure over the flat section of Special Building North II to Ostsee Geruestbau GmbH for EUR400,000, concluded on 10 December 2026.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "id": "2026-12-17-18"
+  },
+  {
+   "region": "domestic",
+   "category": "policy",
+   "importance": 3,
+   "language": "ko",
+   "title": "석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표",
+   "title_en": "Korea publishes a coal phase-out and support roadmap, retiring 60 units by 2040 with SMR conversion of plant sites as one model",
+   "title_ko": "기후에너지환경부, 석탄발전 폐지·지원 로드맵 발표 — 2040년까지 60기 3단계 폐지, 폐지 부지 'SMR 등 청정발전 전환' 모델 제시",
+   "source": "정책브리핑 (기후에너지환경부)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794044",
+   "published": "2026-12-16",
+   "countries": [
+    "KR"
+   ],
+   "related": [
+    "https://www.electimes.com/news/articleView.html?idxno=376132",
+    "https://view.asiae.co.kr/article/2026121612230056851",
+    "https://www.hankyung.com/article/2026121646191"
+   ],
+   "summary_ko": "기후에너지환경부가 12월 16일 관계부처 합동으로 '석탄발전 폐지 및 지원 로드맵'을 발표했다. 2040년까지 가동 석탄발전 60기를 3단계로 폐지하며, 1단계(2027~2032년)는 기존 폐지 예정 23기(11GW)를 대체설비 상업운전 시점에 맞춰 닫고, 2단계(2033~2037년)는 16기를 폐지하되 4~6기는 LNG로, 나머지 10~12기는 양수·BESS 등 유연성 자원으로 전환하며, 3단계(2038~2040년)는 잔여 21기를 순차 조기폐지하되 최대 9기를 비상시 '안보전원'으로 지정한다. 폐지 부지는 지역 수용성을 전제로 SMR 등 청정 발전시설로 전환하는 모델이 제시됐고, 기존 송전선로·취배수·냉각설비를 활용할 수 있다는 점이 근거로 적시됐다. 대체사업에는 계통 우선접속권과 환경영향평가 간소화를 적용하고, 노동자 재교육과 폐지지역 지원 특별법 제정도 포함된다. 발전기별 폐지 일정과 대체 전원은 제12차 전력수급기본계획에서 확정된다.",
+   "summary_en": "On 16 December the Ministry of Climate, Energy and Environment published a joint coal phase-out and support roadmap retiring all 60 operating coal units by 2040 in three stages. Stage 1 (2027-2032) closes the 23 units (11 GW) already scheduled for retirement as replacement capacity enters commercial operation; stage 2 (2033-2037) retires 16 units, of which four to six are converted to LNG and the remaining 10-12 to flexibility resources such as pumped storage and battery storage; stage 3 (2038-2040) retires the remaining 21 units early while designating up to nine as emergency security reserve. For retired sites the roadmap offers conversion to clean generation including SMRs, subject to local acceptance, noting that existing transmission lines, intake and discharge works and cooling facilities can be reused. Replacement projects receive priority grid connection rights and simplified environmental impact assessment, and the package includes worker retraining and a special act supporting coal plant workers and affected regions. Unit-by-unit retirement dates and replacement sources will be fixed in the 12th Basic Plan for Electricity Supply and Demand.",
+   "sales_note": "국내 SMR의 첫 상업 입지 경로가 '신규 부지'가 아니라 '석탄발전 폐지 부지'로 정부 문서에 명시됐다. 송전·취배수·냉각설비 재활용은 i-SMR의 건설비·공기 산정을 해외 입찰에서 제시할 때 그대로 쓸 수 있는 근거이므로, 전환 1호 부지가 제12차 전기본에서 지정되면 그 공정·원가 자료를 수출 레퍼런스로 확보해 둘 것. 다만 로드맵은 '지역 수용성 전제·검토' 수준이고 기수·부지는 미확정이어서 현 단계에서 물량으로 환산하지 않는다.",
+   "sales_note_en": "A government document now names retired coal plant sites, rather than greenfield sites, as the first commercial siting route for domestic SMRs. Reuse of transmission, intake and discharge and cooling facilities is evidence we can carry directly into overseas bids when presenting i-SMR construction cost and schedule, so once the 12th Basic Plan designates a first conversion site, its schedule and cost data should be secured as an export reference. The roadmap is still framed as conditional on local acceptance and under review, with no units or sites fixed, so it should not yet be converted into volume assumptions.",
+   "id": "2026-12-17-19"
+  }
+ ]
+}

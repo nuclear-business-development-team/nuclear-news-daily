@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
  "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
  "tenders": [
@@ -240,19 +240,6 @@
   {
    "country": "HU",
    "buyer": "MVM Paksi Atomerőmű Zrt.",
-   "title": "전기 분야 책임설계 용역 기본협약",
-   "title_en": "Electrical discipline responsible designer services framework",
-   "scope": "36개월 4억 3,870만 포린트(부가세 별도), 발주처가 70%(3억 709만 포린트)의 발주 의무를 지며 연 628 설계기술자·일 규모. 사전공고 있는 협상절차, CPV 71356400.",
-   "scope_en": "HUF 438.7 million excluding VAT over 36 months, with a 70% call-off commitment (HUF 307.09 million) and a planned 628 designer-engineer days a year. Negotiated procedure with a call for competition, CPV 71356400.",
-   "portal": "ted",
-   "notice_no": "849966-2026",
-   "published": "2026-12-07",
-   "deadline": "2027-01-06",
-   "url": "https://ted.europa.eu/en/notice/849966-2026/pdf"
-  },
-  {
-   "country": "HU",
-   "buyer": "MVM Paksi Atomerőmű Zrt.",
    "title": "원자력산업 설계·전문가 용역 기본협약 (3개 로트)",
    "title_en": "Nuclear industry design and expert services framework (three lots)",
    "scope": "로트 ①강구조물·중량가설재 설계 ②배관지지대·배관 설계 및 공사감리 ③특수 단품기계·장비 기술설계. 36개월 3억 3,655만 포린트(부가세 별도), 발주처가 70%(2억 3,558만 5,000포린트)의 발주 의무를 지며 36개월 기준 210건 예정. 사전공고 있는 협상절차, CPV 71356400.",
@@ -262,6 +249,19 @@
    "published": "2026-12-07",
    "deadline": "2027-01-06",
    "url": "https://ted.europa.eu/en/notice/848107-2026/pdf"
+  },
+  {
+   "country": "HU",
+   "buyer": "MVM Paksi Atomerőmű Zrt.",
+   "title": "전기 분야 책임설계 용역 기본협약",
+   "title_en": "Electrical discipline responsible designer services framework",
+   "scope": "36개월 4억 3,870만 포린트(부가세 별도), 발주처가 70%(3억 709만 포린트)의 발주 의무를 지며 연 628 설계기술자·일 규모. 사전공고 있는 협상절차, CPV 71356400.",
+   "scope_en": "HUF 438.7 million excluding VAT over 36 months, with a 70% call-off commitment (HUF 307.09 million) and a planned 628 designer-engineer days a year. Negotiated procedure with a call for competition, CPV 71356400.",
+   "portal": "ted",
+   "notice_no": "849966-2026",
+   "published": "2026-12-07",
+   "deadline": "2027-01-06",
+   "url": "https://ted.europa.eu/en/notice/849966-2026/pdf"
   },
   {
    "country": "NL",
@@ -290,19 +290,6 @@
    "url": "https://ted.europa.eu/en/notice/826023-2026/pdf"
   },
   {
-   "country": "FR",
-   "buyer": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA Cadarache)",
-   "title": "CEA 카다라쉬 SPR·LABM-SPST 시설 공사관리 용역",
-   "title_en": "Works supervision services for the SPR and LABM-SPST facilities at CEA Cadarache",
-   "scope": "확정·총액분 24개월이 6개 임무로 구성 — 전기·기계설비 자산관리, 정비공사·신설공사 관리 및 법정검사 지원, 법정검사 적합화공사 관리, 시설 기술문서 유지관리, 기술설비(유체배관·고저압 수전설비·방호·감지계통) 관리. 총 계약기간 60개월, 공개입찰, CPV 71356200. 추정금액 미공표.",
-   "scope_en": "A 24-month firm lump-sum portion in six missions: electromechanical asset management; management of maintenance and new works with support for statutory inspections; management of compliance works arising from those inspections; upkeep of facility technical files; and management of technical equipment including fluid networks, HV/LV substations and protection and detection systems. Total term 60 months, open procedure, CPV 71356200. No estimated value published.",
-   "portal": "ted",
-   "notice_no": "849008-2026",
-   "published": "2026-12-07",
-   "deadline": "2027-01-08",
-   "url": "https://ted.europa.eu/en/notice/849008-2026/pdf"
-  },
-  {
    "country": "",
    "buyer": "",
    "title": "프랑스 EDF — 가동원전 계측제어(Contrôle-Commande) 신규계약 기본협약, 남서·중부 권역 통합사(lot intégrateur) [추정금액 미기재]",
@@ -314,6 +301,19 @@
    "published": "",
    "deadline": "2027-01-08T12:00:00+01:00",
    "url": "https://ted.europa.eu/en/notice/816587-2026/pdf"
+  },
+  {
+   "country": "FR",
+   "buyer": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA Cadarache)",
+   "title": "CEA 카다라쉬 SPR·LABM-SPST 시설 공사관리 용역",
+   "title_en": "Works supervision services for the SPR and LABM-SPST facilities at CEA Cadarache",
+   "scope": "확정·총액분 24개월이 6개 임무로 구성 — 전기·기계설비 자산관리, 정비공사·신설공사 관리 및 법정검사 지원, 법정검사 적합화공사 관리, 시설 기술문서 유지관리, 기술설비(유체배관·고저압 수전설비·방호·감지계통) 관리. 총 계약기간 60개월, 공개입찰, CPV 71356200. 추정금액 미공표.",
+   "scope_en": "A 24-month firm lump-sum portion in six missions: electromechanical asset management; management of maintenance and new works with support for statutory inspections; management of compliance works arising from those inspections; upkeep of facility technical files; and management of technical equipment including fluid networks, HV/LV substations and protection and detection systems. Total term 60 months, open procedure, CPV 71356200. No estimated value published.",
+   "portal": "ted",
+   "notice_no": "849008-2026",
+   "published": "2026-12-07",
+   "deadline": "2027-01-08",
+   "url": "https://ted.europa.eu/en/notice/849008-2026/pdf"
   },
   {
    "country": "DE",
@@ -342,19 +342,6 @@
    "url": "https://ted.europa.eu/en/notice/837964-2026/pdf"
   },
   {
-   "country": "SK",
-   "buyer": "Jadrová a vyraďovacia spoločnosť, a.s. (JAVYS)",
-   "title": "방폐물 소각로 2기·금속 용융설비 배출감시계통(EMS) 정비 (2027~2030)",
-   "title_en": "Servicing of emission monitoring systems at two radioactive waste incinerators and a metal melting facility (2027-2030)",
-   "scope": "배출가스 감시계통 정비. 소각로 EMS 연간 정기점검은 분석기(ACF5000)·분진계·유량계 점검을 포함하며 환경 배출 화학물질 감시가 목적. 추정금액 25만 3,359유로.",
-   "scope_en": "Servicing of the emission monitoring systems, with annual inspection of the incinerator systems covering the ACF5000 analyser, dust meter and flow meter, for control of chemical emissions to the environment. Estimated value EUR 253,359.",
-   "portal": "ted",
-   "notice_no": "847757-2026",
-   "published": "2026-12-07",
-   "deadline": "2027-01-13",
-   "url": "https://ted.europa.eu/en/notice/847757-2026/pdf"
-  },
-  {
    "country": "",
    "buyer": "",
    "title": "슬로베니아 크르슈코 원전(NEK) — 변전설비 TP1 개량 및 NSR 6.3kV 루프 케이블 포설 [개방입찰, 추정금액 미기재]",
@@ -368,17 +355,17 @@
    "url": "https://ted.europa.eu/en/notice/824316-2026/pdf"
   },
   {
-   "country": "CZ",
-   "buyer": "ČEZ, a. s.",
-   "title": "수행 정비작업 품질검사 (48개월)",
-   "title_en": "Quality control of maintenance work performed (48 months)",
-   "scope": "수행 중인 정비작업의 품질검사 이행. 감시·관리·평가 활동과 교육 활동, 노하우 이전 포함. 계약기간 48개월, 사전공고 있는 협상절차, CPV 71000000. 추정금액은 공고에 유효한 값으로 기재되지 않았고 대상 호기·부지도 특정되지 않았다.",
-   "scope_en": "Delivery of quality control over maintenance work being carried out, including monitoring, management and evaluation activity plus training and transfer of know-how. 48 months, negotiated procedure with a call for competition, CPV 71000000. No usable estimated value is stated and the notice does not identify the units or site.",
+   "country": "SK",
+   "buyer": "Jadrová a vyraďovacia spoločnosť, a.s. (JAVYS)",
+   "title": "방폐물 소각로 2기·금속 용융설비 배출감시계통(EMS) 정비 (2027~2030)",
+   "title_en": "Servicing of emission monitoring systems at two radioactive waste incinerators and a metal melting facility (2027-2030)",
+   "scope": "배출가스 감시계통 정비. 소각로 EMS 연간 정기점검은 분석기(ACF5000)·분진계·유량계 점검을 포함하며 환경 배출 화학물질 감시가 목적. 추정금액 25만 3,359유로.",
+   "scope_en": "Servicing of the emission monitoring systems, with annual inspection of the incinerator systems covering the ACF5000 analyser, dust meter and flow meter, for control of chemical emissions to the environment. Estimated value EUR 253,359.",
    "portal": "ted",
-   "notice_no": "849882-2026",
+   "notice_no": "847757-2026",
    "published": "2026-12-07",
-   "deadline": "2027-01-14",
-   "url": "https://ted.europa.eu/en/notice/849882-2026/pdf"
+   "deadline": "2027-01-13",
+   "url": "https://ted.europa.eu/en/notice/847757-2026/pdf"
   },
   {
    "country": "CZ",
@@ -392,6 +379,19 @@
    "published": "2026-12-04",
    "deadline": "2027-01-14",
    "url": "https://ted.europa.eu/en/notice/845552-2026/pdf"
+  },
+  {
+   "country": "CZ",
+   "buyer": "ČEZ, a. s.",
+   "title": "수행 정비작업 품질검사 (48개월)",
+   "title_en": "Quality control of maintenance work performed (48 months)",
+   "scope": "수행 중인 정비작업의 품질검사 이행. 감시·관리·평가 활동과 교육 활동, 노하우 이전 포함. 계약기간 48개월, 사전공고 있는 협상절차, CPV 71000000. 추정금액은 공고에 유효한 값으로 기재되지 않았고 대상 호기·부지도 특정되지 않았다.",
+   "scope_en": "Delivery of quality control over maintenance work being carried out, including monitoring, management and evaluation activity plus training and transfer of know-how. 48 months, negotiated procedure with a call for competition, CPV 71000000. No usable estimated value is stated and the notice does not identify the units or site.",
+   "portal": "ted",
+   "notice_no": "849882-2026",
+   "published": "2026-12-07",
+   "deadline": "2027-01-14",
+   "url": "https://ted.europa.eu/en/notice/849882-2026/pdf"
   },
   {
    "country": "DE",
@@ -548,32 +548,6 @@
    "published": "2026-11-10",
    "deadline": "2027-02-18",
    "url": "https://www.find-tender.service.gov.uk/Notice/106786-2026"
-  },
-  {
-   "country": "GB",
-   "buyer": "Atomic Weapons Establishment",
-   "title": "방폐물 드럼 비침습 특성평가 설비(WCR) 교체 (사전공고)",
-   "title_en": "Waste Characterisation Resilience (WCR) (planning notice)",
-   "scope": "수명이 다해 가는 방사능 측정·방사선투과 설비 대체. 전용 측정·투과 설비의 설계·조달·통합, 시공과 시설 개조, 보안, 환경·안전·보건·품질, 시운전, 교육, 운영 인수까지 전 생애주기. 부가세 별도 3,000만 파운드(포함 3,600만), 조달범주 공사. 사전공고 단계로 일정 미공표.",
-   "scope_en": "Replacement of assay and radiography systems approaching end of life, covering the full lifecycle: design, procurement and integration of specialist assay and radiographic equipment, construction and facility modification, security, environment, safety, health and quality, commissioning, training and handover. GBP 30 million excluding VAT (GBP 36 million gross), works category. A planning notice: no timetable published.",
-   "portal": "ukfts",
-   "notice_no": "115468-2026",
-   "published": "2026-12-07",
-   "deadline": "",
-   "url": "https://www.find-tender.service.gov.uk/Notice/115468-2026"
-  },
-  {
-   "country": "GB",
-   "buyer": "Sellafield Ltd (주관) · Nuclear Waste Services · Nuclear Restoration Services · Nuclear Transport Services",
-   "title": "검사·품질보증 용역 공동조달 (사전공고)",
-   "title_en": "Inspection and Quality Assurance Services (planning notice)",
-   "scope": "용접·기계·산업도장·CE&I 검사와 비파괴검사(NDT), 용접·금속공학 전문가 지원 포함. 부가세 별도 5,000만 파운드(포함 6,000만). 공개입찰 예정. 사전공고 단계로 본공고 일정은 공표되지 않았다.",
-   "scope_en": "Welding, mechanical, industrial coating and CE&I inspection plus non-destructive testing, supported by welding and metallurgy subject matter experts. GBP 50 million excluding VAT (GBP 60 million gross), open procedure. A planning notice: no tender timetable published.",
-   "portal": "ukfts",
-   "notice_no": "115493-2026",
-   "published": "2026-12-07",
-   "deadline": "",
-   "url": "https://www.find-tender.service.gov.uk/Notice/115493-2026"
   },
   {
    "country": "PL",
@@ -953,6 +927,32 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/114814-2026"
   },
   {
+   "country": "GB",
+   "buyer": "Sellafield Ltd (주관) · Nuclear Waste Services · Nuclear Restoration Services · Nuclear Transport Services",
+   "title": "검사·품질보증 용역 공동조달 (사전공고)",
+   "title_en": "Inspection and Quality Assurance Services (planning notice)",
+   "scope": "용접·기계·산업도장·CE&I 검사와 비파괴검사(NDT), 용접·금속공학 전문가 지원 포함. 부가세 별도 5,000만 파운드(포함 6,000만). 공개입찰 예정. 사전공고 단계로 본공고 일정은 공표되지 않았다.",
+   "scope_en": "Welding, mechanical, industrial coating and CE&I inspection plus non-destructive testing, supported by welding and metallurgy subject matter experts. GBP 50 million excluding VAT (GBP 60 million gross), open procedure. A planning notice: no tender timetable published.",
+   "portal": "ukfts",
+   "notice_no": "115493-2026",
+   "published": "2026-12-07",
+   "deadline": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115493-2026"
+  },
+  {
+   "country": "GB",
+   "buyer": "Atomic Weapons Establishment",
+   "title": "방폐물 드럼 비침습 특성평가 설비(WCR) 교체 (사전공고)",
+   "title_en": "Waste Characterisation Resilience (WCR) (planning notice)",
+   "scope": "수명이 다해 가는 방사능 측정·방사선투과 설비 대체. 전용 측정·투과 설비의 설계·조달·통합, 시공과 시설 개조, 보안, 환경·안전·보건·품질, 시운전, 교육, 운영 인수까지 전 생애주기. 부가세 별도 3,000만 파운드(포함 3,600만), 조달범주 공사. 사전공고 단계로 일정 미공표.",
+   "scope_en": "Replacement of assay and radiography systems approaching end of life, covering the full lifecycle: design, procurement and integration of specialist assay and radiographic equipment, construction and facility modification, security, environment, safety, health and quality, commissioning, training and handover. GBP 30 million excluding VAT (GBP 36 million gross), works category. A planning notice: no timetable published.",
+   "portal": "ukfts",
+   "notice_no": "115468-2026",
+   "published": "2026-12-07",
+   "deadline": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115468-2026"
+  },
+  {
    "country": "PL",
    "buyer": "BECHTEL POLSKA Sp. z o.o.",
    "title": "공사용 배수계통(방류관·완충지·펌프장) 설계 및 시공",
@@ -1107,6 +1107,19 @@
    "published": "2026-12-11",
    "deadline": "2027-01-15",
    "url": "https://ted.europa.eu/en/notice/861553-2026/pdf"
+  },
+  {
+   "country": "PL",
+   "buyer": "BECHTEL POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "title": "폴란드 AP1000 3기 구조용 강재 모듈 100여 개 세부설계·제작·공급(SR/US 기준, 유닛당 약 2,000MT·총 6,000MT) — Bechtel Polska 자격심사",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "497360-2026",
+   "published": "2026-07-17",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/497360-2026/pdf"
   },
   {
    "country": "BG",
@@ -1265,6 +1278,19 @@
    "url": "https://ted.europa.eu/en/notice/867863-2026/pdf"
   },
   {
+   "country": "FR",
+   "buyer": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA)",
+   "title": "프랑스 CEA 그랑테스트(메스) — 부지 기반시설 운영·정비 용역 낙찰 [SPIE Facilities, 2026-11-25 체결, 금액 미공표]",
+   "title_en": "France CEA Grand Est (Metz) - site infrastructure operation and maintenance services awarded to SPIE Facilities, concluded 25 November 2026 [value not published]",
+   "scope": "CEA 그랑테스트 부지 기반시설의 운영·정비 용역. 기본역무, 선택역무(제1안 '가역화 단계' 포함), 보완역무로 구성된다.",
+   "scope_en": "Operation and maintenance of the infrastructure at the CEA Grand Est site, comprising base services, optional services (including option 1, a reversibility phase) and complementary services.",
+   "portal": "ted",
+   "notice_no": "864832-2026",
+   "published": "2026-12-14",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/864832-2026/pdf"
+  },
+  {
    "country": "GB",
    "buyer": "Nuclear Restoration Services Limited (NRS) Dounreay",
    "title": "영국 NRS 둔레이 — Z6033 중공 핀틀형 고체폐기물 드럼 30개 제작·검사·시험·납품 낙찰 [Gow's Lybster Ltd, 임계값 미만 제한경쟁, 금액 미공표]",
@@ -1315,19 +1341,6 @@
    "published": "2026-12-14",
    "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d12e"
-  },
-  {
-   "country": "FR",
-   "buyer": "Commissariat à l'énergie atomique et aux énergies alternatives (CEA)",
-   "title": "프랑스 CEA 그랑테스트(메스) — 부지 기반시설 운영·정비 용역 낙찰 [SPIE Facilities, 2026-11-25 체결, 금액 미공표]",
-   "title_en": "France CEA Grand Est (Metz) - site infrastructure operation and maintenance services awarded to SPIE Facilities, concluded 25 November 2026 [value not published]",
-   "scope": "CEA 그랑테스트 부지 기반시설의 운영·정비 용역. 기본역무, 선택역무(제1안 '가역화 단계' 포함), 보완역무로 구성된다.",
-   "scope_en": "Operation and maintenance of the infrastructure at the CEA Grand Est site, comprising base services, optional services (including option 1, a reversibility phase) and complementary services.",
-   "portal": "ted",
-   "notice_no": "864832-2026",
-   "published": "2026-12-14",
-   "deadline": "",
-   "url": "https://ted.europa.eu/en/notice/864832-2026/pdf"
   },
   {
    "country": "PL",
@@ -1432,6 +1445,149 @@
    "published": "2026-12-15",
    "deadline": null,
    "url": "https://ted.europa.eu/en/notice/868354-2026/pdf"
+  },
+  {
+   "country": "SK",
+   "buyer": "Slovenské elektrárne, a.s.",
+   "title": "슬로바키아 Slovenské elektrárne — 보후니체(EBO) 3·4호기 노내계측계통(KVRK) 개조·현대화 (1,207만 8,000유로)",
+   "title_en": "",
+   "scope": "보후니체 원전 3·4호기 노내계측계통(KVRK) 개조. 설비 노후화·예비품 조달 제약에 따른 현대화, 규제청 고시 430/2011에 따른 안전등급 BT3 '선정설비' 편입 요건 충족, 계통 네트워크 보안, 노심 감시·운전제한조건 준수 확인을 위한 장기 신뢰성 확보.",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "872939-2026",
+   "published": "2026-12-16",
+   "deadline": "2027-01-21",
+   "url": "https://ted.europa.eu/en/notice/872939-2026/pdf"
+  },
+  {
+   "country": "PL",
+   "buyer": "공고 구조화 데이터상 'ORG-001'(기관명 비표시) — 역무설명의 Bechtel Digital Supply Chain System 문구로 벡텔 발주 판단",
+   "title": "폴란드 — 재료시험(Material Testing) 용역 (벡텔 공급망 시스템 경유 RFQ, 공고상 발주처명 비표시)",
+   "title_en": "",
+   "scope": "재료시험 용역. 입찰서류(RFQ)는 제안서 질의서·역무범위·시방서·도면·데이터시트·계약조건·평가기준·일정자료를 담아 벡텔 디지털 공급망 시스템으로 발행된다고 공고에 기재. 사업명·부지는 공고 미기재.",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "874548-2026",
+   "published": "2026-12-16",
+   "deadline": "2026-12-31",
+   "url": "https://ted.europa.eu/en/notice/874548-2026/pdf"
+  },
+  {
+   "country": "BE",
+   "buyer": "SCK CEN Stichting van Openbaar Nut",
+   "title": "벨기에 SCK CEN — BR2 연구로 가동중검사(ISI) 2027~2032년",
+   "title_en": "",
+   "scope": "BR2 연구용 원자로 가동중검사(2027~2032년). 공고 역무설명은 제목과 동일한 한 줄.",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "874654-2026",
+   "published": "2026-12-16",
+   "deadline": "2027-01-11",
+   "url": "https://ted.europa.eu/en/notice/874654-2026/pdf"
+  },
+  {
+   "country": "FR",
+   "buyer": "Andra - Agence nationale pour la gestion des déchets radioactifs",
+   "title": "프랑스 안드라(Andra) — 뫼즈/오트마른 지하연구소(CMHM) 지진관측망 운영·정비·기술지원",
+   "title_en": "",
+   "scope": "트릴리움 계열 광대역 속도계 관측소로 구성된 지하연구소 지진관측망의 운영·정비·기술지원. 현황 진단·전문자문과 센서부터 자료취득·관리계통(SAGD)까지 측정 전 과정의 가동성·연속성·품질 확보.",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "871762-2026",
+   "published": "2026-12-16",
+   "deadline": "2027-01-29",
+   "url": "https://ted.europa.eu/en/notice/871762-2026/pdf"
+  },
+  {
+   "country": "INT",
+   "buyer": "European Commission, DG JRC - Joint Research Centre",
+   "title": "EU 공동연구센터(JRC) — B200 건물 청정증기발생기·배관 설치 사전정보공고 (60만 유로)",
+   "title_en": "",
+   "scope": "B200 건물 내 청정증기발생기 및 배관 설치. 사전정보공고로 역무설명·마감일·수행 부지는 공고에 기재되지 않음.",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "871687-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/871687-2026/pdf"
+  },
+  {
+   "country": "SK",
+   "buyer": "Jadrová a vyraďovacia spoločnosť, a.s. (JAVYS)",
+   "title": "슬로바키아 JAVYS — 원자력시설 크레인·호이스트 수리·정비 및 주행로 교정 낙찰 (ŠKODA JS, 37만 1,500유로)",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "871519-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/871519-2026/pdf"
+  },
+  {
+   "country": "HU",
+   "buyer": "MVM Paksi Atomerőmű Zrt.",
+   "title": "헝가리 MVM 파크시 — VALSERVE 제작 VEL-PAK·RAMA 밸브·부품 공급 5년 기본협약 낙찰 (Flicorp, 982만 3,252유로)",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "871435-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/871435-2026/pdf"
+  },
+  {
+   "country": "CZ",
+   "buyer": "Správa úložišť radioaktivních odpadů (SÚRAO)",
+   "title": "체코 SÚRAO — 심층처분장 후보 4개 부지 지상설비 구역 생물조사 낙찰 (VÚV T. G. Masaryka, 6,200만 코루나)",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "874327-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/874327-2026/pdf"
+  },
+  {
+   "country": "DE",
+   "buyer": "EWN Entsorgungswerk für Nuklearanlagen GmbH",
+   "title": "독일 EWN — 특수건물 북II 평지붕부 기상보호 가설물 정비·검사·수리 기본계약 낙찰 (40만 유로)",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "873381-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://ted.europa.eu/en/notice/873381-2026/pdf"
+  },
+  {
+   "country": "GB",
+   "buyer": "Nuclear Restoration Services Limited",
+   "title": "영국 NRS 둔레이 — 저준위폐기물 폐액처리설비 SCADA 소프트웨어 개량·시뮬레이터 설치·시운전 낙찰 (44만 5,548파운드)",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "uk_fts",
+   "notice_no": "119446-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119446-2026"
+  },
+  {
+   "country": "GB",
+   "buyer": "Sellafield Limited",
+   "title": "영국 셀라필드 — SAP S/4HANA 라이선스 수의계약 공고 (9,500만 파운드) 및 구축·지원 파트너 경쟁 검토 사전공고",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "uk_fts",
+   "notice_no": "119182-2026",
+   "published": "2026-12-16",
+   "deadline": "",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119182-2026"
   }
  ]
 }

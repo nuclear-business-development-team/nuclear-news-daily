@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-17",
+ "run_started": "2026-12-17T08:03:51+09:00",
+ "run_finished": "2026-12-17T09:28:00+09:00",
+ "run_minutes": 84.2,
+ "articles": 19,
+ "by_region": {
+  "overseas": 18,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 2,
+  "2": 7,
+  "1": 10
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 23.06,
+  "min": 23.06,
+  "n": 19
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS, 제목·리드만)",
+  "POWER Magazine (RSS)",
+  "IAEA Top News (RSS)",
+  "UK DESNZ gov.uk (Atom)",
+  "더구루 (RSS)",
+  "더트래커 (RSS)",
+  "TED 검색 API (발주처명 축 76개)",
+  "TED 검색 API (FT~ 보조축 25개)",
+  "UK Find a Tender (OCDS API)",
+  "CanadaBuys (개방공고 CSV)",
+  "정책브리핑 korea.kr (목록)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판"
+ ],
+ "sources_failed": [
+  {
+   "name": "TED 공고 본문 (PDF·XML)",
+   "reason": "HTTP 202 + 0바이트 (비동기 생성) — 검색 API 단건 질의로 대체, 2회차 연속"
+  },
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "기간 내 항목 0건 — 최신성 없음 10회차 연속"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr pressReleaseView)",
+   "reason": "본문 미제공(HWPX·PDF 첨부 전용) — 언론보도로 수치 확인"
+  },
+  {
+   "name": "hnonline.sk",
+   "reason": "에이전트 접근 차단 — WebSearch allowed_domains 자체가 400 반환"
+  },
+  {
+   "name": "nhk.or.jp",
+   "reason": "에이전트 접근 차단 — WebSearch allowed_domains 자체가 400 반환"
+  },
+  {
+   "name": "NucNet 본문",
+   "reason": "유료(로그인 필요) — 제목·리드만 사용"
+  }
+ ],
+ "languages": {
+  "cs": 1,
+  "de": 1,
+  "en": 10,
+  "fr": 1,
+  "hu": 1,
+  "ko": 3,
+  "sk": 2
+ },
+ "notes": "국내 기사 1건은 수집 실패가 아니라 실제 발표 공백이다 — 정책브리핑 원전·SMR·원자력 3개 검색어, 한수원·한전 보도자료 게시판에서 기간 내 원전 관련 신규 발표가 없었고, 한수원 e-안심하우스·해상풍력과 한전 태양광 인버터·바이오가스는 원전 무관 또는 홍보성 단신으로 제외했다. 원전 공론화위원회 권고안은 12-17 발표 예정이나 저장 시점(09:28 KST)까지 미공표로, 다음 회차 선행 확인 대상이다."
+}

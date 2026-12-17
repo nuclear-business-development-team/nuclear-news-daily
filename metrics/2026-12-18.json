@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-18",
+ "run_started": "2026-12-18T08:03:48+09:00",
+ "run_finished": "2026-12-18T09:40:00+09:00",
+ "run_minutes": 96,
+ "articles": 25,
+ "by_region": {
+  "overseas": 22,
+  "domestic": 3
+ },
+ "by_importance": {
+  "3": 2,
+  "2": 12,
+  "1": 11
+ },
+ "detection_lag_hours": {
+  "median": 23.1,
+  "max": 71.1,
+  "n": 25
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS)",
+  "POWER Magazine (RSS)",
+  "Nuclear Engineering International (RSS, -L)",
+  "UK DESNZ gov.uk (Atom)",
+  "더구루 (RSS)",
+  "더트래커 (RSS, -L)",
+  "ANS Nuclear Newswire",
+  "TED Search API (buyer-name 74 + FT~ 20 terms)",
+  "UK Find a Tender OCDS API",
+  "정책브리핑 korea.kr",
+  "한국수력원자력 보도자료",
+  "에너지데일리",
+  "oenergetice.cz"
+ ],
+ "sources_failed": [
+  {
+   "name": "IAEA Top News (RSS)",
+   "reason": "no pubDate in items - period filtering impossible, substituted by ANS/search"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr)",
+   "reason": "body served only as HWPX/PDF attachments - figures cross-checked via 에너지데일리"
+  },
+  {
+   "name": "korea.kr srchWord=SMR / 원자력 (curl)",
+   "reason": "search parameter not honoured on direct curl - substituted by WebFetch on srchWord=원전"
+  },
+  {
+   "name": "m.news.nate.com (경북 원자력산업 기사)",
+   "reason": "mojibake - figures unverifiable, article omitted"
+  }
+ ],
+ "languages": {
+  "en": 12,
+  "sl": 1,
+  "ko": 4,
+  "ro": 1,
+  "pl": 1,
+  "cs": 2,
+  "fr": 2,
+  "de": 2
+ }
+}

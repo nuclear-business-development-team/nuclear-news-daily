@@ -1,0 +1,693 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T09:40:00+09:00",
+ "period": {
+  "from": "2026-12-17",
+  "to": "2026-12-18"
+ },
+ "overview_ko": "해외는 '정부 간 선언이 벤더 진입로를 여는' 사례와 '인허가 제도가 실제로 가동되는' 사례가 같은 날 나왔다. 우즈베키스탄 원자력청은 G20 계기로 홀텍과 기술협력협약을, 뉴스케일과 공동연구 협약을 맺었고 미·우즈베키스탄 공동선언이 Uzatom을 미국 기업의 SMR 상대기관으로 명시해, 로사톰이 2,100MWe 초과 규모로 시공 중인 시장에 미국 노형 진입로가 생겼다. 스웨덴에서는 블리칼라가 2026년 6월 신설된 설계 사전결정 제도의 첫 신청자가 돼 SEALER-55(140MWt·55MWe) 인허가 트랙을 열었고, 미국에서는 발라아토믹스 '워드 250'이 임계 6개월 만에 DOE 무제한 운전 승인을 받아 원자로 전력으로 엔비디아 LLM을 구동했으며 오클로·라이트브리지가 양해각서를 2029년까지 연장하고 DOE가 큐리오에 재처리 파일럿 500만 달러를 지원하는 등 연료주기 쪽 움직임이 함께 붙었다. 유럽 조달에서는 벡텔이 폴란드 AP1000 열교환기(TCS·VYS)까지 발주 범위를 내렸고, 네덜란드는 테르뇌전 우선 부지 뒤 '2027년 선호결정 초안'이라는 절차 단계를 추가로 공개했으며, 셀라필드는 시설 유지·사업수행을 호흐티프 UK·아멘텀 기본협약으로 묶었다. 영업 관점: 노형이 확정되지 않은 우즈베키스탄·네덜란드처럼 발주처가 '부지 평가·공기 산정' 단계에 머무는 시장이 당사 BOP·통상설비 역무 접근면과 가장 가까운 지점이며, 폴란드·영국은 벡텔 공급망 등록과 상시 기본협약 가입이 사실상 입찰 참가 자격이 되고 있다.",
+ "overview_en": "Overseas, the same day produced both a case of a government-level declaration opening a path for vendors and a case of a licensing mechanism actually starting to work. Uzbekistan's Uzatom signed a technical cooperation agreement with Holtec and study agreements with NuScale on the sidelines of the G20, and a US-Uzbekistan joint declaration named Uzatom as the counterpart for US companies deploying SMRs, creating an opening for US designs in a market Rosatom is building out to more than 2,100 MWe. In Sweden, Blykalla became the first applicant under the preliminary design decision route introduced in June 2026, opening the licensing track for SEALER-55 at 140 MWt and 55 MWe, while in the United States Valar Atomics won DOE authorisation for unrestricted operations at Ward 250 six months after criticality and used its output to run an NVIDIA language model; Oklo and Lightbridge extended their memorandum to 2029 and DOE granted Curio USD5 million for a recycling pilot, so fuel cycle activity moved in parallel. In European procurement, Bechtel's Polish AP1000 buying reached the TCS and VYS heat exchangers, the Netherlands disclosed a further step of a draft preferred decision in 2027 after naming Terneuzen, and Sellafield consolidated facility care and project delivery into frameworks with Hochtief UK and Amentum. Sales angle: markets where the buyer is still at the site assessment and schedule estimation stage with no design fixed, such as Uzbekistan and the Netherlands, sit closest to our balance-of-plant and conventional-island scope, while in Poland and the United Kingdom registration in Bechtel's supply chain and membership of standing frameworks are becoming de facto conditions for bidding at all.",
+ "domestic_overview_ko": "국내는 12월 13일 예고됐던 원전 공론화 권고안이 실제 수치로 나온 날이다. 은재호 위원장의 공론화위원회는 시민참여단 319명의 숙의 결과를 담아 2040년 전력수요가 750TWh 이상이면 원전 비중을 30% 이상 50% 미만으로, 미만이면 30~40%를 중심으로 하되 30% 미만도 검토하라는 조건부 구간을 권고했고, 참여단 79.3%가 30% 이상을, 88.4%가 여건 변화 시 재검토를 택했으나 신규 원전 기수와 부지는 권고에서 빠졌다. SMR에서는 한화오션과 한국전력기술이 해양 SMR '반디'(200MWt·60MWe)를 적용한 부유식 원자력발전선 공동개발 협약을 맺고 2027년 선급 개념승인, 2028년 기본설계 완료를 제시했으며(지난 회차 누락 보완), 대우건설은 부산 기장 수출용 신형연구로의 원자로건물 골조를 완료해 2027년 12월 준공 공정에 들어갔다. 영업 관점: 공론화로 '2040년 비중 하한 30%'라는 대외 설명 근거는 확보했으나 기수·부지가 비어 제12차 전력수급기본계획 확정 전까지 국내 신규 물량은 미정이므로, 해외 수주 레퍼런스는 당분간 가동 실적과 두코바니 수행 성과에 의존한다.",
+ "domestic_overview_en": "At home, the nuclear public deliberation recommendation trailed on 13 December arrived with actual figures. The committee chaired by Eun Jae-ho, drawing on the deliberations of 319 citizen participants, recommended a conditional range: if 2040 electricity demand reaches 750 TWh or more, nuclear should supply 30 per cent or more but less than 50 per cent of generation, and below that threshold the focus should be 30 to 40 per cent with under 30 per cent also considered. Some 79.3 per cent of participants chose 30 per cent or more and 88.4 per cent wanted the share revisited if conditions change, but the number of new reactors and their sites were left out. In SMRs, Hanwha Ocean and KEPCO E&C agreed to jointly develop a floating nuclear power vessel using the BANDI marine reactor at 200 MWt and 60 MWe, targeting approval in principle in 2027 and completion of basic design in 2028 - an item missed in an earlier edition - while Daewoo E&C completed the structural frame of the reactor building for the export research reactor at Gijang, Busan, ahead of completion in December 2027. Sales angle: the deliberation provides an external basis for a floor of 30 per cent of generation in 2040, but with unit numbers and sites still blank domestic new-build volume stays undecided until the 12th Basic Plan is fixed, so export references continue to rest on operating performance and delivery on Dukovany.",
+ "countries_pulse": [
+  {
+   "country": "UZ",
+   "name_ko": "우즈베키스탄",
+   "name_en": "Uzbekistan",
+   "stance": "expanding",
+   "signal": "로사톰 단독 시공 구도에 미국 SMR 2개사가 정부 간 공동선언을 업고 동시 진입 — 홀텍은 기술협력협약으로 '사업개발 단계' 선언",
+   "signal_en": "Two US SMR vendors have entered a market Rosatom was building alone, backed by a government-level joint declaration, with Holtec declaring a move to project development under a technical cooperation agreement",
+   "article_ids": [
+    "2026-12-18-01"
+   ]
+  },
+  {
+   "country": "SE",
+   "name_ko": "스웨덴",
+   "name_en": "Sweden",
+   "stance": "expanding",
+   "signal": "2026년 6월 신설된 설계 '사전결정' 제도의 첫 신청자가 나와 SMR 인허가 트랙이 실제로 가동",
+   "signal_en": "The first applicant has used the preliminary design decision route created in June 2026, putting Sweden's SMR licensing track into actual operation",
+   "article_ids": [
+    "2026-12-18-02"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "DOE 승인 실증로가 임계 6개월 만에 무제한 운전 단계로 올라가고, 재처리·연료제조에 연방자금과 민간 합의가 동시에 붙음",
+   "signal_en": "A DOE-authorised demonstration reactor has reached unrestricted operations six months after criticality, while federal funding and private agreements are converging on recycling and fuel manufacturing",
+   "article_ids": [
+    "2026-12-18-03",
+    "2026-12-18-04",
+    "2026-12-18-05",
+    "2026-12-18-11"
+   ]
+  },
+  {
+   "country": "NL",
+   "name_ko": "네덜란드",
+   "name_en": "Netherlands",
+   "stance": "expanding",
+   "signal": "테르뇌전 우선 부지 지명 뒤 '선호결정 초안 2027년'이라는 절차 단계가 추가로 공개 — NEO NL의 1,000MW급 2기 위임은 유지",
+   "signal_en": "After Terneuzen was named the preferred site, a further procedural step has been disclosed, a draft preferred decision in 2027, while NEO NL's mandate for two units of at least 1,000 MW stands",
+   "article_ids": [
+    "2026-12-18-06"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "벡텔의 AP1000 기자재 발주가 2차계통 열교환기까지 내려오고, 2032년 약 5GW 공급부족 전망이 신규 설비 근거로 제시",
+   "signal_en": "Bechtel's AP1000 procurement has reached secondary-side heat exchangers, and an expected shortfall of about 5 GW by 2032 is being cited as the case for new capacity",
+   "article_ids": [
+    "2026-12-18-07",
+    "2026-12-18-06",
+    "2026-12-18-13"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "expanding",
+   "signal": "윌파 관련 지자체 자문용역 마감이 한 달 연장되는 한편 셀라필드가 시설 유지·사업수행 역무를 건설사 기본협약(호흐티프·아멘텀)으로 집중",
+   "signal_en": "The council consultancy tied to Wylfa has been extended by a month, while Sellafield has concentrated facility care and project delivery into contractor frameworks with Hochtief and Amentum",
+   "article_ids": [
+    "2026-12-18-09",
+    "2026-12-18-10",
+    "2026-12-18-20",
+    "2026-12-18-21"
+   ]
+  },
+  {
+   "country": "SI",
+   "name_ko": "슬로베니아",
+   "name_en": "Slovenia",
+   "stance": "steady",
+   "signal": "기조 유지 — 크르슈코 가동호기 필수용수계통 토목 보수 발주로 기존 설비 관리에 집중",
+   "signal_en": "Steady - Krsko is focused on maintaining existing plant, tendering civil rehabilitation of its essential service water structures",
+   "article_ids": [
+    "2026-12-18-08"
+   ]
+  },
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "steady",
+   "signal": "기조 유지 — 두코바니 가동호기 주기기 예비품·수화학 계측 낙찰은 이어지나 5·6호기 시공 입찰 관련 신규 공표는 없음",
+   "signal_en": "Steady - awards continue for spare parts and water chemistry instrumentation at the operating Dukovany units, but there was no new publication on the units 5 and 6 construction tender",
+   "article_ids": [
+    "2026-12-18-14",
+    "2026-12-18-15"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "12월 11일 EPR2 1단계 6기 최종투자결정 이후 팡리 부지 고고학 발굴 낙찰로 선행공사가 집행 단계로 진입",
+   "signal_en": "Following the 11 December final investment decision on the first six EPR2 units, the award of archaeological excavation at Penly moves site preparation into execution",
+   "article_ids": [
+    "2026-12-18-16",
+    "2026-12-18-17",
+    "2026-12-18-22"
+   ]
+  },
+  {
+   "country": "RO",
+   "name_ko": "루마니아",
+   "name_en": "Romania",
+   "stance": "steady",
+   "signal": "기조 유지 — 뉴스케일 결렬 뒤 신규 SMR 공백이 이어지는 가운데 체르나보다 2호기 계획예방정비 발주 등 가동호기 관리 중심",
+   "signal_en": "Steady - with the gap left by the NuScale collapse still unfilled, activity centres on operating units such as outage work at Cernavoda unit 2",
+   "article_ids": [
+    "2026-12-18-12"
+   ]
+  },
+  {
+   "country": "BE",
+   "name_ko": "벨기에",
+   "name_en": "Belgium",
+   "stance": "cautious",
+   "signal": "기조 유지(신중) — 총리 사임으로 원자력자산 국유화 협상이 멈춘 상태이며 의향서만 2027년 6월 30일까지 유효",
+   "signal_en": "Cautious and unchanged - talks on nationalising nuclear assets remain stalled after the prime minister's resignation, with only the letter of intent valid until 30 June 2027",
+   "article_ids": [
+    "2026-12-18-06"
+   ]
+  },
+  {
+   "country": "DE",
+   "name_ko": "독일",
+   "name_en": "Germany",
+   "stance": "retreating",
+   "signal": "기조 유지(축소) — 해체 부지 건축·설비 공사의 공종별 계약변경 공표만 이어짐",
+   "signal_en": "Retreating and unchanged - activity is limited to contract modifications for trade lots of construction and building services at decommissioning sites",
+   "article_ids": [
+    "2026-12-18-18"
+   ]
+  },
+  {
+   "country": "CN",
+   "name_ko": "중국",
+   "name_en": "China",
+   "stance": "expanding",
+   "signal": "기조 유지 — CNNC·EDF 전문가 공동기고로 전력시장 내 원자력 가치와 녹색금융 편입 논의를 대외적으로 제기",
+   "signal_en": "Unchanged - a joint viewpoint by CNNC and EDF experts raises the value of nuclear in electricity markets and its integration into green finance",
+   "article_ids": [
+    "2026-12-18-22"
+   ]
+  },
+  {
+   "country": "INT",
+   "name_ko": "국제기구",
+   "name_en": "International",
+   "stance": "steady",
+   "signal": "기조 유지 — EU 공동연구센터가 독일 소재 원자력시설 설비 정비·설치 사전정보공고를 내며 자체 시설 유지 발주를 예고",
+   "signal_en": "Steady - the EU Joint Research Centre signalled upcoming procurement for its own facilities with a prior information notice for maintenance and installation work at a nuclear installation in Germany",
+   "article_ids": [
+    "2026-12-18-19"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-18-01",
+   "region": "overseas",
+   "category": "smr",
+   "importance": 3,
+   "language": "en",
+   "title": "Uzbekistan holds SMR talks with Holtec and NuScale",
+   "title_en": "Uzbekistan holds SMR talks with Holtec and NuScale",
+   "title_ko": "우즈베키스탄 원자력청, 홀텍·뉴스케일과 SMR 협의 — 홀텍과 기술협력협약 체결, 미·우즈벡 평화적 원자력협력 공동선언으로 로사톰 단일 구도에 미국 노형 진입로",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
+   "published": "2026-12-17",
+   "countries": [
+    "UZ",
+    "US"
+   ],
+   "summary_ko": "우즈베키스탄 원자력청(Uzatom)이 미국 플로리다 G20 정상회의 계기로 홀텍 인터내셔널·뉴스케일과 각각 협의하고, 홀텍과는 기술협력협약(Technical Cooperation Agreement)을, 뉴스케일과는 선진 SMR 기술 공동연구 협약을 맺었다. 홀텍은 이를 '탐색적 논의에서 실제 사업개발로의 전환'이라고 밝혔고, 후보부지 평가·건설비 및 공기 산정·사업수행 기준 수립을 과업으로 제시하며 SMR-300 2기 방식을 제안했다. 같은 계기에 미·우즈베키스탄은 평화적 원자력협력 공동선언을 내고 Uzatom을 미국 기업의 SMR 진출 상대기관으로 명시했다.",
+   "summary_en": "Uzbekistan's atomic energy agency Uzatom met Holtec International and NuScale on the sidelines of the G20 summit in Florida, signing a Technical Cooperation Agreement with Holtec and agreements with NuScale to jointly study advanced SMR technologies. Holtec called it the transition from exploratory discussions to active project development, naming prospective site assessments, capital cost and construction schedule estimates and the basis for project delivery as the work scope, and proposing a dual-unit plant using its SMR-300. In parallel the US and Uzbekistan issued a joint declaration on peaceful nuclear cooperation naming Uzatom as the counterpart for US companies seeking to deploy SMRs in the country.",
+   "sales_note": "로사톰이 단독 시공 중인 시장(2024년 5월 RITM-200N 6기 330MW 계약 → 2025년 보충합의로 VVER-1000 2기+SMR 2기, 2,100MWe 초과)에 미국 노형 2개사가 정부 간 선언을 업고 동시 진입한 구도다. 발주처가 노형을 확정하기 전 단계라 EPC·시공·BOP 하도 접근면이 열려 있고, 홀텍이 제시한 '후보부지 평가·공기 산정' 단계는 BOP·기본설계 용역이 발주되는 시점과 겹친다.",
+   "sales_note_en": "Two US vendors have entered a market Rosatom is building alone (a May 2024 contract for six 330 MW RITM-200N units, revised in 2025 to two VVER-1000s plus two SMRs for more than 2,100 MWe), backed this time by a government-to-government declaration. No design has been fixed yet, so EPC, construction and balance-of-plant subcontracting remain open, and Holtec's stated scope of site assessment and schedule estimation is the stage at which balance-of-plant and basic design work is let."
+  },
+  {
+   "id": "2026-12-18-02",
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "en",
+   "title": "Blykalla applies for pre-licensing assessment of SMR",
+   "title_en": "Blykalla applies for pre-licensing assessment of SMR",
+   "title_ko": "스웨덴 블리칼라, SSM에 SEALER 설계 '사전결정' 신청 — 2026년 6월 신설된 제도의 첫 신청자",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
+   "published": "2026-12-17",
+   "countries": [
+    "SE"
+   ],
+   "summary_ko": "스웨덴 납냉각 SMR 개발사 블리칼라(Blykalla, 옛 LeadCold·KTH 스핀오프)가 스웨덴 방사선안전청(SSM)에 SEALER 설계의 방벽·심층방호가 법정요건을 충족하는지에 대한 사전결정을 신청했다. 신규 원자로 설계로 사전결정을 신청한 첫 사례로, 이 제도는 2026년 6월부터 인허가 심사 전에 시설 전체 또는 일부에 대해 미리 판단을 받을 수 있게 한 것이며 건설허가 발급 여부를 정하지는 않는다. 첫 호기 SEALER-55는 열출력 140MWt·전기출력 55MWe이며, 블리칼라는 예브레 노르순데트(6기·330MWe, 2026년 5월)와 티에르프 운트라(최대 8기·440MWe, 2026년 8월) 부지를 제안해 둔 상태로 2030년대 초 상업운전 준비를 목표로 한다.",
+   "summary_en": "Swedish lead-cooled SMR developer Blykalla, formerly LeadCold and a KTH spin-off, has applied to the Swedish Radiation Safety Authority for a preliminary decision on whether the barriers and defence in depth in its SEALER design meet statutory requirements. It is the first company to seek a preliminary decision for a new reactor design under a route available since June 2026, which can cover a whole facility or parts of one and does not determine whether a construction permit will be granted. The first unit, SEALER-55, is rated at 140 MWt and 55 MWe; Blykalla has separately proposed a six-reactor 330 MWe plant at Norrsundet, Gavle and an up-to-eight-reactor 440 MWe plant at Untra in Tierp municipality, targeting operation in the early 2030s.",
+   "sales_note": "스웨덴이 인허가 리스크를 앞당겨 걷어내는 제도를 실제로 가동하기 시작했다는 신호다. 노형 인허가가 선행되면 부지별 EPC·시공 발주가 뒤따르는 순서이므로, 노르순데트·운트라 2개 부지(합계 14기급)의 발주 방식과 현지 시공 분할을 지금 단계에서 확인해 둘 필요가 있다.",
+   "sales_note_en": "Sweden has started using a mechanism that front-loads licensing risk, and design approval is normally followed by site-by-site EPC and construction packages. It is worth establishing now how the two proposed sites, Norrsundet and Untra, totalling some 14 units, will be contracted and how local construction scope will be divided."
+  },
+  {
+   "id": "2026-12-18-03",
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "en",
+   "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
+   "title_en": "Valar Atomics secures DOE clearance for unrestricted reactor operations, demonstrates nuclear-powered AI",
+   "title_ko": "미 발라아토믹스 '워드 250', DOE 무제한 운전 승인 획득 — 출력시험 완료 뒤 원자로 전력으로 엔비디아 LLM 구동 시연",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+   "published": "2026-12-17",
+   "countries": [
+    "US"
+   ],
+   "summary_ko": "발라아토믹스가 유타 샌라파엘에너지랩(에머리카운티)의 고온가스로 '워드 250'에 대해 승인된 안전기준 범위 내 무제한 운전 승인을 DOE로부터 받았다고 12월 17일 밝혔다. 워드 250은 헬륨냉각·흑연감속 TRISO 연료 연구로로 원자력안전설계협약상 최대 연속 100kWth·1시간 한정 250kWth이며, 2026년 6월 18일 임계(DOE 원자로실증사업 두 번째·국립연구소 밖 첫 사례) 뒤 7월 1일 최초 발전했고 6월 26일에는 강제냉각 상실 시 72시간 무조작 피동 잔열제거 시연을 수행했다. 현재 이 전력으로 엔비디아 DGX 스파크에 올린 Nemotron 3.5 Lightning 모델을 계통 연결 없는 무수(無水) 마이크로그리드에서 구동하고 있으며, 엔비디아와 검토 중인 유타 30MW 무수 AI 데이터센터는 착공일정이 확정되지 않았다.",
+   "summary_en": "Valar Atomics said on 17 December that the Department of Energy has authorised unrestricted operations within the approved safety basis for Ward 250, its high-temperature gas reactor at the Utah San Rafael Energy Lab in Emery County, after completing a power testing programme. Ward 250 is a helium-cooled, graphite-moderated TRISO-fuelled research reactor limited by its Nuclear Safety Design Agreement to 100 kWth continuous and 250 kWth for one hour; it reached criticality on 18 June 2026, the second advanced reactor to do so under DOE's Reactor Pilot Program and the first outside the national laboratory system, generated first electricity on 1 July and on 26 June demonstrated passive decay heat removal for 72 hours without operator action after a loss of forced cooling. That power now runs NVIDIA's Nemotron 3.5 Lightning model on a DGX Spark in a waterless microgrid with no grid connection, while a 30 MW waterless AI data centre in Utah under discussion with NVIDIA has no confirmed construction date.",
+   "sales_note": "데이터센터 전력을 명분으로 한 마이크로원자로가 '임계 → 발전 → 무제한 운전'까지 6개월 만에 올라온 사례로, 미국의 실증 승인 속도가 상업 발주로 이어지는 구간을 보여준다. 다만 100kWth급 연구로와 30MW 데이터센터 사이의 격차가 커 당장의 시공 물량은 없고, 캐슬컨트리 약 640에이커 50년 임대 부지의 후속 인허가·부지공사 발주 시점을 추적 대상으로 둘 만하다.",
+   "sales_note_en": "A microreactor justified by data centre demand has gone from criticality to first power to unrestricted operations in six months, showing how fast US demonstration authorisations can move toward commercial orders. The gap between a 100 kWth research unit and a 30 MW data centre is wide, so there is no near-term construction volume, but the follow-on permitting and site works at the roughly 640-acre Castle Country lease are worth tracking."
+  },
+  {
+   "id": "2026-12-18-04",
+   "region": "overseas",
+   "category": "fuel",
+   "importance": 2,
+   "language": "en",
+   "title": "Oklo, Lightbridge broaden collaboration",
+   "title_en": "Oklo, Lightbridge broaden collaboration",
+   "title_ko": "오클로·라이트브리지, 양해각서 2029년까지 연장·확대 — 2027년 연료 재처리 타당성 연구, 아이다호 제조시설 동일부지 배치 검토",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/oklo-lightbridge-broaden-collaboration",
+   "published": "2026-12-17",
+   "countries": [
+    "US"
+   ],
+   "summary_ko": "오클로와 연료개발사 라이트브리지가 2025년 1월 체결한 양해각서를 2029년까지 연장·확대했다. 과업은 ①오클로 재처리시설에서 회수한 우라늄 금속과 탈변환 기술로 얻은 HALEU 금속을 라이트브리지 연료 원료로 평가 ②오클로 동위원소 생산로용 연료 평가 및 그로브스-1 원자로 시험 여부 검토 ③2027년 중 라이트브리지 연료의 오클로 재처리 타당성 연구와 아이다호 오클로 부지에 라이트브리지 상용 연료제조시설을 함께 두는 방안 검토 세 갈래다. 이번 수정합의는 양사에 해당 사업 추진이나 거래를 구속하지 않으며, 그로브스 동위원소시험로(Groves-1)는 DOE 원자로실증사업에서 최초 임계에 도달해 무제한 운전 승인을 받은 상태다.",
+   "summary_en": "Oklo and fuel developer Lightbridge have extended and expanded the memorandum of understanding they signed in January 2025, now running to 2029. The work covers three areas: evaluating uranium metal recovered at Oklo's planned recycling facility and HALEU metal from its planned deconversion technology as feedstock for Lightbridge Fuel; evaluating the fuel for Oklo's planned isotope-production reactors and whether to test it at the Groves-1 reactor; and feasibility studies in 2027 on recycling Lightbridge Fuel with Oklo's technology and potentially co-locating Lightbridge's commercial fuel manufacturing facility at an Oklo site in Idaho. The amendment commits neither company to the proposed projects or a transaction, and the Groves Isotope Test Reactor has reached first criticality under DOE's programme and been cleared for unrestricted operations.",
+   "sales_note": "미국이 농축-재처리-연료제조를 한 부지에 묶는 '연료 클러스터' 구상을 민간 합의 단위로 구체화하고 있다. 연료 공급망이 특정 부지로 집중되면 해당 부지의 시설공사·설비 설치 물량이 함께 생기므로, 아이다호 오클로 부지의 제조시설 발주 방식 공개 여부를 지켜볼 필요가 있다.",
+   "sales_note_en": "US players are turning the idea of clustering enrichment, recycling and fuel manufacturing on one site into concrete private agreements. Concentrating a fuel supply chain on a single site also creates facility construction and equipment installation volume there, so it is worth watching whether the contracting route for the Idaho manufacturing facility is disclosed."
+  },
+  {
+   "id": "2026-12-18-05",
+   "region": "overseas",
+   "category": "fuel",
+   "importance": 2,
+   "language": "en",
+   "title": "DOE grants Curio $5M for fuel recycling pilot-scale demo",
+   "title_en": "DOE grants Curio USD5 million for fuel recycling pilot-scale demonstration",
+   "title_ko": "미 DOE, 큐리오에 사용후핵연료 재처리 실증 500만 달러 지원 — 'NuCycle' 공정 파일럿, 2027년 내 가동 목표",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-17/article-8673/doe-grants-curio-5m-for-fuel-recycling-pilotscale-demo/",
+   "published": "2026-12-17",
+   "countries": [
+    "US"
+   ],
+   "summary_ko": "미 에너지부가 큐리오(Curio)에 2년 계약으로 500만 달러를 지원해 자사 'NuCycle' 사용후핵연료 재처리 공정의 파일럿 규모 실증 설비를 설계·확보하도록 했으며, 큐리오도 125만 달러를 자체 부담한다. NuCycle은 재농축용 육불화우라늄과 다른 화합물에 결합된 플루토늄을 회수해 초우라늄(TRU) 연료 제조에 쓸 수 있게 하는 공정으로, 큐리오는 12월 16일 수주를 알리고 2027년 말 이전 파일럿 가동 개시를 희망한다고 밝혔다. 설비 위치는 아직 공개되지 않았다.",
+   "summary_en": "The US Department of Energy has awarded Curio USD5 million under a two-year contract to design and procure equipment for a pilot-scale demonstration of its NuCycle used fuel recycling process, with Curio contributing a further USD1.25 million. NuCycle recovers uranium hexafluoride for re-enrichment and plutonium bound with other compounds that can be used to make transuranic fuel. Curio announced the award on 16 December and hopes the pilot will begin operating before the end of 2027; the location has not yet been disclosed.",
+   "sales_note": "미국의 재처리 실증이 연구단계 지원에서 파일럿 설비 발주 단계로 넘어가는 중이다. 금액은 작지만 2027년 가동 목표가 제시된 만큼 부지 공개 시점에 설계·시공 조달이 뒤따를 수 있어 발주처군 후보로 등재해 둘 만하다.",
+   "sales_note_en": "US recycling demonstration is moving from research support toward orders for pilot facilities. The sum is small, but with an operating target of 2027 the disclosure of a site may be followed by design and construction procurement, so Curio is worth adding to the list of candidate buyers."
+  },
+  {
+   "id": "2026-12-18-06",
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "en",
+   "title": "European nuclear power news from Poland, Belgium, the Netherlands",
+   "title_en": "European nuclear power news from Poland, Belgium, the Netherlands",
+   "title_ko": "[새 사실] 네덜란드 테르뇌전 우선 부지 후속 절차 공개 — 2027년 '선호결정' 초안 예정, NEO NL은 1,000MW급 2기 위임 유지 확인",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-17/article-8674/european-nuclear-power-news-from-poland-belgium-the-netherlands/",
+   "published": "2026-12-17",
+   "countries": [
+    "NL",
+    "PL",
+    "BE"
+   ],
+   "summary_ko": "새 사실은 네덜란드 절차 일정이다. 요-아너스 더 바트(Jo-Annes de Bat) 기후·녹색성장 담당 국무장관이 하원에 보낸 서한으로 제일란트주 테르뇌전을 우선 부지로 지명한 데 이어, 후속 단계로 지방정부 협의와 재정·생태·공간계획·절차·계통연계 조건 설정을 제시했고 '선호결정' 초안은 2027년에 나올 예정이다. 국영 NEO NL은 각 1,000MW 이상 2기 건설 위임이 그대로라고 확인하면서 서한의 시나리오에 추가 검토가 필요하다며 부처와 협의하겠다고 밝혔고, 노형은 여전히 미지정이다. 폴란드 항목에서는 2032년까지 약 5GW 공급부족 전망이, 벨기에 항목에서는 12월 12일 바르트 더 베버르 총리 사임으로 원자력자산 인수 협상이 멈춘 가운데 의향서가 2027년 6월 30일까지 유효하다는 점이 함께 제시됐다.",
+   "summary_en": "The new element is the Dutch procedural timetable. After State Secretary for Climate and Green Growth Jo-Annes de Bat named Terneuzen in Zeeland as the cabinet's preferred site in a letter to the House of Representatives, the next steps are work with local authorities and the setting of conditions on finance, ecology, spatial planning, procedures and grid integration, with a draft preferred decision expected in 2027. State-owned NEO NL confirmed that its mandate to build two plants of at least 1,000 MW each is unchanged, while saying the scenarios in the letter need further study and that it will consult the ministry; no reactor design has been selected. The Polish item notes an expected generation shortfall of about 5 GW by 2032, and the Belgian item that the letter of intent on the state's acquisition of nuclear assets remains valid until 30 June 2027 while talks are stalled after Prime Minister Bart De Wever resigned on 12 December.",
+   "sales_note": "네덜란드는 부지 확정에서 조달까지 사이에 '선호결정 초안 2027년'이라는 한 단계가 더 끼어 있어 노형·EPC 발주는 2027년 이후로 보는 것이 맞다. 설계용역이 EDF·웨스팅하우스 2사에 한정돼 노형 경쟁이 EPR2 대 AP1000으로 좁혀진 만큼 당사 접근면은 노형이 아니라 시공·BOP 하도이며, 조건 설정 항목에 계통연계·공간계획이 들어간 점은 BOP 범위가 넓게 잡힐 여지로 읽힌다.",
+   "sales_note_en": "The Netherlands has inserted another step, a draft preferred decision in 2027, between site selection and procurement, so design and EPC awards should be expected after 2027. With design services limited to EDF and Westinghouse, the technology contest has narrowed to EPR2 against AP1000, so the opening is in construction and balance-of-plant subcontracting rather than the reactor itself, and the inclusion of grid integration and spatial planning among the conditions suggests a broadly drawn balance-of-plant scope."
+  },
+  {
+   "id": "2026-12-18-07",
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "en",
+   "title": "Heat Exchangers (Shell and Tube) - TCS and VYS Systems",
+   "title_en": "Poland: Bechtel tenders AP1000 heat exchangers for TCS and VYS systems",
+   "title_ko": "폴란드 벡텔, AP1000 1·2·3호기 열교환기(TCS·VYS 계통) 설계·제작·시험·공급 공고 — 접수 2027년 1월 8일",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/878475-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "PL",
+    "US"
+   ],
+   "summary_ko": "벡텔 폴스카가 루비아토보-코팔리노 AP1000 1·2·3호기용 셸앤튜브 열교환기(TCS·VYS 계통)의 설계·제작·시험·공급 공고를 TED에 올렸다. 공고 유형은 사전정보공고 겸 입찰공고(pin-cfc-standard)이며 접수 마감은 2027년 1월 8일이다. 추정금액은 공표되지 않았다.",
+   "summary_en": "Bechtel Polska has published a TED notice for the design, manufacture, testing and supply of shell-and-tube heat exchangers for the TCS and VYS systems of AP1000 units 1, 2 and 3 at Lubiatowo-Kopalino. The notice is a combined prior information and call for competition, with a submission deadline of 8 January 2027. No estimated value was published.",
+   "sales_note": "폴란드 AP1000 기자재 발주가 철근·매입철물·수직터빈펌프에 이어 2차계통 열교환기로 이어지며 BOP 기자재 범위로 내려오고 있다. 발주처가 발전사가 아니라 EPC인 벡텔이라는 점에서 공급사 등록이 곧 후속 패키지 접근권이 되므로 벡텔 공급망 시스템 등록 상태를 확인할 필요가 있다.",
+   "sales_note_en": "Polish AP1000 procurement has moved from rebar, embedded steel and vertical turbine pumps down into secondary-side heat exchangers, that is into balance-of-plant equipment. Because the buyer is the EPC contractor Bechtel rather than the utility, supplier registration effectively governs access to later packages, so registration status in Bechtel's supply chain system should be checked."
+  },
+  {
+   "id": "2026-12-18-08",
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "sl",
+   "title": "Sanacija betonske stene od zgradbe ESW do jezovne zgradbe, vtocnega in iztocnega kanala ESW zgradbe ter betonske plosce pred ESW vtocnim kanalom",
+   "title_en": "Krsko NPP tenders concrete rehabilitation of the ESW wall, intake and discharge channels and slab",
+   "title_ko": "슬로베니아 크르슈코 원전(NEK), ESW 건물~보 구조물 콘크리트 벽체와 ESW 취·배수로·전면 슬래브 보수공사 공고 — 접수 2027년 1월 11일",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/876531-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "SI"
+   ],
+   "summary_ko": "크르슈코 원전(NEK)이 필수용수(ESW) 건물에서 보 구조물까지의 콘크리트 벽체, ESW 건물 취수·배수로, ESW 취수로 전면 콘크리트 슬래브 보수공사를 개방입찰로 공고했다. 접수 마감은 2027년 1월 11일 08시(CET)이며 추정금액은 공표되지 않았다.",
+   "summary_en": "Slovenia's Krsko nuclear power plant has issued an open tender for rehabilitation of the concrete wall running from the essential service water building to the weir structure, the intake and discharge channels of the ESW building, and the concrete slab in front of the ESW intake channel. Bids are due at 08:00 CET on 11 January 2027 and no estimated value was published.",
+   "sales_note": "가동원전 안전계통 토목 보수는 당사 시공 범위 단어(civil works·rehabilitation)에 직접 걸리는 유형이다. 금액 미공표로 규모 판단은 어렵지만, 슬로베니아는 JEK2 신규 사업을 함께 안고 있어 현지 자격·실적 축적 경로로서 의미가 있다.",
+   "sales_note_en": "Civil rehabilitation of safety-related structures at an operating plant falls squarely within our construction scope keywords. The absence of a published value makes the size hard to judge, but Slovenia also carries the JEK2 new-build programme, so such work matters as a route to local qualification and references."
+  },
+  {
+   "id": "2026-12-18-09",
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "en",
+   "title": "Multi-Disciplinary and Professional Expertise, Skills and Capacity Support for the Council's Energy Island Programme",
+   "title_en": "Isle of Anglesey extends deadline for Wylfa Energy Island Programme consultancy",
+   "title_ko": "[일정 변경] 영국 앵글시섬 의회, 윌파 신규 원전 관련 '에너지 아일랜드 프로그램' 자문용역 마감 2026년 12월 22일 → 2027년 1월 22일 연장",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112249-2026",
+   "published": "2026-12-17",
+   "countries": [
+    "GB"
+   ],
+   "summary_ko": "앵글시섬 의회가 윌파 신규 원전 개발과 관련해 발주한 '에너지 아일랜드 프로그램' 다분야 전문인력·역량 지원 자문용역의 접수 마감을 2027년 1월 22일 12시로 연장했다(종전 2026년 12월 22일). 계약 규모는 50만 파운드로 표기돼 있으며 공고 상태는 '진행 중'이다.",
+   "summary_en": "The Isle of Anglesey County Council has extended the submission deadline for its multi-disciplinary and professional expertise, skills and capacity support consultancy for the Energy Island Programme, which covers work related to the new nuclear development at Wylfa, to 12:00 on 22 January 2027 from 22 December 2026. The notice carries a value of GBP500,000 and remains active.",
+   "sales_note": "발주처 측 역량지원 용역의 마감 연장은 윌파 사업의 지자체 인허가·주민협의 트랙이 아직 체계를 못 갖췄다는 신호로 읽힌다. 롤스로이스 SMR 3기의 부지별 설계·조달이 진행 중인 만큼 지자체 발주 창구가 늦어지는 구간은 부지 공사 착수 시점의 선행 리스크로 둘 만하다.",
+   "sales_note_en": "Extending a buyer-side capacity support contract suggests the local consenting and community engagement track at Wylfa is not yet fully staffed. With site-specific design and procurement for three Rolls-Royce SMR units under way, delay in the council's own procurement is worth treating as a leading risk to the start of site works."
+  },
+  {
+   "id": "2026-12-18-10",
+   "region": "overseas",
+   "category": "large",
+   "importance": 2,
+   "language": "en",
+   "title": "Project and Asset Care Execution (PACE)",
+   "title_en": "Sellafield awards Project and Asset Care Execution frameworks to Hochtief UK and Amentum",
+   "title_ko": "영국 셀라필드, 사용후연료·특수핵물질 구역 '프로젝트·설비관리 수행(PACE)' 기본협약 낙찰 — 호흐티프 UK와 아멘텀 클린에너지",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-04c888",
+   "published": "2026-12-17",
+   "countries": [
+    "GB"
+   ],
+   "summary_ko": "셀라필드가 사용후연료관리(SFM)·특수핵물질(SNM) 구역 원자력시설의 상주팀·단위작업·과업·사업 및 단계별 사업을 수행하는 'PACE(Project and Asset Care Execution)' 기본협약 낙찰을 공표했다. 수주사는 호흐티프 UK와 아멘텀 클린에너지(Amentum Clean Energy) 2사이며 계약금액은 공표되지 않았다.",
+   "summary_en": "Sellafield has published the award of its Project and Asset Care Execution frameworks, which deliver core teams, jobs, tasks, projects and gated projects in nuclear facilities within the Spent Fuel Management and Special Nuclear Materials areas at the site. The frameworks went to Hochtief UK and Amentum Clean Energy; no contract values were published.",
+   "sales_note": "영국 최대 원자력 발주처가 시설 유지·사업수행 역무를 건설사 중심 기본협약으로 묶는 흐름이며, 호흐티프가 두코바니 하이브리드 냉각탑 응찰 컨소시엄과 같은 업체라는 점에서 유럽 원자력 시공시장의 역무 집중도를 보여준다. 영국 제작·시공시장 진입은 단발 공고보다 이런 상시 기본협약 가입 시점을 노리는 편이 현실적이다.",
+   "sales_note_en": "Britain's largest nuclear buyer is bundling facility care and project delivery into contractor-led frameworks, and Hochtief is the same firm bidding in one of the Dukovany hybrid cooling tower consortia, which illustrates how concentrated European nuclear construction work has become. Entering the UK fabrication and construction market is more realistically done by joining such standing frameworks than by chasing individual notices."
+  },
+  {
+   "id": "2026-12-18-11",
+   "region": "overseas",
+   "category": "smr",
+   "importance": 2,
+   "language": "ko",
+   "title": "美엑스에너지, 데이터센터용 SMR 사업 추진…DL·두산에너빌 수혜 기대감",
+   "title_en": "X-energy to pursue SMRs for West Coast data centres, lifting prospects for Korean suppliers",
+   "title_ko": "美 엑스에너지, 데이터센터 전력용 SMR 건설 추진 — 데이터센터 개발사 트랙트와 협력, DL이앤씨·두산에너빌리티 수주 확대 전망",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111183",
+   "published": "2026-12-17",
+   "countries": [
+    "US",
+    "KR"
+   ],
+   "summary_ko": "미국 SMR 기업 엑스에너지가 현지시간 12월 16일 미 서부 지역 데이터센터에 전력을 공급할 원전 건설을 추진한다고 밝히며 데이터센터 개발기업 트랙트(Tract)와의 협력을 공개했다. 더구루는 엑스에너지의 핵심 협력사인 DL이앤씨와 두산에너빌리티의 수주가 확대될 것이라는 전망을 전했다.",
+   "summary_en": "US small modular reactor developer X-energy said on 16 December local time that it will pursue plant construction to supply power to data centres in the western United States, in cooperation with data centre developer Tract. TheGuru reported expectations that orders will grow for DL E&C and Doosan Enerbility, both core partners of X-energy.",
+   "sales_note": "Xe-100 수요처가 산업용 열에서 데이터센터 전력으로 확장되면 모듈 제작·시공 물량의 발주 시점이 앞당겨진다. 다만 현 단계는 개발사-수요처 협력 발표 수준이고 부지·기수·투자결정은 공개되지 않아, 국내 협력사 수혜 규모는 확정 발주 전까지 판단을 유보해야 한다.",
+   "sales_note_en": "If Xe-100 demand widens from industrial heat to data centre power, orders for module fabrication and construction would come earlier. At this stage, however, this is a developer-offtaker cooperation announcement with no site, unit count or investment decision disclosed, so the scale of any benefit to Korean partners should not be judged until firm orders appear."
+  },
+  {
+   "id": "2026-12-18-12",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "ro",
+   "title": "Servicii de testare si diagnosticare pentru actionarile AOV si MOV de la Unitatea 2 CNE Cernavoda - CR # 44...",
+   "title_en": "Nuclearelectrica tenders AOV and MOV valve testing and diagnostics for Cernavoda unit 2 outage",
+   "title_ko": "루마니아 누클레아렐렉트리카, 체르나보다 2호기 공기·전동 구동밸브(AOV·MOV) 시험·진단 용역 공고 — 66만 달러, 접수 2027년 1월 18일",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/874943-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "RO"
+   ],
+   "summary_ko": "누클레아렐렉트리카가 체르나보다 2호기 계획예방정비(OP) 기간에 수행할 공기구동밸브(AOV)·전동구동밸브(MOV) 시험·진단 용역을 공고했다. 과업은 온·오프라인 육안검사, AOV·MOV 시험·진단, 밸브 스템 세정·급유, 진단 결과 분석 및 결함 보완 권고, MCS/RCS 기준값에 맞춘 밸브 조정이며 추정금액은 66만 달러, 접수 마감은 2027년 1월 18일 15시다.",
+   "summary_en": "Nuclearelectrica has tendered testing and diagnostic services for air-operated and motor-operated valves at Cernavoda unit 2, to be carried out during the unit's planned outage. The scope covers online and offline visual inspection, testing and diagnostics of AOVs and MOVs, cleaning and lubrication of valve stems, analysis of results with recommendations for remedying defects, and adjustment of valves to machine and reference coordinate system parameters. The estimated value is USD660,000 with bids due at 15:00 on 18 January 2027.",
+   "sales_note": "가동호기 계획예방정비 역무(outage services)로 당사 범위 단어에 걸리나 금액이 작아 단독 수주 대상은 아니다. 체르나보다 3·4호기 완공 사업과 같은 발주처인 만큼 현지 자격심사 요건 확인용으로 보는 것이 적절하다.",
+   "sales_note_en": "This is outage services work and so matches our scope keywords, but it is too small to pursue on its own. As the buyer is the same entity running the Cernavoda 3 and 4 completion project, its value lies in confirming local qualification requirements."
+  },
+  {
+   "id": "2026-12-18-13",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "pl",
+   "title": "Modernizacja wentylacji wyciagowej i nawiewnej Reaktora MARIA (II)",
+   "title_en": "Poland's NCBJ tenders modernisation of MARIA research reactor ventilation",
+   "title_ko": "폴란드 국립원자력연구센터(NCBJ), 마리아 연구로 배기·급기 환기설비 현대화 공고(2차) — 접수 2027년 1월 20일",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/879368-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "PL"
+   ],
+   "summary_ko": "폴란드 국립원자력연구센터(NCBJ)가 마리아(MARIA) 연구로의 배기·급기 환기설비 현대화를 단계별로 공고했다. 1단계는 현장 실사와 현대화 대상 기존 환기계통 실태조사, 신규 기기 설치에 대한 실시설계(기존 설비 연계 포함) 작성과 원자력시설운영부(DEJ) 승인, 일정표 작성으로 구성된다. 접수 마감은 2027년 1월 20일 12시이며 추정금액은 공표되지 않았다.",
+   "summary_en": "Poland's National Centre for Nuclear Research has tendered the modernisation of the exhaust and supply ventilation of its MARIA research reactor in stages. Stage one comprises a site visit and survey of the existing ventilation within the modernisation scope, preparation of a detailed technical design for installing new equipment including integration with existing installations for approval by the nuclear facility operations department, and a works schedule. Bids are due at 12:00 on 20 January 2027 and no estimated value was published.",
+   "sales_note": "연구로 설비 현대화로 범위는 작으나 '실사 → 실시설계 → 설치'를 한 계약에 묶는 폴란드식 발주 구성을 보여준다. 같은 구성이 상용호기 개보수 발주에도 쓰이는지 확인해 둘 만하다.",
+   "sales_note_en": "The scope is small research reactor work, but it illustrates the Polish practice of bundling survey, detailed design and installation into one contract. It is worth checking whether the same structure is used for refurbishment packages at commercial units."
+  },
+  {
+   "id": "2026-12-18-14",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "cs",
+   "title": "Nahradni dily cerpadla GCN-317",
+   "title_en": "CEZ awards spare parts for Dukovany main circulation pump GCN-317",
+   "title_ko": "체코 ČEZ, 두코바니 원전 주순환펌프 GCN-317 예비품 공급 낙찰 — ALTA a.s., 5,850만 코루나",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/879423-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "CZ"
+   ],
+   "summary_ko": "체코 ČEZ가 두코바니 원전(JE Dukovany)용 GCN-317형 주순환펌프 예비품 공급 계약을 ALTA a.s.에 5,850만 코루나로 낙찰했다고 공표했다. 이행 장소는 두코바니 원전이다.",
+   "summary_en": "CEZ has published the award of a contract for spare parts for the GCN-317 main circulation pump at the Dukovany nuclear power plant to ALTA a.s. for CZK58.5 million. The place of performance is the Dukovany site.",
+   "sales_note": "가동호기 주기기 예비품 조달로 당사 범위 밖이나, 두코바니 부지의 기자재 공급사 구성을 보여주는 자료다.",
+   "sales_note_en": "Procurement of spare parts for primary equipment at an operating unit falls outside our scope, but it indicates the equipment supplier landscape at the Dukovany site."
+  },
+  {
+   "id": "2026-12-18-15",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "cs",
+   "title": "8525_Rozsireni mereni hydrazinu v dochlazovani a umozneni mereni kysliku v dochlazovani",
+   "title_en": "CEZ awards hydrazine and oxygen measurement upgrade at Dukovany",
+   "title_ko": "체코 ČEZ, 두코바니 원전 2차계통 하이드라진·산소 농도 측정 확충 턴키 낙찰 — NUVIA a.s., 1,800만 6,308코루나",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/876136-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "CZ"
+   ],
+   "summary_ko": "체코 ČEZ가 두코바니 원전 각 원자로건물 2차계통의 하이드라진 농도 측정 추가와 냉각수 산소 농도 관리측정을 '턴키' 방식으로 발주해 NUVIA a.s.에 1,800만 6,308코루나로 낙찰했다. 과업은 문서화, 공급, 시공을 포함하며 기존 산소분석기를 냉각펌프 토출부 복수 채취점에 연결하고 SAIA PLC(SA11·SA02) 소프트웨어 수정과 ControlWeb 화면 추가까지 포함한다.",
+   "summary_en": "CEZ has awarded NUVIA a.s. a turnkey contract worth CZK18,006,308 to extend hydrazine concentration measurement in the secondary circuit of each reactor building at Dukovany and to enable oxygen concentration monitoring in the cooldown system. The scope covers documentation, supply and execution, connecting existing oxygen analysers to condensate sampling points on the cooldown pump discharge, modifying the SAIA PLC software for units SA11 and SA02, and adding screens in ControlWeb.",
+   "sales_note": "수화학 계측 보강은 범위 밖이나, 두코바니 부지에서 '설계+공급+시공'을 한 업체에 묶어 주는 턴키 발주가 중소 규모에서도 통상적이라는 점을 보여준다.",
+   "sales_note_en": "Water chemistry instrumentation is outside our scope, but it shows that bundling design, supply and execution into a single turnkey award is routine at Dukovany even for mid-sized packages."
+  },
+  {
+   "id": "2026-12-18-16",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "fr",
+   "title": "Marche de fouilles archeologiques preventives sur le site de Penly",
+   "title_en": "EDF awards preventive archaeological excavation at the Penly EPR2 site",
+   "title_ko": "프랑스 EDF, EPR2 팡리 부지 예방 고고학 발굴 낙찰 — INRAP, 71만 유로, 베르느발 노르 구역 7.52헥타르",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/878313-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "FR"
+   ],
+   "summary_ko": "EDF가 팡리(프티코 코뮌) 부지 구조물 건설에 앞서 수행하는 예방 고고학 발굴 용역을 INRAP에 71만 유로로 낙찰했다. 대상은 '베르느발 노르(Berneval Nord)' 구역으로 진단 면적은 7.52헥타르이며, EDF는 낙찰 직후 가급적 빠른 착수를 희망한다고 공고에 적었다.",
+   "summary_en": "EDF has awarded INRAP a EUR710,000 contract for preventive archaeological excavation ahead of structure construction at the Penly site in the commune of Petit-Caux. The work covers the Berneval Nord zone with a diagnostic area of 7.52 hectares, and the notice states that EDF wants excavation to start as soon as possible after award.",
+   "sales_note": "팡리는 EPR2 1·2호기 부지로, 12월 11일 1단계 6기 최종투자결정 이후 부지 선행공사 발주가 실제 집행 단계로 내려오고 있음을 보여준다. 프랑스는 자국 공급망으로 닫혀 있어 직접 접근면은 없으나 EPR2 공정 진도를 재는 지표로 쓸 수 있다.",
+   "sales_note_en": "Penly is the site for EPR2 units 1 and 2, and the award shows site preparation moving into execution after the 11 December final investment decision on the first six units. France's supply chain is effectively closed to outsiders, so this is useful mainly as a gauge of EPR2 schedule progress."
+  },
+  {
+   "id": "2026-12-18-17",
+   "region": "overseas",
+   "category": "policy",
+   "importance": 1,
+   "language": "fr",
+   "title": "Accord-cadre relatif a des prestations de calculs mecaniques, thermiques, thermomecaniques et fluidiques pour le SIPR",
+   "title_en": "France's ASNR awards mechanical, thermal and fluid calculation framework",
+   "title_ko": "프랑스 원자력안전·방사선방호청(ASNR), 기계·열·열기계·유체 해석 용역 기본협약 낙찰 — PARLYM ENGINEERING, 26만 유로",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/879350-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "FR"
+   ],
+   "summary_ko": "프랑스 원자력안전·방사선방호청(ASNR)이 신규 시설 설계와 기존 기기 개조에 쓰이는 기계·열·열기계·유체 해석, 기존 계산서 보완·재작성, 기존 계산서 검증 용역 기본협약을 PARLYM ENGINEERING SAS에 26만 유로로 낙찰했다.",
+   "summary_en": "France's Nuclear Safety and Radiation Protection Authority has awarded PARLYM ENGINEERING SAS a EUR260,000 framework agreement for mechanical, thermal, thermomechanical and fluid calculations supporting the design of new installations and modifications to existing equipment, the completion or reworking of existing calculation notes, and the verification of existing calculation notes.",
+   "sales_note": "규제기관이 자체 검증용 해석 역량을 외주로 확보하는 구조로, 프랑스 인허가 심사에서 제출 계산서의 재검증이 상시 이뤄진다는 점을 보여준다.",
+   "sales_note_en": "The regulator is contracting out its own verification analysis capacity, which indicates that calculation notes submitted in French licensing reviews are routinely re-checked."
+  },
+  {
+   "id": "2026-12-18-18",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "de",
+   "title": "Neubau Zerlegehalle - Los 9 Elektrotechnik / Umbau einer Werkhalle ZSA Los 13 Lueftungs-, Heizungs- und Sanitaerarbeiten",
+   "title_en": "Germany's EWN publishes contract modifications for dismantling hall and workshop conversion",
+   "title_ko": "독일 원자력시설처리공사(EWN), 해체동 신축 전기공사(로트9)·ZSA 공작동 개조 공조·난방·위생공사(로트13) 계약변경 다수 공표",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/876045-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "DE"
+   ],
+   "summary_ko": "EWN이 해체동(Zerlegehalle) 신축 로트9 전기공사와 ZSA 공작동 개조 로트13 공조·난방·위생공사에 대한 계약변경 공고를 같은 날 여러 건 공표했다. 변경 사유와 금액은 공고에 표기되지 않았다.",
+   "summary_en": "EWN published several contract modification notices on the same day covering lot 9 electrical works for the new dismantling hall and lot 13 ventilation, heating and sanitary works for the conversion of the ZSA workshop hall. Neither the reasons for the modifications nor their values are stated in the notices.",
+   "sales_note": "구동독 원전 해체 부지의 건축·설비 공사가 공종별 분할 발주로 운영되며 계약변경이 잦다는 점을 보여준다. 해체 분야 진입 시 공종 분할 구조를 전제로 봐야 한다.",
+   "sales_note_en": "Construction and building services work at the former East German decommissioning sites is let in separate trade lots and modified often. Any entry into decommissioning should assume this split-trade structure.",
+   "related": [
+    "https://ted.europa.eu/en/notice/875025-2026/pdf",
+    "https://ted.europa.eu/en/notice/879811-2026/pdf",
+    "https://ted.europa.eu/en/notice/880081-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-18-19",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "de",
+   "title": "Wartung/Instandhaltung/Installation von Anlagen in einer kerntechnischen Einrichtung",
+   "title_en": "EU JRC issues prior information notice for maintenance and installation works in a nuclear facility",
+   "title_ko": "EU 공동연구센터(JRC), 원자력시설 내 설비 정비·유지보수·설치 용역 사전정보공고 — 금액·마감 미공표",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/878387-2026/pdf",
+   "published": "2026-12-17",
+   "countries": [
+    "INT",
+    "DE"
+   ],
+   "summary_ko": "EU 집행위원회 공동연구센터(JRC)가 독일 소재 원자력시설 내 설비의 정비·유지보수·설치 용역에 대한 사전정보공고(pin-only)를 냈다. 역무 설명, 추정금액, 접수 마감은 공고에 기재되지 않았다.",
+   "summary_en": "The European Commission's Joint Research Centre has issued a prior information notice for the servicing, maintenance and installation of plant in a nuclear facility in Germany. The notice contains no description of the works, no estimated value and no submission deadline.",
+   "sales_note": "JRC 카를스루에는 글러브박스·핫셀 등 시설 공사 발주 이력이 있는 발주처다. 사전정보공고 단계라 범위 판단은 불가하나 본공고 전환 시 설치공사 물량 확인이 필요하다.",
+   "sales_note_en": "JRC Karlsruhe has a record of letting facility works such as glovebox and hot cell installations. At prior information stage the scope cannot be assessed, but the installation volume should be checked if it converts to a full notice."
+  },
+  {
+   "id": "2026-12-18-20",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "en",
+   "title": "D1209 North and South Centrifugal Fan Replacement",
+   "title_en": "NRS Dounreay awards D1209 centrifugal fan replacement",
+   "title_ko": "영국 NRS 둔레이, D1209 시설 남·북 배기탑 원심팬 4대 교체공사 낙찰 — 95만 7,042파운드",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d5e3",
+   "published": "2026-12-17",
+   "countries": [
+    "GB"
+   ],
+   "summary_ko": "영국 원자력복원서비스(NRS) 둔레이가 D1209 시설 남·북 배기탑의 원심팬 4대를 교체하는 공사를 95만 7,042파운드에 낙찰했다. 수주사는 공고에 표기되지 않았다.",
+   "summary_en": "Nuclear Restoration Services at Dounreay has awarded a GBP957,042 contract to replace four centrifugal fans in the north and south stacks of the D1209 facility. The notice does not name the supplier.",
+   "sales_note": "해체 부지 환기설비 교체는 당사 범위 단어(replacement project)에 걸리는 소규모 유형으로, 영국은 이런 건을 마켓플레이스 경쟁으로 상시 돌린다.",
+   "sales_note_en": "Replacement of ventilation plant at a decommissioning site is a small-scale match to our scope keywords, and the UK runs such work through continuous marketplace competitions."
+  },
+  {
+   "id": "2026-12-18-21",
+   "region": "overseas",
+   "category": "large",
+   "importance": 1,
+   "language": "en",
+   "title": "HVPS Transformer Relocation",
+   "title_en": "UKAEA extends deadline for Culham HVPS transformer relocation",
+   "title_ko": "[일정 변경] 영국 원자력청(UKAEA), 컬햄 캠퍼스 초고압전원장치 변압기 10대 이설 공사 마감 2027년 1월 7일 → 1월 22일 연장",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117997-2026",
+   "published": "2026-12-17",
+   "countries": [
+    "GB"
+   ],
+   "summary_ko": "영국 원자력청(UKAEA)이 옥스퍼드셔 컬햄 캠퍼스의 초고압전원장치(HVPS) 변압기 10대를 한 건물 지붕으로 들어올려 반출하고 신규 위치에서 역순으로 반입하는 이설 공사의 접수 마감을 2027년 1월 22일 12시로 연장했다(종전 1월 7일). 계약 규모는 30만 파운드다.",
+   "summary_en": "The UK Atomic Energy Authority has extended to 12:00 on 22 January 2027, from 7 January, the deadline for the relocation of 10 high voltage power supply transformers at its Culham Campus in Oxfordshire, which involves lifting them out through the roof of one building and reversing the process at the new location. The contract is valued at GBP300,000.",
+   "sales_note": "중량물 양중을 포함하나 금액이 작아 범위 밖이다. 마감 연장이 잦은 발주처라는 점만 참고한다.",
+   "sales_note_en": "The work involves heavy lifting but is too small to fall within scope; it is noted only as an indication that this buyer extends deadlines frequently."
+  },
+  {
+   "id": "2026-12-18-22",
+   "region": "overseas",
+   "category": "policy",
+   "importance": 1,
+   "language": "en",
+   "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
+   "title_en": "Viewpoint: China, France and nuclear's value in future electricity markets",
+   "title_ko": "[기고] 중국핵공업집단(CNNC)·EDF 전문가 공동기고 — 중·프랑스가 전력시스템 내 원자력 가치와 녹색금융 편입에서 관점 수렴",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
+   "published": "2026-12-17",
+   "countries": [
+    "CN",
+    "FR"
+   ],
+   "summary_ko": "중국핵공업집단(CNNC)의 허팡(He Fang)과 EDF의 앙투안 에르조그(Antoine Herzog)가 공동 기고해, 출발점은 다르지만 중국과 프랑스가 전력시스템에서 원자력이 갖는 가치와 녹색금융 편입 문제에서 관점이 수렴하고 있다고 주장했다. 기고문이며 새로운 사실관계나 수치를 담고 있지는 않다.",
+   "summary_en": "He Fang of China National Nuclear Corporation and Antoine Herzog of EDF argue in a joint viewpoint piece that although China and France start from different places, their perspectives are converging on the value of nuclear energy in electricity systems and its integration into green finance. The piece is opinion and contains no new facts or figures.",
+   "sales_note": "",
+   "sales_note_en": ""
+  },
+  {
+   "id": "2026-12-18-23",
+   "region": "domestic",
+   "category": "policy",
+   "importance": 3,
+   "language": "ko",
+   "title": "전력수급기본계획을 위한 원전 공론화 결과",
+   "title_en": "Nuclear public deliberation for Korea's Basic Plan on Electricity Supply and Demand concludes",
+   "title_ko": "[새 사실] 원전 공론화위원회, 정책권고안 제출 — 2040년 수요 750TWh 이상이면 원전 비중 '30% 이상 50% 미만', 신규 기수는 정부 몫으로 남겨",
+   "source": "정책브리핑(기후에너지환경부)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794223",
+   "published": "2026-12-17",
+   "countries": [
+    "KR"
+   ],
+   "summary_ko": "새 사실은 12월 13일 예고됐던 권고안의 실제 수치와 참여단 규모 확정이다. 은재호 위원장의 '전력수급기본계획을 위한 원전 공론화위원회'는 12월 17일 시민참여단 319명의 숙의 결과를 담은 정책권고안을 기후에너지환경부 장관에게 제출했다. 권고는 2040년 전력수요가 750TWh 이상이면 원전 발전량 비중을 30% 이상 50% 미만으로, 750TWh 미만이면 30% 이상 40% 미만을 중심으로 하되 30% 미만도 함께 검토하라는 조건부 구간 방식이다. 참여단은 79.3%가 30% 이상을 택했고(30~40% 32.3%, 40~50% 31.0%, 50% 이상 16.0%, 30% 미만 20.7%), 81.5%가 2040년 수요를 750TWh 이상으로 전망했으며 그중 85.4%가 30% 이상을 골랐다. 2041년 이후 방향은 유지 50.5%·확대 29.5%·축소 20.1%였고 88.4%가 여건 변화 시 재검토가 필요하다고 답했으나, 신규 원전 추가 건설 여부와 구체적 기수는 권고안에 담기지 않았다.",
+   "summary_en": "What is new are the actual figures and the final participant count behind the recommendation trailed on 13 December. The public deliberation committee for the Basic Plan on Electricity Supply and Demand, chaired by Eun Jae-ho, submitted its policy recommendation based on the deliberations of 319 citizen participants to the Minister of Climate, Energy and Environment on 17 December. It recommends a conditional range: if 2040 electricity demand reaches 750 TWh or more, nuclear's share of generation should be set at 30 per cent or above but below 50 per cent; if demand is below 750 TWh, the focus should be 30 to under 40 per cent, with below 30 per cent also considered. Of the participants, 79.3 per cent chose 30 per cent or more (32.3 per cent for 30-40, 31.0 per cent for 40-50, 16.0 per cent for 50 or above and 20.7 per cent for under 30), and 81.5 per cent expected demand of at least 750 TWh, of whom 85.4 per cent chose 30 per cent or more. On the direction after 2041, 50.5 per cent favoured keeping a similar level, 29.5 per cent expansion and 20.1 per cent reduction, while 88.4 per cent said the share should be revisited if conditions change. The recommendation does not address whether additional reactors should be built or how many.",
+   "sales_note": "해외 발주처와 금융기관이 한국의 자국 내 원전 지속성을 묻는 실사 항목에 '2040년 비중 하한 30%'라는 공론 근거가 생겼다. 다만 기수·부지가 빠져 국내 신규 건설 물량은 제12차 전력수급기본계획 확정까지 미정이므로, 당분간 해외 수주의 레퍼런스는 신한울·새울 가동 실적과 두코바니 수행 성과로 유지된다.",
+   "sales_note_en": "Overseas buyers and lenders that probe the durability of Korea's domestic nuclear programme in due diligence now have a deliberated basis for a floor of 30 per cent of generation in 2040. Because unit numbers and sites were left out, however, domestic new-build volume stays undecided until the 12th Basic Plan is fixed, so for now the references supporting export bids remain operating performance at Shin-Hanul and Saeul and delivery on Dukovany."
+  },
+  {
+   "id": "2026-12-18-24",
+   "region": "domestic",
+   "category": "smr",
+   "importance": 2,
+   "language": "ko",
+   "title": "한화오션, '바다 위 원전' 공동개발 나선다…한전기술과 맞손",
+   "title_en": "Hanwha Ocean and KEPCO E&C to jointly develop a floating nuclear power vessel using the BANDI marine SMR",
+   "title_ko": "[지난 회차 누락 보완] 한화오션·한국전력기술, 해양 SMR '반디(BANDI)' 적용 부유식 원자력발전선 공동개발 협약 — 2027년 선급 개념승인, 2028년 기본설계 완료 목표",
+   "source": "SBS Biz",
+   "url": "https://biz.sbs.co.kr/amp/article/20000352793",
+   "published": "2026-12-15",
+   "countries": [
+    "KR"
+   ],
+   "summary_ko": "한화오션과 한국전력기술이 12월 14일 서울 장교동 한화빌딩에서 부유식 원자력발전선(FNPP) 공동개발 협약을 체결하고 15일 공개했다. 적용 노형은 한국전력기술이 자체 개발한 해양 소형모듈원자로 '반디(BANDI)'로 열출력 200MW·전기출력 60MW급이며, 한화오션이 선체·계류시스템·추진 및 배전시스템 등 해양 플랫폼 설계를, 한국전력기술이 원자로계통과 동력변환계통 설계를 맡는다. 양사는 2027년 초기 개념설계를 바탕으로 선급 개념승인(AIP) 획득을 추진하고 2028년 기본설계 완료를 목표로 하며, 개념설계 결과는 정부 연구개발 과제 기획에도 활용할 예정이다.",
+   "summary_en": "Hanwha Ocean and KEPCO Engineering & Construction signed an agreement on 14 December at the Hanwha Building in Seoul to jointly develop a floating nuclear power plant vessel, announced on 15 December. The design is KEPCO E&C's in-house marine small modular reactor BANDI, rated at 200 MWt and 60 MWe. Hanwha Ocean will lead design of the marine platform including the hull, mooring system and propulsion and power distribution systems, while KEPCO E&C handles the reactor and power conversion systems. The two aim to obtain approval in principle from a classification society on the basis of an initial concept design in 2027 and to complete basic design in 2028, with the concept design also feeding into the planning of government research and development projects.",
+   "sales_note": "12월 14일 한화오션-플릿 뉴클리어 협약(미국 100MW 실증기)에 이어 같은 달 국내 노형 기반 FNPP 트랙이 따로 생긴 구도다. 국내 조선사와 설계사가 노형·플랫폼을 분담하는 방식이 굳어지면 해외 FNPP 발주에서 한국 컨소시엄의 역무 분할 선례가 되며, 당사 접근면은 육상 지원설비·계류 기반시설 쪽이다.",
+   "sales_note_en": "Following Hanwha Ocean's 14 December agreement with Fleet Nuclear on a 100 MW demonstration unit in the United States, a separate floating plant track built on a Korean reactor design has emerged in the same month. If this division of labour between Korean shipbuilders and design houses becomes established it will set a precedent for how Korean consortia split scope in overseas floating plant tenders, where our own opening lies in onshore support facilities and mooring infrastructure."
+  },
+  {
+   "id": "2026-12-18-25",
+   "region": "domestic",
+   "category": "large",
+   "importance": 2,
+   "language": "ko",
+   "title": "대우건설, 부산 수출용 신형연구로 원자로 건물 축조 완료…2027년 준공 목표",
+   "title_en": "Daewoo E&C completes reactor building structure at Busan export research reactor",
+   "title_ko": "대우건설, 부산 기장 수출용 신형연구로 원자로건물 축조 완료 — 토목·건축 골조 마무리, 2027년 12월 준공 목표",
+   "source": "더트래커",
+   "url": "https://thetracker.co.kr/View.aspx?No=4363194",
+   "published": "2026-12-17",
+   "countries": [
+    "KR"
+   ],
+   "summary_ko": "대우건설이 부산 기장군에서 건설 중인 수출용 신형연구로의 원자로건물 축조 공사를 완료하고 기념행사를 열었다. 원자로건물의 토목·건축 골조 공사를 사실상 마무리해 기계·전기 설비 설치 등 후속 공정에 속도를 낼 계획이며, 2027년 12월 준공 예정인 이 시설은 의료·산업용 방사성동위원소의 국내 생산 기반 확보와 연구용 원자로 수출 경쟁력 제고를 목적으로 한다.",
+   "summary_en": "Daewoo E&C has completed the structural works on the reactor building of the export-oriented new research reactor it is building in Gijang, Busan, and held a ceremony to mark it. With the civil and structural frame of the reactor building essentially finished, the company plans to accelerate follow-on mechanical and electrical installation. The facility, due for completion in December 2027, is intended to secure domestic production of medical and industrial radioisotopes and to strengthen Korea's competitiveness in exporting research reactors.",
+   "sales_note": "연구로는 상용 원전과 발주 구조가 다르지만, 국내 건설사가 원자력 등급 건축물 골조를 공기 내 완료한 실적은 해외 연구로·SMR 입찰의 시공 레퍼런스로 직접 쓰인다. 2027년 준공 시점에 맞춰 수출형 연구로 패키지의 시공 분담 구조를 확인해 둘 필요가 있다.",
+   "sales_note_en": "Research reactors are contracted differently from commercial plants, but a Korean contractor completing a nuclear-grade building frame on schedule is a construction reference that can be used directly in overseas research reactor and SMR bids. The division of construction scope in export research reactor packages is worth establishing ahead of completion in 2027."
+  }
+ ]
+}

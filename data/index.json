@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "article_count": 24,
+   "headline_ko": "대만이 탈원전 종료 국민투표 뒤 궈성 원전 2기(각 985MWe)의 운영허가 갱신과 재가동 계획을 동시 신청해 마안산에 이은 두 번째 재가동 신청이 들어갔고, 미국에서는 텍사스 공익사업위원회가 코만치피크 원전에서 아마존 데이터센터로 1.2GW를 전량 계량기 후단으로 공급하는 약정을 ERCOT 조건 6개를 달아 승인하고 엑스에너지·트랙트가 Xe-100 최대 24기(12기 플랜트 최대 960MWe 둘)를 구속력 있는 예비 개발계약으로 묶는 등 데이터센터 수요가 기존 원전과 신형로를 동시에 끌어당겼다. 국내에서는 원안위가 한전·한수원 등과 연 수출통제 간담회에서 한수원이 체코 두코바니 이전기술의 전략기술 확인·분기보고 이행사례를, 한전이 베트남 원전사업 수주활동 현황을 각각 보고해 동남아 파이프라인이 공식 보고 단계에 있음이 확인됐고, 직전 회차에서 빠졌던 김정관 산업통상부 장관–러트닉 미 상무장관 12월 16일 워싱턴 회담에서 \"미국 내 대형원전 8기 건설을 골자로 하는 한미 원전 프레임워크\"가 2,000억 달러 대미투자 이행 점검 의제로 다뤄진 사실도 함께 잡혔다.",
+   "headline_en": "Taiwan filed to renew the operating licence and approve a restart plan for Kuosheng's two 985 MWe units after the referendum ending its phase-out - a second restart application after Maanshan - while in the United States data-centre demand pulled on existing plants and new designs at once, as the Public Utility Commission of Texas approved, under six ERCOT conditions, 1.2 GW of fully behind-the-meter supply from Comanche Peak to an Amazon campus and X-energy and Tract locked up to 24 Xe-100 reactors (two 12-unit plants of up to 960 MWe each) into binding preliminary development agreements. In Korea, an NSSC export control meeting with KEPCO and KHNP heard KHNP set out strategic-technology determination and quarterly reporting for technology transferred to Dukovany and KEPCO report the status of its Vietnam bid activity, confirming the Southeast Asian pipeline has reached formal reporting stage; a gap carried over from the previous edition also surfaced, with the 16 December Washington meeting between Minister Kim Jung-kwan and US Commerce Secretary Howard Lutnick treating a Korea-US nuclear framework centred on eight large US reactors as part of the USD 200 billion investment review."
+  },
+  {
    "date": "2026-12-18",
    "article_count": 25,
    "headline_ko": "원전 공론화위원회가 시민참여단 319명의 숙의 결과로 2040년 전력수요가 750TWh 이상이면 원전 발전량 비중을 '30% 이상 50% 미만'으로, 미만이면 30~40%를 중심으로 하되 30% 미만도 검토하라는 조건부 구간을 권고하면서 신규 원전 기수와 부지는 정부 판단으로 남겼다 — 참여단 79.3%가 30% 이상을, 88.4%가 여건 변화 시 재검토를 택해 '2040년 비중 하한 30%'라는 대외 설명 근거는 생겼으나 국내 신규 물량은 제12차 전력수급기본계획 확정까지 미정이다. 해외에서는 우즈베키스탄 원자력청이 G20 계기로 홀텍과 기술협력협약, 뉴스케일과 공동연구 협약을 맺고 미·우즈베키스탄 공동선언이 Uzatom을 미국 기업의 SMR 상대기관으로 명시해 로사톰이 2,100MWe 초과 규모로 시공 중인 시장에 미국 노형 진입로가 열렸고, 스웨덴 블리칼라는 2026년 6월 신설된 설계 사전결정 제도의 첫 신청자가 됐다. 조달에서는 벡텔의 폴란드 AP1000 발주가 2차계통 열교환기(TCS·VYS)까지 내려왔고 셀라필드는 시설 유지·사업수행 역무를 호흐티프 UK·아멘텀 기본협약으로 묶었다.",

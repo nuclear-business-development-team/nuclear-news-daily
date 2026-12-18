@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-19",
+ "run_started": "2026-12-19T08:03:50+09:00",
+ "run_finished": "2026-12-19T08:29:41+09:00",
+ "run_minutes": 26,
+ "articles": 24,
+ "by_region": {
+  "overseas": 21,
+  "domestic": 3
+ },
+ "by_importance": {
+  "3": 5,
+  "2": 8,
+  "1": 11
+ },
+ "detection_lag_hours": {
+  "median": 23.1,
+  "max": 47.1,
+  "n": 24
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS)",
+  "POWER Magazine (RSS)",
+  "IAEA Top News (RSS)",
+  "UK DESNZ gov.uk (Atom)",
+  "더구루 (RSS)",
+  "ANS Nuclear Newswire",
+  "TED Search API (buyer-name 76 + FT~ 18 terms)",
+  "UK Find a Tender OCDS API (940 releases)",
+  "CanadaBuys open tender CSV (978 rows)",
+  "정책브리핑 korea.kr",
+  "한국전력 보도자료",
+  "에너지데일리",
+  "투데이에너지",
+  "서울평양뉴스",
+  "아시아투데이"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "first call returned 0 bytes; retry succeeded but latest item dated 2026-06-16 - feed effectively stale"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "154-byte empty response"
+  },
+  {
+   "name": "한국수력원자력 보도자료 게시판",
+   "reason": "system maintenance 2026-12-19 04:00-24:00 KST - board listed only the maintenance notice"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr)",
+   "reason": "body served only as HWPX/PDF attachments - content cross-checked via 에너지데일리/투데이에너지/서울평양뉴스"
+  },
+  {
+   "name": "UK Find a Tender notice pages",
+   "reason": "403 as standing condition - OCDS API used as the single axis per tender_sources.yaml"
+  }
+ ],
+ "languages": {
+  "en": 15,
+  "ko": 4,
+  "fr": 1,
+  "cs": 2,
+  "de": 2
+ }
+}

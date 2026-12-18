@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T10:05:00+09:00",
+ "period": {
+  "from": "2026-12-18",
+  "to": "2026-12-19"
+ },
+ "overview_ko": "수집은 정상 범위로, RSS 피드 6개 중 Nuclear Engineering International 피드만 최신 항목이 2026-06-16자에 머물러 사실상 정지 상태였고 나머지는 정상이었다. 오늘 해외의 큰 흐름은 두 가지다. 첫째, 대만전력이 11월 말 탈원전 종료 국민투표 뒤 궈성 원전 2기(각 985MWe)의 운영허가 갱신과 재가동 계획을 한꺼번에 신청해 마안산에 이어 두 번째 재가동 신청이 들어갔고, 동아시아에서 신규 건설보다 재가동·계속운전 수요가 먼저 열리고 있다. 둘째, 미국에서 데이터센터 수요가 기존 원전과 신형로를 동시에 끌어당겼다 — 텍사스 공익사업위원회가 코만치피크 원전에서 아마존 데이터센터로 1.2GW를 전량 계량기 후단으로 공급하는 약정을 ERCOT 조건 6개를 달아 승인했고, 엑스에너지·트랙트는 Xe-100 최대 24기(12기 플랜트 최대 960MWe 둘)를 구속력 있는 예비 개발계약으로 묶었으며, 아이다호국립연구소 MARVEL이 12월 17일 최초 임계에 도달했다. G20(마이애미) 계기 합의의 세부도 공개돼 홀텍·우즈아톰 협약 범위가 SMR-300 2기(약 680MW)의 부지평가·자본비용·건설공정 산정으로, 미·폴란드 공동성명이 두 번째 대형원전 논의로 확인됐다. 조달에서는 EU 퓨전포에너지가 원자력안전 I&C 자문·설계·검증 기본협약 1,900만 유로를 본공고했고, 벡텔 계열 폴란드 재료시험 공고는 발주처명이 여전히 'ORG-001'인 채로 재공표됐다. 영업 관점: 대만 재가동과 핀란드 OL3 연료 이원화는 '노형 수출' 밖의 설비개선·연료·역무 시장이 먼저 열린다는 신호이고, 발주처명 익명 공고가 재공표에도 복원되지 않는다는 사실은 전문검색 보조축 없이는 벡텔 계열 발주를 구조적으로 놓친다는 뜻이다.",
+ "overview_en": "Collection ran within normal range: of six RSS feeds only Nuclear Engineering International was effectively dead, its latest item still dated 16 June 2026, while the rest were fine. Two threads dominate overseas today. First, following the late-November referendum that ended Taiwan's phase-out, Taipower applied at once to renew the operating licence and approve a restart plan for Kuosheng's two 985 MWe units - a second restart filing after Maanshan, with demand in East Asia opening in restart and continued operation ahead of new build. Second, data-centre demand in the United States pulled on existing plants and new designs simultaneously: the Public Utility Commission of Texas approved, under six ERCOT conditions, an arrangement delivering 1.2 GW fully behind the meter from Comanche Peak to an Amazon campus; X-energy and Tract locked up to 24 Xe-100s (two 12-unit plants of up to 960 MWe each) into binding preliminary development agreements; and Idaho National Laboratory's MARVEL reached first criticality on 17 December. Details of the agreements struck around the G20 in Miami also emerged, confirming that the Holtec-Uzatom scope covers site assessment, capital cost and construction schedule estimation for a two-unit SMR-300 plant of about 680 MW, and that a US-Poland joint statement named discussion of a second large plant. In procurement, Fusion for Energy tendered a EUR 19 million framework for nuclear safety I&C consultancy, design and qualification, while the Bechtel-issued Poland material testing notice was republished with its buyer still shown only as 'ORG-001'. Sales angle: Taiwan's restarts and the dual-sourcing of OL3 fuel in Finland both signal that markets for plant improvement, fuel and services open ahead of reactor-design exports, and the fact that an anonymised buyer name survives republication means Bechtel-issued packages will be structurally missed without a standing full-text search axis.",
+ "domestic_overview_ko": "원안위가 12월 18일 한전·한수원 등 주요 원자력 사업자와 2023년 이후 네 번째 수출통제 간담회를 열어, 한수원은 체코 두코바니로 이전되는 기술의 전략기술 확인·분기보고 이행사례를, 한전은 베트남 원전사업 수주활동 현황을 각각 보고했다. 직전 회차에서 빠졌던 건으로, 김정관 산업통상부 장관이 12월 16일(현지시간) 워싱턴에서 러트닉 미 상무장관과 2,000억 달러 대미 전략투자 이행을 점검하면서 '미국 내 대형원전 8기 건설을 골자로 하는 한미 원전 프레임워크'가 보도에 명시됐고, 상원의원 면담에서도 원전·조선 통상협력이 다뤄졌다. 같은 날 외교부는 빈에서 제15차 한-IAEA 고위급 정책협의회를 열어 안전조치 이행과 핵추진잠수함 신고의무 이행을 점검하고 2027년 기술협의 지속에 합의했다. 한수원 보도자료 게시판은 12월 19일 04~24시 시스템 점검으로 접근할 수 없었고, 한전은 같은 기간 원전 관련 보도자료가 없었다. 영업 관점: 한전이 규제기관 공개 석상에서 베트남 수주활동을 보고했다는 사실과 원전 8기가 상무부 통상 채널의 이행 점검 의제로 올라 있다는 사실은, 동남아·미국 두 파이프라인의 실제 결정권이 각각 어디에 있는지를 보여준다.",
+ "domestic_overview_en": "On 18 December the NSSC held its fourth nuclear export control meeting since 2023 with major operators including KEPCO and KHNP, at which KHNP presented its compliance practice - strategic-technology determination and quarterly reporting - for technology transferred to Dukovany in Czechia, and KEPCO reported the status of its bid activity on Vietnam's nuclear project. Carried over as a gap from the previous edition, Minister of Trade, Industry and Energy Kim Jung-kwan met US Commerce Secretary Howard Lutnick in Washington on 16 December local time to review implementation of the USD 200 billion strategic investment package, with reporting explicitly naming a Korea-US nuclear framework centred on eight large reactors in the United States; meetings with senators also covered nuclear and shipbuilding trade cooperation. The same day, the foreign ministry held the 15th ROK-IAEA high-level policy consultation in Vienna, reviewing safeguards implementation and compliance with declaration duties for the nuclear-powered submarine programme and agreeing to continue technical consultations in 2027. KHNP's press release board was unreachable due to system maintenance from 04:00 to 24:00 on 19 December, and KEPCO issued no nuclear-related releases in the period. Sales angle: KEPCO reporting Vietnam bid activity in a public regulator forum, and eight reactors sitting on the implementation-review agenda of the Commerce Department trade channel, together show where decision-making authority actually rests for the Southeast Asian and US pipelines respectively.",
+ "countries_pulse": [
+  {
+   "country": "TW",
+   "name_ko": "대만",
+   "name_en": "Taiwan",
+   "stance": "expanding",
+   "signal": "탈원전 종료 국민투표 뒤 궈성 원전 2기 운영허가 갱신·재가동 계획을 동시 신청 — 마안산에 이은 두 번째 재가동 신청으로 정책 전환이 신청 단계로 내려옴",
+   "signal_en": "After the referendum ended the phase-out, Taipower filed both a licence renewal and a restart plan for Kuosheng's two units - the second restart application after Maanshan, taking the policy reversal down to the application stage",
+   "article_ids": [
+    "2026-12-19-01"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "규제기관이 코만치피크–아마존 1.2GW 계량기 후단 공급을 조건부 승인하고 Xe-100 최대 24기 구속력 있는 예비 개발계약·MARVEL 최초 임계가 같은 날 겹침 — 데이터센터 수요가 기존 원전·신형로 양쪽을 동시에 끌어당김",
+   "signal_en": "A regulator conditionally approved 1.2 GW of behind-the-meter supply from Comanche Peak to Amazon on the same day as binding preliminary development agreements for up to 24 Xe-100s and MARVEL's first criticality - data-centre demand pulling on both existing plants and new designs at once",
+   "article_ids": [
+    "2026-12-19-03",
+    "2026-12-19-04",
+    "2026-12-19-07",
+    "2026-12-19-12",
+    "2026-12-19-13"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "SGE가 석탄발전 부지 BWRX-300 6기(1.8GW) 건설을 에너지부에 신청하고 미·폴란드 공동성명이 두 번째 대형원전 논의를 명시 — 대형·SMR 두 축이 동시에 확대",
+   "signal_en": "SGE filed with the Ministry of Energy to build six BWRX-300 units (1.8 GW) at a coal plant site while a US-Poland joint statement named discussion of a second large plant - both the large-reactor and SMR tracks expanding at once",
+   "article_ids": [
+    "2026-12-19-02",
+    "2026-12-19-08",
+    "2026-12-19-10"
+   ]
+  },
+  {
+   "country": "UZ",
+   "name_ko": "우즈베키스탄",
+   "name_en": "Uzbekistan",
+   "stance": "expanding",
+   "signal": "홀텍 협약 범위가 SMR-300 2기(약 680MW) 부지평가·자본비용·건설공정 산정과 사업수행 기준 정의로 구체화 — 로사톰 시공 중 시장에 미국 노형 진입 절차가 착수",
+   "signal_en": "The Holtec agreement's scope has firmed up into site assessment, capital cost and construction schedule estimation and definition of the delivery basis for a two-unit SMR-300 plant of about 680 MW - entry procedures for a US design beginning in a market Rosatom is already building in",
+   "article_ids": [
+    "2026-12-19-02"
+   ]
+  },
+  {
+   "country": "KZ",
+   "name_ko": "카자흐스탄",
+   "name_en": "Kazakhstan",
+   "stance": "expanding",
+   "signal": "기조 유지 — 카자톰프롬·카이로스파워 협약이 카이로스 초기 500MW분 연료를 2037년까지 공급하는 내용으로 확인",
+   "signal_en": "Stance unchanged - the Kazatomprom-Kairos Power agreement is confirmed as supplying uranium for Kairos's first 500 MW of capacity through 2037",
+   "article_ids": [
+    "2026-12-19-02"
+   ]
+  },
+  {
+   "country": "FI",
+   "name_ko": "핀란드",
+   "name_en": "Finland",
+   "stance": "steady",
+   "signal": "TVO가 OL3 ATLAS 연료를 2037년까지 웨스팅하우스와 장기계약 — 7월 프라마톰 8년 계약과 병행해 EPR 연료 공급원을 이원화",
+   "signal_en": "TVO signed a long-term Westinghouse contract for ATLAS fuel at OL3 through 2037, dual-sourcing EPR fuel alongside the eight-year Framatome contract signed in July",
+   "article_ids": [
+    "2026-12-19-05"
+   ]
+  },
+  {
+   "country": "CN",
+   "name_ko": "중국",
+   "name_en": "China",
+   "stance": "expanding",
+   "signal": "기조 유지 — 바이룽 2호기 CAP1000 격납용기 하부 헤드(약 850톤) 설치를 2시간 28분에 완료하고 원자로건물 본체 공사 착수",
+   "signal_en": "Stance unchanged - the roughly 850-tonne CAP1000 containment bottom head at Bailong 2 was installed in 2 hours 28 minutes, starting main structural work on the reactor building",
+   "article_ids": [
+    "2026-12-19-06"
+   ]
+  },
+  {
+   "country": "RU",
+   "name_ko": "러시아",
+   "name_en": "Russia",
+   "stance": "expanding",
+   "signal": "기조 유지 — TVEL이 KLT-40S 노심을 개량해 부유식 원전 재장전 주기를 3년에서 4년으로 늘리고 2029~2030년 첫 납품 예정",
+   "signal_en": "Stance unchanged - TVEL's upgraded KLT-40S core extends the floating plant's refuelling interval from three to four years, with first deliveries due in 2029-2030",
+   "article_ids": [
+    "2026-12-19-11"
+   ]
+  },
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "expanding",
+   "signal": "기조 유지 — 두코바니 부지에서 자립형 증기공급원 계약변경과 EDU II 명의 SW 유지보수 낙찰이 이어져 발주처 조직이 가동 중임을 확인",
+   "signal_en": "Stance unchanged - a contract modification for an autonomous steam source at the Dukovany site and a software maintenance award under the EDU II name confirm the owner organisation is operating",
+   "article_ids": [
+    "2026-12-19-16",
+    "2026-12-19-17"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "기조 유지 — CEA가 방사선 검출 게이트 교체를 설계·설치 일괄로 발주(접수 2027-01-25)",
+   "signal_en": "Stance unchanged - the CEA tendered replacement of radiological detection portals bundling study and installation, with requests due 25 January 2027",
+   "article_ids": [
+    "2026-12-19-14"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "expanding",
+   "signal": "기조 유지 — 셀라필드가 NDA 그룹 5개 기관 PPE 공급 3,800만 파운드를 주관 발주하고 NNL은 기술서비스 파트너 1,000만 파운드를 개방입찰, SGE·삼성물산 14기 사업은 GBE-N 상세 사전평가 단계",
+   "signal_en": "Stance unchanged - Sellafield is leading a GBP 38 million PPE framework for five NDA Group bodies and NNL has openly tendered a GBP 10 million technology services partner, while the SGE/Samsung C&T 14-unit programme sits in GBE-N detailed pre-licensing assessment",
+   "article_ids": [
+    "2026-12-19-08",
+    "2026-12-19-15",
+    "2026-12-19-19",
+    "2026-12-19-20"
+   ]
+  },
+  {
+   "country": "DE",
+   "name_ko": "독일",
+   "name_en": "Germany",
+   "stance": "retreating",
+   "signal": "기조 유지(해체·처분 일변도) — KTE 신축 사무동 공조 로트와 BGE 연구시추공 이수서비스 등 해체·부지선정 계열 발주만 이어짐",
+   "signal_en": "Stance unchanged and confined to decommissioning and disposal - only decommissioning and siting-related packages continue, such as KTE's office-building ventilation lot and BGE's research borehole drilling fluid service",
+   "article_ids": [
+    "2026-12-19-18",
+    "2026-12-19-21"
+   ]
+  },
+  {
+   "country": "INT",
+   "name_ko": "국제기구",
+   "name_en": "International",
+   "stance": "expanding",
+   "signal": "EU 퓨전포에너지가 원자력안전 I&C 자문·설계·검증 기본협약 1,900만 유로를 본공고(접수 2027-03-15)하고, IAEA는 한국 핵잠 신고의무 이행 확인 뒤 2027년 기술협의를 잇기로 함",
+   "signal_en": "Fusion for Energy tendered a EUR 19 million framework for nuclear safety I&C consultancy, design and qualification (due 15 March 2027), while the IAEA, having confirmed Korea's compliance with submarine declaration duties, agreed to continue technical consultations in 2027",
+   "article_ids": [
+    "2026-12-19-09",
+    "2026-12-19-24"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-19-01",
+   "title": "Taipower applies to restart second nuclear power plant",
+   "title_ko": "대만전력, 궈성(2발전소) 원전 2기 운영허가 갱신·재가동 계획 동시 신청 — 11월 국민투표 가결 후 두 번째 신청",
+   "title_en": "Taipower applies to restart second nuclear power plant",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "TW"
+   ],
+   "importance": 3,
+   "summary_ko": "대만전력(Taipower)이 원자력안전위원회(NSC)에 궈성(Kuosheng) 원전의 운영허가 갱신과 1·2호기 재가동 계획을 함께 신청했다. 각 985MWe 비등경수로 2기로 1호기는 2021년 7월, 2호기는 2023년 3월에 정지했고, 재가동 계획은 현황·일정, 인력·훈련, 재가동·정비, 운영규정, 품질검증·감사 5개 부문으로 구성된다. 11월 말 국민투표로 탈원전 정책 종료가 가결된 데 따른 것으로, 앞서 3월 신청한 마안산(Maanshan) 재가동 계획은 NSC가 9월 심사를 끝냈다.",
+   "summary_en": "Taipower has applied to Taiwan's Nuclear Safety Commission both to renew the operating licence for the Kuosheng plant and to approve a plan to restart its two units. The two 985 MWe boiling water reactors shut in July 2021 and March 2023; the restart plan covers current status and schedule, manpower and training, reactivation and maintenance, operating procedures and quality verification. It follows a national referendum at the end of November that backed ending the phase-out, and comes after the NSC completed its review in September of the Maanshan restart plan filed in March.",
+   "sales_note": "대만이 탈원전 폐기 후 가동정지 호기 재가동을 연달아 신청하면서 동아시아에 '신규 건설'이 아닌 '재가동·계속운전' 수요가 먼저 열리고 있다. 설비개선·수명연장 역무를 앞세운 접근이 신규 수주보다 빠른 진입로가 될 수 있는 시장이다.",
+   "sales_note_en": "With the phase-out scrapped, Taiwan is filing restart applications for idled units one after another, so demand in East Asia is opening first in restart and continued-operation work rather than new build. A market where plant-improvement and life-extension scopes may offer a faster entry route than new-build awards.",
+   "related": [
+    "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant"
+   ]
+  },
+  {
+   "id": "2026-12-19-02",
+   "title": "G20 provides setting for new nuclear agreements",
+   "title_ko": "[새 사실] G20(마이애미) 계기 원자력 합의 정리 — 미·폴란드 공동성명으로 2020년 원자력협력 재확인, 홀텍·우즈아톰 협약은 SMR-300 2기(약 680MW) 부지평가·공사비·공정 산정이 범위",
+   "title_en": "G20 provides setting for new nuclear agreements",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-18/article-8678/g20-provides-setting-for-new-nuclear-agreements/",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "US",
+    "PL",
+    "UZ",
+    "KZ"
+   ],
+   "importance": 3,
+   "summary_ko": "12월 14~15일 마이애미 G20 정상회의를 계기로 체결된 원자력 합의가 정리됐다. 미·폴란드 공동성명은 2020년 민간 원자력협력을 재확인하고 폴란드 첫 원전의 웨스팅하우스 AP1000과 두 번째 대형원전 논의, 폴란드 기업의 글로벌 공급망 편입을 담았다(신규 협정이 아닌 공동성명). 홀텍·우즈아톰 기술협력협약의 범위는 SMR-300 2기(약 680MW) 부지 후보 평가, 자본비용·건설공정 산정, 사업수행 기준 정의로 확인됐고, 카자톰프롬·카이로스파워 협약은 카이로스 초기 500MW분 연료를 2037년까지 공급하는 내용이다.",
+   "summary_en": "ANS has pulled together the nuclear agreements struck around the G20 summit in Miami on 14-15 December. A US-Poland joint statement reaffirms the 2020 civil nuclear partnership, covering Westinghouse AP1000 units for Poland's first plant, discussion of a second large-scale plant, and bringing Polish firms into global nuclear supply chains - a statement rather than a new agreement. The Holtec-Uzatom technical cooperation agreement is confirmed to cover site assessment for a two-unit SMR-300 plant of about 680 MW, capital cost and construction schedule estimates, and the basis for project delivery; the Kazatomprom-Kairos Power deal supplies uranium for Kairos's first 500 MW of capacity through 2037.",
+   "sales_note": "우즈벡 건은 어제 보도된 '협약 체결' 단계에서 부지평가·공사비·공정 산정이라는 구체 범위까지 내려왔다 — 타당성·기본설계 용역이 곧 열릴 수 있는 신호다. 폴란드는 두 번째 대형원전이 미·폴란드 정부 채널에 공식 의제로 올라 AP1000 추가 물량의 공급망 진입 시점을 당겨 볼 근거가 생겼다.",
+   "sales_note_en": "For Uzbekistan the story has moved from yesterday's bare 'agreement signed' to a defined scope of site assessment, capital cost and schedule estimation - a signal that feasibility and basic-design work may open shortly. For Poland, a second large plant is now formally on the US-Poland government agenda, giving grounds to pull forward the timing of supply-chain entry for additional AP1000 volume.",
+   "related": [
+    "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale"
+   ]
+  },
+  {
+   "id": "2026-12-19-03",
+   "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
+   "title_ko": "텍사스 공익사업위원회(PUCT), 코만치피크 원전–아마존 1.2GW 계량상계 약정 승인 — 전량 계량기 후단(behind-the-meter), ERCOT 조건 6개 부과",
+   "title_en": "Texas commission approves Comanche Peak-Amazon agreement to power data center",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "US"
+   ],
+   "importance": 3,
+   "summary_ko": "텍사스 공익사업위원회(PUCT)가 12월 11일 회의에서 코만치피크 원전과 아마존의 계량상계 약정을 만장일치로 승인했다. 발전소 바로 옆 아마존 데이터센터 단지에 1.2GW를 전량 계량기 후단으로 공급하며, 전용 송전선과 구내 변전소를 아마존이 소유한다. 2025년 9월 체결한 20년 전력구매계약(PPA)에 따른 것으로 2027년 4분기부터 약 100MW에서 4년에 걸쳐 1.2GW까지 증설하고, ERCOT가 권고한 6개 조건(송전 비상시 30분 내 전량 감축 등)을 지켜야 한다. 설비는 각 1,200MWe급 가압경수로 2기다.",
+   "summary_en": "The Public Utility Commission of Texas unanimously approved a net metering arrangement between Comanche Peak and Amazon at its 11 December meeting. It delivers 1.2 GW fully behind the meter to an Amazon data centre campus next to the plant in Glen Rose, with Amazon owning the dedicated transmission lines and on-site substation. The arrangement implements a 20-year PPA agreed in September 2025; the campus ramps from about 100 MW to the full 1.2 GW over four years from Q4 2027, subject to six ERCOT-recommended conditions including full curtailment within 30 minutes of a transmission emergency order. Comanche Peak has two pressurised water reactors of just over 1,200 MWe each.",
+   "sales_note": "규제기관이 기존 원전의 계량기 후단 대량 공급을 조건부로 승인한 두 번째 사례로, 데이터센터향 원자력 PPA가 규제 리스크를 넘어서는 경로가 구체화됐다. 신규 SMR·대형원전 제안에서도 '전량 감축 의무'형 계통 조건이 표준 조건으로 요구될 공산이 커졌다.",
+   "sales_note_en": "This is the second case of a regulator conditionally approving large behind-the-meter supply from an existing plant, so the route past regulatory risk for data-centre nuclear PPAs is taking concrete shape. Grid conditions of the 'full curtailment obligation' type are now more likely to be demanded as standard in new SMR and large-reactor proposals too.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-04",
+   "title": "US data centre developer to evaluate Xe-100 deployment",
+   "title_ko": "[새 사실] 엑스에너지–트랙트, '구속력 있는 예비 개발계약' 체결 — Xe-100 최대 24기(12기 1개 플랜트 최대 960MWe × 2개) 검토, 미 서부 데이터센터 단지 대상",
+   "title_en": "US data centre developer to evaluate Xe-100 deployment",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "어제 다룬 엑스에너지·트랙트 협력의 계약 형태와 규모가 공개됐다. 양사는 '구속력 있는 예비 개발계약(binding preliminary development agreements)'을 맺고 트랙트의 미 서부 데이터센터 단지에 Xe-100 최대 24기 배치를 검토한다. 12기 1개 플랜트가 최대 960MWe 규모로 최대 2개 플랜트 구성이며, Xe-100 단기는 열출력 200MW·전기출력 80MW 페블베드 고온가스로로 4기 1개 플랜트는 320MWe다. 엑스에너지는 미·영에서 11.5GW 이상을 개발 중이며 첫 배치는 텍사스 다우 시드리프트다.",
+   "summary_en": "The contract form and scale behind the X-energy/Tract tie-up reported yesterday have now been disclosed. The two signed binding preliminary development agreements to explore deploying up to 24 Xe-100 reactors at Tract's data centre campuses in the western United States - up to two 12-unit plants of up to 960 MWe each. Each Xe-100 is a 200 MWt/80 MWe pebble bed high-temperature gas-cooled reactor, with a four-unit plant rated 320 MWe. X-energy is developing more than 11.5 GW across the US and UK, with Dow's Seadrift site in Texas its first planned deployment.",
+   "sales_note": "'MOU'가 아닌 구속력 있는 예비 개발계약이고 24기·최대 1.92GW 규모여서 Xe-100 공급망의 기자재·모듈 발주 시점이 당겨질 수 있다. 국내 주기기·모듈 업체가 이미 Xe-100 체인에 들어가 있는 만큼 후속 패키지 공개를 주시할 가치가 있다.",
+   "sales_note_en": "Because these are binding preliminary development agreements rather than an MOU, and cover 24 units for up to 1.92 GW, equipment and module orders in the Xe-100 supply chain could come earlier than expected. With Korean primary-equipment and module makers already inside the Xe-100 chain, the release of follow-on packages is worth watching.",
+   "related": [
+    "https://www.theguru.co.kr/news/article.html?no=111183"
+   ]
+  },
+  {
+   "id": "2026-12-19-05",
+   "title": "TVO, Westinghouse sign long-term ATLAS fuel contract",
+   "title_ko": "핀란드 TVO–웨스팅하우스, 올킬루오토 3호기(EPR) ATLAS 연료 장기공급계약 체결 — 2037년까지, 7월 프라마톰 8년 계약과 병행 2원화",
+   "title_en": "TVO, Westinghouse sign long-term ATLAS fuel contract",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "FI",
+    "SE"
+   ],
+   "importance": 2,
+   "summary_ko": "핀란드 TVO가 웨스팅하우스와 올킬루오토 3호기(OL3, EPR)용 신형 ATLAS 연료의 장기 공급계약을 2037년까지 체결했다. 2026년 10월 계획예방정비 때 ATLAS 선행시험집합체를 OL3에 장전한 데 이은 것으로, 연료는 스웨덴 베스테로스 공장에서 제작된다. 물량·금액은 공개되지 않았다. OL3는 7월에 프라마톰과 8년 연료공급계약을 따로 맺었고, 올킬루오토 1·2호기(비등경수로)는 웨스팅하우스 TRITON11 연료를 2038년까지 별도 계약으로 쓴다.",
+   "summary_en": "Finland's TVO has signed a long-term contract with Westinghouse for deliveries of the new ATLAS fuel design to Olkiluoto 3 (OL3, an EPR) through 2037. It follows the loading of ATLAS lead test assemblies into OL3 during the October 2026 outage; the fuel is made at Vasteras in Sweden. Volumes and value were not disclosed. OL3 separately signed an eight-year fuel supply contract with Framatome in July, while Olkiluoto 1 and 2 run on Westinghouse TRITON11 fuel under a separate contract lasting to 2038.",
+   "sales_note": "EPR 노형에 웨스팅하우스·프라마톰 연료를 동시에 물려 공급원을 이원화하는 유럽 발주처의 행태가 굳어지고 있다 — 노형 공급사와 연료 공급사를 분리해 협상력을 확보하는 방식으로, 한국형 노형 수출 제안에서도 연료 단일소싱 요구는 거부될 가능성이 높다.",
+   "sales_note_en": "European owners are entrenching the practice of dual-sourcing fuel, running both Westinghouse and Framatome product into an EPR - separating reactor vendor from fuel vendor to keep negotiating leverage. Expect demands for single-source fuel in Korean reactor export offers to meet resistance.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-06",
+   "title": "Installation of Bailong 2 containment starts",
+   "title_ko": "중국 SPIC 바이룽(白龍) 2호기 강재 격납용기 하부 헤드 설치 — 내경 39m 초과·높이 11.5m·양중중량 약 850톤, 12월 9일 2시간 28분 만에 완료",
+   "title_en": "Installation of Bailong 2 containment starts",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CN"
+   ],
+   "importance": 2,
+   "summary_ko": "국가전력투자집단(SPIC)이 광시좡족자치구 바이룽 원전 2호기의 강재 격납용기 하부 헤드를 12월 9일 설치했다. 내경 39m 초과, 높이 11.5m, 원호형 강판 64장으로 이뤄졌고 보조부재를 포함한 양중중량은 약 850톤으로 2시간 28분이 걸렸다. SPIC은 2호기 원자로건물 본체 구조 공사 착수를 뜻한다고 밝혔다. 노형은 웨스팅하우스 AP1000의 중국형인 CAP1000으로 1단계 호기당 1.25GW, 전체 6기 8.62GWe 계획이며 1단계 2기 공기는 56개월이다. 1호기는 2024년 말 원자로건물 터파기, 2025년 12월 22일 최초 콘크리트를 쳤다.",
+   "summary_en": "State Power Investment Corporation installed the bottom head of the steel containment vessel at unit 2 of the Bailong plant in Guangxi on 9 December. Made of 64 arc-shaped steel plates, it has an inner diameter of over 39 m and a height of 11.5 m, and the lift weighed about 850 tonnes including supporting components, taking 2 hours 28 minutes. SPIC said this marks the start of main structural work on the unit 2 reactor building. The design is the CAP1000, China's version of the Westinghouse AP1000, at 1.25 GW per Phase I unit, with six units totalling 8.62 GWe planned and a 56-month construction period for the two Phase I units. Unit 1 began nuclear island excavation in late 2024 and first concrete was poured on 22 December 2025.",
+   "sales_note": "CAP1000 격납용기 모듈 양중이 2시간 반에 끝나는 속도는 폴란드 AP1000 기자재 발주가 상세도·제작 단계에 머물러 있는 유럽 공정과 대비된다. 공기 경쟁력을 설명할 때 참조할 실적치다.",
+   "sales_note_en": "Completing a CAP1000 containment module lift in two and a half hours contrasts with the European schedule, where AP1000 equipment packages in Poland are still at detailed-drawing and fabrication stage. A reference data point when arguing schedule competitiveness.",
+   "related": [
+    "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026"
+   ]
+  },
+  {
+   "id": "2026-12-19-07",
+   "title": "MARVEL microreactor goes critical",
+   "title_ko": "미 아이다호국립연구소 MARVEL 마이크로원자로, 12월 17일 최초 임계 — 85kWt·10kWe 나트륨칼륨 냉각, 2027년 말 전출력 목표",
+   "title_en": "MARVEL microreactor goes critical",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "아이다호국립연구소(INL)의 MARVEL 마이크로원자로가 12월 17일 오후 7시 46분(미 동부시) 최초 임계에 도달했다. 과도로시험시설(TREAT) 내에 설치됐고 열출력 85kWt·전기출력 10kWe, 우라늄지르코늄수소화물 연료에 나트륨칼륨 냉각·자연순환 방식이며 제어봉 1개와 제어드럼 4개를 쓴다. 12월 10일 라이트 에너지부 장관 승인 후 연료봉 36개 중 31개를 장전했다. 향후 1년간 추가 기동시험과 냉각·전력변환계통 시운전을 거쳐 2027년 말 전출력 운전이 목표이며, 당초 목표는 2023년 가동이었다. 스털링 엔진은 진동 문제로 원자로에서 분리됐다.",
+   "summary_en": "Idaho National Laboratory's MARVEL microreactor reached first criticality at 7:46 pm EST on 17 December. Installed inside the Transient Reactor Test facility, it is rated 85 kWt and 10 kWe, using uranium zirconium hydride fuel with sodium-potassium cooling and natural circulation, one control rod and four control drums. Thirty-one of 36 fuel pins were loaded after Energy Secretary Chris Wright approved startup on 10 December. Further startup tests and commissioning of the cooling and power conversion systems will run over the next year, targeting full power in late 2027 against an original 2023 target. Stirling engines were decoupled from the reactor after causing significant vibrations.",
+   "sales_note": "국립연구소 시험로에서 설계 지연(2023→2027)과 전력변환계통 분리 같은 문제가 그대로 드러난 사례로, 마이크로원자로 상용 일정 제시 때 보수적 공기 산정의 근거가 된다. INL이 설계·데이터를 미 대학·기업에 공유한다고 밝힌 점은 미국 내 MMR 공급망 형성 속도에 영향을 준다.",
+   "sales_note_en": "A case where a national-laboratory test reactor openly shows design slippage (2023 to 2027) and problems such as decoupling the power conversion system - grounds for conservative schedule assumptions when quoting microreactor commercial timelines. INL's stated intent to share design information and data with US universities and companies will shape how fast a domestic MMR supply chain forms.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-08",
+   "title": "삼성물산 SMR 파트너 폴란드 'SGE', 석탄발전소 부지에 원전 건설 추진",
+   "title_ko": "[새 사실] 폴란드 SGE, 석탄발전 부지 BWRX-300 6기(1.8GW) 건설을 12월 16일 에너지부에 신청 — 폴란드 내 26기 예비승인 확보, 영국 3개 부지 14기(4.2GW)는 GBE-N 상세 사전평가 단계",
+   "title_en": "Poland's SGE files to build SMRs at a coal plant site, with Samsung C&T as partner",
+   "language": "ko",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111271",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "PL",
+    "GB"
+   ],
+   "importance": 2,
+   "summary_ko": "폴란드 신토스그린에너지(SGE)가 12월 16일 현지시간 에너지부에 기존 석탄화력 부지에 BWRX-300 6기(합계 1.8GW)를 짓는 신청서를 제출했다. 라파우 카스프주크 SGE 대표는 석탄발전 대체를 폴란드와 유럽 공통 과제로 들며 이 사업을 전환 모델로 제시했다. SGE는 폴란드에서 BWRX-300 26기 예비승인을 확보했고 3개 권역 14기부터 시작하며, 첫 호기인 브워츠와베크는 2032년 가동 예정이다. 영국에서는 3개 부지 14기(4.2GW, 영국 전력수요 약 11%)를 계획해 국영 GBE-N 주관 상세 사전규제평가 단계에 들어갔고 투자비는 350억 파운드로 추산된다. 삼성물산은 지난해 타당성조사·부지조사·환경영향평가 협력 협약을, 9월에는 SGE·GE버노바히타치·히타치와 BWRX-300 시장개발 양해각서를 맺은 파트너로 보도됐다.",
+   "summary_en": "Poland's Synthos Green Energy filed an application with the Ministry of Energy on 16 December (local time) to build six BWRX-300 units totalling 1.8 GW at an existing coal-fired power plant site. CEO Rafal Kasprzuk framed replacing coal plants as a challenge shared by Poland and Europe and called the project a model for the switch. SGE holds preliminary approval for 26 BWRX-300 units in Poland, starting with 14 across three regions, and its first reactor at Wloclawek is due to operate in 2032. In the UK it plans 14 units at three sites (4.2 GW, about 11 per cent of UK electricity demand), now in detailed pre-licensing assessment led by state body GBE-N, with investment estimated at GBP 35 billion. Samsung C&T is reported as a partner, having signed cooperation on feasibility studies, site surveys and environmental impact assessment last year and an MOU in September with SGE, GE Vernova Hitachi and Hitachi on BWRX-300 market development.",
+   "sales_note": "석탄발전 부지 전환형 SMR이 폴란드에서 실제 인허가 신청 단계로 올라섰다 — 부지·계통연계가 이미 있는 전환 사업은 신규 부지 사업보다 인허가·시공 착수가 빨라 역무 발주도 앞당겨진다. 영국 14기 건이 GBE-N 상세 사전평가에 들어간 것도 같은 체인의 후속 발주 시점을 앞당기는 요인이다.",
+   "sales_note_en": "Coal-to-SMR conversion has reached an actual licensing application in Poland - conversion projects with existing sites and grid connections move through licensing and into construction faster than greenfield ones, pulling work packages forward with them. The UK 14-unit programme entering GBE-N detailed pre-licensing assessment pushes follow-on orders in the same chain earlier too.",
+   "related": [
+    "https://energetyka24.com/energetyka/atom/szesc-reaktorow-smr-w-patnowie-wniosek-o-decyzje-zasadnicza"
+   ]
+  },
+  {
+   "id": "2026-12-19-09",
+   "title": "Provision of Nuclear Safety I&C Consultancy, Design and Qualification Services",
+   "title_ko": "EU 퓨전포에너지(F4E), 원자력안전 계측제어(I&C) 자문·설계·검증 기본협약 1,900만 유로 본공고 — 설계 일괄부터 기기 시운전·검증까지, 접수 2027년 3월 15일",
+   "title_en": "F4E tenders a EUR 19 million framework for nuclear safety I&C consultancy, design and qualification services",
+   "language": "en",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/880277-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "INT"
+   ],
+   "importance": 2,
+   "summary_ko": "ITER 사업을 담당하는 EU 퓨전포에너지(F4E)가 원자력안전 계측제어(I&C) 분야 엔지니어링 용역 기본협약을 추정금액 1,900만 유로로 공고했다. 범위는 원자력 I&C 계통의 완성 설계와 기기 시운전·검증(qualification)을 포함한다. 접수마감은 2027년 3월 15일 16시다. 같은 과업의 사전정보공고(778583-2026)가 앞서 나온 데 이은 본공고다.",
+   "summary_en": "Fusion for Energy, the EU body responsible for ITER, has tendered a framework contract for instrumentation and control engineering services in nuclear safety with an estimated value of EUR 19 million. The scope covers complete design for nuclear I&C systems including commissioning and qualification of equipment. Requests are due by 16:00 on 15 March 2027. It follows an earlier prior information notice (778583-2026) for the same work.",
+   "sales_note": "1,900만 유로 규모의 원자력 I&C 설계·검증 기본협약은 유럽에서 설계 역무만으로 들어갈 수 있는 드문 창구다. 접수까지 약 3개월 남아 컨소시엄 구성 여지가 있다.",
+   "sales_note_en": "A EUR 19 million framework for nuclear I&C design and qualification is a rare European opening that can be entered on design scope alone. With about three months to the deadline there is room to assemble a consortium.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-10",
+   "title": "Poland - Technical testing, analysis and consultancy services - Material Testing Services",
+   "title_ko": "폴란드 재료시험(Material Testing) 용역 공고 재공표 — 발주처명 여전히 'ORG-001'로 비표시, 벡텔 공급망 시스템 경유 RFQ, 접수 2026년 12월 31일 유지",
+   "title_en": "Bechtel's Poland material testing services notice republished, deadline unchanged at 31 December",
+   "language": "en",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/880284-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "PL"
+   ],
+   "importance": 2,
+   "summary_ko": "12월 16일자 874548-2026과 같은 과업인 폴란드 재료시험 용역 공고가 880284-2026으로 다시 공표됐다. 접수마감은 2026년 12월 31일로 동일하다. 발주처명은 이번에도 'ORG-001'로만 기재돼 익명 처리됐고, 역무설명의 \"RFQ는 벡텔의 디지털 공급망 시스템으로 발급된다\"는 문구와 벡텔 공급사 안내 URL로만 발주 주체를 식별할 수 있다. 사업명·부지는 공고문에 기재되지 않았다.",
+   "summary_en": "The Poland material testing services notice covering the same work as 874548-2026 of 16 December has been republished as 880284-2026, with the deadline unchanged at 31 December 2026. The buyer is again shown only as 'ORG-001', and the issuer can be identified solely from the scope wording that the RFQ will be issued via Bechtel's Digital Supply Chain System and the Bechtel supplier guide URL. The notice names neither project nor site.",
+   "sales_note": "발주처명 익명 공고가 재공표돼도 이름이 복원되지 않는다는 점이 확인됐다 — 발주처명 질의축만으로는 벡텔 계열 발주를 계속 놓친다. 전문검색 보조축을 상설로 돌려야 하는 근거가 한 건 더 쌓였다.",
+   "sales_note_en": "A republished anonymised notice confirms the buyer name is not restored - a buyer-name query axis alone will keep missing Bechtel-issued packages, adding one more case for running the full-text axis permanently.",
+   "related": [
+    "https://ted.europa.eu/en/notice/874548-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-19-11",
+   "title": "Upgraded fuel developed for Akademik Lomonosov",
+   "title_ko": "로사톰 TVEL, 아카데믹 로모노소프 부유식 원전 KLT-40S 노심 개량 — 연료 발생에너지 50% 증가로 교체주기 3년→4년, 2029~2030년 첫 납품",
+   "title_en": "Upgraded fuel developed for Akademik Lomonosov",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "RU"
+   ],
+   "importance": 1,
+   "summary_ko": "로사톰 연료부문 TVEL이 아카데믹 로모노소프 부유식 원전의 KLT-40S 노심 개량형을 개발했다. 운전 중 연료가 내는 에너지를 50% 늘려 재장전 주기를 3년에서 4년으로 늘렸고, 모스크바 보치바르연구소가 연료 구성품을, 로사톰 기계공학부문이 노심 기술설계를 맡았으며 제작은 엘렉트로스탈 기계제작공장이 한다. 첫 납품은 1·2호기가 각각 3번째 연료주기를 마친 뒤인 2029년과 2030년이다. 설비는 35MWe KLT-40S 2기로 2020년 5월 상업운전에 들어간 세계 유일 가동 부유식 원전이며 페벡 인근에서 열·전기를 공급한다.",
+   "summary_en": "Rosatom's fuel division TVEL has developed an upgraded KLT-40S core for the Akademik Lomonosov floating plant. It raises the energy the fuel generates in operation by 50 per cent, extending the refuelling interval from three years to four; fuel components were developed at the Bochvar Institute in Moscow, the mechanical engineering division prepared the core technical design, and the Elektrostal plant will manufacture it. First deliveries are planned for 2029 and 2030, after units 1 and 2 each complete a third fuel cycle. The plant has two 35 MWe KLT-40S reactors, entered commercial operation in May 2020 as the world's only operating floating nuclear plant, and supplies heat and power near Pevek.",
+   "sales_note": "주기기를 바꾸지 않고 연료만으로 교체주기를 늘리는 방식은 부유식·소형로 운영비 경쟁의 핵심 변수다. 국내 부유식 원자력 사업이 실증기 단계인 만큼 연료주기 사양이 비교 기준이 된다.",
+   "sales_note_en": "Extending the refuelling interval through fuel alone, without touching primary equipment, is a key variable in floating and small-reactor operating-cost competition. With Korean floating nuclear work still at demonstrator stage, fuel-cycle specifications become the comparison benchmark.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-12",
+   "title": "Colorado utility considers deploying Xcimer fusion plant",
+   "title_ko": "미 플랫리버전력청(PRPA), 엑시머에너지와 레이저 핵융합 상용 발전소 검토 양해각서 — 로하이드 발전소 부지, 계통구성·입지·상업조건·계통연계 평가",
+   "title_en": "Colorado utility considers deploying Xcimer fusion plant",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "US"
+   ],
+   "importance": 1,
+   "summary_ko": "콜로라도 북부 35만여 고객에 전력을 공급하는 지역소유 공영 전력청 플랫리버전력청(PRPA)이 레이저 핵융합 기업 엑시머에너지와 '세계 최초 상용 레이저 핵융합 발전소' 검토 양해각서를 맺었다. 포트콜린스 인근 로하이드 에너지스테이션 부지를 대상으로 설비 구성, 입지, 상업조건, 사우스웨스트파워풀 계통연계를 평가한다. 용량·일정은 공개되지 않았고 엑시머는 2030년대 중반 계통 공급을 목표로 한다. 엑시머는 2023년 6월 미 에너지부 8개사 선정에서 900만 달러, 10월 3,050만 달러를 추가로 받아 해당 프로그램 최대 수혜사가 됐다.",
+   "summary_en": "Platte River Power Authority, a community-owned public utility serving more than 350,000 customers in northern Colorado, has signed a memorandum of understanding with laser fusion company Xcimer Energy to assess a first-of-a-kind commercial laser fusion power plant. It covers plant configuration, siting, commercial terms and grid interconnection into the Southwest Power Pool at PRPA's Rawhide Energy Station near Fort Collins. No capacity or timeline was given; Xcimer targets commercial fusion electricity on the grid by the mid-2030s. Xcimer received USD 9 million as one of eight companies chosen by the DOE in June 2023 and a further USD 30.5 million in October, making it the programme's largest award winner.",
+   "sales_note": "공영 전력청이 핵융합 입지·계통연계까지 묶어 검토에 들어간 것은 미국에서 발전사업자 측 수요가 실증 단계를 앞서가고 있다는 신호다. 당장 역무는 없으나 기존 화력 부지 전환 수요라는 점에서 SMR 제안과 경합할 부지군이다.",
+   "sales_note_en": "A public power authority taking fusion as far as siting and interconnection signals that utility-side demand in the US is running ahead of demonstration. No work scope yet, but as conversion demand at an existing thermal site it marks out ground that will compete with SMR proposals.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-13",
+   "title": "DOE-NRR seeks expressions of interest for Hanford Site strontium",
+   "title_ko": "미 에너지부 원자력복원·재활성화실(DOE-NRR), 핸퍼드 보관 스트론튬-90 캡슐 601개 활용 의향서 접수 — 회신 1월 11일, 2028년 9월 30일까지 '현상태' 인수 조건",
+   "title_en": "DOE-NRR seeks expressions of interest for Hanford Site strontium",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-18/article-8676/doenrr-seeks-expressions-of-interest-for-hanford-site-strontium/",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "US"
+   ],
+   "importance": 1,
+   "summary_ko": "미 에너지부 원자력복원·재활성화실(DOE-NRR)이 워싱턴주 리치랜드 핸퍼드 부지 폐기물밀봉저장시설(WESF)에 보관 중인 스트론튬-90 캡슐 601개를 유익하게 활용할 수 있는 주체의 의향서를 받는다. 제안요청(RFP)이 아닌 정보수집 단계로 재원 배정이나 공식 결정은 없다고 명시했다. 회신기한은 1월 11일이며, 선정된 측은 추가 특성평가 없이 '현상태(as-is)'로 2028년 9월 30일까지 인수해야 하고 반출은 2027년 여름 시작 예정이다. Sr-90은 오지 기상관측소 전원, 원자력 전지, 발광표지, 산업용 게이지와 골종양 치료에 쓰인다.",
+   "summary_en": "The DOE Office of Nuclear Restoration and Revitalization is seeking expressions of interest from parties that could put to beneficial use the 601 strontium-90 capsules stored at the Waste Encapsulation and Storage Facility at the Hanford Site in Richland, Washington. The DOE states this is information gathering rather than a request for proposals, with no funding or formal decisions made. Responses are due 11 January; selected parties must take possession in as-is condition with no further characterisation by 30 September 2028, and offloading is expected to begin in summer 2027. Sr-90 is used in power sources for remote weather stations, nuclear batteries, illuminated signs and industrial gauges, and in treating bone tumours.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-14",
+   "title": "Remplacement des portiques de detection radiologique",
+   "title_ko": "프랑스 원자력청(CEA), 방사선 검출 게이트(포티크) 교체 용역 공고 — 배치도·동선·전기접속 설계와 설치·시운전 일괄, 접수 2027년 1월 25일",
+   "title_en": "CEA tenders replacement of radiological detection portals",
+   "language": "fr",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/883420-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "FR"
+   ],
+   "importance": 1,
+   "summary_ko": "프랑스 원자력청(CEA)이 방사선 검출 게이트 교체 용역을 공고했다. 범위는 배치도·동선·전기접속 도면과 전력수급 산정, 경보 전송 설계를 포함한 검토와 신규 게이트 설치·시운전 일괄이다. 접수마감은 2027년 1월 25일 17시 30분이다.",
+   "summary_en": "France's CEA has tendered the replacement of radiological detection portals. The scope bundles study work - layout and routing drawings, electrical connection drawings, power balance and alarm transmission - with installation and commissioning of the new portals. Requests are due by 17:30 on 25 January 2027.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-15",
+   "title": "Supply of PPE, Workwear and Specialist PPE (2027-2031)",
+   "title_ko": "영국 셀라필드, NDA 그룹 5개 기관 공동 개인보호장비(PPE)·작업복 공급 기본협약 3,800만 파운드 사전공고 — 2027~2031년, 셀라필드가 주관 발주기관",
+   "title_en": "Sellafield leads a GBP 38 million NDA-group PPE framework for 2027-2031",
+   "language": "en",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120474-2026",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "영국 셀라필드가 NDA 그룹 기관들을 대표하는 주관 발주기관으로 개인보호장비(PPE)·작업복·특수 PPE 공급 기본협약 사전공고를 냈다. 추정금액 3,800만 파운드, 기간은 2027~2031년이며 원자력복원서비스(NRS)·둔레이·원자력수송솔루션(NTS)·국립원자력연구소(NNL)·방폐물청(NWS)이 함께 쓴다. 같은 과업이 120354-2026으로도 공표됐다.",
+   "summary_en": "Sellafield Ltd has issued a planning notice, acting as lead contracting authority on behalf of NDA Group organisations, for a framework to supply personal protective equipment, workwear and specialist PPE. It is valued at GBP 38 million for 2027-2031 and will be used by Nuclear Restoration Services, Dounreay, Nuclear Transport Solutions, National Nuclear Laboratory and Nuclear Waste Services. The same requirement was also published as 120354-2026.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": [
+    "https://www.find-tender.service.gov.uk/Notice/120354-2026"
+   ]
+  },
+  {
+   "id": "2026-12-19-16",
+   "title": "8778 - Zajisteni autonomniho zdroje pary pro EDU",
+   "title_ko": "체코 ČEZ, 두코바니 원전(EDU) 자립형 증기공급원 확보(사업 8778) 계약변경 공표 — 보일러 2기 및 부대설비 턴키, 총액 8,500만 254코루나",
+   "title_en": "CEZ discloses a contract modification for an autonomous steam source at Dukovany",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/880915-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "체코 ČEZ가 두코바니 원전(EDU)에 자립형 증기공급원을 확보하는 사업 8778의 계약변경을 공표했다. 역무는 보일러 2기와 부대설비의 문서작업·공급·시공을 턴키로 수행하고 영향을 받는 설비·구조물·계통의 필요 개조를 모두 포함하며, 공사는 호기 운전상태와 무관하게 진행된다. 공표 총액은 8,500만 254코루나다.",
+   "summary_en": "Czech utility CEZ has published a contract modification for project 8778, securing an autonomous steam source for the Dukovany plant. The work covers documentation, supply and turnkey execution of two boilers and associated equipment, together with all necessary modifications to affected equipment, structures and systems, and proceeds independently of unit operating status. The disclosed total is CZK 85,002,543.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-17",
+   "title": "Poskytovani servisnich sluzeb a adaptivni udrzby pro vyvinute SW aplikace",
+   "title_ko": "체코 두코바니II(EDU II), 자체개발 SW 애플리케이션(Korespondence·KPM) 서비스·적응형 유지보수 낙찰 — 아리코마시스템즈, 146만 7,000코루나",
+   "title_en": "Dukovany II awards software service and adaptive maintenance contract",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/880438-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "두코바니 5·6호기 발주처인 엘렉트라르나 두코바니 II(EDU II)가 자체개발 소프트웨어 애플리케이션 'Korespondence'와 'KPM'의 서비스·적응형 유지보수 용역을 아리코마시스템즈(Aricoma Systems a.s.)에 146만 7,000코루나로 낙찰했다. 내부 커뮤니케이션 지원 애플리케이션의 정상 운영 보장이 목적이다.",
+   "summary_en": "Elektrarna Dukovany II, the owner for Dukovany units 5 and 6, has awarded service and adaptive maintenance of its in-house software applications 'Korespondence' and 'KPM' to Aricoma Systems a.s. for CZK 1,467,000. The purpose is to keep the applications supporting internal communications running properly.",
+   "sales_note": "역무 자체는 범위 밖이나 EDU II 명의 발주가 이어지고 있다는 사실 자체가 시공 착수 준비의 선행 지표다. 12월 들어 EDU II 명의 공고가 부지 경비용역에 이어 두 번째다.",
+   "sales_note_en": "The work itself is out of scope, but a continuing flow of notices issued under the EDU II name is itself a leading indicator of construction mobilisation - this is the second EDU II notice in December after the site security services package.",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-18",
+   "title": "Neubau eines Burogebaudes B900 / Los 22 - Luftung",
+   "title_ko": "독일 KTE 카를스루에, 신축 사무동 B900 로트22 공조설비 공사 공고 — 접수 2027년 1월 12일 (로트05 창호·로트20 위생소화 낙찰에 이은 후속 로트)",
+   "title_en": "KTE Karlsruhe tenders the ventilation lot for new office building B900",
+   "language": "de",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/884092-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "DE"
+   ],
+   "importance": 1,
+   "summary_ko": "독일 해체사업자 KTE 카를스루에(Kerntechnische Entsorgung Karlsruhe)가 신축 사무동 B900의 로트22 공조설비 공급·시공을 공고했다. 접수마감은 2027년 1월 12일 10시다. 같은 건물의 로트05(창호·차양, 123만 5,517유로)와 로트20(위생·소화설비, 45만 9,400.59유로)은 각각 12월 중 낙찰됐다.",
+   "summary_en": "German decommissioning operator Kerntechnische Entsorgung Karlsruhe has tendered the supply and installation of the ventilation system for lot 22 of its new office building B900, with requests due by 10:00 on 12 January 2027. Lot 05 (windows and shading, EUR 1,235,517) and lot 20 (sanitary and fire-fighting, EUR 459,400.59) for the same building were both awarded during December.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-19",
+   "title": "Shaft Head Removal - Facility Hire & Construction of Mock Up Trials Rig",
+   "title_ko": "영국 원자력복원서비스(NRS), 둔레이 수직구 상부 철거용 시험설비(mock-up) 제작 및 현지 시설 임차 수의 낙찰 — 가우스 립스터(Gow's Lybster), 금액 미공표",
+   "title_en": "NRS awards facility hire and mock-up trials rig construction for Dounreay shaft head removal",
+   "language": "en",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120086-2026",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "영국 원자력복원서비스(NRS)가 둔레이 수직구 상부 철거(Shaft Head Removal) 시험을 위한 현지 시설 임차와 시험설비(trials rig) 제작을 가우스 립스터(Gow's Lybster Limited)에 수의로 낙찰했다. 금액은 공표되지 않았다.",
+   "summary_en": "Nuclear Restoration Services has made a direct award to Gow's Lybster Limited for the hire of a local facility and construction of a trials rig for the Dounreay Shaft Head Removal trials. The value was not published.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-20",
+   "title": "Strategic Technology Services Partner",
+   "title_ko": "영국 국립원자력연구소(NNL), 전략 기술서비스 파트너(STSP) 1,000만 파운드 개방입찰 — IT 서비스데스크·인프라·클라우드·네트워크 운영, 접수 2027년 1월 25일",
+   "title_en": "UK National Nuclear Laboratory tenders a GBP 10 million strategic technology services partner",
+   "language": "en",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120539-2026",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "영국 국립원자력연구소(UKNNL)가 선정 기술서비스의 제공·관리·지속개선을 맡을 전략 기술서비스 파트너(STSP)를 추정금액 1,000만 파운드로 공고했다. 범위는 IT 서비스데스크·최종사용자 지원, 인프라, 클라우드, 네트워크 및 관련 운영 용역이다. 접수마감은 2027년 1월 25일 10시이며 같은 공고가 120601-2026으로 갱신 공표됐다.",
+   "summary_en": "The UK National Nuclear Laboratory has tendered a Strategic Technology Services Partner to deliver, manage and continuously improve selected technology services, with an estimated value of GBP 10 million. The scope covers IT service desk and end-user support, infrastructure, cloud, network and associated operational services. Requests are due by 10:00 on 25 January 2027; the notice was reissued as an update under 120601-2026.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": [
+    "https://www.find-tender.service.gov.uk/Notice/120601-2026"
+   ]
+  },
+  {
+   "id": "2026-12-19-21",
+   "title": "Spulungsservice und Entsorgung fur die Forschungsbohrung GeoMetEr LWB 01 - Langenweissbach",
+   "title_ko": "독일 연방최종처분공사(BGE), 랑겐바이스바흐 GeoMetEr LWB-01 연구시추공 이수(泥水)서비스·폐기물 처분 용역 공고 — 접수 2027년 1월 18일",
+   "title_en": "BGE tenders drilling fluid service and disposal for the GeoMetEr LWB-01 research borehole",
+   "language": "de",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/883272-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "DE"
+   ],
+   "importance": 1,
+   "summary_ko": "독일 연방최종처분공사(BGE)가 랑겐바이스바흐 소재 연구시추공 GeoMetEr LWB-01의 이수 서비스와 발생 폐기물 처분 용역을 공고했다. 접수마감은 2027년 1월 18일 10시다. 고준위 처분장 부지선정 절차의 지질조사 계열 발주다.",
+   "summary_en": "Germany's Bundesgesellschaft fuer Endlagerung has tendered drilling fluid service and waste disposal for the GeoMetEr LWB-01 research borehole at Langenweissbach, with requests due by 10:00 on 18 January 2027. It falls in the geological investigation line of the high-level repository siting process.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-19-22",
+   "title": "원안위원장, 주요 원자력 사업자 대상 수출통제 간담회 개최",
+   "title_ko": "원안위, 주요 원자력 사업자 수출통제 간담회 — 한수원은 체코 두코바니 이전기술의 전략기술 확인·분기보고 이행사례, 한전은 베트남 원전사업 수주활동 현황 보고",
+   "title_en": "NSSC chair holds nuclear export control meeting with major operators; KHNP reports Dukovany compliance, KEPCO reports Vietnam bid status",
+   "language": "ko",
+   "source": "정책브리핑(원자력안전위원회)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794422",
+   "published": "2026-12-18",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR",
+    "CZ",
+    "VN"
+   ],
+   "importance": 3,
+   "summary_ko": "원자력안전위원회(위원장 최원호)가 12월 18일 서울 중구에서 한국전력공사·한국수력원자력 등 국내 주요 원자력 사업자와 수출통제 간담회를 열었다. 2023년 이후 네 번째로, 한-IAEA 전면안전조치협정과 국제 수출통제 체제에 따른 사업자 준수사항을 안내하고 국제 동향을 공유했다. 한수원은 체코 두코바니 원전 수출과 관련해 체코로 이전되는 기술의 전략기술 확인과 분기 보고 등 수출통제 이행사례를 발표했고, 한전은 베트남 원전사업 수주활동 현황을 보고했다. 원안위는 SMR 등 차세대 원자로 수출통제 정책 동향을 공유하고 체코 등 주요 수출 대상국 규제기관과 기술교류를 하고 있다고 설명했다.",
+   "summary_en": "The Nuclear Safety and Security Commission, chaired by Choi Won-ho, held a nuclear export control meeting with major domestic operators including KEPCO and KHNP in central Seoul on 18 December. The fourth such meeting since 2023, it briefed operators on compliance duties under the ROK-IAEA comprehensive safeguards agreement and international export control regimes and shared international trends. KHNP presented its export control practice for the Czech Dukovany export, including strategic-technology determination and quarterly reporting for technology transferred to Czechia, while KEPCO reported the status of its bid activity on Vietnam's nuclear project. The NSSC shared export control policy trends for next-generation reactors such as SMRs and said it is conducting technical exchange with regulators in key destination countries including Czechia.",
+   "sales_note": "한전이 규제기관 공개 석상에서 베트남 원전사업 '수주활동 현황'을 보고한 것은 닌투언 2호기 협상이 공식 보고 단계에 있다는 뜻으로, 동남아 수주 파이프라인이 살아 있음을 확인해 준다. 원안위가 수출 대상국 규제기관과의 기술교류를 '후속 원전 수출 기반'으로 명시한 점은 인허가 협력을 제안서 차별화 요소로 쓸 근거가 된다.",
+   "sales_note_en": "KEPCO reporting the status of its Vietnam bid activity in a public regulator forum means the Ninh Thuan 2 talks have reached formal reporting stage, confirming the Southeast Asian pipeline is live. The NSSC framing technical exchange with destination-country regulators as groundwork for follow-on exports gives grounds to use licensing cooperation as a proposal differentiator.",
+   "related": [
+    "https://www.energydaily.co.kr/news/articleView.html?idxno=206322",
+    "https://www.todayenergy.kr/news/articleView.html?idxno=307235"
+   ]
+  },
+  {
+   "id": "2026-12-19-23",
+   "title": "김정관, 美 러트닉과 대미투자 이행 점검…\"기존 관세합의 존중해야\"",
+   "title_ko": "[지난 회차 누락 보완] 김정관 산업통상부 장관–러트닉 미 상무장관, 12월 16일 워싱턴 회담 — 2,000억 달러 대미 전략투자 이행 점검, '미국 내 대형원전 8기 건설을 골자로 하는 한미 원전 프레임워크' 명시",
+   "title_en": "Korean industry minister reviews US investment implementation with Lutnick; nuclear framework centred on eight large US reactors",
+   "language": "ko",
+   "source": "아시아투데이",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007113",
+   "published": "2026-12-17",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "importance": 3,
+   "summary_ko": "김정관 산업통상부 장관이 12월 15~16일 워싱턴을 방문해 16일(현지시간) 하워드 러트닉 미 상무장관과 2,000억 달러 규모 대미 전략투자 이행 상황을 점검하고 기존 관세합의 수준이 존중돼야 한다고 요구했다. 보도는 양국이 '미국 내 대형원전 8기 건설을 골자로 하는 한미 원전 프레임워크'에 합의했다고 적시했으나 노형은 '대형'으로만 기재했고 합의 시점은 밝히지 않았다. 김 장관은 앤디 김·빌 해거티 상원의원도 만나 원전·조선 분야 통상협력을 논의했다. 미국 측이 추가 납입을 요구한 76억 달러는 텍사스 엔시날 가스복합화력 건으로 원전과는 무관하다.",
+   "summary_en": "Trade, Industry and Energy Minister Kim Jung-kwan visited Washington on 15-16 December and met US Commerce Secretary Howard Lutnick on the 16th local time to review implementation of the USD 200 billion strategic investment package, pressing that the existing tariff agreement be respected. The report states the two countries agreed a Korea-US nuclear framework centred on building eight large reactors in the United States, though it names only 'large' reactors and gives no date for the agreement. Kim also met Senators Andy Kim and Bill Hagerty to discuss trade cooperation in nuclear power and shipbuilding. The USD 7.6 billion additional payment requested by the US side relates to the Ensinal gas-fired combined-cycle plant in Texas, not to nuclear.",
+   "sales_note": "원전 8기가 통상·투자 패키지의 이행 점검 의제로 올라와 있다는 것은 노형·지분·수익배분 조건이 상무부 채널에서 결정된다는 뜻이다. 전문지가 아닌 경제지에만 실려 놓치기 쉬운 유형으로, 설계·기자재 참여 범위는 원전 채널이 아니라 관세협상 타결 시점에 좌우될 수 있다.",
+   "sales_note_en": "That eight reactors sit on the implementation-review agenda of a trade and investment package means reactor model, equity and profit-sharing terms are being settled through the Commerce Department channel. This is the kind of item carried only by economic dailies rather than the nuclear trade press, and the scope for design and equipment participation may be decided by the timing of a tariff settlement rather than through nuclear channels.",
+   "related": [
+    "https://www.polinews.co.kr/news/articleView.html?idxno=744072"
+   ]
+  },
+  {
+   "id": "2026-12-19-24",
+   "title": "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최",
+   "title_ko": "외교부, 제15차 한-IAEA 고위급 정책협의회 — 12월 18일 빈 IAEA 본부, 최원석 국제기구·원자력국장과 아파로 안전조치 사무차장, 핵추진잠수함 신고의무 이행 점검·2027년 기술협의 지속 합의",
+   "title_en": "15th ROK-IAEA high-level policy consultation held in Vienna",
+   "language": "ko",
+   "source": "정책브리핑(외교부)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794558",
+   "published": "2026-12-18",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR",
+    "INT"
+   ],
+   "importance": 2,
+   "summary_ko": "외교부 최원석 국제기구·원자력국장이 12월 18일 오스트리아 빈 IAEA 본부에서 마시모 아파로 IAEA 안전조치 사무차장과 제15차 한-IAEA 고위급 정책협의회를 열었다. 양측은 IAEA 안전조치 활동 현황과 한국 내 이행 상황, 북핵 검증 준비태세를 논의하고, 한국의 핵추진잠수함 개발·운용 관련 신고의무 이행과 기술협의 경과를 점검했으며 2027년에도 기술협의를 이어가기로 했다. IAEA는 11월 19일 공개한 한국 핵잠 관련 첫 사무총장 보고서에서 한국이 전면안전조치협정과 추가의정서상 신고 의무를 이행했다고 평가한 바 있다.",
+   "summary_en": "Choi Won-seok, Director-General for International Organizations and Nuclear Affairs at Korea's foreign ministry, held the 15th ROK-IAEA high-level policy consultation with IAEA Deputy Director General for Safeguards Massimo Aparo at IAEA headquarters in Vienna on 18 December. The two sides discussed the state of IAEA safeguards activities and their implementation in Korea and readiness for verification in North Korea, reviewed Korea's compliance with declaration obligations for nuclear-powered submarine development and operation and the progress of technical consultations, and agreed to continue those consultations in 2027. In its first director-general report on Korea's submarine programme, released on 19 November, the IAEA assessed that Korea had met its declaration duties under the comprehensive safeguards agreement and additional protocol.",
+   "sales_note": "IAEA가 한국의 신고의무 이행을 공식 확인하고 기술협의가 2027년까지 이어진다는 것은 비확산 신뢰도를 수출 협상의 방어 논리로 쓸 수 있다는 뜻이다. 사우디·중동처럼 123협정·안전조치가 전제조건으로 걸리는 시장에서 특히 유효하다.",
+   "sales_note_en": "With the IAEA formally confirming Korea's compliance with declaration obligations and technical consultations continuing into 2027, non-proliferation credibility becomes usable as a defensive argument in export negotiations - particularly in markets such as Saudi Arabia and the wider Middle East where 123 agreements and safeguards are preconditions.",
+   "related": [
+    "https://www.spnews.co.kr/news/articleView.html?idxno=113668"
+   ]
+  }
+ ]
+}

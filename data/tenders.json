@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
  "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
  "tenders": [
@@ -65,7 +65,7 @@
    "portal": "UK Find a Tender",
    "notice_no": "ocds-h6vhtk-07c0c5 / T/066MN/26",
    "published": "",
-   "deadline": "2026-12-21T12:00:00+00:00",
+   "deadline": "2026-12-21",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07c0c5"
   },
   {
@@ -78,7 +78,7 @@
    "portal": "TED",
    "notice_no": "797880-2026",
    "published": "",
-   "deadline": "2026-12-21T16:00:00+01:00",
+   "deadline": "2026-12-21",
    "url": "https://ted.europa.eu/en/notice/797880-2026/pdf"
   },
   {
@@ -104,7 +104,7 @@
    "portal": "UK Find a Tender",
    "notice_no": "112249-2026",
    "published": "2026-11-26",
-   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline": "2027-01-22",
    "url": "https://www.find-tender.service.gov.uk/Notice/112249-2026"
   },
   {
@@ -117,7 +117,7 @@
    "portal": "TED",
    "notice_no": "810431-2026",
    "published": "",
-   "deadline": "2026-12-22T10:00:00+01:00",
+   "deadline": "2026-12-22",
    "url": "https://ted.europa.eu/en/notice/810431-2026/pdf"
   },
   {
@@ -130,7 +130,7 @@
    "portal": "TED",
    "notice_no": "821434-2026",
    "published": "",
-   "deadline": "2026-12-28T11:00:00+01:00",
+   "deadline": "2026-12-28",
    "url": "https://ted.europa.eu/en/notice/821434-2026/pdf"
   },
   {
@@ -143,7 +143,7 @@
    "portal": "TED",
    "notice_no": "812896-2026",
    "published": "",
-   "deadline": "2026-12-30T12:00:00+01:00",
+   "deadline": "2026-12-30",
    "url": "https://ted.europa.eu/en/notice/812896-2026/pdf"
   },
   {
@@ -175,14 +175,14 @@
   {
    "country": "SK",
    "buyer": "Slovenské elektrárne, a.s.",
-   "title": "슬로바키아 Slovenské elektrárne — 안전계통 SORR·SIS·CPL 현대화 [경쟁적 대화· 795744-2026 재공고, 마감 12-23→2027-01-05 재연장, 추정 2억 7,690만 EUR]",
+   "title": "슬로바키아 Slovenské elektrárne — 안전계통 SORR·SIS·CPL 현대화 [경쟁적 대화 · 795744-2026 재공고, 마감 12-23→2027-01-05 재연장, 추정 2억 7,690만 EUR]",
    "title_en": "Slovenske elektrarne (Slovakia) — modernisation of the SORR, SIS and CPL safety systems [competitive dialogue; republication of 795744-2026, deadline extended from 23 December to 5 January 2027; estimated EUR 276.9 million]",
    "scope": "안전계통 SORR·SIS·CPL 현대화. 안전기능 수행·심층방호·독립성·다중성·기기검증·진단 성능 향상, 호기 운전 개입 및 계획예방정비 영향 최소화, 현대화 계통과 기존 계통 간 인터페이스의 명확한 정의. 경쟁적 대화 절차, 추정금액 276,900,000 EUR.",
    "scope_en": "Modernisation of the SORR, SIS and CPL safety systems: improving safety function delivery, defence in depth, independence, redundancy, equipment qualification and diagnostics, while minimising intervention in unit operation and the effect on planned outages and clearly defining the interfaces between the modernised and the existing systems. Competitive dialogue, estimated value EUR 276,900,000.",
    "portal": "ted",
    "notice_no": "830639-2026",
    "published": "2026-11-30",
-   "deadline": "2027-01-05T10:00:00+01:00",
+   "deadline": "2027-01-05",
    "url": "https://ted.europa.eu/en/notice/830639-2026/pdf"
   },
   {
@@ -195,7 +195,7 @@
    "portal": "ted",
    "notice_no": "848107-2026",
    "published": "",
-   "deadline": "2027-01-06T11:00:00+01:00",
+   "deadline": "2027-01-06",
    "url": "https://ted.europa.eu/en/notice/848107-2026/pdf"
   },
   {
@@ -208,7 +208,7 @@
    "portal": "ted",
    "notice_no": "849966-2026",
    "published": "",
-   "deadline": "2027-01-06T11:00:00+01:00",
+   "deadline": "2027-01-06",
    "url": "https://ted.europa.eu/en/notice/849966-2026/pdf"
   },
   {
@@ -247,7 +247,7 @@
    "portal": "TED",
    "notice_no": "816587-2026",
    "published": "",
-   "deadline": "2027-01-08T12:00:00+01:00",
+   "deadline": "2027-01-08",
    "url": "https://ted.europa.eu/en/notice/816587-2026/pdf"
   },
   {
@@ -260,7 +260,7 @@
    "portal": "ted",
    "notice_no": "849008-2026",
    "published": "",
-   "deadline": "2027-01-08T15:30:00+01:00",
+   "deadline": "2027-01-08",
    "url": "https://ted.europa.eu/en/notice/849008-2026/pdf"
   },
   {
@@ -286,7 +286,7 @@
    "portal": "ted",
    "notice_no": "837964-2026",
    "published": "2026-12-02",
-   "deadline": "2027-01-11T12:00:00+01:00",
+   "deadline": "2027-01-11",
    "url": "https://ted.europa.eu/en/notice/837964-2026/pdf"
   },
   {
@@ -299,7 +299,7 @@
    "portal": "TED",
    "notice_no": "824316-2026",
    "published": "",
-   "deadline": "2027-01-13T09:00:00+01:00",
+   "deadline": "2027-01-13",
    "url": "https://ted.europa.eu/en/notice/824316-2026/pdf"
   },
   {
@@ -312,7 +312,7 @@
    "portal": "ted",
    "notice_no": "847757-2026",
    "published": "",
-   "deadline": "2027-01-13T12:00:00+01:00",
+   "deadline": "2027-01-13",
    "url": "https://ted.europa.eu/en/notice/847757-2026/pdf"
   },
   {
@@ -331,14 +331,14 @@
   {
    "country": "",
    "buyer": "",
-   "title": "체코 ČEZ — 수행 정비작업 품질검사 48개월 기본계약 (감시·관리·평가+교육+노하우 이전) [추정금액 미기재(1 CZK 플레이스홀더)· 대상 호기 미확인]",
+   "title": "체코 ČEZ — 수행 정비작업 품질검사 48개월 기본계약 (감시·관리·평가+교육+노하우 이전) [추정금액 미기재(1 CZK 플레이스홀더) · 대상 호기 미확인]",
    "title_en": "Quality control of maintenance work performed (48 months)",
    "scope": "수행 중인 정비작업의 품질검사 이행. 감시·관리·평가 활동과 교육 활동, 노하우 이전 포함. 계약기간 48개월, 사전공고 있는 협상절차, CPV 71000000. 추정금액은 공고에 유효한 값으로 기재되지 않았고 대상 호기·부지도 특정되지 않았다.",
    "scope_en": "Delivery of quality control over maintenance work being carried out, including monitoring, management and evaluation activity plus training and transfer of know-how. 48 months, negotiated procedure with a call for competition, CPV 71000000. No usable estimated value is stated and the notice does not identify the units or site.",
    "portal": "ted",
    "notice_no": "849882-2026",
    "published": "",
-   "deadline": "2027-01-14T10:00:00+01:00",
+   "deadline": "2027-01-14",
    "url": "https://ted.europa.eu/en/notice/849882-2026/pdf"
   },
   {
@@ -351,7 +351,7 @@
    "portal": "ted",
    "notice_no": "834730-2026",
    "published": "2026-12-01",
-   "deadline": "2027-01-14T14:00:00+01:00",
+   "deadline": "2027-01-14",
    "url": "https://ted.europa.eu/en/notice/834730-2026/pdf"
   },
   {
@@ -364,7 +364,7 @@
    "portal": "ted",
    "notice_no": "842779-2026",
    "published": "2026-12-03",
-   "deadline": "2027-01-15T09:00:00+01:00",
+   "deadline": "2027-01-15",
    "url": "https://ted.europa.eu/en/notice/842779-2026/pdf"
   },
   {
@@ -377,7 +377,7 @@
    "portal": "ted",
    "notice_no": "835144-2026",
    "published": "2026-12-01",
-   "deadline": "2027-01-15T10:00:00+01:00",
+   "deadline": "2027-01-15",
    "url": "https://ted.europa.eu/en/notice/835144-2026/pdf"
   },
   {
@@ -403,7 +403,7 @@
    "portal": "ted",
    "notice_no": "849203-2026",
    "published": "",
-   "deadline": "2027-01-20T09:00:00+01:00",
+   "deadline": "2027-01-20",
    "url": "https://ted.europa.eu/en/notice/849203-2026/pdf"
   },
   {
@@ -416,7 +416,7 @@
    "portal": "ted",
    "notice_no": "839111-2026",
    "published": "2026-12-02",
-   "deadline": "2027-01-22T12:00:00+01:00",
+   "deadline": "2027-01-22",
    "url": "https://ted.europa.eu/en/notice/839111-2026/pdf"
   },
   {
@@ -429,7 +429,7 @@
    "portal": "ted",
    "notice_no": "842840-2026",
    "published": "2026-12-03",
-   "deadline": "2027-01-22T12:00:00+01:00",
+   "deadline": "2027-01-22",
    "url": "https://ted.europa.eu/en/notice/842840-2026/pdf"
   },
   {
@@ -455,7 +455,7 @@
    "portal": "ted",
    "notice_no": "835771-2026",
    "published": "2026-12-02",
-   "deadline": "2027-01-29T11:00:00+01:00",
+   "deadline": "2027-01-29",
    "url": "https://ted.europa.eu/en/notice/835771-2026/pdf"
   },
   {
@@ -468,7 +468,7 @@
    "portal": "ukfts",
    "notice_no": "115777-2026",
    "published": "",
-   "deadline": "2027-02-01T16:00:00Z",
+   "deadline": "2027-02-01",
    "url": "https://www.find-tender.service.gov.uk/Notice/115777-2026"
   },
   {
@@ -890,7 +890,7 @@
   {
    "country": "",
    "buyer": "",
-   "title": "영국 원자력무기연구소(AWE) — 방폐물 드럼 비침습 특성평가 설비(WCR) 교체 사전공고 [3,000만 파운드, works, Gold Tier· 일정 미공표]",
+   "title": "영국 원자력무기연구소(AWE) — 방폐물 드럼 비침습 특성평가 설비(WCR) 교체 사전공고 [3,000만 파운드, works, Gold Tier · 일정 미공표]",
    "title_en": "",
    "scope": "",
    "scope_en": "",
@@ -1040,7 +1040,7 @@
    "portal": "uk_fts",
    "notice_no": "117560-2026",
    "published": "2026-12-11",
-   "deadline": "",
+   "deadline": null,
    "url": "https://www.find-tender.service.gov.uk/Notice/117560-2026"
   },
   {
@@ -1118,7 +1118,7 @@
    "portal": "uk_fts",
    "notice_no": "118353-2026",
    "published": "",
-   "deadline": "2027-01-25T12:00:00Z",
+   "deadline": "2027-01-25",
    "url": "https://www.find-tender.service.gov.uk/Notice/118353-2026"
   },
   {
@@ -1131,7 +1131,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07c950",
    "published": "",
-   "deadline": "2027-02-23T12:00:00Z",
+   "deadline": "2027-02-23",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07c950"
   },
   {
@@ -1144,7 +1144,7 @@
    "portal": "ted",
    "notice_no": "865771-2026",
    "published": "",
-   "deadline": "2027-01-26T12:30:00+01:00",
+   "deadline": "2027-01-26",
    "url": "https://ted.europa.eu/en/notice/865771-2026/pdf"
   },
   {
@@ -1157,7 +1157,7 @@
    "portal": "ted",
    "notice_no": "866821-2026",
    "published": "",
-   "deadline": "2027-01-29T17:30:00+01:00",
+   "deadline": "2027-01-29",
    "url": "https://ted.europa.eu/en/notice/866821-2026/pdf"
   },
   {
@@ -1189,7 +1189,7 @@
   {
    "country": "",
    "buyer": "",
-   "title": "폴란드 PEJ — 루비아토보-코팔리노 해양 수문 모니터링 1,446만 3,570즈워티 낙찰 [PM Ecology, '26-11-03 체결· 859360-2026 내륙수 건과 별개 패키지]",
+   "title": "폴란드 PEJ — 루비아토보-코팔리노 해양 수문 모니터링 1,446만 3,570즈워티 낙찰 [PM Ecology, '26-11-03 체결 · 859360-2026 내륙수 건과 별개 패키지]",
    "title_en": "Poland PEJ - marine hydrological monitoring at Lubiatowo-Kopalino awarded to PM Ecology for PLN 14,463,570, concluded 3 November 2026",
    "scope": "포모제주 호체보군에 들어설 최대 3,750MWe 규모 원전 부지(루비아토보-코팔리노)의 해양 수문 모니터링.",
    "scope_en": "Marine hydrological monitoring for the Lubiatowo-Kopalino site in Choczewo, Pomerania, where a nuclear power plant of up to 3,750 MWe is to be built.",
@@ -1313,7 +1313,7 @@
    "portal": "ted",
    "notice_no": "869963-2026",
    "published": "",
-   "deadline": "2027-01-05T12:00:00-06:00",
+   "deadline": "2027-01-05",
    "url": "https://ted.europa.eu/en/notice/869963-2026/pdf"
   },
   {
@@ -1326,7 +1326,7 @@
    "portal": "ted",
    "notice_no": "870293-2026",
    "published": "",
-   "deadline": "2026-12-29T11:00:00+01:00",
+   "deadline": "2026-12-29",
    "url": "https://ted.europa.eu/en/notice/870293-2026/pdf"
   },
   {
@@ -1339,7 +1339,7 @@
    "portal": "ted",
    "notice_no": "869318-2026",
    "published": "",
-   "deadline": "2026-12-29T12:00:00+01:00",
+   "deadline": "2026-12-29",
    "url": "https://ted.europa.eu/en/notice/869318-2026/pdf"
   },
   {
@@ -1352,7 +1352,7 @@
    "portal": "ted",
    "notice_no": "869344-2026",
    "published": "",
-   "deadline": "2027-02-05T12:00:00+01:00",
+   "deadline": "2027-02-05",
    "url": "https://ted.europa.eu/en/notice/869344-2026/pdf"
   },
   {
@@ -1365,7 +1365,7 @@
    "portal": "uk_fts",
    "notice_no": "117997-2026",
    "published": "",
-   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline": "2027-01-22",
    "url": "https://www.find-tender.service.gov.uk/Notice/117997-2026"
   },
   {
@@ -1469,7 +1469,7 @@
    "portal": "ted",
    "notice_no": "871687-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://ted.europa.eu/en/notice/871687-2026/pdf"
   },
   {
@@ -1482,7 +1482,7 @@
    "portal": "ted",
    "notice_no": "871519-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://ted.europa.eu/en/notice/871519-2026/pdf"
   },
   {
@@ -1495,7 +1495,7 @@
    "portal": "ted",
    "notice_no": "871435-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://ted.europa.eu/en/notice/871435-2026/pdf"
   },
   {
@@ -1508,7 +1508,7 @@
    "portal": "ted",
    "notice_no": "874327-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://ted.europa.eu/en/notice/874327-2026/pdf"
   },
   {
@@ -1521,7 +1521,7 @@
    "portal": "ted",
    "notice_no": "873381-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://ted.europa.eu/en/notice/873381-2026/pdf"
   },
   {
@@ -1534,7 +1534,7 @@
    "portal": "uk_fts",
    "notice_no": "119446-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://www.find-tender.service.gov.uk/Notice/119446-2026"
   },
   {
@@ -1547,7 +1547,7 @@
    "portal": "uk_fts",
    "notice_no": "119182-2026",
    "published": "2026-12-16",
-   "deadline": "",
+   "deadline": null,
    "url": "https://www.find-tender.service.gov.uk/Notice/119182-2026"
   },
   {
@@ -1573,7 +1573,7 @@
    "portal": "ted",
    "notice_no": "876531-2026",
    "published": "2026-12-17",
-   "deadline": "2027-01-11T08:00:00+01:00",
+   "deadline": "2027-01-11",
    "url": "https://ted.europa.eu/en/notice/876531-2026/pdf"
   },
   {
@@ -1586,7 +1586,7 @@
    "portal": "ted",
    "notice_no": "874943-2026",
    "published": "2026-12-17",
-   "deadline": "2027-01-18T15:00:00+02:00",
+   "deadline": "2027-01-18",
    "url": "https://ted.europa.eu/en/notice/874943-2026/pdf"
   },
   {
@@ -1599,7 +1599,7 @@
    "portal": "ted",
    "notice_no": "879368-2026",
    "published": "2026-12-17",
-   "deadline": "2027-01-20T12:00:00+01:00",
+   "deadline": "2027-01-20",
    "url": "https://ted.europa.eu/en/notice/879368-2026/pdf"
   },
   {
@@ -1716,7 +1716,7 @@
    "portal": "ted",
    "notice_no": "880277-2026",
    "published": "2026-12-18",
-   "deadline": "2027-03-15T16:00:00+01:00",
+   "deadline": "2027-03-15",
    "url": "https://ted.europa.eu/en/notice/880277-2026/pdf"
   },
   {
@@ -1729,7 +1729,7 @@
    "portal": "ted",
    "notice_no": "880284-2026",
    "published": "2026-12-18",
-   "deadline": "2026-12-31T00:00:00+01:00",
+   "deadline": "2026-12-31",
    "url": "https://ted.europa.eu/en/notice/880284-2026/pdf"
   },
   {
@@ -1742,7 +1742,7 @@
    "portal": "ted",
    "notice_no": "883420-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-25T17:30:00+01:00",
+   "deadline": "2027-01-25",
    "url": "https://ted.europa.eu/en/notice/883420-2026/pdf"
   },
   {
@@ -1755,7 +1755,7 @@
    "portal": "ted",
    "notice_no": "884092-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-12T10:00:00+01:00",
+   "deadline": "2027-01-12",
    "url": "https://ted.europa.eu/en/notice/884092-2026/pdf"
   },
   {
@@ -1768,7 +1768,7 @@
    "portal": "ted",
    "notice_no": "883272-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-18T10:00:00+01:00",
+   "deadline": "2027-01-18",
    "url": "https://ted.europa.eu/en/notice/883272-2026/pdf"
   },
   {
@@ -1794,7 +1794,7 @@
    "portal": "uk_fts",
    "notice_no": "120539-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-25T10:00:00+00:00",
+   "deadline": "2027-01-25",
    "url": "https://www.find-tender.service.gov.uk/Notice/120539-2026"
   },
   {
@@ -1835,6 +1835,32 @@
    "published": "2026-12-18",
    "deadline": null,
    "url": "https://ted.europa.eu/en/notice/880438-2026/pdf"
+  },
+  {
+   "country": "ES",
+   "buyer": "Empresa Nacional de Residuos Radiactivos (ENRESA)",
+   "title": "스페인 ENRESA — 산타마리아데가로냐 해체·폐쇄사업 현장 보건소(UBS)·A1형 구급차 운영 [2개 로트, 사회서비스 공고]",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "881132-2026",
+   "published": "2026-12-18",
+   "deadline": "2027-01-26",
+   "url": "https://ted.europa.eu/en/notice/881132-2026/pdf"
+  },
+  {
+   "country": "BE",
+   "buyer": "SCK CEN Stichting van Openbaar Nut",
+   "title": "벨기에 SCK CEN — 가돌리늄-160(GD-160) 공급·납품 [금액 미공표]",
+   "title_en": "",
+   "scope": "",
+   "scope_en": "",
+   "portal": "ted",
+   "notice_no": "884138-2026",
+   "published": "2026-12-18",
+   "deadline": "2027-02-09",
+   "url": "https://ted.europa.eu/en/notice/884138-2026/pdf"
   }
  ]
 }

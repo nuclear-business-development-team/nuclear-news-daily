@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T09:25:00+09:00",
+ "period": {
+  "from": "2026-12-19",
+  "to": "2026-12-20"
+ },
+ "overview_ko": "주말(12월 19일 토요일) 회차로 수집이 축소됐다 — World Nuclear News·NucNet·ANS·TED·영국 FTS 모두 12월 19일자 신규 게재가 0건이어서, 12월 19일 당일 확인된 것은 유럽의회 표결 후속 보도와 미국 데이터센터 건 두 건이고 나머지는 12월 18일자 잔여분과 직전 회차 누락분이다. 가장 큰 변화는 유럽의회가 12월 17일 산업가속화법(IAA) 협상권한을 찬성 318·반대 185·기권 20으로 가결하면서 집행위 원안에 있던 '신규 원전 주요기기 EU역내 조달 의무'(발효 4년 후 2개, 6년 후 3개) 조항을 원전·SMR 전 분야에서 삭제한 것으로, 이사회가 입장을 채택한 뒤 3자 협상에서 복원될 여지는 남아 있다. 미국에서는 아마존이 비스트라의 비버밸리 원전(기존 2기 1,800MW) 부지에 엑스에너지 Xe-100 최대 12기·960MW를 추가하는 방안이 주 규제당국 제출서류로 드러났고(3사 모두 확인 거부), 기존 2기에 대한 20년 전력구매계약 관심도 함께 보도돼 데이터센터 수요가 가동원전과 신형로를 동시에 끌어당기는 흐름이 이어졌다. 캐나다 온타리오주는 달링턴 SMR 기자재·해상공사 10건 1억 8,550만 캐나다달러를 9개사에 발주했고(최대 건은 취수구조물 해상공사 1억 1,000만), 미 마이크로원자로 개발사 안타레스는 기업가치 40억 달러에 시리즈D 4억 6,500만 달러를 조달해 5개월 만에 누적 9억 3,500만 달러를 모았다. 영업 관점: 유럽의회의 원전 역내조달 의무 삭제는 체코·폴란드 후속 패키지에서 우리 기자재·시공 참여의 제도적 장벽을 낮추는 방향이므로 이사회 입장과 3자 협상 문안을 계속 추적해야 하고, 달링턴·비버밸리처럼 '기존 부지 증설+데이터센터 PPA' 구도가 표준이 되는 만큼 해상·취수·토목 등 BOP 선행 패키지가 노형 선정보다 먼저 열리는 점에 대응해야 한다.",
+ "overview_en": "This was a weekend cycle (Saturday 19 December) and collection was correspondingly thin - World Nuclear News, NucNet, ANS, TED and UK Find a Tender all published nothing dated 19 December, so only two items are genuinely of that date and the rest are 18 December residue or catch-up from the previous cycle. The biggest change is the European Parliament's 17 December vote (318 for, 185 against, 20 abstentions) adopting its negotiating mandate on the Industrial Accelerator Act while stripping out the Commission's proposed EU-sourcing obligation for new nuclear plants (two major components four years after entry into force, three after six), removing it for nuclear and SMRs alike; the requirement could still be reinstated in trilogue once the Council adopts its position. In the United States, state regulatory filings revealed a plan for Amazon to back as many as 12 X-energy Xe-100 reactors - up to 960 MW - at Vistra's Beaver Valley site (two existing units, 1,800 MW), alongside reported interest in a 20-year PPA from the existing station, with all three companies declining to comment. Ontario awarded 10 contracts worth C$185.5 million to nine companies for the Darlington SMR, the largest being C$110 million of marine work on the water intake structure, and US microreactor developer Antares raised a $465 million Series D at a $4 billion valuation, taking its total to about $935 million in five months. Sales angle: removing the nuclear local-content obligation lowers a structural barrier to Korean equipment and construction scope in follow-on Czech and Polish packages, so the Council position and trilogue text need close tracking; and as the \"brownfield expansion plus data-centre PPA\" model becomes standard, note that marine, intake and civil balance-of-plant packages are opening ahead of reactor technology selection.",
+ "domestic_overview_ko": "국내는 12월 19~20일 신규 발표가 없었다 — 정책브리핑(원전·SMR·원자력 3개 검색어), 한수원·한전 보도자료 게시판 모두 12월 18일이 마지막이고 그 이후는 비어 있다. 12월 18일자 중 직전 회차에서 빠졌던 두 건으로, 원안위가 원자력안전 분야 차세대 전문인력을 대학과 연계해 양성하는 방안을 내놨고(세부 규모는 첨부 보도자료에만 수록), 국가유산청은 한국전력 등과 대화협의체를 구성해 유산 보존·부지 활용 방안을 논의하기 위해 '연구용 원자로 1호기 원자로실 및 부속건물' 철거를 잠정 유예했다. 한수원·한전의 12월 17~18일 보도자료는 AI 경영시스템 인증·AI 로보틱스 안전훈련·에너지 취약계층 지원 등 기관 홍보성 단신이어서 선별 규칙에 따라 제외했다. 영업 관점: 유럽의회가 원전 역내조달 의무를 삭제한 것은 10월 한·체코 점검회의에서 우리 측이 제기한 우려가 일단 반영된 결과이므로, 이사회 입장 채택 시점에 맞춰 산업통상부·원전수출진흥 채널을 통한 의견 제출 준비가 필요하다.",
+ "domestic_overview_en": "There were no new Korean announcements dated 19-20 December - the government policy briefing portal (searched on all three terms: 원전, SMR, 원자력) and the KHNP and KEPCO press boards all end at 18 December. Two 18 December items missed in the previous cycle are picked up here: the Nuclear Safety and Security Commission set out a scheme to train the next generation of nuclear safety specialists through universities (the detailed scale is only in the attached release file), and the Korea Heritage Service provisionally suspended demolition of the reactor hall and annex of Research Reactor No. 1, forming a standing dialogue body with KEPCO and others to discuss heritage preservation and site use. KHNP's and KEPCO's 17-18 December releases were institutional publicity (AI management system certification, an AI robotics safety drill, winter fuel donations) and were excluded under the selection rules. Sales angle: the European Parliament's removal of the nuclear local-content obligation partly answers the concern Korea raised at the October Korea-Czech project review meeting, so input via the Ministry of Trade, Industry and Energy and the nuclear export promotion channels should be prepared for the moment the Council adopts its position.",
+ "countries_pulse": [
+  {
+   "country": "INT",
+   "name_ko": "국제기구·EU",
+   "name_en": "International / EU",
+   "stance": "expanding",
+   "signal": "유럽의회가 12월 17일 산업가속화법 협상권한을 318 대 185(기권 20)로 가결하며 원전·SMR의 EU역내 주요기기 조달 의무 조항을 삭제 — 이사회 입장 채택 뒤 3자 협상에서 복원 여지는 남음",
+   "signal_en": "On 17 December the European Parliament adopted its Industrial Accelerator Act mandate by 318 to 185 with 20 abstentions, deleting the EU-sourcing obligation for major components of new nuclear plants and SMRs; it could still be reinstated in trilogue after the Council adopts its position",
+   "article_ids": [
+    "2026-12-20-01"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "아마존이 비스트라 비버밸리 부지에 Xe-100 최대 12기(960MW)를 추가하는 방안이 주 규제당국 제출서류로 드러남 — 가동원전 20년 PPA 관심도 함께 보도, 3사 모두 확인 거부",
+   "signal_en": "State regulatory filings revealed a plan for Amazon to back up to 12 Xe-100 units (960 MW) at Vistra's Beaver Valley site, with reported interest in a 20-year PPA from the existing station; all three companies declined to comment",
+   "article_ids": [
+    "2026-12-20-02",
+    "2026-12-20-04"
+   ]
+  },
+  {
+   "country": "CA",
+   "name_ko": "캐나다",
+   "name_en": "Canada",
+   "stance": "expanding",
+   "signal": "온타리오주가 달링턴 SMR 관련 10건 1억 8,550만 캐나다달러를 9개사에 발주 — 취수구조물 해상공사 1억 1,000만이 최대 건, 누적 발주 5억 1,500만 이상",
+   "signal_en": "Ontario awarded 10 Darlington SMR contracts worth C$185.5 million to nine companies, the largest being C$110 million of marine work on the water intake structure, taking cumulative awards past C$515 million",
+   "article_ids": [
+    "2026-12-20-03"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "EDF가 부지 시공성 평가용 지반조사 기본협약을 재공표 — 동일 과업·동일 마감(12월 29일), EPR2 후속 부지 선행조사 진행 중",
+   "signal_en": "EDF republished its framework for geotechnical investigations assessing site constructability - same scope and same 29 December deadline - indicating continued pre-work on follow-on EPR2 sites",
+   "article_ids": [
+    "2026-12-20-08"
+   ]
+  },
+  {
+   "country": "ES",
+   "name_ko": "스페인",
+   "name_en": "Spain",
+   "stance": "steady",
+   "signal": "ENRESA가 산타마리아데가로냐 해체사업 현장 보건소·구급차 운영 용역(198만 유로)까지 발주 — 해체 공정 상주 인력 규모가 커지는 단계",
+   "signal_en": "ENRESA tendered an on-site health unit and ambulance service (EUR 1.98 million) for the Santa Maria de Garona decommissioning plan, a sign the resident workforce on site is scaling up",
+   "article_ids": [
+    "2026-12-20-06"
+   ]
+  },
+  {
+   "country": "BE",
+   "name_ko": "벨기에",
+   "name_en": "Belgium",
+   "stance": "steady",
+   "signal": "SCK CEN이 가돌리늄-160(GD-160) 공급 공고 — 연구로 기반 동위원소 조달 지속",
+   "signal_en": "SCK CEN tendered the supply of gadolinium-160, continuing its research-reactor-based isotope procurement",
+   "article_ids": [
+    "2026-12-20-07"
+   ]
+  },
+  {
+   "country": "DE",
+   "name_ko": "독일",
+   "name_en": "Germany",
+   "stance": "retreating",
+   "signal": "기조 유지 — 원자로 17기 전량 영구정지 상태에서 해체 28기 진행, 고준위 처분부지 선정 목표는 2031년이고 신규 발전은 핵융합 실증 유치뿐",
+   "signal_en": "No change - all 17 power reactors remain permanently shut with 28 in decommissioning, the high-level waste repository siting target is 2031, and the only new generation on the table is fusion demonstration",
+   "article_ids": [
+    "2026-12-20-05"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-20-01",
+   "title": "유럽의회, 원전·SMR '유럽산 의무' 뺐다…K원전 청신호",
+   "title_ko": "유럽의회, 산업가속화법 협상권한 가결(318-185-20) — 원전·SMR 'EU역내 주요기기 조달 의무' 조항 삭제",
+   "title_en": "European Parliament adopts Industrial Accelerator Act mandate 318-185, dropping EU-sourcing obligation for nuclear and SMRs",
+   "language": "ko",
+   "source": "에너지안전신문",
+   "url": "https://www.esnews.kr/news/articleView.html?idxno=8032",
+   "published": "2026-12-19",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "INT",
+    "KR"
+   ],
+   "importance": 3,
+   "summary_ko": "유럽의회가 12월 17일 스트라스부르 본회의에서 산업가속화법(IAA) 협상권한을 찬성 318·반대 185·기권 20으로 가결했다. 집행위 원안은 신규 원전에 발효 4년 후 주요기기 2개, 6년 후 3개를 EU역내에서 조달하도록 의무화했는데, 의회는 SMR을 포함한 원전 분야 조항을 통째로 삭제하고 역내 공급망 상황을 보아 나중에 재검토하기로 했다. 한국·일본·캐나다 제품을 EU산과 동등하게 인정하는 방안도 논의됐으나 공급국 간 차별 문제를 피하려 원전 분야 전체를 제외한 것으로, 이사회가 27개 회원국 입장을 채택하면 3자 협상이 시작되고 그 과정에서 원산지 요건이 되살아날 수 있다.",
+   "summary_en": "On 17 December the European Parliament's Strasbourg plenary adopted its negotiating mandate on the Industrial Accelerator Act by 318 votes to 185 with 20 abstentions. The Commission's draft would have required new nuclear plants to source at least two major components in the EU four years after entry into force, rising to three after six years; Parliament deleted the nuclear provisions entirely, SMRs included, and will instead reassess later in light of the EU supply chain. Granting Korean, Japanese and Canadian goods parity with EU products was discussed, but lawmakers excluded the whole nuclear sector to avoid unequal treatment between supplier countries. Trilogue begins once the Council adopts the position of the 27 member states, and origin requirements could be restored during those talks.",
+   "sales_note": "체코·폴란드 후속 패키지에서 역내조달 비율이 입찰 자격이나 배점으로 작동할 위험이 당장은 줄었다. 다만 확정이 아니라 의회 입장일 뿐이므로, 이사회 입장 채택 시점에 맞춰 산업통상부·원전수출 채널을 통한 의견 제출 준비와 유럽 현지 생산거점 활용 논리를 동시에 준비해 두는 편이 안전하다.",
+   "sales_note_en": "For now the risk of EU content ratios operating as a bid qualification or scoring criterion in follow-on Czech and Polish packages has receded. But this is only Parliament's position, not the final text, so it is worth preparing both an input submission through MOTIE and the nuclear export channels timed to the Council's adoption, and a fallback argument built on existing European production bases.",
+   "related": [
+    "https://www.brusselstimes.com/eu-affairs/2455192/meps-throw-weight-behind-rules-favouring-eu-made-products",
+    "https://www.koreatimes.co.kr/world/20261217/eu-countries-to-vote-on-made-in-europe-proposal-dropping-japan-s-korea"
+   ]
+  },
+  {
+   "id": "2026-12-20-02",
+   "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+   "title_ko": "아마존, 비스트라 비버밸리 원전 부지에 엑스에너지 Xe-100 최대 12기(960MW) 추진 — 주 규제당국 제출서류로 확인, 3사 모두 확인 거부",
+   "title_en": "X-energy SMRs touted for an Amazon-Vistra project at Beaver Valley, Pennsylvania",
+   "language": "en",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+   "published": "2026-12-19",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 3,
+   "summary_ko": "주 규제당국에 제출된 서류에 따르면 아마존이 비스트라에너지의 비버밸리 원전 부지(펜실베이니아주 십핑포트, 피츠버그 북서쪽 약 27마일)에 엑스에너지 Xe-100 소형모듈원자로 최대 12기·최대 960MW를 신설하는 사업에 투자하는 방안이 추진되고 있다. 기존 비버밸리 2기는 1,800MW 규모이며, 아마존은 이 가동원전 전력에 대한 20년 전력구매계약에도 관심을 보인 것으로 전해졌다. 12월 19일 기준 아마존·비스트라·엑스에너지 세 곳 모두 확인을 거부했고, 아마존과 엑스에너지는 2039년까지 최소 5GW의 원자력 확보를 목표로 내건 상태다.",
+   "summary_en": "Documents filed with state regulators indicate Amazon is pursuing an investment in up to 12 X-energy Xe-100 small modular reactors - as much as 960 MW of new capacity - at Vistra Energy's Beaver Valley station in Shippingport, Pennsylvania, about 27 miles north-west of Pittsburgh. The existing two-unit station is rated 1,800 MW, and Amazon is also reported to be interested in a 20-year power purchase agreement for its output. As of 19 December Amazon, Vistra and X-energy had all declined to comment; Amazon and X-energy have a stated goal of securing at least 5 GW of nuclear capacity by 2039.",
+   "sales_note": "가동원전 부지에 SMR을 증설하고 데이터센터 PPA로 수익을 고정하는 구도가 미국에서 반복되고 있다. 부지·계통·인허가 선행조건이 이미 갖춰진 브라운필드 증설은 토목·BOP 발주가 노형 확정보다 먼저 열리는 경우가 많으므로, Xe-100 공급망에 들어가 있는 국내 업체를 통한 패키지 정보 확보 시점을 앞당길 필요가 있다.",
+   "sales_note_en": "The pattern of adding SMRs at an operating nuclear site and underwriting them with a data-centre PPA keeps recurring in the US. Brownfield expansions already have the site, grid connection and licensing basis in place, so civil and balance-of-plant packages often open before the reactor technology is locked; information gathering through Korean firms already inside the Xe-100 supply chain should therefore start earlier.",
+   "related": [
+    "https://www.globenewswire.com/news-release/2026/12/16/3422538/0/en/tract-x-energy-advancing-xe-100-smr-deployments-in-the-western-united-states.html"
+   ]
+  },
+  {
+   "id": "2026-12-20-03",
+   "title": "Ontario awards over $185.5M in contracts to nine companies for Darlington nuclear project",
+   "title_ko": "[지난 회차 누락 보완] 온타리오주, 달링턴 SMR 10건 1억 8,550만 캐나다달러를 9개사에 발주 — 최대 건은 취수구조물 해상공사 1억 1,000만(딘마린)",
+   "title_en": "Ontario awards C$185.5 million across 10 contracts to nine companies for the Darlington SMR",
+   "language": "en",
+   "source": "Daily Commercial News (ConstructConnect)",
+   "url": "https://canada.constructconnect.com/dcn/news/infrastructure/2026/12/ontario-awards-over-185-5m-in-contracts-to-nine-companies-for-darlington-nuclear-project",
+   "published": "2026-12-11",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "CA"
+   ],
+   "importance": 2,
+   "summary_ko": "온타리오주 에너지광물부 스티븐 레체 장관이 12월 11일 케임브리지 ATS인더스트리얼오토메이션에서 달링턴 신규원전사업(G7 최초 SMR) 관련 10건·총 1억 8,550만 캐나다달러를 남부 온타리오 9개사에 발주했다고 발표했다. 최대 건은 라살의 딘마린이 받은 1억 1,000만 캐나다달러 규모 취수구조물 해상공사이고, 런던의 BOS이노베이션은 원자로건물 강재모듈용 로봇 스터드용접 설비를, 케임브리지의 ATS인더스트리얼오토메이션은 2,870만 캐나다달러에 강재합성모듈 로봇용접 셀을 맡는다. 이번 건을 포함해 달링턴 SMR 관련 발주는 28개사·5억 1,500만 캐나다달러를 넘어섰다.",
+   "summary_en": "Ontario Energy and Mines Minister Stephen Lecce announced on 11 December, at ATS Industrial Automation in Cambridge, 10 contracts worth C$185.5 million to nine southern Ontario companies for the Darlington New Nuclear Project, the G7's first SMR. The largest is C$110 million of marine work on the water intake structure, awarded to Dean Marine of LaSalle; London-based BOS Innovations will build a robotic stud-welding system for the reactor building's steel modules, and ATS Industrial Automation in Cambridge takes a C$28.7 million robotic welding cell for steel-composite modules. With these awards, Darlington SMR contracting has passed C$515 million across 28 companies.",
+   "sales_note": "첫 호기 발주 구성이 '모듈 자동용접 설비 + 취수·해상 토목'에 집중된다는 점이 확인된다. BWRX-300 후속호기와 해외 전개(영국 14기·폴란드 최대 24기) 때 같은 패키지 구성이 반복될 가능성이 높으므로, 모듈 제작·자동용접과 취수구조물 해상공사를 우리 제안 범위에 명시적으로 넣어 선례를 근거로 쓰는 편이 유리하다.",
+   "sales_note_en": "The award mix for the first unit is concentrated on module automated-welding equipment plus intake and marine civil works. The same package structure is likely to repeat for follow-on BWRX-300 units and overseas deployments (14 units in the UK, up to 24 in Poland), so it is worth naming module fabrication, automated welding and intake marine works explicitly in our scope and citing this precedent.",
+   "related": [
+    "https://www.cbc.ca/news/canada/kitchener-waterloo/southern-ontario-contracts-small-modular-reactor-darlington-9.7457632"
+   ]
+  },
+  {
+   "id": "2026-12-20-04",
+   "title": "Antares raises $465mn at a $4bn valuation to build nuclear microreactors",
+   "title_ko": "[지난 회차 누락 보완] 미 안타레스, 시리즈D 4억 6,500만 달러 조달(기업가치 40억 달러) — 7월 시리즈C 4억 7,000만 포함 5개월 만에 9억 3,500만",
+   "title_en": "Antares raises a $465 million Series D at a $4 billion valuation for nuclear microreactors",
+   "language": "en",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/antares-465m-series-d-4bn-valuation-nuclear-reactors",
+   "published": "2026-12-14",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "미 마이크로원자로 개발사 안타레스가 12월 14일 패러다임 주도로 시리즈D 4억 6,500만 달러를 유치했다고 발표했다. 기업가치는 투자 후 40억 달러이며, 지분과 부채가 섞였으나 비중은 공개하지 않았다. 7월 시리즈C 4억 7,000만 달러(지분 3억 7,000만·부채 1억)와 합쳐 5개월 만에 약 9억 3,500만 달러를 모았고, 자금은 인력·원자로 생산·시험설비·연료 공급에 쓴다. 안타레스는 미 우주군과 1억 6,100만 달러 규모 사업을 보유하고 있으며 2027년 아이다호국립연구소에서 발전을 목표로 한다.",
+   "summary_en": "US microreactor developer Antares announced a $465 million Series D led by Paradigm on 14 December, at a $4 billion post-money valuation; the round mixes equity and debt but the split was not disclosed. Combined with July's $470 million Series C ($370 million equity, $100 million debt), the company has raised about $935 million in under five months, to be spent on headcount, reactor production, test infrastructure and fuel supply. Antares holds a $161 million award with the US Space Force and targets electricity generation at Idaho National Laboratory in 2027.",
+   "sales_note": "마이크로원자로 분야 자금이 군·우주 수요를 담보로 민간에서 대형화되고 있다. 다만 안타레스는 제작·시험을 자체 수직통합하는 모델이라 EPC·기자재 외주 여지가 상대적으로 작으므로, 추적은 하되 경쟁 노형 대비 우선순위는 낮게 두는 것이 합리적이다.",
+   "sales_note_en": "Private capital in the microreactor segment is scaling up on the back of military and space demand. Antares, however, is vertically integrating fabrication and testing in-house, leaving relatively little EPC or equipment scope to outsource, so it is worth tracking but at a lower priority than competing designs.",
+   "related": [
+    "https://dealroom.co/news/181821-antares-raises-465m-series-d-at-4b-valuation-for-nuclear-microreactors/"
+   ]
+  },
+  {
+   "id": "2026-12-20-05",
+   "title": "What's the status of Germany's nuclear industry?",
+   "title_ko": "독일 원자력산업 현황 점검 — 원자로 17기 전량 영구정지·해체 28기 진행, 고준위 처분부지 선정 목표 2031년, 신규 발전은 핵융합뿐",
+   "title_en": "Germany's nuclear industry: all 17 reactors shut, 28 in decommissioning, repository siting targeted for 2031",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-18/article-8607/whats-the-status-of-germanys-nuclear-industry/",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "DE"
+   ],
+   "importance": 1,
+   "summary_ko": "독일은 2011년 6월 탈원전을 결정해 2023년 4월 마지막 3기까지 발전용 원자로 17기를 모두 영구정지했고, 9월 기준 발전·원형로 28기가 해체 중이며 3기는 완전 철거, 실험·연구로 약 30기가 해체됐다. 고준위폐기물은 부피로는 전체의 5%지만 방사능으로는 99%를 차지하며, 연방기업 BGE는 2031년까지 최종처분 부지를 정하는 것을 목표로 하되 2026년 말 갱신 기준 국토의 5% 미만만 후보로 남았다. 건식저장용기 인허가가 40년이어서 운영사 BGZ가 연장을 신청할 예정이고, 콘라트 처분장은 2029년 완공·2030년대 가동 예정이다. 핵분열 재가동 움직임은 없고 신규 발전은 프록시마퓨전의 군트레밍겐 스텔러레이터 등 핵융합 실증 유치에 한정된다.",
+   "summary_en": "Germany decided to phase out nuclear power in June 2011 and shut the last three of its 17 power reactors in April 2023; as of September, 28 power and prototype reactors were in decommissioning, three had been fully dismantled, and some 30 experimental and research reactors had been decommissioned. High-level waste is about 5% of the total by volume but 99% by activity, and federal company BGE aims to select a final repository site by 2031 - though a late-2026 update leaves under 5% of the country's land area in consideration. Dry-storage casks are licensed for 40 years and operator BGZ will apply to extend, while the Konrad repository is due for completion in 2029 and service in the 2030s. There is no move to restart fission, and the only new generation in prospect is fusion demonstration, such as Proxima Fusion's stellarator at Gundremmingen.",
+   "sales_note": "독일은 신규 건설 시장으로는 당분간 닫혀 있으나 해체·저장·처분 발주가 10년 단위로 이어지는 시장이다. EWN·KTE·BGE 발주가 TED에 꾸준히 올라오는 만큼 해체 트랙에서의 실적 축적 대상으로는 계속 볼 가치가 있다.",
+   "sales_note_en": "Germany is closed as a new-build market for the foreseeable future but will keep issuing decommissioning, storage and disposal work on a decade timescale. EWN, KTE and BGE notices appear steadily on TED, so it remains worth watching as a venue for building decommissioning-track credentials.",
+   "related": []
+  },
+  {
+   "id": "2026-12-20-06",
+   "title": "Servicio de unidad basica de salud y de una ambulancia Tipo A1 con conductor para el plan de desmantelamiento y clausura de la C.N. Santa Maria de Garona",
+   "title_ko": "스페인 ENRESA, 산타마리아데가로냐 해체·폐쇄사업 현장 보건소(UBS)·A1형 구급차 운영 용역 공고 — 2개 로트 198만 4,758.64유로, 접수 2027년 1월 26일",
+   "title_en": "Spain's ENRESA tenders an on-site health unit and Type A1 ambulance service for the Santa Maria de Garona decommissioning plan",
+   "language": "es",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/881132-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "ES"
+   ],
+   "importance": 1,
+   "summary_ko": "스페인 방사성폐기물공사(ENRESA)가 산타마리아데가로냐 원전 해체·폐쇄사업(PDC CN SMG) 현장에 기본보건소(UBS)를 두고 응급구조사가 운전하는 A1형 구급차 1대를 운영하는 용역을 2개 로트로 공고했다. 추정금액은 로트1 164만 8,637.62유로, 로트2 33만 6,121.02유로로 합계 198만 4,758.64유로이며 접수 마감은 2027년 1월 26일 13시다. 사회서비스 공고(cn-social) 형식으로, 같은 부지에서는 12월 14일 터빈건물 대형기기 해체·구내수송 191만 4,180유로 낙찰(AFESA)이 공표된 바 있다.",
+   "summary_en": "Spain's radioactive waste agency ENRESA tendered, in two lots, a basic health unit on site plus one Type A1 ambulance with an emergency technician as driver for the Santa Maria de Garona dismantling and closure plan. Estimated values are EUR 1,648,637.62 for lot 1 and EUR 336,121.02 for lot 2, EUR 1,984,758.64 in total, with tenders due by 13:00 on 26 January 2027. It is filed as a social-services notice; the same site saw a EUR 1,914,180 award to AFESA on 14 December for dismantling and on-site transport of large turbine-building components.",
+   "sales_note": "해체 부지에 상주 보건·응급 인력을 따로 발주한다는 것은 현장 동시 투입 인원이 상당 규모로 올라간다는 신호다. 해체 공정이 본격화하면 철거·수송·폐기물 포장 쪽 후속 발주가 이어지므로 ENRESA 발주 흐름을 계속 본다.",
+   "sales_note_en": "Procuring a resident health and emergency service for a decommissioning site signals that simultaneous on-site headcount is rising materially. As dismantling ramps up, follow-on demolition, transport and waste-packaging awards tend to follow, so ENRESA's notice flow stays on the watch list.",
+   "related": []
+  },
+  {
+   "id": "2026-12-20-07",
+   "title": "Supply and delivery of GD-160",
+   "title_ko": "벨기에 SCK CEN, 가돌리늄-160(GD-160) 공급·납품 공고 — 접수 2027년 2월 9일, 금액 미공표",
+   "title_en": "Belgium's SCK CEN tenders the supply and delivery of gadolinium-160",
+   "language": "en",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/884138-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "BE"
+   ],
+   "importance": 1,
+   "summary_ko": "벨기에 원자력연구센터(SCK CEN)가 안정동위원소 가돌리늄-160의 공급·납품 공고를 냈다. 공고 분류는 '중수·기타 동위원소 및 화합물'이고 접수 마감은 2027년 2월 9일 08시이며, 추정금액은 공표되지 않았다. 용도와 수량은 공고문에 기재되지 않아 확인하지 못했다.",
+   "summary_en": "Belgium's nuclear research centre SCK CEN issued a notice for the supply and delivery of the stable isotope gadolinium-160. It is classified under heavy water, other isotopes and their compounds, with tenders due by 08:00 on 9 February 2027; no estimated value was published. The intended use and quantity are not stated in the notice and could not be confirmed.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-20-08",
+   "title": "Accord-Cadre pour la realisation d'etudes geotechniques",
+   "title_ko": "프랑스 EDF, 부지 시공성 평가용 지반조사 기본협약 재공표 — 870293-2026과 동일 과업·동일 마감(2026년 12월 29일 11시)",
+   "title_en": "EDF republishes its framework notice for geotechnical investigations assessing site constructability",
+   "language": "fr",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/882870-2026/pdf",
+   "published": "2026-12-18",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "FR"
+   ],
+   "importance": 1,
+   "summary_ko": "EDF(EDF SA 명의)가 프랑스 내 특정 부지의 시공성 조건을 규명하기 위한 지반조사·시험 기본협약을 다시 공고했다. 역무는 설계 전 주요 지반리스크 식별, 부지 시공성 평가, 지반구조물 설계로 측량(실측·도면)까지 포함하며 현장조사와 실험실 시험 전체를 포괄한다. 접수 마감은 2026년 12월 29일 11시로 12월 16일자 870293-2026과 같고, 역무 설명도 동일해 같은 절차의 재공표로 판단된다. 공고문에 원자력 명시는 없다.",
+   "summary_en": "EDF (filing as EDF SA) has republished its framework notice for geotechnical studies and investigations to characterise the constructability of a given site in France. The scope covers identifying principal geotechnical risks before design, assessing site constructability and designing geotechnical structures, including topographic survey work, and spans all in-situ investigations and laboratory testing. The deadline, 11:00 on 29 December 2026, matches notice 870293-2026 of 16 December and the scope description is identical, so this is judged a republication of the same procedure. The notice does not state a nuclear purpose.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": [
+    "https://ted.europa.eu/en/notice/870293-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-20-09",
+   "title": "「연구용 원자로 1호기 원자로실 및 부속건물」 잠정 철거유예",
+   "title_ko": "[지난 회차 누락 보완] 국가유산청, 「연구용 원자로 1호기 원자로실 및 부속건물」 잠정 철거유예 — 한국전력 등과 대화협의체 구성해 보존·부지 활용 논의",
+   "title_en": "Korea Heritage Service provisionally suspends demolition of Research Reactor No. 1's reactor hall and annex",
+   "language": "ko",
+   "source": "정책브리핑 (국가유산청)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794401",
+   "published": "2026-12-18",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR"
+   ],
+   "importance": 1,
+   "summary_ko": "국가유산청이 12월 18일 「연구용 원자로 1호기 원자로실 및 부속건물」의 철거를 잠정 유예한다고 밝혔다. 한국전력공사 등 관계기관과 합리적인 유산 보존 방안 및 부지 활용 방안을 계속 논의하기 위한 대화협의체를 구성한다는 것이 유예의 근거다. 유예 기간과 최종 결정 주체는 본문이 첨부파일로만 제공돼 확인하지 못했다.",
+   "summary_en": "On 18 December the Korea Heritage Service announced a provisional suspension of the demolition of the reactor hall and annex buildings of Research Reactor No. 1. The stated basis is the formation of a standing dialogue body with KEPCO and other agencies to continue discussing a reasonable heritage preservation approach and use of the site. The length of the suspension and who makes the final decision could not be confirmed, as the body of the release is only available as an attachment.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-20-10",
+   "title": "원자력안전을 책임질 차세대 전문인력, 대학과 함께 키운다",
+   "title_ko": "[지난 회차 누락 보완] 원안위, 원자력안전 차세대 전문인력을 대학과 연계해 양성 — 세부 규모·예산은 첨부 보도자료에만 수록",
+   "title_en": "Korea's nuclear regulator to train next-generation nuclear safety specialists with universities",
+   "language": "ko",
+   "source": "정책브리핑 (원자력안전위원회)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794484",
+   "published": "2026-12-18",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR"
+   ],
+   "importance": 1,
+   "summary_ko": "원자력안전위원회가 12월 18일 원자력안전을 책임질 차세대 전문인력을 대학과 함께 양성하는 방안을 발표했다. 참여 대학 수, 예산, 양성 인원, 추진 기간 등 세부 내용은 정책브리핑 본문에 실리지 않고 첨부 보도자료(HWPX·PDF)에만 담겨 있어 이번 회차에서는 수치를 확인하지 못했다.",
+   "summary_en": "On 18 December Korea's Nuclear Safety and Security Commission announced a scheme to train the next generation of nuclear safety specialists jointly with universities. The number of participating universities, the budget, the number of trainees and the programme period are not carried in the portal's body text but only in the attached release files (HWPX and PDF), so the figures could not be confirmed in this cycle.",
+   "sales_note": "해외 수주에서 인허가·안전해석 인력 확보는 공기와 직결되는 변수다. 규제기관 주도 인력 양성이 궤도에 오르면 체코·폴란드 사업의 국내 인허가 지원 인력 풀에도 영향을 주므로 세부 규모가 공개되면 다시 확인한다.",
+   "sales_note_en": "Securing licensing and safety-analysis staff bears directly on schedule in overseas projects. If regulator-led training takes hold it will also feed the domestic pool supporting licensing work on the Czech and Polish projects, so the figures are worth revisiting once published.",
+   "related": []
+  }
+ ]
+}

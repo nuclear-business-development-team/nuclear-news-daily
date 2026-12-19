@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-20",
+ "run_started": "2026-12-20T08:03:41+09:00",
+ "run_finished": null,
+ "run_minutes": null,
+ "articles": 10,
+ "by_region": {
+  "overseas": 8,
+  "domestic": 2
+ },
+ "by_importance": {
+  "3": 2,
+  "2": 2,
+  "1": 6
+ },
+ "detection_lag_hours": {
+  "median": 47.1,
+  "max": 215.1,
+  "n": 10
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS, 51건 — 최신 2026-12-18, 12-19자 0건)",
+  "NucNet (RSS — 최신 2026-12-18)",
+  "POWER Magazine (RSS — 12-19자 2건, 신규 1건 회수)",
+  "IAEA Top News (RSS — 최신 2026-12-18)",
+  "UK DESNZ gov.uk (Atom — 12-18자 2건, 원자력 무관)",
+  "더구루 (RSS — 원전 관련 최신 2026-12-18)",
+  "더트래커 (RSS, 리다이렉트 추적 후 정상 — 원전 관련 1건, 홍보성으로 제외)",
+  "ANS Nuclear Newswire (목록 — 12-19자 0건, 12-18자 누락분 1건 회수)",
+  "Neutron Bytes (12-19자 주간 정리 — 누락분 2건 식별)",
+  "TED Search API (buyer-name 77개 전수 + FT~ 18개 용어)",
+  "UK Find a Tender OCDS API (382 releases, 2026-12-18T12:00~12-20T00:00)",
+  "CanadaBuys open tender CSV (956 rows)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어)",
+  "한국수력원자력 보도자료 게시판 (복구 확인)",
+  "한국전력 보도자료 게시판",
+  "에너지안전신문",
+  "Daily Commercial News (ConstructConnect)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "2회 시도 모두 0바이트 응답 — 2회차 연속 실패"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr)",
+   "reason": "본문이 HWPX/PDF 첨부로만 제공 — 원안위 전문인력 양성 건의 규모·예산 미확인"
+  },
+  {
+   "name": "TED notice PDF (882870-2026, 870293-2026)",
+   "reason": "WebFetch 빈 응답 — Search API description-lot 으로 대체 확인"
+  },
+  {
+   "name": "CBC News 기사 페이지",
+   "reason": "403 — 같은 사건을 Daily Commercial News 로 대체 확인"
+  },
+  {
+   "name": "UK Find a Tender notice pages",
+   "reason": "403 상시 조건 — tender_sources.yaml 에 따라 OCDS API 단일 축 운영"
+  }
+ ],
+ "languages": {
+  "en": 5,
+  "ko": 3,
+  "es": 1,
+  "fr": 1
+ },
+ "notes": "주말(12월 19일 토) 회차. WNN·NucNet·ANS·TED·영국 FTS 모두 12-19자 신규 게재 0건으로 수집 모수 자체가 비었고, 기간을 12-11~12-14 누락분까지 넓혀 보완했다(SKILL §0-3 주말 확장)."
+}

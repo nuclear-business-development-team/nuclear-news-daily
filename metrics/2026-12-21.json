@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-21",
+ "run_started": "2026-12-21T08:03:53+09:00",
+ "run_finished": "2026-12-21T09:40:00+09:00",
+ "run_minutes": 96,
+ "articles": 12,
+ "by_region": {
+  "overseas": 11,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 2,
+  "2": 5,
+  "1": 5
+ },
+ "detection_lag_hours": {
+  "median": 119.1,
+  "max": 167.1,
+  "n": 12
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS — 최신 2026-12-18, 12-19~21자 0건)",
+  "NucNet (RSS — 최신 2026-12-18)",
+  "IAEA Top News (RSS — 최신 2026-12-18)",
+  "POWER Magazine (RSS — 12-19·12-20자 5건 중 원자력 2건, 신규 1건 회수)",
+  "UK DESNZ gov.uk (Atom — 기간 내 0건)",
+  "ANS Nuclear Newswire (목록 — 최신 12-18자 5건, 전부 직전 회차 반영분)",
+  "World Nuclear News 홈 (목록 — 최신 12-18자 6건, 전부 반영분)",
+  "Nuclear Engineering International (목록 페이지 직접 열람 — RSS 실패 대체, 금차 기사 7건 회수)",
+  "Urenco 보도자료 목록 (urenco.com/news/usa/2026)",
+  "oEnergetice.cz (체코, cs)",
+  "더구루 (RSS — 원전 관련 2건, 1건 채택)",
+  "TED Search API (buyer-name 77개 전수 + FT~ 18개 용어)",
+  "UK Find a Tender OCDS API (10 releases, 2026-12-19~12-21)",
+  "CanadaBuys open tender CSV (952 rows)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "미 국무부 보도자료 (제목·날짜만 — 본문 403)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "0바이트 응답 — 3회차 연속 실패. 금차는 목록 페이지 직접 열람으로 대체했고 그 결과 12-14~12-18자 누락 기사 7건을 회수했다. 보고서 상단에 '출처 점검 필요'로 명기"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "154바이트 빈 응답 — 항목 0건"
+  },
+  {
+   "name": "미 국무부 보도자료 본문 (state.gov)",
+   "reason": "403 — 카자흐·우즈벡 민간원자력 협력 발표(12-20 게재)의 본문 확인 불가. 서명 사실·일자는 직전 회차에 이미 반영돼 신규 기사로 올리지 않음"
+  },
+  {
+   "name": "Urenco 개별 보도자료 본문",
+   "reason": "본문 텍스트 미노출 — 목록 페이지의 제목·일자(2026-12-17)와 10월 보도자료의 확정 수치로만 작성, 미확인 수치는 쓰지 않음"
+  },
+  {
+   "name": "UK Find a Tender notice pages",
+   "reason": "403 상시 조건 — tender_sources.yaml 에 따라 OCDS API 단일 축 운영"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr)",
+   "reason": "본문이 HWPX/PDF 첨부로만 제공 — 금융위 '27년 정책금융 계획의 원전 세부 배정액 확인 불가. 언론 보도로 교차 확인한 결과 5대 중점분야 설명에 원전 항목이 없어 기사로 올리지 않음"
+  }
+ ],
+ "languages": {
+  "en": 10,
+  "cs": 1,
+  "ko": 1
+ },
+ "notes": "주말(12-19 토·12-20 일) 이월 회차. WNN·NucNet·ANS·IAEA·TED·영국 FTS·CanadaBuys 모두 12-19~12-21자 신규 게재 0건으로 1차 수집 모수가 비었고, SKILL §0-3 주말 확장에 따라 12-14~12-18자 누락분까지 넓혔다(detection_lag 중간값 119.1시간은 이 확장 때문이며 당일성 저하가 아니다). 금차의 실질 성과는 **NEI RSS 3회차 연속 실패를 목록 페이지 직접 열람으로 우회한 것**으로, 사우디 코르 두와이헤인 OE 컨설팅 입찰(12-17)·두코바니II '27년 장납기 기자재 발주 예고(12-14)를 포함한 7건이 그 공백에서 나왔다. 다음 회차부터 NEI 는 RSS 1회 시도 후 즉시 목록 페이지로 전환한다."
+}

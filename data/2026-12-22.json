@@ -1,0 +1,662 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T08:23:00+09:00",
+ "period": {
+  "from": "2026-12-21",
+  "to": "2026-12-22"
+ },
+ "overview_ko": "오늘 해외는 '발주가 실제로 떨어진 날'이다. EDF가 FID 8일 만에 EPR2 6기 주요 토목공사를 2020년 불변가 약 120억 유로에 NEXEN-EPR2 컨소시엄으로 확정해, 복수기 프로그램에서 토목을 한 덩어리로 묶고 부지별 주간사를 나누는 패키징 선례를 남겼다. 미국에서는 아마존·비스트라·엑스에너지가 비버밸리 Xe-100 12기(총 960MW)의 공동개발협약과 자금지원협약을 체결하고 기존 2기 약 1,900MW에 20년 PPA를 별도로 붙이면서, 12월 19일 규제서류로만 보이던 건이 공식 계약으로 굳었다. 아르헨티나는 자국설계 ACR-300(200~400MWe) SMR 경쟁입찰을 관보에 게재해 중남미에서 드문 공개 발주를 열었고, 중국 싼먼 3호기(CAP1000)는 최초 콘크리트 약 4년 6개월 만에 연료장전에 들어갔다. 유럽 가동원전 쪽은 슬로바키아 모호브체 수소계통 현대화(238만 유로)·보후니체 배관 감육 전수조사(72만 유로), 루마니아 체르나보다 액체 방폐물 제염설비 추가 설치(2,195만 레이) 등 설비개선 발주가 이어졌다. 영업 관점: EPR2 토목 패키징과 싼먼 3호기 공기는 유럽·중동 입찰에서 곧바로 비교 잣대가 되므로, 우리 공기·시공 패키지 제안서를 이 두 수치에 맞춰 다시 점검해야 한다.",
+ "overview_en": "Overseas, this was a day when contracts actually landed. Eight days after its final investment decision, EDF awarded the main civil works for six EPR2 reactors to the NEXEN-EPR2 consortium for about EUR12 billion at 2020 prices, setting a precedent for bundling civil scope across a multi-unit programme while splitting site leadership. In the United States, Amazon, Vistra and X-energy signed a joint development agreement and a funding agreement for 12 Xe-100 units (960 MW in total) at Beaver Valley, plus a separate 20-year PPA on the existing 1,900 MW, turning what was visible only in regulatory filings on 19 December into firm commercial agreements. Argentina published competitive bidding for a domestically designed ACR-300 SMR of 200 to 400 MWe, a rare open tender in Latin America, and China's Sanmen 3 (CAP1000) began fuel loading roughly four and a half years after first concrete. Across Europe's operating fleet, upgrade tenders kept coming: hydrogen system modernisation at Mochovce (EUR 2.38m), full pipe-thinning screening at Bohunice (EUR 720k) and an additional liquid waste decontamination subsystem at Cernavoda (RON 21.95m). Sales angle: the EPR2 civil packaging and the Sanmen 3 schedule will be used directly as yardsticks in European and Middle Eastern bids, so our own schedule and construction-package proposals should be re-checked against these two numbers.",
+ "domestic_overview_ko": "국내는 공식 발표가 없는 날이었다. 정책브리핑(korea.kr)·한수원·한전 보도자료 게시판에 수집기간 내 원전 관련 신규 발표가 없었고, 한수원 12월 21일자 게시물은 위기관리 매뉴얼 수상, 한전 12월 21일자는 동서울변환소 증설 인허가로 모두 원전과 무관했다. 다만 아마존 비버밸리 Xe-100 사업이 확정되면서 엑스에너지와 묶인 DL이앤씨(2023년 1월 2,000만 달러 투자, 2026년 3월 표준설계 계약)와 두산에너빌리티(500만 달러 투자, 2026년 3월 SMR 16기분 주기기 구속력 계약, 지난달 알레이마와 증기발생기 튜브 공급 합의)의 수주 가능성이 보도됐으나, 두 업체의 이번 사업 참여는 확정된 바 없다고 보도 자체가 명시했다. 영업 관점: 개발사 지분·주기기 계약을 미리 걸어둔 구조 덕에 부지가 확정될 때마다 물량이 따라붙지만, 실제 수주는 두산의 '16기분'이 어느 부지에 배정되는지로 확인해야 하며 EPC는 타당성 판정 이후에야 열린다.",
+ "domestic_overview_en": "Domestically this was a day without official announcements. No new nuclear-related releases appeared within the collection window on the korea.kr policy briefing or the KHNP and KEPCO press boards; KHNP's 21 December post was a crisis-manual award and KEPCO's was transmission substation permitting, both unrelated to nuclear. With Amazon's Beaver Valley Xe-100 project confirmed, Korean coverage pointed to potential work for DL E&C (USD 20m invested in X-energy in January 2023, standardised design contract in March 2026) and Doosan Enerbility (USD 5m invested, a binding March 2026 contract for core equipment for 16 SMR units, and an agreement last month with Alleima on steam generator tubes), but the reporting itself states that neither company's participation in this project is confirmed. Sales angle: pre-positioned developer equity and equipment contracts mean volume follows each site confirmation, but a real order should be verified by which site Doosan's '16 units' of equipment is assigned to, and EPC scope only opens after the feasibility determination.",
+ "countries_pulse": [
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "FID 8일 만에 EPR2 6기 토목 120억 유로를 확정해 실행단계 진입 — 국가보조 EU 승인이 남은 조건",
+   "signal_en": "Eight days after FID, EUR12bn of EPR2 civil works was locked in, moving the programme into execution, with EU state aid clearance the remaining condition",
+   "article_ids": [
+    "2026-12-22-01"
+   ]
+  },
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "데이터센터 수요가가 기존 호기 장기 PPA와 신규 SMR을 묶는 방식이 세 번째 부지로 확산",
+   "signal_en": "The model of pairing a long-term PPA on existing units with new SMR build, driven by data-centre demand, has now spread to a third site",
+   "article_ids": [
+    "2026-12-22-02"
+   ]
+  },
+  {
+   "country": "AR",
+   "name_ko": "아르헨티나",
+   "name_en": "Argentina",
+   "stance": "expanding",
+   "signal": "자국설계 ACR-300 SMR 1호기 경쟁입찰 관보 게재 — 아투차 부지 4기 계획의 출발점",
+   "signal_en": "Competitive bidding for the first domestically designed ACR-300 SMR was published in the Official Gazette, opening a planned four-unit build at Atucha",
+   "article_ids": [
+    "2026-12-22-03"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "expanding",
+   "signal": "GBE-N 토지자문 발주로 윌파 외 부지 검토가 이어지고, 공적재원·민간재원 두 SMR 모델이 병존",
+   "signal_en": "A GBE-N land advisory award signals continued site work beyond Wylfa, while state-funded and privately financed SMR models run in parallel",
+   "article_ids": [
+    "2026-12-22-04",
+    "2026-12-22-06",
+    "2026-12-22-07",
+    "2026-12-22-13"
+   ]
+  },
+  {
+   "country": "CN",
+   "name_ko": "중국",
+   "name_en": "China",
+   "stance": "expanding",
+   "signal": "싼먼 3호기 CAP1000 연료장전 착수 — 최초 콘크리트 대비 약 4년 6개월로 공기 기준선 제시",
+   "signal_en": "Fuel loading started at Sanmen 3 (CAP1000) about four and a half years after first concrete, setting a schedule benchmark",
+   "article_ids": [
+    "2026-12-22-05"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "에너지부가 원자력 교육 기본협약까지 발주해 프로그램 저변을 넓히고, 자국 SGE는 영국 민간재원 트랙으로 진출",
+   "signal_en": "The Ministry of Energy extended the programme's base with a nuclear education framework, while domestic player SGE pushed into the UK's privately financed track",
+   "article_ids": [
+    "2026-12-22-04",
+    "2026-12-22-14",
+    "2026-12-22-15"
+   ]
+  },
+  {
+   "country": "SK",
+   "name_ko": "슬로바키아",
+   "name_en": "Slovakia",
+   "stance": "steady",
+   "signal": "기조 유지 — 모호브체 수소계통 현대화와 보후니체 배관 감육 전수조사로 가동원전 설비개선 발주 지속",
+   "signal_en": "Steady course - operating-fleet upgrade work continues with hydrogen system modernisation at Mochovce and full pipe-thinning screening at Bohunice",
+   "article_ids": [
+    "2026-12-22-08",
+    "2026-12-22-11"
+   ]
+  },
+  {
+   "country": "RO",
+   "name_ko": "루마니아",
+   "name_en": "Romania",
+   "stance": "steady",
+   "signal": "기조 유지 — 체르나보다 액체 방폐물 제염설비 추가 설치를 설계·공급·시운전 일괄로 발주",
+   "signal_en": "Steady course - Cernavoda tendered an additional liquid waste decontamination subsystem as a single design, supply and commissioning package",
+   "article_ids": [
+    "2026-12-22-09",
+    "2026-12-22-22"
+   ]
+  },
+  {
+   "country": "BE",
+   "name_ko": "벨기에",
+   "name_en": "Belgium",
+   "stance": "steady",
+   "signal": "기조 유지 — MYRRHA 1단계 MINERVA의 재래식 계통·응용센터 마감공사(PP2)를 건물과 분리 발주",
+   "signal_en": "Steady course - MINERVA, phase one of MYRRHA, tendered its conventional systems and applications centre fit-out (PP2) separately from the buildings",
+   "article_ids": [
+    "2026-12-22-10"
+   ]
+  },
+  {
+   "country": "SI",
+   "name_ko": "슬로베니아",
+   "name_en": "Slovenia",
+   "stance": "steady",
+   "signal": "기조 유지 — 크르슈코 PARMS 방사선감시기 교체 4·5단계를 추정가 아래로 낙찰",
+   "signal_en": "Steady course - Krsko awarded phases 4 and 5 of its PARMS radiation monitor replacement below the estimate",
+   "article_ids": [
+    "2026-12-22-12"
+   ]
+  },
+  {
+   "country": "BG",
+   "name_ko": "불가리아",
+   "name_en": "Bulgaria",
+   "stance": "steady",
+   "signal": "기조 유지 — 코즐로두이가 재료검사 장비와 비상대비 병상 확보를 나란히 발주",
+   "signal_en": "Steady course - Kozloduy tendered materials inspection equipment and emergency-preparedness hospital bed provision side by side",
+   "article_ids": [
+    "2026-12-22-16",
+    "2026-12-22-17"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-22-01",
+   "title": "EDF awards civil engineering contract for EPR2 construction",
+   "title_ko": "EDF, EPR2 6기 주요 토목공사를 NEXEN-EPR2 컨소시엄에 발주 — 2020년 불변가 약 120억 유로",
+   "title_en": "EDF awards about EUR12 billion EPR2 main civil works to the NEXEN-EPR2 consortium",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "FR"
+   ],
+   "importance": 3,
+   "summary_ko": "EDF가 12월 18일 EPR2 6기의 주요 토목공사 계약을 NEXEN-EPR2 컨소시엄(경제이익단체 GIE)과 체결했다. 금액은 2020년 불변가격 기준 약 120억 유로이며, 범위는 원자로건물·터빈홀 등 주요 산업건물 토목이다. 지분은 에파주 제니시빌(Eiffage Génie Civil)·부이그 토목(Bouygues Travaux Publics)·뱅시 콩스트뤽시옹 그랑프로제(VINCI Construction Grands Projets) 각 26.8%, NGE 제니시빌·라젤벡(Razel-Bec) 각 9.8%이고, 부지별 주간사는 팡리(Penly) 에파주, 그라블린(Gravelines) 뱅시, 뷔제(Bugey) 부이그다.",
+   "summary_en": "EDF signed the main civil works contract for its first six EPR2 reactors with the NEXEN-EPR2 consortium (an economic interest grouping) on 18 December. The contract is worth about EUR12 billion at 2020 prices and covers the reactor buildings, turbine halls and other industrial structures. Eiffage Genie Civil, Bouygues Travaux Publics and VINCI Construction Grands Projets each hold 26.8%, with NGE Genie Civil and Razel-Bec on 9.8% each; Eiffage leads at Penly, VINCI at Gravelines and Bouygues at Bugey.",
+   "sales_note": "6기 프로그램의 토목을 단일 컨소시엄에 묶어 부지별 주간사를 나눈 방식은 복수기 발주에서 시공 패키지를 어떻게 자르는지 보여주는 직접 선례다. EDF 이사회가 12월 10일 FID를 내린 뒤 8일 만에 토목을 확정한 속도도 체코·폴란드 등 후속 유럽 발주의 일정 기준점이 된다.",
+   "sales_note_en": "Bundling six units of civil works into a single consortium while splitting site leadership is a direct precedent for how multi-unit programmes carve up construction packages. Closing the civil scope eight days after the 10 December FID also sets a schedule benchmark for the European awards that follow in Czechia and Poland.",
+   "related": [
+    "https://www.edf.fr/en/edf-awards-nexen-epr2-consortium-the-civil-engineering-contract-for-the-construction-of-six-epr2-reactors-in-france",
+    "https://www.nge.fr/medias/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france/"
+   ]
+  },
+  {
+   "id": "2026-12-22-02",
+   "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+   "title_ko": "[새 사실] 아마존·비스트라·엑스에너지, 비버밸리 Xe-100 12기(960MW) 상업계약 체결 — 기존 2기 20년 PPA는 별도",
+   "title_en": "Amazon, Vistra and X-energy sign commercial agreements for a 960 MW Xe-100 plant at Beaver Valley",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 3,
+   "summary_ko": "12월 19일 규제당국 제출서류로만 확인됐던 건이 12월 21일 공식 계약으로 확정됐다. 엑스에너지와 비스트라가 공동개발협약(JDA)을 맺어 펜실베이니아 쉬핑포트 비버밸리 부지에 Xe-100 12기 플랜트의 부지특화 설계·부지특성조사·환경영향조사와 NRC 건설허가 신청 인허가를 포함한 타당성 판정에 착수하고, 아마존은 비스트라와 자금지원협약을 맺어 개발비를 댄다. Xe-100은 기당 열출력 200MWt·전기출력 80MWe에 TRISO 연료를 쓰며 총 960MW 규모다(파워 매거진). 아마존은 별도로 기존 비버밸리 2기 약 1,900MW에 대해 20년 전력구매계약(PPA)을 체결했고, 10월 미 에너지부가 비버밸리·데이비스베시·페리 설비개선에 최대 42억 달러 조건부 대출을 약정한 바 있다.",
+   "summary_en": "What was visible only in state regulatory filings on 19 December became formal commercial agreements on 21 December. X-energy and Vistra signed a joint development agreement to run a feasibility determination for a 12-unit Xe-100 plant at the Beaver Valley site in Shippingport, Pennsylvania, covering site-specific design, site characterisation, environmental studies and permitting for an NRC construction permit application; Amazon funds development through a separate agreement with Vistra. Each Xe-100 is 200 MWt / 80 MWe on TRISO fuel, for 960 MW in total (POWER Magazine). Amazon separately signed a 20-year PPA for the existing Beaver Valley capacity of nearly 1,900 MW, and in October the US Department of Energy issued a conditional loan commitment of up to USD 4.2 billion for uprate and modernisation work at Beaver Valley, Davis-Besse and Perry.",
+   "sales_note": "기존 가동호기 장기 PPA로 현금흐름을 깔고 그 부지에 SMR 신설을 얹는 구조가 세 번째로 반복됐다(워싱턴·인디애나에 이어). 발주처가 전력회사가 아니라 데이터센터 수요가이고 설계·인허가·EPC가 타당성 판정 뒤에 열리므로, 설계 초기 단계에서 EPC·BOP 역무를 선점하려면 개발사(엑스에너지)·부지주(비스트라) 양쪽 접점이 모두 필요하다.",
+   "sales_note_en": "For the third time (after Washington and Indiana), the structure pairs a long-term PPA on existing units with new SMR build on the same site. The demand pull comes from a data-centre buyer rather than a utility, and design, licensing and EPC scope only open after the feasibility determination, so capturing EPC and balance-of-plant work early requires access to both the developer (X-energy) and the site owner (Vistra).",
+   "related": [
+    "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
+    "https://globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html"
+   ]
+  },
+  {
+   "id": "2026-12-22-03",
+   "title": "Proposals invited for SMR project in Argentina",
+   "title_ko": "아르헨티나 누클레오엘렉트리카, 아투차 부지 SMR 입찰 공식 개시 — 자국설계 ACR-300, 200~400MWe",
+   "title_en": "Argentina opens competitive bidding for an SMR next to the Atucha plant",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "AR"
+   ],
+   "importance": 3,
+   "summary_ko": "아르헨티나 국영 누클레오엘렉트리카가 아투차 원전 인접 부지의 SMR 개발·건설·시운전·운영 사업 경쟁입찰을 관보에 게재했다. 노형은 국영 INVAP이 설계한 경수형 ACR-300, 발주 범위상 용량은 200~400MWe이며, 부지는 누클레오엘렉트리카 소유로 70년 지상권 설정이 예정됐다. 사업을 먼저 제안한 민간 메이트너 에너지(Meitner Energy)에 우선매수권이 있어 최고 제안과의 가격차가 10% 이내면 매칭할 수 있고 10~15% 구간은 제안개선 절차가 적용된다. 누클레오엘렉트리카는 유상 기술지원을 제공하고 운영·정비 용역 우선권을 갖는다. 7월 정부 발표 기준 메이트너의 투자계획은 12억 달러이고, 국가원자력계획은 아투차 부지 ACR-300 4기·건설기간 5년을 상정한다.",
+   "summary_en": "Argentina's state-owned Nucleoelectrica has published in the Official Gazette a competitive tender for the development, construction, commissioning and operation of an SMR on a site it already owns next to the Atucha plant, with a 70-year surface rights agreement to be established. The design is the light-water ACR-300 from state developer INVAP, and the tender scope puts capacity at 200 to 400 MWe. Meitner Energy, the private initiator, holds a right of first refusal and can match the best offer where the price gap is up to 10%, with a bid improvement process for gaps of 10 to 15%. Nucleoelectrica will provide paid technical assistance and holds preferential rights for O&M services. The government said in July that Meitner planned to invest USD 1.2 billion, and the national nuclear plan assumes four ACR-300 units at Atucha on a five-year build.",
+   "sales_note": "중남미에서 드문 공개 경쟁입찰이고 노형이 발주국 자국설계로 고정돼 있어, 노형 경쟁이 아니라 시공·기자재·BOP 역무 경쟁으로 들어간다. 다만 민간 제안자 우선매수권이 사실상 선점 장치라 신규 진입자는 메이트너 측 컨소시엄 참여 경로를 먼저 보는 편이 현실적이다.",
+   "sales_note_en": "A rare open competitive tender in Latin America, and with the reactor design fixed as the host country's own, the contest shifts from reactor vendor selection to construction, equipment and balance-of-plant scope. The private initiator's right of first refusal works as an effective incumbency device, so new entrants should look first at joining the Meitner-side consortium.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-04",
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "title_ko": "영국 SMR, 국가재원(롤스로이스)·민간재원(SGE) 두 모델 병존 — SGE는 선진원자력 프레임워크에 BWRX-300 14기 제안",
+   "title_en": "UK runs two SMR funding models side by side as SGE proposes 14 privately financed BWRX-300s",
+   "language": "en",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "published": "2026-12-19",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "GB",
+    "PL"
+   ],
+   "importance": 2,
+   "summary_ko": "영국이 SMR 재원조달에서 두 갈래로 갈라졌다. 롤스로이스 SMR은 2025년 6월 정부 우선협상대상 선정 뒤 2026년 4월 그레이트브리티시에너지-뉴클리어(GBE-N)와 앵글시섬 윌파 3기 착수 계약을 맺고 공적재원 25억 파운드를 배정받았으며 FID는 2029년 예정이다. 폴란드계 SGE는 2026년 영국 선진원자력 프레임워크에 GE버노바 히타치 BWRX-300 14기를 3개 부지에 민간재원으로 짓겠다는 신청서를 냈고, 완공 시 영국 전력수요의 약 11%를 댄다고 밝혔다. SGE는 폴란드·헝가리·불가리아·리투아니아에도 SMR을 계획 중이다.",
+   "summary_en": "The UK is pursuing two SMR funding routes at once. Rolls-Royce SMR, picked as the government's preferred bidder in June 2025, signed a contract with Great British Energy - Nuclear in April 2026 to start work on three units at Wylfa on Anglesey, backed by GBP 2.5 billion of public money, with a final investment decision due in 2029. Poland's SGE submitted an application in 2026 under the UK's Advanced Nuclear Framework to build 14 GE Vernova Hitachi BWRX-300 reactors across three UK sites on private finance, which it says would meet about 11% of UK power demand. SGE also plans SMRs in Poland, Hungary, Bulgaria and Lithuania.",
+   "sales_note": "같은 나라 안에서 공적재원 노선과 민간재원 노선이 동시에 열려 있으면 입찰 구조와 요구 조건이 완전히 달라진다. 민간재원 트랙은 발주처가 정부가 아니라 사업개발사라 EPC·기자재 계약이 더 이르게, 더 유연한 조건으로 열리는 반면 FID 불확실성을 같이 떠안는다.",
+   "sales_note_en": "When a single country runs a state-funded track and a privately financed track in parallel, the bid structures and qualification requirements diverge sharply. On the private track the counterparty is a project developer rather than the government, so EPC and equipment contracts open earlier and on more flexible terms, but with more of the FID risk shared by the supplier.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-05",
+   "title": "Fuel loading under way for Sanmen 3",
+   "title_ko": "중국 싼먼 3호기(CAP1000) 연료장전 착수 — 최초 콘크리트에서 약 4년 6개월, 2027년 계통연결 목표",
+   "title_en": "Fuel loading begins at China's Sanmen 3 after a roughly four-and-a-half-year build",
+   "language": "en",
+   "source": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CN"
+   ],
+   "importance": 2,
+   "summary_ko": "중국핵공업집단(CNNC) 계열 싼먼원자력발전이 저장성 싼먼 3호기에 12월 18일 15시 10분부터 연료장전을 시작했다고 밝혔다. 노심에 들어가는 연료집합체는 157개이고, 전날 40년 운영허가를 받았다. 원자력섬 최초 안전관련 콘크리트가 2022년 6월 28일이었으므로 장전 착수까지 약 4년 6개월이 걸렸으며, 2월 냉각기능시험과 이후 고온기능시험을 마쳤다. 계통연결은 2027년 목표다. 4호기는 2023년 3월 22일 최초 콘크리트로 2028년 연결 예정이고, 1·2호기는 웨스팅하우스 AP1000으로 가동 중이며 5·6호기는 화룽원(HPR1000) 2기가 계획돼 있다.",
+   "summary_en": "Sanmen Nuclear Power, part of CNNC, said fuel loading at unit 3 in Zhejiang province began at 15:10 on 18 December, with 157 assemblies to go into the core; the plant received a 40-year operating licence the day before. First safety-related concrete for the nuclear island was poured on 28 June 2022, about four and a half years before loading started, and cold functional tests were completed in February with hot functional tests finished before loading. Grid connection is targeted for 2027. Unit 4, which had first concrete on 22 March 2023, is expected to connect in 2028; units 1 and 2 are operating Westinghouse AP1000s and units 5 and 6 are planned as two Hualong One (HPR1000) reactors.",
+   "sales_note": "AP1000 파생형(CAP1000)을 최초 콘크리트에서 연료장전까지 약 4년 6개월에 끌고 간 실적은 유럽·중동 입찰에서 상대가 제시하는 공기 기준선이 된다. 우리 공기·가동률 레퍼런스를 제시할 때 이 수치와 비교당할 것을 전제로 준비해야 한다.",
+   "sales_note_en": "Taking an AP1000 derivative (CAP1000) from first concrete to fuel loading in about four and a half years sets the schedule benchmark competitors will quote in European and Middle Eastern bids. Our own schedule and availability references should be prepared on the assumption that they will be measured against this figure.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-06",
+   "title": "Residue Recovery Plant (RRP) Decommissioning Interim Delivery Partner",
+   "title_ko": "영국 NRS, 잔재물회수설비(RRP) 해체 임시 수행파트너에 오라노(Orano) 선정 — 연료주기구역 위험저감 가속",
+   "title_en": "UK's NRS appoints Orano as interim delivery partner for Residue Recovery Plant decommissioning",
+   "language": "en",
+   "source": "UK Find a Tender (121099-2026)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121099-2026",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "GB"
+   ],
+   "importance": 2,
+   "summary_ko": "영국 원자력복원서비스(NRS)가 잔재물회수설비(RRP) 해체의 임시 수행파트너(Interim Delivery Partner) 계약을 오라노 리미티드(Orano Limited)에 낙찰했다. 역무는 연료주기구역(FCA) 내 해체·위험저감 활동을 가속하기 위한 전략적 리더십·기술역량·전문인력 제공이다. 계약금액은 공고에 공표되지 않았다.",
+   "summary_en": "The UK's Nuclear Restoration Services has awarded the Residue Recovery Plant decommissioning interim delivery partner contract to Orano Limited. The scope is to provide strategic leadership, technical capability and specialist expertise to accelerate decommissioning and hazard reduction within the Fuel Cycle Area. The notice does not publish a contract value.",
+   "sales_note": "영국 해체시장에서 프랑스계 원자력 서비스사가 발주처 측 수행파트너 자리를 가져가는 흐름이 이어진다. 수행파트너가 후속 공종의 발주 설계와 자격요건을 짜므로, 하위 패키지를 노린다면 파트너 확정 시점에 공급망 등록을 함께 밟아야 한다.",
+   "sales_note_en": "French nuclear service companies continue to take the client-side delivery partner role in the UK decommissioning market. Because the delivery partner shapes the packaging and qualification criteria for the work that follows, bidders chasing sub-packages should register in the supply chain at the moment the partner is confirmed.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-07",
+   "title": "prj_7584 - Land Advisory Services",
+   "title_ko": "영국 GBE-N, 토지자문 용역 콜오프 발주 — 뉴마크 제럴드 이브(Newmark Gerald Eve), 50만 파운드",
+   "title_en": "Great British Energy - Nuclear awards a GBP 500,000 land advisory call-off",
+   "language": "en",
+   "source": "UK Find a Tender (121088-2026)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121088-2026",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "GB"
+   ],
+   "importance": 2,
+   "summary_ko": "영국 그레이트브리티시에너지-뉴클리어(GBE-N)가 기본협약 경유 콜오프로 토지자문·관리 용역을 발주해 뉴마크 제럴드 이브(Newmark Gerald Eve LLP)에 낙찰했다. 금액은 50만 파운드다. GBE-N은 영국 SMR 프로그램의 발주 주체로, 윌파 외 추가 부지를 함께 검토해 왔다.",
+   "summary_en": "Great British Energy - Nuclear has awarded a call-off contract for land advisory and management services to Newmark Gerald Eve LLP, worth GBP 500,000, procured via a framework. GBE-N is the contracting body for the UK SMR programme and has been assessing further sites alongside Wylfa.",
+   "sales_note": "부지 확보 자문은 신규 호기 발주의 가장 이른 선행 신호다. 금액 자체는 작아도 GBE-N이 부지 포트폴리오를 움직이고 있다는 뜻이므로, 윌파 외 후속 부지의 설계·시공 공고 시점을 역산하는 근거가 된다.",
+   "sales_note_en": "Land acquisition advice is the earliest leading indicator of a new-build award. The value itself is small, but it signals that GBE-N is moving on its site portfolio, which helps back-calculate when design and construction notices for sites beyond Wylfa will appear.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-08",
+   "title": "Výmena analyzátorov vodíka v EMO",
+   "title_ko": "슬로바키아 SE, 모호브체(EMO) 수소분석기 전면 교체·수소농도 측정계통 현대화 공고 — 238만 4,616유로, 마감 2027-02-05",
+   "title_en": "Slovakia's SE tenders full replacement of hydrogen analysers and modernisation of hydrogen monitoring at Mochovce",
+   "language": "sk",
+   "source": "TED (889885-2026)",
+   "url": "https://ted.europa.eu/en/notice/889885-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "SK"
+   ],
+   "importance": 2,
+   "summary_ko": "슬로벤스케 엘렉트라르네(Slovenské elektrárne)가 모호브체 원전의 노후 수소분석기를 전면 교체하고 기상·액상 혼합물 내 수소(H₂) 농도 측정계통을 현대화하는 공고를 냈다. 범위는 분석기·부속품 공급, 측정반 및 연계계통 개조, 기존 설비 해체, 신설 설비 설치·연계, 시험까지 포함한다. 추정금액은 238만 4,616유로, 접수 마감은 2027년 2월 5일 12시다.",
+   "summary_en": "Slovenske elektrarne has tendered the complete replacement of obsolete hydrogen analysers and the modernisation of the hydrogen concentration measurement system in gas and liquid mixtures at the Mochovce plant. The scope covers supply of the analysers and accessories, modification of the measuring cabinets and connected systems, removal of the existing equipment, installation and integration of the new units, and testing. The estimated value is EUR 2,384,616 and bids are due by 12:00 on 5 February 2027.",
+   "sales_note": "가동원전 계측계통 현대화는 설비개선·계속운전 역무의 전형적 진입 패키지다. 슬로바키아는 보후니체·모호브체 양 부지에서 계측제어 현대화 발주가 이어지고 있어, 현지 자격심사 등록을 끝내두면 후속 로트에 연달아 들어갈 수 있다.",
+   "sales_note_en": "Modernising instrumentation on operating units is a typical entry package for plant improvement and long-term operation work. Slovakia keeps issuing I&C modernisation notices at both Bohunice and Mochovce, so completing local prequalification now opens a run of consecutive lots.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-09",
+   "title": "Modificarea sistemului 79210 prin instalarea unei subsistem suplimentar de decontaminare deșeuri radioactive lichide - CR #44931",
+   "title_ko": "루마니아 누클레아렐렉트리카, 체르나보다 액체 방폐물 제염 서브시스템 추가 설치 공고 — 2,195만 884레이, 마감 2027-01-25",
+   "title_en": "Romania's Nuclearelectrica tenders an additional liquid radioactive waste decontamination subsystem at Cernavoda",
+   "language": "ro",
+   "source": "TED (887081-2026)",
+   "url": "https://ted.europa.eu/en/notice/887081-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "RO"
+   ],
+   "importance": 2,
+   "summary_ko": "루마니아 국영 누클레아렐렉트리카가 체르나보다 원전 79210 계통을 개조해 수성 액체 방사성폐기물 제염설비를 추가 설치하는 공고를 냈다(변경요청 CR #44931). 범위는 설비 공급과 설치·조립·시험·시운전, 정비·운전 인력 교육, 관련 설계용역, 준공도서(as-built) 및 운전지침서 작성까지 일괄이다. 추정금액은 2,195만 884레이, 접수 마감은 2027년 1월 25일 15시다.",
+   "summary_en": "Romania's state-owned Nuclearelectrica has tendered the modification of system 79210 at Cernavoda to install an additional aqueous liquid radioactive waste decontamination subsystem (change request CR #44931). The scope bundles equipment supply with installation, assembly, testing and commissioning, training of maintenance and operations staff, the associated design work, and preparation of as-built documentation and operating instructions. The estimated value is RON 21,950,884 and bids are due by 15:00 on 25 January 2027.",
+   "sales_note": "설계·공급·설치·시운전·교육을 한 계약으로 묶은 전형적 턴키 구조라 단품 공급사보다 엔지니어링 역량을 갖춘 업체에 유리하다. 체르나보다는 가동호기 보강과 3·4호기 완공이 같은 발주처에서 돌아가므로 가동호기 실적이 완공사업 자격심사에 그대로 쓰인다.",
+   "sales_note_en": "Design, supply, installation, commissioning and training are bundled into one contract, which favours bidders with engineering capability over pure equipment suppliers. At Cernavoda the same client runs both operating-unit upgrades and the completion of units 3 and 4, so a track record on the operating units carries directly into prequalification for the completion project.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-10",
+   "title": "MINERVA Systems - PP2",
+   "title_ko": "벨기에 SCK CEN, MYRRHA/MINERVA 재래식 계통·응용센터 마감공사(PP2) 공고 — 마감 2027-06-15",
+   "title_en": "Belgium's SCK CEN tenders conventional systems and MINERVA Applications Centre fit-out (PP2)",
+   "language": "nl",
+   "source": "TED (887212-2026)",
+   "url": "https://ted.europa.eu/en/notice/887212-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "BE"
+   ],
+   "importance": 2,
+   "summary_ko": "벨기에 원자력연구센터(SCK CEN)가 MYRRHA 사업의 1단계인 MINERVA 건설과 관련해 조달패키지 2(PP2) 공고를 냈다. MINERVA는 100MeV 선형 양성자가속기(ACC)와 MINERVA 응용센터(MAC)로 구성되며, 조달은 건물(PP1)과 재래식 계통·MAC 마감공사(PP2) 둘로 나뉜다. 이번 공고는 PP2이고 접수 마감은 2027년 6월 15일 10시다.",
+   "summary_en": "Belgium's nuclear research centre SCK CEN has issued procurement package 2 (PP2) for the construction of MINERVA, the first phase of the MYRRHA project. MINERVA comprises a 100 MeV linear proton accelerator and the MINERVA Applications Centre, and procurement is split between the buildings (PP1) and the conventional systems plus fit-out of the Applications Centre (PP2). This notice covers PP2, with bids due by 10:00 on 15 June 2027.",
+   "sales_note": "원자로가 아니라 가속기 기반 연구시설이지만 건물·재래식 계통을 분리 발주하는 구조가 BOP 역무와 거의 겹친다. 접수까지 6개월 가까이 남아 자격심사·현지 파트너 구성 시간이 충분한 드문 건이다.",
+   "sales_note_en": "This is an accelerator-based research facility rather than a reactor, but splitting buildings from conventional systems maps closely onto balance-of-plant scope. With nearly six months to the bid deadline, it is one of the rare notices that leaves ample time for prequalification and assembling a local partner.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-11",
+   "title": "Komplexný vonkajší plošný screening určených potrubných trás TVD pre SE-EBO",
+   "title_ko": "슬로바키아 SE, 보후니체(SE-EBO) 중요기술용수(TVD) 배관 전면 외부 스크리닝 공고 — 72만 유로, 마감 2027-02-04",
+   "title_en": "Slovakia's SE tenders full external screening of essential service water piping at Bohunice",
+   "language": "sk",
+   "source": "TED (887466-2026)",
+   "url": "https://ted.europa.eu/en/notice/887466-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "SK"
+   ],
+   "importance": 2,
+   "summary_ko": "슬로벤스케 엘렉트라르네가 보후니체 원전의 중요기술용수(TVD) 배관 지정 구간에 대해 벽두께 감육 부위를 찾는 전면 외부 스크리닝 용역을 발주했다. 방법은 비파괴 자속누설(MFL)로 전수 훑은 뒤 의심 구간을 위상배열 초음파(Phased Array)로 재확인하는 2단계이며, 성과물은 감육 위치 분포도를 담은 기술보고서다. 추정금액은 72만 유로, 접수 마감은 2027년 2월 4일 12시다.",
+   "summary_en": "Slovenske elektrarne has tendered comprehensive external screening of designated essential service water (TVD) piping runs at Bohunice to locate areas of reduced wall thickness. The method is two-stage: full coverage by non-destructive magnetic flux leakage, then phased array ultrasonic verification at suspect locations, with technical reports mapping the thinned areas as the deliverable. The estimated value is EUR 720,000 and bids are due by 12:00 on 4 February 2027.",
+   "sales_note": "배관 감육 전수조사는 통상 대규모 배관 교체공사의 선행 조사다. 조사 결과가 후속 교체 범위를 정하므로, 조사 단계 참여는 후속 공사 물량을 가장 먼저 보는 자리다.",
+   "sales_note_en": "Full-coverage pipe wall thinning surveys normally precede a large piping replacement campaign. The survey defines the scope of the replacement that follows, so taking part at the survey stage gives the earliest sight of the downstream construction volume.",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-12",
+   "title": "Naročilo opreme in storitev za PARMS RADIATION MONITORS REPLACEMENT-PART4 in PART 5 (1188-RM-L)",
+   "title_ko": "슬로베니아 크르슈코 원전(NEK), PARMS 방사선감시기 교체 4·5단계 낙찰 — 미리온 테크놀로지스(MGPI), 371만 8,551유로",
+   "title_en": "Slovenia's Krsko plant awards PARMS radiation monitor replacement phases 4 and 5 to Mirion",
+   "language": "sl",
+   "source": "TED (889468-2026)",
+   "url": "https://ted.europa.eu/en/notice/889468-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "SI"
+   ],
+   "importance": 1,
+   "summary_ko": "슬로베니아 크르슈코 원전(NEK)이 기술사양 SP-F5009·SP-F5010에 따른 PARMS 방사선감시기 교체 4·5단계 설비·용역을 미리온 테크놀로지스(MGPI) SAS에 낙찰했다. 낙찰금액은 371만 8,551유로로 추정금액 440만 유로보다 낮다.",
+   "summary_en": "Slovenia's Krsko nuclear plant has awarded the equipment and services for PARMS radiation monitor replacement phases 4 and 5, under technical specifications SP-F5009 and SP-F5010, to Mirion Technologies (MGPI) SAS. The award value is EUR 3,718,551, below the EUR 4.4 million estimate.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-13",
+   "title": "Technical Support to Regulatory Assessments of Solid Radioactive Waste Disposal Framework",
+   "title_ko": "영국 환경청, 고체 방폐물 처분 규제평가 기술지원 기본협약 낙찰 — 3개 로트 35만 6,000·80만 8,000·377만 7,000파운드",
+   "title_en": "UK Environment Agency awards a three-lot framework for technical support to solid radioactive waste disposal assessments",
+   "language": "en",
+   "source": "UK Find a Tender (121105-2026)",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121105-2026",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "영국 환경청이 고체 방사성폐기물 처분 규제평가에 대한 기술지원·검증 기본협약을 3개 로트로 낙찰했다. 로트별 금액은 35만 6,000파운드, 80만 8,000파운드, 377만 7,000파운드이며, 낙찰사에는 영국 국립원자력연구소(NNL)·모트 맥도널드·갤슨 사이언시스·에덴 뉴클리어 등이 포함됐다.",
+   "summary_en": "The UK Environment Agency has awarded a three-lot framework for technical support and scrutiny of regulatory assessments of solid radioactive waste disposal, at GBP 356,000, GBP 808,000 and GBP 3,777,000. Suppliers include the UK National Nuclear Laboratory, Mott MacDonald, Galson Sciences and Eden Nuclear and Environment.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-14",
+   "title": "Świadczenie kompleksowych usług w ramach realizacji działań edukacyjnych z zakresu energii i energetyki jądrowej",
+   "title_ko": "폴란드 에너지부, 원자력·에너지 교육활동 종합용역 기본협약 낙찰 — 포룸 아토모베(FORUM ATOMOWE), 750만 즈워티",
+   "title_en": "Poland's Ministry of Energy awards a nuclear energy education services framework to Forum Atomowe",
+   "language": "pl",
+   "source": "TED (887133-2026)",
+   "url": "https://ted.europa.eu/en/notice/887133-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "PL"
+   ],
+   "importance": 1,
+   "summary_ko": "폴란드 에너지부(Ministerstwo Energii)가 에너지·원자력 분야 교육활동 종합용역 기본협약을 포룸 아토모베(FORUM ATOMOWE)에 낙찰했다. 총액은 750만 즈워티이며, 기본협약 유효기간 중 개별 실행계약으로 행사 등을 발주하는 구조다.",
+   "summary_en": "Poland's Ministry of Energy has awarded a framework agreement for comprehensive education services on energy and nuclear energy to Forum Atomowe, with a total value of PLN 7.5 million, under which individual implementing contracts for events and similar activities are placed during the framework term.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-15",
+   "title": "Komora osłonna do rozlewu jałowego wraz z automatycznym stanowiskiem do rozlewu aseptycznego i generatorem nadtlenku wodoru VHP",
+   "title_ko": "폴란드 NCBJ 폴라톰, 무균분주용 차폐 핫셀·자동 무균분주설비·VHP 발생기 공고 — 마감 2027-01-29",
+   "title_en": "Poland's NCBJ POLATOM tenders a shielded aseptic filling cell with automated filling station and VHP generator",
+   "language": "pl",
+   "source": "TED (887292-2026)",
+   "url": "https://ted.europa.eu/en/notice/887292-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "PL"
+   ],
+   "importance": 1,
+   "summary_ko": "폴란드 국립원자력연구센터(NCBJ) 방사성동위원소센터 폴라톰이 무균분주용 차폐 핫셀(전실 포함)과 자동 무균분주 스테이션, 과산화수소증기(VHP) 발생기로 구성된 통합설비의 공급·설치·시운전과 설치적격성(IQ)·운전적격성(OQ) 검증, FAT·SAT 시험, 운전교육을 발주했다. 접수 마감은 2027년 1월 29일 12시다.",
+   "summary_en": "Poland's National Centre for Nuclear Research radioisotope centre POLATOM has tendered the supply, installation and commissioning of an integrated system comprising a shielded aseptic filling cell with an antechamber, an automated aseptic filling station and a vapourised hydrogen peroxide generator, together with installation and operational qualification, FAT and SAT testing, and operator training. Bids are due by 12:00 on 29 January 2027.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-16",
+   "title": "Доставка на преносим LIBS спектрален анализатор за определяне на въглеродното съдържание в метали и сплави",
+   "title_ko": "불가리아 코즐로두이, 금속·합금 탄소함량 측정용 휴대형 LIBS 분석기 공급 공고 — 7만 3,391.94유로, 마감 2027-01-25",
+   "title_en": "Bulgaria's Kozloduy tenders a portable LIBS analyser for carbon content in metals and alloys",
+   "language": "bg",
+   "source": "TED (887720-2026)",
+   "url": "https://ted.europa.eu/en/notice/887720-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "BG"
+   ],
+   "importance": 1,
+   "summary_ko": "불가리아 코즐로두이 원전이 금속·합금의 탄소함량을 측정하는 휴대형 LIBS 분광분석기 1대와 아르곤 봄베 10개, 충전기·리튬이온 배터리·연마공구 등 부속품 공급 및 발주처 인력 교육을 발주했다. 추정금액은 7만 3,391.94유로, 접수 마감은 2027년 1월 25일이다.",
+   "summary_en": "Bulgaria's Kozloduy nuclear plant has tendered one portable LIBS spectral analyser for determining carbon content in metals and alloys, together with 10 argon cylinders, a charger, two lithium-ion batteries, a grinding tool and other accessories, plus training for the buyer's staff. The estimated value is EUR 73,391.94 and bids are due by 25 January 2027.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-17",
+   "title": "Осигуряване на болнични легла в зоната на неотложни защитни мерки /ЗНЗМ/",
+   "title_ko": "불가리아 코즐로두이, 긴급방호조치구역(ЗНЗМ) 병상 확보 용역 공고 — 24만 8,200유로, 마감 2027-01-26",
+   "title_en": "Bulgaria's Kozloduy tenders provision of hospital beds in the urgent protective action zone",
+   "language": "bg",
+   "source": "TED (888602-2026)",
+   "url": "https://ted.europa.eu/en/notice/888602-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "BG"
+   ],
+   "importance": 1,
+   "summary_ko": "코즐로두이 원전이 원자력·방사선 비상계획 및 비상대비 규정과 코즐로두이 외부비상계획에 따라 긴급방호조치구역 내 병상을 확보하는 용역을 발주했다. 추정금액은 24만 8,200유로, 접수 마감은 2027년 1월 26일이다.",
+   "summary_en": "Kozloduy has tendered the provision of hospital beds within the urgent protective action zone, as required by Bulgaria's nuclear and radiological emergency planning and preparedness rules and the external emergency plan for the plant. The estimated value is EUR 248,200 and bids are due by 26 January 2027.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-18",
+   "title": "Vienbėgiu kabamuoju keliu judančios kėlimo talės pirkimas (projektas 2210, A2-214/1)",
+   "title_ko": "리투아니아 이그날리나 원전, 단궤도 현수식 주행 호이스트 구매 공고(사업 2210) — 마감 2027-01-26",
+   "title_en": "Lithuania's Ignalina plant tenders a monorail-travelling hoist (project 2210)",
+   "language": "lt",
+   "source": "TED (887828-2026)",
+   "url": "https://ted.europa.eu/en/notice/887828-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "LT"
+   ],
+   "importance": 1,
+   "summary_ko": "리투아니아 국영 이그날리나 원전이 해체사업 2210(A2-214/1)과 관련해 단궤도 현수식으로 주행하는 권상기(호이스트) 구매 공고를 냈다. 범위는 물품 납품과 설계도서 작성·제출, 설치공사 지휘, 시운전·작동시험, 발주처 인력 교육이다. 접수 마감은 2027년 1월 26일 9시다.",
+   "summary_en": "Lithuania's state-owned Ignalina nuclear plant has tendered the purchase of a hoist travelling on a monorail suspended track under decommissioning project 2210 (A2-214/1). The scope covers delivery, preparation and submission of design documentation, supervision of installation works, commissioning and functional testing, and training of the buyer's staff. Bids are due by 09:00 on 26 January 2027.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-19",
+   "title": "Consultazione preliminare di mercato per il Servizio per analisi radiochimiche presso il sito di Casaccia",
+   "title_ko": "이탈리아 소진(SOGIN), 카사차 부지 방사화학분석 용역 사전시장조사 — 11만 8,044유로",
+   "title_en": "Italy's SOGIN runs preliminary market consultation for radiochemical analysis services at Casaccia",
+   "language": "it",
+   "source": "TED (888886-2026)",
+   "url": "https://ted.europa.eu/en/notice/888886-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "IT"
+   ],
+   "importance": 1,
+   "summary_ko": "이탈리아 소진(SOGIN)이 카사차 부지의 방사선학적 특성평가를 위한 방사화학분석 용역 조달에 앞서 공공조달법 제77조에 따른 사전시장조사를 공고했다. 추정금액은 11만 8,044유로다.",
+   "summary_en": "Italy's SOGIN has published a preliminary market consultation under article 77 of the public procurement code ahead of procuring radiochemical analysis services for radiological characterisation at the Casaccia site. The estimated value is EUR 118,044.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-20",
+   "title": "Seguros que cubran la responsabilidad civil nuclear derivada de las actividades de Enresa",
+   "title_ko": "스페인 ENRESA, 엘 카브릴 등 활동 관련 원자력손해배상 보험 낙찰 — MAPFRE, 112만 7,005유로",
+   "title_en": "Spain's ENRESA awards nuclear third-party liability insurance to MAPFRE",
+   "language": "es",
+   "source": "TED (889322-2026)",
+   "url": "https://ted.europa.eu/en/notice/889322-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "ES"
+   ],
+   "importance": 1,
+   "summary_ko": "스페인 방사성폐기물관리공사(ENRESA)가 엘 카브릴 저장시설 등 자사 활동에서 발생하는 원자력손해배상 보험을 MAPFRE España에 낙찰했다. 총 낙찰금액은 112만 7,005유로이고, 로트별 추정금액은 77만 3,054.7유로·38만 4,948유로·3만 9,280유로다. 방사성물질 수송활동에 대한 원자력손해배상도 포함한다.",
+   "summary_en": "Spain's radioactive waste management company ENRESA has awarded nuclear third-party liability insurance covering its activities, including the El Cabril storage facility, to MAPFRE Espana. The total award is EUR 1,127,005, with lot estimates of EUR 773,054.7, EUR 384,948 and EUR 39,280, and cover extends to the transport of radioactive materials.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-21",
+   "title": "Supply of an inert glovebox chain for the JRC Karlsruhe",
+   "title_ko": "EU 공동연구센터(JRC) 카를스루에, 악티나이드 취급용 불활성 글로브박스 체인 공급 낙찰 — 자코멕스(JACOMEX), 39만 4,769.97유로",
+   "title_en": "EU JRC Karlsruhe awards supply of an inert glovebox chain to Jacomex",
+   "language": "en",
+   "source": "TED (889141-2026)",
+   "url": "https://ted.europa.eu/en/notice/889141-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "DE",
+    "INT"
+   ],
+   "importance": 1,
+   "summary_ko": "EU 집행위 공동연구센터(JRC) 카를스루에가 방사성핵종 취급용 부압 불활성 글로브박스 체인 공급 계약을 자코멕스(JACOMEX)에 낙찰했다. 낙찰금액은 39만 4,769.97유로로 추정금액 65만 유로를 밑돈다. 용도는 최고순도 분위기가 필요한 악티나이드 함유 유기금속화합물 합성이다.",
+   "summary_en": "The European Commission's Joint Research Centre at Karlsruhe has awarded the supply of an inert, under-pressure glovebox chain for handling radionuclides to Jacomex, at EUR 394,769.97 against a EUR 650,000 estimate. The chain is used for the synthesis of actinide-bearing organometallic compounds that require the highest-purity atmospheric conditions.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-22",
+   "title": "Echipament pentru asigurarea parametrilor de ambient în cladirile experimentale din infrastructura de cercetare ELI-NP",
+   "title_ko": "루마니아 IFIN-HH, ELI-NP 실험동 공조기(54,000㎥/h) 낙찰 — 76만 641레이",
+   "title_en": "Romania's IFIN-HH awards a 54,000 m3/h air handling unit for ELI-NP experimental buildings",
+   "language": "ro",
+   "source": "TED (887800-2026)",
+   "url": "https://ted.europa.eu/en/notice/887800-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "RO"
+   ],
+   "importance": 1,
+   "summary_ko": "루마니아 국립핵물리공학연구개발원(IFIN-HH)이 ELI-NP 연구인프라 실험동의 실내환경 안정화를 위한 54,000㎥/h급 공기조화장치 조달을 76만 641레이로 낙찰했다. 목적은 기존 IVC 계통의 변동폭을 줄여 운전효율을 높이는 것이다.",
+   "summary_en": "Romania's Horia Hulubei National Institute for R&D in Physics and Nuclear Engineering has awarded the procurement of a 54,000 m3/h air handling unit to stabilise ambient conditions in the ELI-NP research infrastructure's experimental buildings, at RON 760,641. The aim is to narrow the variation band of the existing IVC system and improve operating efficiency.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-22-23",
+   "title": "Umbau einer Werkhalle ZSA Los 13 Lüftungs-, Heizungs- und Sanitärarbeiten",
+   "title_ko": "독일 EWN, ZSA 공작동 개조 로트13 공조·난방·위생공사 계약변경 추가 공표 2건",
+   "title_en": "Germany's EWN publishes two further contract modifications for ZSA workshop hall lot 13",
+   "language": "de",
+   "source": "TED (886255-2026 · 889558-2026)",
+   "url": "https://ted.europa.eu/en/notice/886255-2026/pdf",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "DE"
+   ],
+   "importance": 1,
+   "summary_ko": "독일 원자력시설처리공사(EWN)가 ZSA 공작동 개조 로트13(공조·난방·위생공사) 계약변경을 2건 더 공표했다. 12월 18일자 876045-2026 공표에 이은 추가분으로, 변경금액은 공고에 공표되지 않았다.",
+   "summary_en": "Germany's EWN has published two further contract modifications for lot 13 (ventilation, heating and sanitary works) of the ZSA workshop hall conversion, following the 876045-2026 publication of 18 December. The notices do not publish the modification values.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": [
+    "https://ted.europa.eu/en/notice/889558-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-22-24",
+   "title": "아마존, 美펜실베이니아에 SMR 12기 투자 추진....DL이앤씨·두산에너빌 협력 엑스에너지 낙점",
+   "title_ko": "아마존, 美펜실베이니아에 SMR 12기 투자 추진....DL이앤씨·두산에너빌 협력 엑스에너지 낙점",
+   "title_en": "Amazon's 12-unit Pennsylvania SMR plan runs on X-energy, the partner of Korea's DL E&C and Doosan Enerbility",
+   "language": "ko",
+   "source": "더구루",
+   "url": "https://www.theguru.co.kr/news/article.html?no=111298",
+   "published": "2026-12-21",
+   "region": "domestic",
+   "category": "smr",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "아마존의 비버밸리 Xe-100 사업이 확정되면서 엑스에너지와 묶여 있는 국내 두 업체의 수주 가능성이 거론됐다. 다만 보도는 두 업체의 이번 사업 참여가 확정된 바 없다고 명시했다. DL이앤씨는 2023년 1월 엑스에너지에 2,000만 달러(약 270억원)를 투자했고 2026년 3월 SMR 표준설계 계약을 맺었으며, 계열 DL에너지가 개발·투자, DL이앤씨가 EPC, 이후 DL에너지가 발전운영을 맡는 구도를 계획하고 있다. 두산에너빌리티는 2023년 1월 500만 달러(약 70억원)를 투자했고 2026년 3월 SMR 16기분 주기기 제작·공급 구속력 있는 계약을 맺었으며, 지난달 스웨덴 알레이마(Alleima)와 엑스에너지용 증기발생기 튜브 공급에 합의했다.",
+   "summary_en": "With Amazon's Beaver Valley Xe-100 project confirmed, Korean coverage turned to the two domestic firms tied to X-energy, while noting explicitly that neither has been confirmed as a participant in this particular project. DL E&C invested USD 20 million (about KRW 27 billion) in X-energy in January 2023 and signed an SMR standardised design contract in March 2026, and plans a structure in which affiliate DL Energy handles development and investment, DL E&C the EPC, and DL Energy the subsequent generation and operation. Doosan Enerbility invested USD 5 million (about KRW 7 billion) in January 2023, signed a binding contract in March 2026 to manufacture and supply core equipment for 16 SMR units, and agreed last month with Sweden's Alleima to supply steam generator tubes for X-energy's reactors.",
+   "sales_note": "개발사 지분투자와 주기기 공급계약을 선행해 둔 덕에 신규 부지가 확정될 때마다 국내 업체의 물량이 따라 붙는 구조가 만들어졌다. 다만 이번 건은 참여가 확정되지 않았고 타당성 판정 이후에야 EPC가 열리므로, 두산의 '16기분' 물량 중 어느 부지에 배정되는지를 확인하는 것이 실제 수주 확인의 기준이다.",
+   "sales_note_en": "Taking equity in the developer and locking in core equipment supply ahead of time has created a structure where Korean volume follows each new site confirmation. For this project, though, participation is not confirmed and EPC scope only opens after the feasibility determination, so the real test of an order is which site Doosan's '16 units' of equipment is actually allocated to.",
+   "related": [
+    "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project"
+   ]
+  }
+ ]
+}

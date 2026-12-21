@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-22",
+ "run_started": "2026-12-22T08:03:45+09:00",
+ "run_finished": "2026-12-22T08:23:00+09:00",
+ "run_minutes": 19,
+ "articles": 24,
+ "by_region": {
+  "overseas": 23,
+  "domestic": 1
+ },
+ "by_importance": {
+  "3": 3,
+  "2": 9,
+  "1": 12
+ },
+ "detection_lag_hours": {
+  "median": 23.1,
+  "max": 71.1,
+  "n": 24
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS — 12-21자 신규 5건, 4건 채택)",
+  "NucNet (RSS — 12-21자 1건, 중복으로 제외)",
+  "POWER Magazine (RSS — 12-21자 4건 중 원자력 1건, 비버밸리 960MW 수치 교차확인)",
+  "IAEA Top News (RSS — 기간 내 원자력발전 관련 0건)",
+  "UK DESNZ gov.uk (Atom — 기간 내 원자력 0건, 최신 12-18)",
+  "TED Search API (buyer-name 77개 전수 — 공고 31건, 원자력 16건, 12건 채택)",
+  "TED Search API (FT~ 21개 용어 보조축 — 138건, 1차 축 미회수분 중 1건 채택)",
+  "UK Find a Tender OCDS API (487 releases, 2026-12-20~12-22 — 원자력 13건, 3건 채택)",
+  "CanadaBuys open tender CSV (952 rows — 기간 내 원자력 0건)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어 — 기간 내 신규 0건)",
+  "한국수력원자력 보도자료 게시판 (12-21자 1건, 홍보성으로 제외)",
+  "한국전력 보도·설명자료 게시판 (12-21자 1건, 원전 무관으로 제외)",
+  "더구루 (RSS — 원전 관련 1건, 채택)",
+  "더트래커 (RSS — 50건 수신, 원자력 0건)",
+  "CNBC (12-19자 SMR 재원조달 기사, 채택)",
+  "EDF 공식 발표 (edf.fr — EPR2 토목 계약 서명일 12-18 확인)",
+  "oEnergetice.cz·ceskenoviny.cz (체코, cs — 기간 내 신규 0건, 최신 12-10)",
+  "폴란드 SMR 개발사 공고 페이지 (pl — 기간 내 신규 0건)",
+  "핀란드·에스토니아 사업자 공개 발표 (fi·et — 기간 내 신규 0건)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — HTTP 200·14KB 수신되나 최신 항목이 2026-06-16자로 정체(기간 내 0건). 직전 3회차의 0바이트 응답과 증상이 달라 피드 주소 자체 재확인 필요. 보고서 상단에 '출처 점검 필요' 명기"
+  },
+  {
+   "name": "더트래커 (RSS 원주소)",
+   "reason": "301 — www 없는 주소(thetracker.co.kr)로 재요청해 정상 수신. sources.yaml 주소 갱신 권장"
+  },
+  {
+   "name": "UK Find a Tender notice pages",
+   "reason": "403 상시 조건 — tender_sources.yaml 에 따라 OCDS API 단일 축 운영"
+  },
+  {
+   "name": "정책브리핑 보도자료 본문 (korea.kr)",
+   "reason": "본문이 HWPX/PDF 첨부로만 제공 — 금융위 '27년 정책금융 계획(12-18, 260.5조원)의 원전 배정 여부 확인 불가. 미확인으로 기사 미채택"
+  },
+  {
+   "name": "SAM.gov (미 연방조달)",
+   "reason": "검색 색인 지연 — 반환 결과에 게재일이 없어 기간 내 신규 공고 확인 불가. 기간 내 신규 0건으로 기록하되 당일성 미보장"
+  },
+  {
+   "name": "lesechos.fr·lemonde.fr",
+   "reason": "allowed_domains 거부(크롤러 차단) — EPR2 토목 계약은 EDF 공식 발표·NGE·부이그 보도자료로 교차확인"
+  }
+ ],
+ "languages": {
+  "en": 9,
+  "sk": 2,
+  "ro": 2,
+  "pl": 2,
+  "bg": 2,
+  "nl": 1,
+  "sl": 1,
+  "lt": 1,
+  "it": 1,
+  "es": 1,
+  "de": 1,
+  "ko": 1
+ },
+ "notes": "평일 정상 회차. detection_lag 중간값 23.1시간은 기사 24건 중 23건이 12-21자 당일 수집분이기 때문으로, 주말 이월이 있던 직전 회차(119.1시간)에서 정상 수준으로 복귀했다. 금차 수집의 중심축은 TED 발주처명 전수질의(77개)로, 채택 공고 16건 중 12건이 1차 축에서 나왔다. FT~ 보조축 138건 중 1차 축 미회수 132건은 대부분 CPV 라벨 'Electricity, heating, solar and nuclear energy' 유래 단순 전력공급 계약(기록된 최대 구조적 오탐원)이었고, 신규 회수는 폴란드 에너지부(Ministerstwo Energii) 1건 — ted_ft_recovered_missed_by_buyer_axis = 1 로 보조축 효용이 유지됐다. NEI RSS 는 실패 양상이 0바이트에서 정체 피드로 바뀌어 원인 재진단이 필요하다."
+}

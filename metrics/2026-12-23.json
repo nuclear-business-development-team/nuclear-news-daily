@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-23",
+ "run_started": "2026-12-23T08:03:47+09:00",
+ "run_finished": "2026-12-23T08:30:00+09:00",
+ "run_minutes": 26,
+ "articles": 22,
+ "by_region": {
+  "overseas": 19,
+  "domestic": 3
+ },
+ "by_importance": {
+  "3": 2,
+  "2": 10,
+  "1": 10
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 47.06,
+  "min": 23.06,
+  "n": 22
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS)",
+  "IAEA Top News (RSS)",
+  "POWER Magazine (RSS)",
+  "UK DESNZ gov.uk (Atom)",
+  "ANS Nuclear Newswire (목록)",
+  "TED 검색 API (발주처명 77 + FT~ 19)",
+  "UK Find a Tender (OCDS API)",
+  "CanadaBuys 개방공고 CSV",
+  "정책브리핑 korea.kr (원전·SMR·원자력)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "더구루 (RSS)",
+  "더트래커 (RSS, www 없는 주소로 리다이렉트)",
+  "전기신문 원자력 섹션",
+  "한국원자력신문",
+  "에너지데일리"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — HTTP 200·14KB 정상 수신이나 최신 항목이 2026-06-16자로 정체(2회차 연속). 끝 슬래시 포함 주소로도 동일 → 피드 생성 중단으로 판단, sources.yaml 주소 교체 또는 목록 페이지 전환 필요"
+  },
+  {
+   "name": "TED 공고 /pdf 본문",
+   "reason": "empty_body — 893762-2026·893726-2026 등 /pdf가 공백 반환. 검색 API 구조화 데이터(description-lot·notice-title·deadline)로 대체"
+  },
+  {
+   "name": "UK Find a Tender 공고 본문 페이지",
+   "reason": "403 상시 — OCDS API 단일 축으로 대체(영향 없음)"
+  },
+  {
+   "name": "WebSearch 색인 (12-22~23자)",
+   "reason": "index_lag — 체코 국가보조금 승인·한수원 인사 등 12-22자 사건이 검색 색인에 미반영. 해외분은 전량 RSS·공고 API·공식 목록 페이지로 확보"
+  },
+  {
+   "name": "European Commission presscorner (ip_26_3030 PDF)",
+   "reason": "404 — 결정 보도자료 직접 확인 실패. WNN 본문 + 2차 보도로 교차확인"
+  },
+  {
+   "name": "ANS 기사 직접 URL(article-7700 / article-8692)",
+   "reason": "wrong_slug — 목록 페이지의 사이드바 링크로 정정 후 수신 성공"
+  }
+ ],
+ "languages": {
+  "en": 10,
+  "pl": 2,
+  "fr": 2,
+  "sk": 1,
+  "sl": 2,
+  "es": 1,
+  "cs": 1,
+  "ko": 3
+ },
+ "notes": "평일 정상 회차. 금차 특징은 **해외 뉴스를 전량 RSS·공고 API·공식 목록 페이지로 확보**한 것이다 — WebSearch 색인이 12-22~23자 사건을 아직 반영하지 않아 검색 축의 신규 기여가 0건이었고(체코 국가보조금 승인조차 검색으로는 '확인 불가'로 반환), 피드 우선 원칙이 그대로 효과를 냈다. ★★★ 2건(체코 국가보조금 최종 승인 · 폴란드 PEJ 상하수 기반시설 설계+시공 일괄)으로 보고서 자동생성 2건을 만들었다. 국내는 정책브리핑·한전 게시판 모두 원전 관련 신규 0건이고 한수원 보직이동 1건만 공식 발표였다."
+}

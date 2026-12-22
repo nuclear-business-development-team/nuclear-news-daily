@@ -1,46 +1,20 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "원자력 관련 공개 발주 공고 모아보기. 등급·내부 판단은 담지 않는다. 상세·마감은 반드시 원문으로 확인.",
  "note_en": "A digest of public nuclear procurement notices. No internal assessment. Always verify details and deadlines against the original notice.",
  "tenders": [
   {
-   "country": "CZ",
-   "buyer": "Státní úřad pro jadernou bezpečnost (SÚJB)",
-   "title": "체코 원자력안전위원회(SÚJB) — 핵물질 미세입자 식별 실험분석 기본협약",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
-   "portal": "TED",
-   "notice_no": "804153-2026",
-   "published": "2026-11-19",
-   "deadline": "2026-12-22",
-   "url": "https://ted.europa.eu/en/notice/804153-2026/pdf"
-  },
-  {
    "country": "GB",
    "buyer": "Isle of Anglesey County Council",
    "title": "영국 앵글시섬 의회 — 윌파 신규 원전 관련 '에너지 아일랜드 프로그램' 다분야 전문인력·역량 지원 자문용역",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
+   "title_en": "Isle of Anglesey County Council — multi-disciplinary and professional expertise, skills and capacity support for the Energy Island Programme",
+   "scope": "의회 '에너지 아일랜드 프로그램'에 대한 다분야·전문 역량 지원 자문. 공고문이 역무를 '윌파(Wylfa) 신규 원전 개발과 관련된 업무를 위한 자문 지원'으로 명시. 세부 요구사항은 입찰서류에만 수록.",
+   "scope_en": "Multi-disciplinary and professional expertise, skills and capacity support for the council's Energy Island Programme. The notice states the work is consultancy support for activity relating to a new nuclear development at Wylfa; detailed requirements sit in the tender documents.",
    "portal": "UK Find a Tender",
    "notice_no": "112249-2026",
    "published": "2026-11-26",
-   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline": "2027-01-22",
    "url": "https://www.find-tender.service.gov.uk/Notice/112249-2026"
-  },
-  {
-   "country": "",
-   "buyer": "",
-   "title": "프랑스 EDF — EPR2 팡리(Penly) 시뮬레이터 건물 신축 전 공종(tout corps d'états) 참가신청 [연면적 2,190㎡, VRD·골조·승강기·마감·공조·전기]",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
-   "portal": "TED",
-   "notice_no": "810431-2026",
-   "published": "",
-   "deadline": "2026-12-22T10:00:00+01:00",
-   "url": "https://ted.europa.eu/en/notice/810431-2026/pdf"
   },
   {
    "country": "",
@@ -52,7 +26,7 @@
    "portal": "TED",
    "notice_no": "821434-2026",
    "published": "",
-   "deadline": "2026-12-28T11:00:00+01:00",
+   "deadline": "2026-12-28",
    "url": "https://ted.europa.eu/en/notice/821434-2026/pdf"
   },
   {
@@ -65,7 +39,7 @@
    "portal": "TED",
    "notice_no": "812896-2026",
    "published": "",
-   "deadline": "2026-12-30T12:00:00+01:00",
+   "deadline": "2026-12-30",
    "url": "https://ted.europa.eu/en/notice/812896-2026/pdf"
   },
   {
@@ -104,7 +78,7 @@
    "portal": "ted",
    "notice_no": "830639-2026",
    "published": "2026-11-30",
-   "deadline": "2027-01-05T10:00:00+01:00",
+   "deadline": "2027-01-05",
    "url": "https://ted.europa.eu/en/notice/830639-2026/pdf"
   },
   {
@@ -117,7 +91,7 @@
    "portal": "ted",
    "notice_no": "848107-2026",
    "published": "",
-   "deadline": "2027-01-06T11:00:00+01:00",
+   "deadline": "2027-01-06",
    "url": "https://ted.europa.eu/en/notice/848107-2026/pdf"
   },
   {
@@ -130,7 +104,7 @@
    "portal": "ted",
    "notice_no": "849966-2026",
    "published": "",
-   "deadline": "2027-01-06T11:00:00+01:00",
+   "deadline": "2027-01-06",
    "url": "https://ted.europa.eu/en/notice/849966-2026/pdf"
   },
   {
@@ -169,7 +143,7 @@
    "portal": "TED",
    "notice_no": "816587-2026",
    "published": "",
-   "deadline": "2027-01-08T12:00:00+01:00",
+   "deadline": "2027-01-08",
    "url": "https://ted.europa.eu/en/notice/816587-2026/pdf"
   },
   {
@@ -182,7 +156,7 @@
    "portal": "ted",
    "notice_no": "849008-2026",
    "published": "",
-   "deadline": "2027-01-08T15:30:00+01:00",
+   "deadline": "2027-01-08",
    "url": "https://ted.europa.eu/en/notice/849008-2026/pdf"
   },
   {
@@ -208,7 +182,7 @@
    "portal": "ted",
    "notice_no": "837964-2026",
    "published": "2026-12-02",
-   "deadline": "2027-01-11T12:00:00+01:00",
+   "deadline": "2027-01-11",
    "url": "https://ted.europa.eu/en/notice/837964-2026/pdf"
   },
   {
@@ -221,7 +195,7 @@
    "portal": "TED",
    "notice_no": "824316-2026",
    "published": "",
-   "deadline": "2027-01-13T09:00:00+01:00",
+   "deadline": "2027-01-13",
    "url": "https://ted.europa.eu/en/notice/824316-2026/pdf"
   },
   {
@@ -234,7 +208,7 @@
    "portal": "ted",
    "notice_no": "847757-2026",
    "published": "",
-   "deadline": "2027-01-13T12:00:00+01:00",
+   "deadline": "2027-01-13",
    "url": "https://ted.europa.eu/en/notice/847757-2026/pdf"
   },
   {
@@ -260,7 +234,7 @@
    "portal": "ted",
    "notice_no": "849882-2026",
    "published": "",
-   "deadline": "2027-01-14T10:00:00+01:00",
+   "deadline": "2027-01-14",
    "url": "https://ted.europa.eu/en/notice/849882-2026/pdf"
   },
   {
@@ -273,7 +247,7 @@
    "portal": "ted",
    "notice_no": "834730-2026",
    "published": "2026-12-01",
-   "deadline": "2027-01-14T14:00:00+01:00",
+   "deadline": "2027-01-14",
    "url": "https://ted.europa.eu/en/notice/834730-2026/pdf"
   },
   {
@@ -286,7 +260,7 @@
    "portal": "ted",
    "notice_no": "842779-2026",
    "published": "2026-12-03",
-   "deadline": "2027-01-15T09:00:00+01:00",
+   "deadline": "2027-01-15",
    "url": "https://ted.europa.eu/en/notice/842779-2026/pdf"
   },
   {
@@ -299,7 +273,7 @@
    "portal": "ted",
    "notice_no": "835144-2026",
    "published": "2026-12-01",
-   "deadline": "2027-01-15T10:00:00+01:00",
+   "deadline": "2027-01-15",
    "url": "https://ted.europa.eu/en/notice/835144-2026/pdf"
   },
   {
@@ -325,7 +299,7 @@
    "portal": "ted",
    "notice_no": "849203-2026",
    "published": "",
-   "deadline": "2027-01-20T09:00:00+01:00",
+   "deadline": "2027-01-20",
    "url": "https://ted.europa.eu/en/notice/849203-2026/pdf"
   },
   {
@@ -338,7 +312,7 @@
    "portal": "ted",
    "notice_no": "839111-2026",
    "published": "2026-12-02",
-   "deadline": "2027-01-22T12:00:00+01:00",
+   "deadline": "2027-01-22",
    "url": "https://ted.europa.eu/en/notice/839111-2026/pdf"
   },
   {
@@ -351,7 +325,7 @@
    "portal": "ted",
    "notice_no": "842840-2026",
    "published": "2026-12-03",
-   "deadline": "2027-01-22T12:00:00+01:00",
+   "deadline": "2027-01-22",
    "url": "https://ted.europa.eu/en/notice/842840-2026/pdf"
   },
   {
@@ -377,7 +351,7 @@
    "portal": "ted",
    "notice_no": "835771-2026",
    "published": "2026-12-02",
-   "deadline": "2027-01-29T11:00:00+01:00",
+   "deadline": "2027-01-29",
    "url": "https://ted.europa.eu/en/notice/835771-2026/pdf"
   },
   {
@@ -390,7 +364,7 @@
    "portal": "ukfts",
    "notice_no": "115777-2026",
    "published": "",
-   "deadline": "2027-02-01T16:00:00Z",
+   "deadline": "2027-02-01",
    "url": "https://www.find-tender.service.gov.uk/Notice/115777-2026"
   },
   {
@@ -429,7 +403,7 @@
    "portal": "ted",
    "notice_no": "687978-2026",
    "published": "2026-10-06",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/687978-2026/pdf"
   },
   {
@@ -442,7 +416,7 @@
    "portal": "ted",
    "notice_no": "708440-2026",
    "published": "2026-10-14",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/708440-2026/pdf"
   },
   {
@@ -455,7 +429,7 @@
    "portal": "ted",
    "notice_no": "730671-2026",
    "published": "2026-10-22",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/730671-2026/pdf"
   },
   {
@@ -468,7 +442,7 @@
    "portal": "ted",
    "notice_no": "736607-2026",
    "published": "2026-10-23",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/736607-2026/pdf"
   },
   {
@@ -481,7 +455,7 @@
    "portal": "TED",
    "notice_no": "778583-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/778583-2026/pdf"
   },
   {
@@ -494,7 +468,7 @@
    "portal": "ted",
    "notice_no": "799064-2026",
    "published": "2026-11-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/799064-2026/pdf"
   },
   {
@@ -507,7 +481,7 @@
    "portal": "uk_fts",
    "notice_no": "095106-2026",
    "published": "2026-10-08",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/095106-2026"
   },
   {
@@ -520,20 +494,20 @@
    "portal": "uk_fts",
    "notice_no": "096664-2026",
    "published": "2026-10-13",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/096664-2026"
   },
   {
    "country": "GB",
    "buyer": "Nuclear Waste Services Limited",
    "title": "영국 Nuclear Waste Services — 금속 방폐물 처리용역 프레임워크 2028 사전공고(파이프라인, £97,000,000)",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
+   "title_en": "Nuclear Waste Services (UK) — Metallic Waste Treatment Services Framework 2028, pipeline notice (GBP 97,000,000)",
+   "scope": "방사성 금속폐기물 처리용역 프레임워크. 최적가용기법(BAT)과 폐기물관리 위계에 맞춘 다양한 처리기법을 제공해 금속폐기물의 전생애 관리를 수행. 조달참조 C29906, UK1 파이프라인 공고(planning), 공개절차·프레임워크, CPV 90521000(방사성폐기물 처리용역). 계약기간 2028-09-01~2036-08-31(최장 2038-08-31, 연장 가능), 이행지 UKD11(컴브리아). 본공고 예정일 2027-09-21. 금액 £97,000,000(부가세 포함 £116,400,000).",
+   "scope_en": "Framework for radioactive metallic waste treatment services, offering a range of treatment techniques in line with Best Available Techniques and the waste management hierarchy for lifecycle management of metallic waste. Procurement reference C29906, UK1 pipeline (planning) notice, open procedure under a framework agreement, CPV 90521000 (radioactive waste treatment services). Contract period 1 September 2028 to 31 August 2036, extendable to 31 August 2038; delivery in UKD11 (Cumbria). The substantive notice is expected on 21 September 2027. Value GBP 97,000,000 (GBP 116,400,000 including VAT).",
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07935d / 102534-2026",
    "published": "2026-10-29",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/102534-2026"
   },
   {
@@ -546,7 +520,7 @@
    "portal": "ted",
    "notice_no": "797929-2026",
    "published": "2026-11-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/797929-2026/pdf"
   },
   {
@@ -559,7 +533,7 @@
    "portal": "ted",
    "notice_no": "797748-2026",
    "published": "2026-11-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/797748-2026/pdf"
   },
   {
@@ -572,7 +546,7 @@
    "portal": "ted",
    "notice_no": "794931-2026",
    "published": "2026-11-16",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/794931-2026/pdf"
   },
   {
@@ -585,7 +559,7 @@
    "portal": "UK Find a Tender",
    "notice_no": "ocds-h6vhtk-07c0b7 / T/137MN/26",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07c0b7"
   },
   {
@@ -598,7 +572,7 @@
    "portal": "UK Find a Tender",
    "notice_no": "110195-2026 / ocds-h6vhtk-069ecc",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/110195-2026"
   },
   {
@@ -611,7 +585,7 @@
    "portal": "UK Find a Tender",
    "notice_no": "110194-2026 / ocds-h6vhtk-07c072",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/110194-2026"
   },
   {
@@ -624,7 +598,7 @@
    "portal": "TED",
    "notice_no": "812040-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/812040-2026/pdf"
   },
   {
@@ -637,7 +611,7 @@
    "portal": "TED",
    "notice_no": "815508-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/815508-2026/pdf"
   },
   {
@@ -650,7 +624,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07c2a3",
    "published": "2026-11-24",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07c2a3"
   },
   {
@@ -663,7 +637,7 @@
    "portal": "ted",
    "notice_no": "815412-2026",
    "published": "2026-11-24",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/815412-2026/pdf"
   },
   {
@@ -676,7 +650,7 @@
    "portal": "ted",
    "notice_no": "818173-2026",
    "published": "2026-11-25",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/818173-2026/pdf"
   },
   {
@@ -689,7 +663,7 @@
    "portal": "ted",
    "notice_no": "819173-2026",
    "published": "2026-11-25",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/819173-2026/pdf"
   },
   {
@@ -702,7 +676,7 @@
    "portal": "UK FTS",
    "notice_no": "112179-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/112179-2026"
   },
   {
@@ -715,7 +689,7 @@
    "portal": "TED",
    "notice_no": "823871-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/823871-2026/pdf"
   },
   {
@@ -728,7 +702,7 @@
    "portal": "TED",
    "notice_no": "821408-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/821408-2026/pdf"
   },
   {
@@ -741,59 +715,59 @@
    "portal": "ted",
    "notice_no": "825452-2026",
    "published": "2026-11-27",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/825452-2026/pdf"
   },
   {
    "country": "GB",
    "buyer": "Nuclear Waste Services Limited",
    "title": "영국 Nuclear Waste Services — NEBULA 연구개발 상시가입 동적시장(EDM) 9개 로트 [마감 없음·상시 등재]",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
+   "title_en": "Nuclear Waste Services (UK) — NEBULA research and development Exempt Dynamic Market, nine lots [no deadline; suppliers may join throughout its lifetime]",
+   "scope": "영국 방폐물 처분시설의 천연방벽·공학방벽 거동·성능 평가 역량을 넓히는 연구개발 역무 조달용 상시가입 동적시장(Exempt Dynamic Market). Part A 천연방벽(로트 1~4: 수리지화학·수문지질·이동특성 / 지반공학·열적특성 / 핵종·오염물 이동 / 현장 계측·감시기술)과 공학방벽·처분시스템·독립 기술자문까지 총 9개 로트. 조달법 2023(PA23) 적용 제외 조달이며 존속기간 중 수시 등재 가능.",
+   "scope_en": "An Exempt Dynamic Market for procuring research and development services that advance the evidence and capability base for characterising and assessing the behaviour and performance of natural and engineered barriers for UK radioactive waste disposal facilities. Nine lots: Part A natural barriers (lots 1-4, covering hydro-geochemistry, hydrogeology and transport properties; geomechanical, geotechnical and thermal properties; radionuclide and contaminant transport; and in-situ measurement and monitoring technology), plus engineered barriers, disposal systems and independent technical advice. Not a covered procurement under the Procurement Act 2023, and suppliers may apply throughout its lifetime.",
    "portal": "UK Find a Tender",
    "notice_no": "ocds-h6vhtk-07c70a",
    "published": "2026-11-30",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07c70a"
   },
   {
    "country": "GB",
    "buyer": "Department for Energy Security & Net Zero",
    "title": "영국 DESNZ — 국립원자력연구소(NNL)와 8년 기술자문 기본협약 수의계약 [낙찰, 1억 8,000만 파운드]",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
+   "title_en": "UK DESNZ — eight-year technical advisory framework directly awarded to the National Nuclear Laboratory (award, GBP 180 million)",
+   "scope": "정책 의사결정 근거 제공, 안전·핵물질 방호를 담보하는 규제체계 운영 지원, 국내외 파트너 협력을 위한 기본협약. 수의계약, 수급자 National Nuclear Laboratory, 낙찰일 2026-11-18, 계약기간 2027-01-01~2034-12-31.",
+   "scope_en": "A framework to underpin evidence-based policy decisions, support an effective regulatory regime for safe and safeguarded nuclear generation, and sustain domestic and international partnerships. Direct award to the National Nuclear Laboratory, award date 18 November 2026, contract period 1 January 2027 to 31 December 2034.",
    "portal": "uk_fts",
    "notice_no": "113962-2026",
    "published": "2026-12-02",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/113962-2026"
   },
   {
    "country": "GB",
    "buyer": "Department for Energy Security & Net Zero",
    "title": "영국 DESNZ — EN-7 신규 원전 입지기준 개편 근거용역 낙찰 (NNL, 21만 파운드)",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
+   "title_en": "UK DESNZ — award of the EN-7 new nuclear siting criteria evidence study to NNL (GBP 210,000)",
+   "scope": "소형 가압경수로 대표 계통 정의, 한계 사고 시나리오 2건 선정, 방사성핵종 재고량 모델링, MELCOR 중대사고 해석, 시간의존 방출 선원항 산출·검증. 결과는 EN-7 '준도심 인구밀도' 기준 재검토와 위험기반 사회적위험 기준 개발에 투입. 수의계약, 기간 2026-12-18~2027-03-31.",
+   "scope_en": "Defining a representative small pressurised water reactor system, selecting two bounding accident scenarios, modelling radionuclide inventories, running MELCOR severe accident simulations and producing and verifying time-dependent release source terms, feeding the review of the EN-7 semi-urban population density criterion and development of a risk-based societal risk criterion. Direct award, 18 December 2026 to 31 March 2027.",
    "portal": "uk_fts",
    "notice_no": "113976-2026",
    "published": "2026-12-02",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/113976-2026"
   },
   {
    "country": "GB",
    "buyer": "UK Atomic Energy Authority",
    "title": "영국 UKAEA — JET 해체 프로그램 자재 인출(material salvage) 사전시장조사 [£520만]",
-   "title_en": "",
-   "scope": "",
-   "scope_en": "",
+   "title_en": "UKAEA (UK) - preliminary market engagement for material salvage across the JET decommissioning programme (GBP 5.2 million)",
+   "scope": "컬햄 부지 JET 해체·용도전환(JDR) 프로그램 내 4개 작업구역의 잔존 설비·기기·자재를 묶어 인출·회수하는 계약 검토. 사전공고(planning) 단계로 접수기한 미설정.",
+   "scope_en": "UKAEA is considering a materials-salvage contract covering four coordinated worksites of redundant plant, equipment and materials within the JET Decommissioning and Repurposing programme at Culham. Planning-stage notice with no submission deadline set.",
    "portal": "uk_fts",
    "notice_no": "114814-2026 / ocds-h6vhtk-07ca89",
    "published": "2026-12-03",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/114814-2026"
   },
   {
@@ -806,7 +780,7 @@
    "portal": "ukfts",
    "notice_no": "115493-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/115493-2026"
   },
   {
@@ -819,7 +793,7 @@
    "portal": "ukfts",
    "notice_no": "115468-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/115468-2026"
   },
   {
@@ -832,7 +806,7 @@
    "portal": "ted",
    "notice_no": "856795-2026",
    "published": "2026-12-09",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/856795-2026/pdf"
   },
   {
@@ -845,7 +819,7 @@
    "portal": "ted",
    "notice_no": "856843-2026",
    "published": "2026-12-09",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/856843-2026/pdf"
   },
   {
@@ -858,7 +832,7 @@
    "portal": "ted",
    "notice_no": "856179-2026",
    "published": "2026-12-09",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/856179-2026/pdf"
   },
   {
@@ -871,7 +845,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07ce97",
    "published": "2026-12-09",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07ce97"
   },
   {
@@ -910,7 +884,7 @@
    "portal": "uk_fts",
    "notice_no": "117235-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/117235-2026"
   },
   {
@@ -1001,7 +975,7 @@
    "portal": "ted",
    "notice_no": "497360-2026",
    "published": "2026-07-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/497360-2026/pdf"
   },
   {
@@ -1040,7 +1014,7 @@
    "portal": "uk_fts",
    "notice_no": "118353-2026",
    "published": "",
-   "deadline": "2027-01-25T12:00:00Z",
+   "deadline": "2027-01-25",
    "url": "https://www.find-tender.service.gov.uk/Notice/118353-2026"
   },
   {
@@ -1053,7 +1027,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07c950",
    "published": "",
-   "deadline": "2027-02-23T12:00:00Z",
+   "deadline": "2027-02-23",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07c950"
   },
   {
@@ -1066,7 +1040,7 @@
    "portal": "ted",
    "notice_no": "865771-2026",
    "published": "",
-   "deadline": "2027-01-26T12:30:00+01:00",
+   "deadline": "2027-01-26",
    "url": "https://ted.europa.eu/en/notice/865771-2026/pdf"
   },
   {
@@ -1079,7 +1053,7 @@
    "portal": "ted",
    "notice_no": "866821-2026",
    "published": "",
-   "deadline": "2027-01-29T17:30:00+01:00",
+   "deadline": "2027-01-29",
    "url": "https://ted.europa.eu/en/notice/866821-2026/pdf"
   },
   {
@@ -1092,7 +1066,7 @@
    "portal": "ted",
    "notice_no": "866550-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/866550-2026/pdf"
   },
   {
@@ -1105,7 +1079,7 @@
    "portal": "ted",
    "notice_no": "866395-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/866395-2026/pdf"
   },
   {
@@ -1118,7 +1092,7 @@
    "portal": "ted",
    "notice_no": "864745-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/864745-2026/pdf"
   },
   {
@@ -1131,7 +1105,7 @@
    "portal": "ted",
    "notice_no": "864841-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/864841-2026/pdf"
   },
   {
@@ -1144,7 +1118,7 @@
    "portal": "ted",
    "notice_no": "866005-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/866005-2026/pdf"
   },
   {
@@ -1157,7 +1131,7 @@
    "portal": "ted",
    "notice_no": "867863-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/867863-2026/pdf"
   },
   {
@@ -1170,7 +1144,7 @@
    "portal": "ted",
    "notice_no": "864832-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/864832-2026/pdf"
   },
   {
@@ -1183,7 +1157,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07d1fe",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d1fe"
   },
   {
@@ -1196,7 +1170,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07d1a8",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d1a8"
   },
   {
@@ -1209,7 +1183,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07d130",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d130"
   },
   {
@@ -1222,7 +1196,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07d12e",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d12e"
   },
   {
@@ -1235,7 +1209,7 @@
    "portal": "ted",
    "notice_no": "869963-2026",
    "published": "",
-   "deadline": "2027-01-05T12:00:00-06:00",
+   "deadline": "2027-01-05",
    "url": "https://ted.europa.eu/en/notice/869963-2026/pdf"
   },
   {
@@ -1248,7 +1222,7 @@
    "portal": "ted",
    "notice_no": "870293-2026",
    "published": "",
-   "deadline": "2026-12-29T11:00:00+01:00",
+   "deadline": "2026-12-29",
    "url": "https://ted.europa.eu/en/notice/870293-2026/pdf"
   },
   {
@@ -1261,7 +1235,7 @@
    "portal": "ted",
    "notice_no": "869318-2026",
    "published": "",
-   "deadline": "2026-12-29T12:00:00+01:00",
+   "deadline": "2026-12-29",
    "url": "https://ted.europa.eu/en/notice/869318-2026/pdf"
   },
   {
@@ -1274,7 +1248,7 @@
    "portal": "ted",
    "notice_no": "869344-2026",
    "published": "",
-   "deadline": "2027-02-05T12:00:00+01:00",
+   "deadline": "2027-02-05",
    "url": "https://ted.europa.eu/en/notice/869344-2026/pdf"
   },
   {
@@ -1287,7 +1261,7 @@
    "portal": "uk_fts",
    "notice_no": "117997-2026",
    "published": "",
-   "deadline": "2027-01-22T12:00:00+00:00",
+   "deadline": "2027-01-22",
    "url": "https://www.find-tender.service.gov.uk/Notice/117997-2026"
   },
   {
@@ -1300,7 +1274,7 @@
    "portal": "ted",
    "notice_no": "869397-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/869397-2026/pdf"
   },
   {
@@ -1313,7 +1287,7 @@
    "portal": "ted",
    "notice_no": "869871-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/869871-2026/pdf"
   },
   {
@@ -1326,7 +1300,7 @@
    "portal": "ted",
    "notice_no": "868354-2026",
    "published": "",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/868354-2026/pdf"
   },
   {
@@ -1495,7 +1469,7 @@
    "portal": "ted",
    "notice_no": "876531-2026",
    "published": "2026-12-17",
-   "deadline": "2027-01-11T08:00:00+01:00",
+   "deadline": "2027-01-11",
    "url": "https://ted.europa.eu/en/notice/876531-2026/pdf"
   },
   {
@@ -1508,7 +1482,7 @@
    "portal": "ted",
    "notice_no": "874943-2026",
    "published": "2026-12-17",
-   "deadline": "2027-01-18T15:00:00+02:00",
+   "deadline": "2027-01-18",
    "url": "https://ted.europa.eu/en/notice/874943-2026/pdf"
   },
   {
@@ -1521,7 +1495,7 @@
    "portal": "ted",
    "notice_no": "879368-2026",
    "published": "2026-12-17",
-   "deadline": "2027-01-20T12:00:00+01:00",
+   "deadline": "2027-01-20",
    "url": "https://ted.europa.eu/en/notice/879368-2026/pdf"
   },
   {
@@ -1534,7 +1508,7 @@
    "portal": "ted",
    "notice_no": "878387-2026",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/878387-2026/pdf"
   },
   {
@@ -1547,7 +1521,7 @@
    "portal": "ted",
    "notice_no": "876136-2026",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/876136-2026/pdf"
   },
   {
@@ -1560,7 +1534,7 @@
    "portal": "ted",
    "notice_no": "879423-2026",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/879423-2026/pdf"
   },
   {
@@ -1573,7 +1547,7 @@
    "portal": "ted",
    "notice_no": "878313-2026",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/878313-2026/pdf"
   },
   {
@@ -1586,7 +1560,7 @@
    "portal": "ted",
    "notice_no": "879350-2026",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/879350-2026/pdf"
   },
   {
@@ -1599,7 +1573,7 @@
    "portal": "ted",
    "notice_no": "876045-2026",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/876045-2026/pdf"
   },
   {
@@ -1612,7 +1586,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-07d5e3",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-07d5e3"
   },
   {
@@ -1625,7 +1599,7 @@
    "portal": "uk_fts",
    "notice_no": "ocds-h6vhtk-04c888",
    "published": "2026-12-17",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/ocds-h6vhtk-04c888"
   },
   {
@@ -1638,7 +1612,7 @@
    "portal": "ted",
    "notice_no": "880277-2026",
    "published": "2026-12-18",
-   "deadline": "2027-03-15T16:00:00+01:00",
+   "deadline": "2027-03-15",
    "url": "https://ted.europa.eu/en/notice/880277-2026/pdf"
   },
   {
@@ -1651,7 +1625,7 @@
    "portal": "ted",
    "notice_no": "880284-2026",
    "published": "2026-12-18",
-   "deadline": "2026-12-31T00:00:00+01:00",
+   "deadline": "2026-12-31",
    "url": "https://ted.europa.eu/en/notice/880284-2026/pdf"
   },
   {
@@ -1664,7 +1638,7 @@
    "portal": "ted",
    "notice_no": "883420-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-25T17:30:00+01:00",
+   "deadline": "2027-01-25",
    "url": "https://ted.europa.eu/en/notice/883420-2026/pdf"
   },
   {
@@ -1677,7 +1651,7 @@
    "portal": "ted",
    "notice_no": "884092-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-12T10:00:00+01:00",
+   "deadline": "2027-01-12",
    "url": "https://ted.europa.eu/en/notice/884092-2026/pdf"
   },
   {
@@ -1690,7 +1664,7 @@
    "portal": "ted",
    "notice_no": "883272-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-18T10:00:00+01:00",
+   "deadline": "2027-01-18",
    "url": "https://ted.europa.eu/en/notice/883272-2026/pdf"
   },
   {
@@ -1703,7 +1677,7 @@
    "portal": "uk_fts",
    "notice_no": "120474-2026",
    "published": "2026-12-18",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/120474-2026"
   },
   {
@@ -1716,7 +1690,7 @@
    "portal": "uk_fts",
    "notice_no": "120539-2026",
    "published": "2026-12-18",
-   "deadline": "2027-01-25T10:00:00+00:00",
+   "deadline": "2027-01-25",
    "url": "https://www.find-tender.service.gov.uk/Notice/120539-2026"
   },
   {
@@ -1729,7 +1703,7 @@
    "portal": "uk_fts",
    "notice_no": "120086-2026",
    "published": "2026-12-18",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/120086-2026"
   },
   {
@@ -1742,7 +1716,7 @@
    "portal": "ted",
    "notice_no": "880915-2026",
    "published": "2026-12-18",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/880915-2026/pdf"
   },
   {
@@ -1755,7 +1729,7 @@
    "portal": "ted",
    "notice_no": "880438-2026",
    "published": "2026-12-18",
-   "deadline": null,
+   "deadline": "",
    "url": "https://ted.europa.eu/en/notice/880438-2026/pdf"
   },
   {
@@ -1794,7 +1768,7 @@
    "portal": "uk_fts",
    "notice_no": "121088-2026",
    "published": "2026-12-21",
-   "deadline": null,
+   "deadline": "",
    "url": "https://www.find-tender.service.gov.uk/Notice/121088-2026"
   },
   {
@@ -1848,6 +1822,84 @@
    "published": "2026-12-21",
    "deadline": "2027-06-15",
    "url": "https://ted.europa.eu/en/notice/887212-2026/pdf"
+  },
+  {
+   "country": "PL",
+   "buyer": "Polskie Elektrownie Jądrowe Sp. z o.o.",
+   "title": "폴란드 PEJ — 첫 원전 부지(루비아토보-코팔리노) 상·하수 기반시설 설계+시공 일괄",
+   "title_en": "Poland's PEJ — design-and-build of water supply, treatment and sewage discharge infrastructure for the construction of the country's first nuclear plant at Lubiatowo-Kopalino",
+   "scope": "폴란드 첫 원전 건설에 필요한 급수 설비, 오수 처리·방류 설비의 설계용역과 건설공사 일괄. 기능·사용 요구서(PFU)를 기준으로 수급인이 설계를 수행하는 설계·시공 일괄 구조이며, 세부 역무는 계약 예정조항 부속서 A(PFU 및 부속서)에 수록.",
+   "scope_en": "Design work and construction works for the water and sewage infrastructure needed to build Poland's first nuclear plant, covering water supply and the treatment and discharge of waste water. It is let as a single design-and-build contract against a functional-utility programme (PFU) under which the contractor carries out the design; detailed requirements sit in Annex A to the draft contract terms.",
+   "portal": "TED",
+   "notice_no": "893762-2026",
+   "published": "2026-12-22",
+   "deadline": "2027-02-11",
+   "url": "https://ted.europa.eu/en/notice/893762-2026/pdf"
+  },
+  {
+   "country": "FR",
+   "buyer": "Andra - Agence nationale pour la gestion des déchets radioactifs",
+   "title": "프랑스 Andra — 심층처분장 CIGEO 지하설비 1차분 설계·공사감리 총괄(maîtrise d'œuvre)",
+   "title_en": "France's Andra — design and construction supervision engineering (maitrise d'oeuvre) for Tranche 1 of the CIGEO underground infrastructure",
+   "scope": "CIGEO 심층처분장 지하설비 1차분(Tranche 1)의 설계 및 시공 감리 총괄. CPV 분류는 엔지니어링 설계용역이며, 공고 설명란이 제목과 동일해 역무 세부는 입찰서류에만 수록.",
+   "scope_en": "Design and construction supervision engineering (maitrise d'oeuvre) for Tranche 1 of the underground infrastructure of the CIGEO deep geological repository. The notice is classified under engineering design services and its description repeats the title, so detailed scope sits only in the tender documents.",
+   "portal": "TED",
+   "notice_no": "893726-2026",
+   "published": "2026-12-22",
+   "deadline": "2027-03-08",
+   "url": "https://ted.europa.eu/en/notice/893726-2026/pdf"
+  },
+  {
+   "country": "PL",
+   "buyer": "Narodowe Centrum Badań Jądrowych",
+   "title": "폴란드 NCBJ — 연구로 MARIA 급·배기 환기계통 현대화 재공고(II) [실사·실시설계·PAA 승인지원·2027년 정비정지 중 8주 내 교체]",
+   "title_en": "Poland's NCBJ — modernisation of the supply and exhaust ventilation of the MARIA research reactor, republication (II)",
+   "scope": "3단계 구성. 1단계 현장 실사·기존 계통 조사, 신규 설비 실시설계(원자력시설운영부 승인 대상), 납품·설치·현장인수시험(SAT) 공정표 작성. 2단계 국가원자력청(PAA) 청장의 현대화 승인 취득 지원. 3단계 2027년 지정 정비정지 기간 중 8주 안에 공장인수시험(FAT)을 거친 설비 납품과 기존 송풍기·배관부속·구성품 철거·반출·교체.",
+   "scope_en": "Three stages. Stage I: a site survey and inventory of the existing system, detailed design of the new equipment for approval by the nuclear facility operations department, and a schedule for delivery, installation and site acceptance testing. Stage II: support in obtaining the National Atomic Energy Agency president's approval for the modernisation. Stage III, within eight weeks during a dedicated 2027 outage: delivery of factory-acceptance-tested equipment and removal and replacement of the existing fans, fittings and components.",
+   "portal": "TED",
+   "notice_no": "893744-2026",
+   "published": "2026-12-22",
+   "deadline": "2027-01-20",
+   "url": "https://ted.europa.eu/en/notice/893744-2026/pdf"
+  },
+  {
+   "country": "SK",
+   "buyer": "Slovenské elektrárne, a.s.",
+   "title": "슬로바키아 Slovenské elektrárne — 모호브체(SE-EMO) 화재경보설비(EPS) 교체 [91만 7,488 EUR]",
+   "title_en": "Slovakia's Slovenske elektrarne — replacement of the fire alarm system (EPS) at Mochovce",
+   "scope": "화재감지기·화재수신반 공급 및 교체, EPS 설비의 나머지 네트워크 인프라 개량. 기술사양 상세는 입찰서류 부속서 '기술사양서'.",
+   "scope_en": "Supply and replacement of fire detectors and fire alarm panels and an upgrade of the remaining network infrastructure of the EPS equipment, with detailed technical specifications in the technical specification annex to the tender documents.",
+   "portal": "TED",
+   "notice_no": "893755-2026",
+   "published": "2026-12-22",
+   "deadline": "2027-02-05",
+   "url": "https://ted.europa.eu/en/notice/893755-2026/pdf"
+  },
+  {
+   "country": "FR",
+   "buyer": "CEA CESTA (33) / Commissariat à l'énergie atomique — DAM",
+   "title": "프랑스 CEA DAM — 계약관리(contract management) 지원용역 기본협약",
+   "title_en": "France's CEA DAM — framework for contract management assistance services",
+   "scope": "기반시설 사업(공사계약)·복합 산업사업의 계약관리 지원. 구매 수요 확정부터 계약 통지, 계약이행 관리, 클레임 처리까지. 기본협약 총괄·조직·관리(가역성 계획 포함), 구매 수요 확정 지원, 계약서류 분석 지원·계약이행 관리 지원·클레임 관리 지원, 선택역무로 이관(가역성). 관리도구 개발·표적 실무지원·문서/홍보 역무는 사전 확정견적 발주.",
+   "scope_en": "Contract management assistance mainly for infrastructure projects (works contracts) and complex industrial projects, running from defining the purchasing requirement through notification of the contract, contract execution monitoring and claims handling, with optional outgoing reversibility. Monitoring tools, targeted operational support and documentation or communication services may be ordered on prior fixed quotation.",
+   "portal": "TED",
+   "notice_no": "890272-2026",
+   "published": "2026-12-22",
+   "deadline": "2027-02-12",
+   "url": "https://ted.europa.eu/en/notice/890272-2026/pdf"
+  },
+  {
+   "country": "ES",
+   "buyer": "Empresa Nacional de Residuos Radiactivos, S.A., S.M.E. (ENRESA)",
+   "title": "스페인 ENRESA — 산타마리아데가로냐 원전 물리적방호 계통·설비 정비 2개 로트",
+   "title_en": "Spain's ENRESA — maintenance of physical security systems and equipment at the Santa Maria de Garona plant",
+   "scope": "해체 중인 산타마리아데가로냐 원전의 물리적방호 계통·설비 정비. 2개 로트(추정 124만 884.88 EUR + 60만 6,329.24 EUR).",
+   "scope_en": "Maintenance of the physical security systems and equipment at the Santa Maria de Garona plant, now being decommissioned, in two lots estimated at EUR1,240,884.88 and EUR606,329.24.",
+   "portal": "TED",
+   "notice_no": "892889-2026",
+   "published": "2026-12-22",
+   "deadline": "2027-01-22",
+   "url": "https://ted.europa.eu/en/notice/892889-2026/pdf"
   }
  ]
 }

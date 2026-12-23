@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-24",
+ "run_started": "2026-12-24T08:03:50+09:00",
+ "run_finished": "2026-12-24T08:37:22+09:00",
+ "run_minutes": 34,
+ "articles": 26,
+ "by_region": {
+  "overseas": 20,
+  "domestic": 6
+ },
+ "by_importance": {
+  "3": 4,
+  "2": 8,
+  "1": 14
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 23.06,
+  "min": 23.06,
+  "n": 26
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS)",
+  "NucNet (RSS)",
+  "IAEA Top News (RSS, 제목·게재일만)",
+  "POWER Magazine (RSS)",
+  "UK DESNZ gov.uk (Atom)",
+  "ANS Nuclear Newswire (목록)",
+  "TED 검색 API (발주처명 77 + FT~ 19)",
+  "UK Find a Tender (OCDS API, 9페이지 855건)",
+  "CanadaBuys 개방공고 CSV (932건)",
+  "정책브리핑 korea.kr (원전·SMR·원자력)",
+  "정책브리핑 첨부파일 PDF (해양 SMR 협약·핵잠 TF 본문)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "더구루 (RSS)",
+  "에너지신문",
+  "아시아경제"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — HTTP 200·14KB 정상 수신이나 최신 항목이 2026-06-16자로 정체(3회차 연속). 피드 생성 중단으로 판단, sources.yaml 주소 교체 또는 목록 페이지 전환 필요"
+  },
+  {
+   "name": "iaea.org 기사 본문",
+   "reason": "403 — 봇 차단(JS/쿠키 요구). 방글라데시 기반구조 검토 미션 본문 확인 실패 → 공식 RSS 제목·게재일만 수록, 수치 미기재. sources.yaml unreachable 등재와 일치"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "301 — www 포함 주소가 리다이렉트되어 본문 0바이트. 직전 2회차에 제기한 sources.yaml 주소 수정이 미반영 상태"
+  },
+  {
+   "name": "korea.kr (curl 직접 접근)",
+   "reason": "ws_closed_mid_exchange — 에이전트 프록시에서 연결 종료. WebFetch 경유로 전량 대체 성공(영향 없음)"
+  },
+  {
+   "name": "UK Find a Tender 공고 본문 페이지",
+   "reason": "403 상시 — OCDS API 단일 축으로 대체(영향 없음)"
+  },
+  {
+   "name": "WebSearch 색인 (12-23자)",
+   "reason": "index_lag — 해양 SMR 협약·고준위 기본계획·핵잠 TF 등 12-23자 정부 발표가 검색 색인에 미반영. 정책브리핑 목록 + 첨부 PDF 직접 추출로 전량 확보"
+  }
+ ],
+ "languages": {
+  "en": 9,
+  "sk": 3,
+  "ro": 1,
+  "cs": 1,
+  "hu": 2,
+  "fr": 1,
+  "pl": 1,
+  "sl": 1,
+  "es": 1,
+  "ko": 6
+ },
+ "notes": "평일 정상 회차. 금차 특징은 **국내 공식 발표가 12-23자 6건으로 몰린 것**과 **두코바니가 기자재 조달 단계로 전환된 것**이다. 검색 색인이 12-23자 정부 발표를 반영하지 않아, 정책브리핑 목록에서 newsId를 뽑고 첨부 PDF를 pdftotext로 직접 추출하는 경로로 해양 SMR 협약·핵추진잠수함 TF 본문을 확보했다 — 본문이 첨부파일에만 있는 보도자료에 대한 수집 경로를 이번 회차에 확립했다. ★★★ 4건(한수원 두코바니 보조기기 최초 입찰 사전공고 · 제3차 고준위 기본계획 · 두산스코다파워 단독공급 확인서 · 네덜란드 EPZ 지분 70% 인수)으로 보고서 자동생성 4건을 만들었다. TED 발주처명 축 77개 질의에서 35건, FT~ 보조축 19개 질의에서 1차 축 미회수 신규 원자력 발주처 1곳(NRG PALLAS, 898019-2026 민수용 중수 조달 시장협의)을 회수했다."
+}

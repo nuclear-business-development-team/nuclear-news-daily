@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T08:22:19+09:00",
+ "period": {
+  "from": "2026-12-24",
+  "to": "2026-12-25"
+ },
+ "overview_ko": "성탄절 연휴로 전문지 발행이 멈춰 뉴스 유입은 사실상 끊겼고(WNN·NucNet·ANS 모두 12-23자가 최신), 금차 해외 동향은 미국 규제 두 건과 유럽 조달로 압축됐다. 미 에너지부가 12월 23일 전력계통용 외국산 기자재 거래를 심사·조건부 승인·금지할 수 있는 10 CFR Part 964 규칙안(106쪽)을 공고했다 — 2026년 8월 26일 행정명령 14421(IEEPA 국가비상사태)의 이행 규칙으로 같은 날 이후 개시 거래가 소급 대상이고, 변압기·발전설비·보호계전기·인버터·BESS와 기설치 설비의 SW·펌웨어 갱신이 심사 품목에 들어간다. 대상 주체가 ITAR 금수·제재 대상에 연계돼 한국은 현 틀 밖으로 읽히지만, 관보 게재 예정일(12-29)과 60일 의견기간을 감안하면 대미 공급건의 심사 노출 여부를 선제 점검할 구간이다. 대만에서는 타이파워가 12월 18일 쿠오셩 1·2호기(각 985MWe) 재가동·운영허가 갱신 계획서를 원자력안전위원회에 제출해, 11월 말 '비핵가정' 폐지 국민투표가 한 달 만에 규제 절차로 내려왔다. 유럽 조달에서는 폴란드가 두 갈래로 동시에 움직였다 — EPC사 벡텔 폴스카가 AP1000용 안전등급 앵커볼트 제작·공급을 NQA-1:1994·미국 기준으로 공고(마감 2027-01-19)하고, 발주처 PEJ는 호체보 건설현장 자연감리·환경모니터링을 냈다(마감 2027-01-07). 프랑스는 EPR2 6기 토목공사 발주 사흘 뒤 EDF가 가동원전 중대 양중을 포함한 이동식 양중 기본협약 1억 4,500만 유로를 8개 권역·권역당 최대 4개사로 낙찰해 중량물 캐파를 사렌스·메디아코·포슬레브 계열로 묶었고, 체코는 두코바니 2027년 계측제어 정비 2건(총 5억 6,032만 코루나)을 모두 I&C Energo에 몰아줬다. 영업 관점: 폴란드·프랑스·체코에서 공통적으로 '본공사 전 단계에서 진입 관문(벡텔 iSupplier 사전자격심사, EDF 그룹6 양중자격, ČEZ 계통 실적)이 먼저 닫히는' 양상이 보이므로, 개별 공고 응찰보다 발주처·EPC 자격등록을 연내에 끝내 두는 쪽이 실익이 크다.",
+ "overview_en": "The Christmas break stopped trade-press publication and news inflow effectively ceased - World Nuclear News, NucNet and ANS all show 23 December as their latest - so this round's overseas picture narrows to two US regulatory items and European procurement. On 23 December the US Department of Energy issued a 106-page proposed rule, a new 10 CFR Part 964, to review, conditionally authorise or prohibit transactions in foreign-produced bulk-power system equipment; it implements Executive Order 14421 of 26 August 2026 under IEEPA, applies retroactively to transactions initiated on or after that date, and brings transformers, generation equipment, protective relays, inverters, battery storage and software and firmware updates for installed equipment into scope. The covered-entity test is tied to ITAR embargo and sanctions regimes, which reads as leaving South Korea outside the current framework, but with Federal Register publication slated for 29 December and a 60-day comment period, this is the moment to check exposure of US supply agreements. In Taiwan, Taipower filed a plan on 18 December with the Nuclear Safety Commission to restart Kuosheng 1 and 2 (985 MWe each) and renew their licences, taking late November's referendum against the nuclear-free homeland policy into regulatory process within a month. In European procurement Poland moved on two fronts at once: EPC contractor Bechtel Polska tendered safety-related anchor bolts for the AP1000 units to NQA-1:1994 and US codes (closing 19 January 2027), while buyer PEJ tendered nature supervision and environmental monitoring at the Choczewo construction site (closing 7 January 2027). In France, three days after awarding EPR2 civil works for six units, EDF awarded a EUR145 million mobile lifting framework covering high-stakes lifts at nuclear sites across eight zones with up to four awardees each, tying heavy-lift capacity to the SARENS, MEDIACO and Foselev groups; in Czechia both 2027 Dukovany I&C maintenance contracts, CZK 560.3 million together, went to I&C Energo. Sales angle: Poland, France and Czechia all show the same pattern - the entry gates close before main works, whether that is Bechtel's iSupplier prequalification, EDF's Group 6 lifting qualification or a CEZ-system track record - so completing buyer and EPC qualification registrations before year-end pays better than bidding notice by notice.",
+ "domestic_overview_ko": "국내는 성탄절 연휴로 정부·공기업 발표가 멈췄고, 금차 확인된 신규 건은 원자력안전위원회 제2026-21회 회의 결과 1건이다. 12월 17일 서면으로 연 회의에서 운영 변경허가 3건이 의결돼 12월 24일 공개됐다 — 한울 3·4호기 화학·체적제어계통 충전펌프 후단 맥동완충기의 플랜지 체결식 교체(용접식 배수캡의 반복 절단·재용접에 따른 건전성 우려 해소), 고리 3·4호기 주제어실 화재 시 공조설비·비상디젤발전기 현장제어를 위한 호기당 현장제어반 6개 증설(2026년 10월 27일 계속운전 허가 조건의 이행), 한국원자력연구원 조사재시험시설의 취급 조사재료·시험장비 목록 변경이다. 한수원·한전 보도자료 게시판의 12월 24일자 3건은 모두 표창·수상 단신이어서 선별 규칙에 따라 제외했고, 체코 두코바니 관련 신규 발표는 없었다(12월 23일 보조기기 최초 입찰 사전공고 이후 추가 공표 없음). 영업 관점: 고리 3·4호기 건은 계속운전 허가에 붙은 조건이 두 달 만에 설비 인가로 집행된 사례여서, 해외 개보수·계속운전 입찰에서 우리 실적을 '허가 획득'이 아니라 '조건 이행 시계열'로 제시할 근거가 된다.",
+ "domestic_overview_en": "Domestic government and utility announcements stopped for the Christmas holiday, and the only new item confirmed this round is the outcome of the Nuclear Safety and Security Commission's 2026-21st meeting. Held in writing on 17 December and published on 24 December, it approved three operating licence changes: replacing the pulsation damper downstream of the charging pumps in the Hanul 3 and 4 chemical and volume control system with a flange-connected type, resolving integrity concerns from repeatedly cutting and re-welding a welded drain cap; adding six local control panels per unit at Kori 3 and 4 so HVAC and emergency diesel generators can be controlled locally during a main control room fire, implementing a condition of the 27 October 2026 continued operation approval; and updating the irradiated materials and test equipment lists for KAERI's irradiated materials examination facility. All three items posted to the KHNP and KEPCO newsrooms on 24 December were award and commendation notices and were excluded under the selection rules, and there were no further Czech Dukovany announcements after the 23 December auxiliary equipment pre-notice. Sales angle: the Kori 3-4 item shows a life-extension licence condition executed as an equipment licence change within two months, which lets Korea present its record in overseas refurbishment and long-term operation bids as a time series of condition implementation rather than simply licence acquisition.",
+ "countries_pulse": [
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "에너지부가 전력계통 외국산 기자재 거래를 심사·조건부 승인·금지할 수 있는 10 CFR Part 964 규칙안을 공고해(2026년 8월 26일 이후 거래 소급 대상) 공급망 심사 축이 하나 늘었고, 민간 마이크로원자로 쪽에서는 해드론이 2028년 NRC 동시 신청·컨버다인 전환계약을 공개하고 DOE 시범사업 6기는 해체·임시보존과 상업로 전환으로 갈렸다.",
+   "signal_en": "DOE's proposed 10 CFR Part 964 would let it review, conditionally authorise or prohibit foreign bulk-power equipment transactions, retroactive to 26 August 2026, adding a supply-chain screening axis; on the private side Hadron set out 2028 NRC filings and a ConverDyn conversion deal while the six DOE pilot reactors split between layup and commercial-scale designs.",
+   "article_ids": [
+    "2026-12-25-01",
+    "2026-12-25-03",
+    "2026-12-25-14"
+   ]
+  },
+  {
+   "country": "PL",
+   "name_ko": "폴란드",
+   "name_en": "Poland",
+   "stance": "expanding",
+   "signal": "EPC사 벡텔 폴스카가 안전등급 앵커볼트 제작·공급을 내고(마감 2027-01-19) 발주처 PEJ는 호체보 건설현장 자연감리·환경모니터링을 공고해(마감 2027-01-07), 자재 조달과 부지 선행역무가 2027년 초 본공사 일정에 맞춰 동시에 열렸다.",
+   "signal_en": "EPC contractor Bechtel Polska tendered safety-related anchor bolts (closing 19 January 2027) and buyer PEJ tendered nature supervision and environmental monitoring at the Choczewo site (closing 7 January 2027), opening material procurement and site enabling work together against an early-2027 main works schedule.",
+   "article_ids": [
+    "2026-12-25-02",
+    "2026-12-25-08"
+   ]
+  },
+  {
+   "country": "TW",
+   "name_ko": "대만",
+   "name_en": "Taiwan",
+   "stance": "expanding",
+   "signal": "타이파워가 12월 18일 쿠오셩 1·2호기(각 985MWe) 재가동·운영허가 갱신 계획서를 원자력안전위원회에 제출 — 11월 말 '비핵가정' 폐지 국민투표 가결이 한 달 만에 규제 절차로 옮겨졌다.",
+   "signal_en": "Taipower filed a plan on 18 December with the Nuclear Safety Commission to restart Kuosheng 1 and 2 (985 MWe each) and renew their licences, turning late November's referendum against the nuclear-free homeland policy into a regulatory process within a month.",
+   "article_ids": [
+    "2026-12-25-04"
+   ]
+  },
+  {
+   "country": "FR",
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "stance": "expanding",
+   "signal": "EDF가 가동원전 중대 양중을 포함한 이동식 양중 기본협약 1억 4,500만 유로를 8개 권역·권역당 최대 4개사로 낙찰해 EPR2 본공사 전 중량물 캐파를 사렌스·메디아코·포슬레브 계열로 선점했고, Andra는 지하연구소 실험갱도 응력계측(플랫잭 신규 약 35개)을 공고했다.",
+   "signal_en": "EDF awarded a EUR145 million mobile lifting framework covering high-stakes lifts at nuclear sites across eight zones with up to four awardees each, locking heavy-lift capacity with the SARENS, MEDIACO and Foselev groups ahead of EPR2 main works, while Andra tendered flat-jack stress measurement (about 35 new jacks) in its underground laboratory galleries.",
+   "article_ids": [
+    "2026-12-25-05",
+    "2026-12-25-11"
+   ]
+  },
+  {
+   "country": "RO",
+   "name_ko": "루마니아",
+   "name_en": "Romania",
+   "stance": "expanding",
+   "signal": "누클레아렐렉트리카가 체르나보다 5호기 부지 비상시설건물 용도변경 공사 계약변경을 이틀 연속 공표해 총액을 1억 471만 → 1억 1,137만 레이로 올렸다 — 내진여유(HCLPF) 재검증과 잔여 시공을 한 계약에 묶는 발주 형태가 고착됐다.",
+   "signal_en": "Nuclearelectrica published modification notices on two consecutive days for the Cernavoda Unit 5 emergency facilities building conversion, raising the total from RON 104.7 million to RON 111.4 million, entrenching a procurement shape that bundles HCLPF seismic requalification with residual construction in one contract.",
+   "article_ids": [
+    "2026-12-25-06"
+   ]
+  },
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "expanding",
+   "signal": "ČEZ가 두코바니 2027년 계측제어 정비·수리·점검 2건(총 5억 6,032만 코루나)을 모두 I&C Energo에 낙찰해 기존 호기 I&C 실적 독점 구도가 재확인됐고, SÚRAO는 리하르트·브라트르스트비 방폐장 수리지질 감시 10년·관측공 확충(3,166만 코루나)을 공고했다.",
+   "signal_en": "CEZ awarded both 2027 Dukovany I&C maintenance contracts, worth CZK 560.3 million together, to I&C Energo, confirming its effective monopoly on existing-unit I&C references, while SURAO tendered ten years of hydrogeological surveillance and new boreholes at the Richard and Bratrstvi repositories for CZK 31.7 million.",
+   "article_ids": [
+    "2026-12-25-07",
+    "2026-12-25-10"
+   ]
+  },
+  {
+   "country": "NL",
+   "name_ko": "네덜란드",
+   "name_en": "Netherlands",
+   "stance": "expanding",
+   "signal": "EPZ 지분 70% 인수를 마친 다음 날 국영 NEO NL이 최장 8년·1,500만 유로 외부 법률자문 기본협약을 공고 — 신규 2기 발주를 끌고 갈 계약·조직 인프라 구축 단계에 들어갔다.",
+   "signal_en": "A day after completing its 70% acquisition of EPZ, state-owned NEO NL tendered an external legal counsel framework of up to eight years and EUR15 million, moving into building the contractual and organisational scaffolding for procuring the two new units.",
+   "article_ids": [
+    "2026-12-25-09"
+   ]
+  },
+  {
+   "country": "ES",
+   "name_ko": "스페인",
+   "name_en": "Spain",
+   "stance": "retreating",
+   "signal": "ENRESA가 호세카브레라 해체·폐쇄계획 공사의 안전보건조정·공사감리를 27만 2,540유로로 낙찰 — 12월 발주가 가로냐 대형기기 해체·CMD 용기 공급·반데요스 I 감리에 이어 전부 해체·폐기물 쪽으로만 수렴했다.",
+   "signal_en": "ENRESA awarded health and safety coordination and site supervision for the Jose Cabrera decommissioning works for EUR272,540, with December procurement - Garona large component dismantling, CMD container supply, Vandellos I supervision - converging entirely on decommissioning and waste.",
+   "article_ids": [
+    "2026-12-25-12"
+   ]
+  },
+  {
+   "country": "HR",
+   "name_ko": "크로아티아",
+   "name_en": "Croatia",
+   "stance": "steady",
+   "signal": "크르슈코 원전 해체 재원조달기금이 방폐물 처분센터 부지 물리적방호·보안 용역(103만 2,000유로, 마감 2027-01-29)을 공고 — 크르슈코 관련 발주가 슬로베니아 운영사(NEK) 외에 크로아티아 측 기금에서도 나오는 것이 확인됐다.",
+   "signal_en": "The Croatian fund financing Krsko's decommissioning tendered physical protection and site security for its radioactive waste centre (EUR1,032,000, closing 29 January 2027), confirming that Krsko-related procurement also comes from the Croatian-side fund, not only from Slovenian operator NEK.",
+   "article_ids": [
+    "2026-12-25-13"
+   ]
+  },
+  {
+   "country": "SA",
+   "name_ko": "사우디아라비아",
+   "name_en": "Saudi Arabia",
+   "stance": "cautious",
+   "signal": "기조 유지 — 코르 두와이헤인 발주처 엔지니어(OE) 입찰은 12월 중 제출 예정이라는 12월 17일 보도 이후 결과·연기 모두 공표되지 않았다. 사전자격심사는 종료됐고 2022년 이후 마감이 여러 차례 미뤄진 전례와 역내 정세가 재지연 요인으로 거론된다(마감일 미확인 — 직접 확인 필요).",
+   "signal_en": "Stance unchanged - since 17 December reporting that owner's engineer bids for Khor Duwaiheen were due within December, neither an outcome nor a postponement has been published. Prequalification is complete, and the repeated deadline slips since 2022 and regional tensions are cited as possible causes of further delay (deadline unconfirmed - needs direct checking).",
+   "article_ids": []
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-25-01",
+   "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+   "title_ko": "미 에너지부, 전력계통 외국산 기자재 거래 심사·조건부 승인·금지 규칙안 공고 — 10 CFR Part 964 신설, 2026년 8월 26일 이후 개시 거래가 대상",
+   "title_en": "DOE proposes reviewing, conditionally authorising or prohibiting foreign bulk-power system equipment transactions",
+   "language": "en",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "미 에너지부가 12월 23일 전력계통(bulk-power system)용 외국산 기자재 거래를 심사·조건부 승인·금지할 수 있게 하는 규칙안(10 CFR Part 964 신설, 106쪽)을 공고했다. 2026년 8월 26일 국제비상경제권한법(IEEPA)상 국가비상사태를 선포한 행정명령 14421의 이행 규칙으로, 심사 대상은 같은 날 이후 개시된 거래다. 대상 기자재는 변전용 변압기·발전설비·보호계전기·계통연계 인버터·배터리에너지저장장치와 기설치 설비의 소프트웨어·펌웨어 갱신, 그리고 행정명령이 정한 소형 발전기·중요기반시설용 무정전전원장치(UPS)·69kV 이상 송전선로다. 배전 전용 설비는 제외된다. 대상 주체는 ITAR(22 CFR 126.1)의 무기수출금지·제재 대상 정부와 그 정부가 소유·지배·지시하는 기업에 연계되며, 에너지부가 협의를 거쳐 국가를 추가 지정할 수 있다. 관보 게재 예정일은 12월 29일, 의견접수는 게재 후 60일, 공개 웨비나는 2027년 1월 27일이다(문서번호 DOE-HQ-2026-1123). 규칙안 자체는 금지 조치나 기설치 설비 교체·철거 의무를 부과하지 않고, 기설치분 규율은 향후 별도 규칙으로 미뤘다.",
+   "summary_en": "On 23 December the US Department of Energy issued a 106-page proposed rule creating a new 10 CFR Part 964 to review, conditionally authorise or prohibit transactions involving foreign-produced bulk-power system equipment. It implements Executive Order 14421 of 26 August 2026, which declared a national emergency under IEEPA, and reviews would cover transactions initiated after that date. Covered equipment includes substation transformers, generation equipment, protective relays, grid-connected inverters, battery energy storage and software or firmware updates for installed equipment, plus the small generators, critical-infrastructure UPS systems and transmission lines rated 69 kV and above named in the order; equipment used solely for local distribution is excluded. Covered entities are tied to the arms-embargo and sanctions regimes in ITAR (22 CFR 126.1) and to firms owned, controlled or directed by those governments, with DOE able to designate further countries after consultation. Federal Register publication is slated for 29 December, comments are due 60 days after publication and a public webinar is set for 27 January 2027 (docket DOE-HQ-2026-1123). The proposal itself bans nothing and imposes no duty to remove or replace installed equipment, deferring rules for previously installed equipment to possible later rulemaking.",
+   "sales_note": "원전 기자재가 명시적으로 거론되지는 않았으나, 심사 대상 품목에 '발전설비'와 기설치 설비의 소프트웨어·펌웨어 갱신이 들어가 있어 미국 신규원전·출력증강 사업의 주기기·I&C 공급계약에 심사 절차가 얹힐 여지가 있다. 대상 주체 기준이 ITAR 금수·제재 대상국에 연계돼 한국은 현 틀에서 제외되는 것으로 읽히고, 공고문이 '공급사 국적만으로 외국산 여부가 정해지지 않는다'며 국내·동맹국 생산능력을 위험평가·완화에 고려한다고 밝힌 점은 우리 측에 유리한 조건이다. 다만 2026년 8월 26일이 소급 기준일이므로 그 이후 체결·개시된 대미 공급건의 심사 노출 여부를 선제 점검할 필요가 있다.",
+   "sales_note_en": "Nuclear plant equipment is not named, but 'generation equipment' and software/firmware updates for installed equipment are inside the review scope, so main-component and I&C supply contracts for US new build and uprates could acquire a review step. The covered-entity test is tied to ITAR embargo and sanctions regimes, which reads as leaving South Korea outside the current framework, and the notice's statement that supplier nationality alone does not make equipment foreign-produced - with domestic and allied production capacity weighed in risk assessment and mitigation - cuts in our favour. Because 26 August 2026 is a retroactive cut-off, exposure of US supply agreements entered into or initiated after that date should be checked now.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-02",
+   "title": "ANCHOR BOLTS FABRICATION AND FURNISH – SAFETY RELATED – US",
+   "title_ko": "폴란드 벡텔, AP1000 원전용 안전등급(SR) 앵커볼트 제작·공급 공고 — NQA-1:1994·미국 기준 적용, 사전자격심사 후 제안, 마감 2027년 1월 19일",
+   "title_en": "Bechtel Polska tenders safety-related anchor bolt fabrication and supply for the Poland nuclear power plant",
+   "language": "en",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/903250-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "PL"
+   ],
+   "importance": 2,
+   "summary_ko": "폴란드 첫 원전의 EPC사인 벡텔 폴스카(Bechtel Polska)가 원자력 안전등급(Safety Related, 벡텔 품목코드 FA00) 앵커볼트의 자재 공급과 완제품 납품을 공고했다. 적용 기준은 NQA-1:1994 품질요건과 미국 코드·기준이며, 역무 범위는 서류 작성, 절단, 용해번호(heat number)·자재증명서까지 추적 가능한 자재 관리, 표시·묶음·분류, 생산·공급 단계의 관리다. 운송은 벡텔 또는 공급사가 맡되 벡텔이 정한다. 참가 희망사는 벡텔 iSupplier 포털(bechtel.com/supplier)에 기업정보를 등록·갱신한 뒤 담당자에게 알리면 폴란드 사전자격심사 설문을 받는다. 공고문은 유사 규모·난이도 사업의 기존 수행실적을 필수(mandatory)로 명시하고, 설비·인력·시설 보유를 심사항목으로 들었다. 접수 마감은 2027년 1월 19일(미 중부시간 기준), 추정금액은 공표되지 않았다.",
+   "summary_en": "Bechtel Polska, EPC contractor for Poland's first nuclear power plant, has tendered the furnishing of material and delivery of complete Safety Related anchor bolts (Bechtel goods and services code FA00) to NQA-1:1994 quality requirements and US codes and standards. Scope covers documentation, cutting, material traceability to heat number and material certificate, labelling, bundling and sorting, and production and supply controls; transport is arranged by Bechtel or the supplier as Bechtel determines. Interested firms must register or update their details in Bechtel's iSupplier portal and notify Bechtel's contact person, who then issues the Poland prequalification questionnaire. The notice makes previous proven capability on work of similar scale and complexity mandatory and lists equipment, personnel and facilities among the criteria. Tenders are due 19 January 2027 (US Central time); no estimated value is published.",
+   "sales_note": "같은 발주처가 올해 AP1000 3기용 구조용 강재 모듈(497360-2026, 유닛당 약 2,000MT)과 열교환기(878475-2026, 마감 2027-01-08)를 연달아 낸 데 이어 체결용 자재까지 내려온 흐름이다. 단가 품목이라 금액 자체는 작지만, NQA-1:1994 + 미국 코드 + iSupplier 사전자격심사라는 진입 관문이 패키지마다 동일하므로 지금 자격등록을 마쳐 두면 후속 BOP 기자재·시공 패키지에서 반복 비용이 사라진다. 반대로 '유사 실적 필수' 조항이 명시돼 있어 등록만으로는 통과되지 않는다.",
+   "sales_note_en": "The same buyer has this year issued structural steel modules for three AP1000 units (497360-2026, about 2,000 MT per unit) and heat exchangers (878475-2026, closing 8 January 2027), and fastening material now follows. The value is small for a commodity item, but the entry gate - NQA-1:1994 plus US codes plus iSupplier prequalification - is identical for every package, so completing registration now removes repeat cost on later balance-of-plant equipment and construction packages. Conversely, the notice makes similar proven experience mandatory, so registration alone will not clear it.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-03",
+   "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+   "title_ko": "미 해드론 에너지, 10MWe 마이크로모듈러로 2028년 NRC 제작·운영허가 동시 신청 추진 — 컨버다인과 육불화우라늄 전환 계약, 1/3 축소 비핵 실증기 1월 반입",
+   "title_en": "Hadron Energy targets 2028 NRC licence applications for its 10 MWe Halo micro-modular reactor, signs ConverDyn conversion deal",
+   "language": "en",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation/",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "미 해드론 에너지(Hadron Energy)가 공장제작·수송형 일체형 가압경수로 '헤일로(Halo)'의 인허가 일정과 공급망 계약을 공개했다. 노형은 호기당 전기출력 10MWe, 재장전주기 6년, 설계수명 60년, 호기당 부지면적 1에이커 미만이며, 연료는 5% 농축 이산화우라늄(LEU) 17×17 격자·지르코늄 합금 피복이다. NRC 제작허가(manufacturing licence)와 운영허가(combined operating licence)를 2028년에 신청하고 2031~2032년 초도 상업배치를 목표로 한다. NRC는 2026년 품질보증프로그램기술서(QAPD)를 승인했고, 4월 제출한 기본설계기준 백서에는 예비 의견을 받았다. 본사는 사우스캐롤라이나주 노스찰스턴이며 대형 캠퍼스와 모듈 조립시설을 추가로 계획한다. 뉴소스(NuSource)가 1/3 축소 비핵 실증기를, GSE 솔루션스가 통합 주제어실 시뮬레이터를 각각 1월에 납입할 예정이고, 컨버다인(ConverDyn)과 일리노이주 메트로폴리스 웍스 공급 기반의 육불화우라늄 전환 계약을 체결했다. 에너지부 HALEU 컨소시엄 회원사이며, 엔지니어링 총괄은 전 테라파워 COO 에릭 윌리엄스다. 사업모델은 자체 소유·운영 후 장기 전력구매계약(PPA) 판매이고, 목표 수요처는 군 주둔지·데이터센터·산업·광산 부지와 오지 공동체다. 투자금액·투자자는 공개되지 않았다.",
+   "summary_en": "US developer Hadron Energy has set out the licensing timetable and supply-chain deals for Halo, a factory-built, transportable integral pressurised light-water reactor. Each unit is rated 10 MWe with a six-year refuelling cycle, a 60-year design life and a footprint under one acre, fuelled by 5% enriched uranium dioxide in a 17x17 lattice with zirconium-alloy cladding. The company plans to file NRC manufacturing and combined operating licence applications in 2028 and targets first commercial deployment in 2031-2032. The NRC approved its Quality Assurance Program Description in 2026 and gave preliminary feedback on a principal design criteria white paper submitted in April. Headquarters are in North Charleston, South Carolina, with a larger campus and a module assembly facility planned. NuSource is building a one-third-scale non-nuclear demonstration unit and GSE Solutions an integrated control-room simulator, both expected in January, and Hadron has signed a uranium hexafluoride conversion agreement with ConverDyn supplied from Metropolis Works in Illinois. It is a member of DOE's HALEU Consortium, and engineering is led by former TerraPower COO Eric Williams. The business model is to own and operate the reactors and sell power under long-term PPAs to military installations, data centres, industrial and mining sites and remote communities. No funding figure or investors are given.",
+   "sales_note": "마이크로원자로 신규 진입사가 '노형 개발 → 전환·농축 공급계약 → 시뮬레이터·축소 실증' 순으로 공급망을 먼저 묶는 패턴이 또 확인됐다. 10MWe급은 우리 시공·BOP 역무가 들어갈 여지가 작지만, 모듈 조립시설(사우스캐롤라이나)과 1월 납입 예정인 축소 실증기·시뮬레이터는 제작·설치 협력 접점이 되는 설비다. 미국 마이크로원자로군의 조립시설 신·증설이 늘어나는 만큼, 개별 노형보다 '조립시설 건설·모듈 제작' 쪽으로 접근 대상을 좁히는 편이 실효적이다.",
+   "sales_note_en": "Another new microreactor entrant is locking in its supply chain in the same order: design, then conversion and enrichment agreements, then simulator and scaled demonstrator. At 10 MWe there is little room for our construction and balance-of-plant scope, but the planned module assembly facility in South Carolina and the scaled demonstrator and simulator arriving in January are the hardware where fabrication and installation cooperation can attach. As assembly-facility build-out spreads across the US microreactor field, targeting assembly-plant construction and module fabrication is more practical than chasing individual designs.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-04",
+   "title": "Taipower eyes Kuosheng restart",
+   "title_ko": "대만 타이파워, 쿠오셩 1·2호기(각 985MWe) 재가동 계획서 원자력안전위원회 제출 — 11월 '비핵가정' 폐지 국민투표 가결 이후 첫 절차",
+   "title_en": "Taipower files Kuosheng restart and licence renewal plan with Taiwan's Nuclear Safety Commission",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-23/article-8695/taipower-eyes-kuosheng-restart/",
+   "published": "2026-12-23",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "TW"
+   ],
+   "importance": 2,
+   "summary_ko": "대만전력공사(Taipower)가 12월 18일 대만 원자력안전위원회(Nuclear Safety Commission)에 쿠오셩(國聖) 원전 2개 호기의 재가동과 그에 따른 운영허가 갱신 계획서를 제출했다. 두 호기는 각 985MWe로, 1호기는 2021년 6월, 2호기는 2023년 3월에 정지했다. 계획서는 현 설비의 상태·일정, 인력·교육훈련, 재가동 작업·정비, 운전기간 계획, 품질검증·감사 계획 등 5개 분야를 담은 것으로 보도됐다. 재가동 시점은 제시되지 않았고, 제출이 곧 재가동을 보장하지 않으며 심사는 대만 법령에 따라 진행된다. 쿠오셩은 차이잉원 전 총통의 '비핵가정(nuclear-free homeland)' 정책으로 정지한 3개 상업원전 가운데 두 번째였고, 2025년 마안산 2호기 운영허가 만료로 대만은 가동 원전이 없는 상태다. 11월 말 국민투표에서 유권자들이 비핵가정 정책 폐기와 원자력 활용에 찬성하면서 라이칭더 정부는 이전과 다른 기조를 취해 왔다.",
+   "summary_en": "On 18 December Taiwan Power Company submitted a plan to Taiwan's Nuclear Safety Commission to restart both units at the Kuosheng plant and renew their operating licences accordingly. The two units are 985 MWe each; Unit 1 shut down in June 2021 and Unit 2 in March 2023. The plan is reported to cover five areas: the condition and schedule of the current units, workforce and training, restart work and maintenance, operating period planning, and quality verification and audit plans. No restart date is given, submission does not guarantee a restart, and review follows Taiwanese law. Kuosheng was the second of three commercial plants shut under former President Tsai Ing-wen's nuclear-free homeland policy, and Taiwan has had no operating nuclear plants since Maanshan 2's licence expired in 2025. In late November voters backed abolishing the nuclear-free homeland policy in favour of using nuclear power, and President Lai Ching-te's administration has taken a different approach.",
+   "sales_note": "국민투표 가결이 한 달 만에 실제 규제 신청으로 옮겨졌다 — 동아시아에서 정지 호기 재가동이 정책 선언이 아니라 인허가 절차로 진행되는 두 번째 사례다(일본에 이어). 재가동 역무는 운영사·현지 공급망이 주도하므로 직접 수주 기회는 제한적이지만, 장기정지 호기의 설비 건전성 재검증·계측제어 교체 수요가 뒤따르는 구간이라 개보수 기자재 쪽 접점을 볼 여지가 있다. 대만의 원전 복귀는 역내 SMR·신규 노형 수요 전망에도 변수다.",
+   "sales_note_en": "A referendum result has turned into an actual regulatory filing within a month - the second case in East Asia, after Japan, of restarting shut units proceeding as a licensing process rather than a policy declaration. Restart work is led by the operator and local supply chain, so direct award opportunities are limited, but long-shutdown units typically generate demand for equipment integrity requalification and I&C replacement, where refurbishment equipment has an opening. Taiwan's return to nuclear also shifts the regional outlook for SMRs and new-build designs.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-05",
+   "title": "Prestations de levage avec moyens mobiles et camions bras de grue",
+   "title_ko": "프랑스 EDF, 가동원전(CNPE) 중량물 양중 기본협약 총 1억 4,500만 유로 낙찰 — 50~350톤 이동식 크레인·고소작업대·지게차, 8개 권역별 최대 4개사, 사렌스·메디아코 등 선정",
+   "title_en": "EDF awards EUR145 million mobile lifting framework covering high-stakes lifts at nuclear sites, split into eight regional zones",
+   "language": "fr",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/902236-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "FR"
+   ],
+   "importance": 1,
+   "summary_ko": "프랑스 EDF가 이동식 장비를 이용한 양중 역무 기본협약을 총액 1억 4,500만 유로로 낙찰 공표했다. 대상 장비는 50~350톤 이동식 크레인, 12~90미터(옵션 104미터까지) 고소작업대(PEMP), 4~16톤 이상 지게차이며, 공고문은 '원자력발전소(CNPE)에서의 중대 양중(levages à fort enjeu)'을 범위에 명시한다. 로트는 브르타뉴·페이드라루아르, 오드프랑스·노르망디, 일드프랑스·상트르발드루아르, 그랑테스트·부르고뉴프랑슈콩테, 오베르뉴론알프, 프로방스알프코트다쥐르, 옥시타니, 누벨아키텐+골페슈 CNPE 등 8개 지리적 권역으로 나뉘고 권역당 낙찰사는 최대 4개사다. EDF는 '그룹 6(중대 양중)'·'그룹 7(이동장비 운용)' 자격 보유사를 권역별로 우대하며(프로방스알프코트다쥐르·브르타뉴페이드라루아르·옥시타니 제외), 자격 보유 증빙은 PHA 플랫폼(AVIS016557)으로 받는다. 낙찰사에는 사렌스(SARENS), 메디아코(MEDIACO) 계열 다수, 메갈리프트 폰티첼리 포슬레브, 아콜레바(Acoleva), 포슬레브 로렌·일드프랑스, 모로 르바주 등이 포함됐다. 공고문은 EDF 매출의존도가 전체 매출의 30%를 넘는 응찰사와 법정관리 중인 응찰사에 특별히 유의한다고 밝혔고, 요구되는 기술역량상 하도급 가능성이 제한된다고 적었다.",
+   "summary_en": "EDF has published the award of a framework for lifting services using mobile equipment, totalling EUR145 million. Equipment covers mobile cranes of 50 to 350 tonnes, mobile elevating work platforms of 12 to 90 metres (optionally to 104 metres) and forklifts from 4 to 16 tonnes and above, with the notice expressly including high-stakes lifts at nuclear power stations (CNPE). The lot is split into eight geographic zones - Brittany and Pays de la Loire, Hauts-de-France and Normandy, Ile-de-France and Centre-Val-de-Loire, Grand-Est and Bourgogne-Franche-Comte, Auvergne-Rhone-Alpes, Provence-Alpes-Cote d'Azur, Occitanie, and Nouvelle-Aquitaine plus Golfech CNPE - with a maximum of four awardees per zone. EDF gives weight to holders of its Group 6 (high-stakes lifting) and Group 7 (operating mobile equipment) qualifications in zones containing a CNPE, with proof submitted via the PHA platform (AVIS016557). Awardees include SARENS, numerous MEDIACO entities, MEGALIFT Ponticelli Foselev, Acoleva, Foselev Lorraine and Ile-de-France, and Moreau Levage. The notice says particular attention goes to bidders whose EDF turnover exceeds 30% of their total and to bidders in judicial reorganisation, and that the technical capability required limits subcontracting.",
+   "sales_note": "EPR2 6기 토목공사 발주(12월 21일, 약 120억 유로)와 같은 주에 양중 역무가 8년 단위 권역 기본협약으로 묶였다 — 신규 건설 본공사 전에 중량물 양중 캐파가 사렌스·메디아코·포슬레브 계열로 선점되는 구도다. 우리 시공 참여 시 현지 양중 협력사는 EDF '그룹 6' 자격 보유 여부로 사실상 후보군이 정해지므로, 프랑스 입찰을 검토한다면 양중 협력사 선정을 EDF 자격체계 기준으로 역산해 둬야 한다.",
+   "sales_note_en": "In the same week as the award of EPR2 civil works for six units (21 December, about EUR12 billion), lifting services have been tied up in long-term regional frameworks - heavy-lift capacity is being locked in by the SARENS, MEDIACO and Foselev groups ahead of main new-build construction. For any French construction participation, the pool of local lifting partners is effectively set by who holds EDF's Group 6 qualification, so partner selection should be worked backwards from EDF's qualification scheme.",
+   "related": [
+    "https://ted.europa.eu/en/notice/902957-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-25-06",
+   "title": "Continuarea execuţiei si finalizarea lucrărilor necesare pentru schimbarea destinaţiei construcţiilor existente pe amplasamentul Unităţii 5 CNE Cernavodă",
+   "title_ko": "루마니아 누클레아렐렉트리카, 체르나보다 5호기 부지 비상시설건물(CFSU) 용도변경 공사 계약변경 총액 1억 1,137만 레이로 추가 공표 — 전일 공표분 1억 471만 레이에서 증액",
+   "title_en": "Nuclearelectrica raises the Cernavoda Unit 5 emergency facilities building contract to RON 111.4 million in a further modification notice",
+   "language": "ro",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/900725-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "RO"
+   ],
+   "importance": 1,
+   "summary_ko": "루마니아 누클레아렐렉트리카(SNN)가 체르나보다 원전 5호기 부지의 기존 구조물을 가동 중인 1·2호기와 향후 3·4호기의 지원시설로 용도변경하는 공사에 대해 계약변경을 추가 공표했다. 총액은 1억 1,137만 2,495.73레이로, 12월 23일 공표된 1억 471만 2,757.5레이에서 올랐다. 수행사 책임 역무는 ① 비상시설건물(CFSU)에 설치되는 구조물·계통·기기(SSCE)의 내진여유 HCLPF(High Confidence of Low Probability of Failure) 충족 입증을 위한 조달용 엔지니어링(대상 목록은 CNE 문서 79-96900-SCL-098 rev.2, 평가방법은 79-96900-DG-096 rev.1), ② 설계이행·사업관리 엔지니어링, ③ 기기·자재·용역·특수장비·공구 조달, ④ 건설·설치공사의 계속 시공과 완공, ⑤ 준공 검사·시험 및 체르나보다 지점 인계, ⑥ 하자보수다.",
+   "summary_en": "Romania's Nuclearelectrica has published a further contract modification for works converting existing structures on the Cernavoda Unit 5 site into support facilities for operating Units 1 and 2 and the future Units 3 and 4. The total is now RON 111,372,495.73, up from the RON 104,712,757.5 published on 23 December. The contractor's scope covers procurement engineering to demonstrate HCLPF seismic margin for the structures, systems, components and equipment installed in the emergency facilities building (listed in CNE document 79-96900-SCL-098 rev.2, assessed by the methods in 79-96900-DG-096 rev.1); implementation and project management engineering; procurement of equipment, materials, services, special devices and tools; continuation and completion of construction and assembly works; inspection and testing at completion and handover to the Cernavoda branch; and rectification of defects during the warranty period.",
+   "sales_note": "이틀 연속 계약변경 공표로 금액이 약 666만 레이 늘었다. 미완성 호기(5호기) 구조물을 3·4호기 완공사업의 지원시설로 전용하면서 내진여유 재검증(HCLPF)·조달 엔지니어링·잔여 시공을 한 계약에 묶는 방식이 체르나보다의 표준 발주 형태로 굳어지는 모습이다. 3·4호기 본공사를 주시하는 입장에서는 '건설재개=신규 시공'이 아니라 '기존 구조물 재사용 + 현행 기준 재검증'이 역무의 상당 부분을 차지한다는 점을 제안서 구성에 반영해야 한다.",
+   "sales_note_en": "Two consecutive modification notices have raised the value by about RON 6.66 million. Repurposing structures on the unfinished Unit 5 site as support facilities for the Units 3 and 4 completion project, while bundling HCLPF seismic requalification, procurement engineering and residual construction into one contract, is settling into Cernavoda's standard procurement shape. For anyone watching the Units 3 and 4 main works, proposals should reflect that 'construction resumption' here means reusing existing structures and requalifying them against current codes as much as it means new construction.",
+   "related": [
+    "https://ted.europa.eu/en/notice/894706-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-25-07",
+   "title": "Realizační smlouva na provádění údržby, oprav a kontrol LC CM / LC CE Jaderné elektrárny Dukovany pro rok 2027",
+   "title_ko": "체코 ČEZ, 두코바니 원전 2027년 계측제어(LC CM·LC CE) 정비·수리·점검 2건 모두 I&C Energo에 낙찰 — 각 2억 2,715만·3억 3,318만 코루나",
+   "title_en": "CEZ awards both 2027 Dukovany I&C maintenance contracts to I&C Energo, worth CZK 227 million and CZK 333 million",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/902364-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "체코 ČEZ가 두코바니 원전(EDU)의 2027년도 계측제어 설비 정비·수리·점검 이행계약 2건을 모두 I&C Energo a.s.에 낙찰했다. LC CE 계통분이 3억 3,317만 7,367코루나, LC CM 계통분이 2억 2,714만 8,428코루나다. 공고문은 역무 목적을 해당 설비의 요구기능 확보와 안전성·신뢰성·무고장성·가동준비성·수명·운전경제성 등 기술조건 및 전력계통 요구사항에 따른 운전변수 유지로 적고, 이행범위에 정비·수리·점검의 준비·관리·평가를 포함한 종합 수행과 필요 자재·예비품 확보, 현장 대기·상주 근무 보장까지 포함했다.",
+   "summary_en": "CEZ has awarded both 2027 implementation contracts for maintenance, repair and inspection of instrumentation and control equipment at the Dukovany plant to I&C Energo a.s.: CZK 333,177,367 for the LC CE systems and CZK 227,148,428 for the LC CM systems. The notices state the purpose as securing the required function of the equipment while maintaining all operating parameters set by technical conditions and grid requirements - safety, reliability, freedom from failure, availability, service life and operating economy - and the scope includes comprehensive delivery of maintenance, repair and inspection with preparation, management and evaluation, provision of necessary materials and spare parts, and guaranteed standby and on-site presence.",
+   "sales_note": "두코바니 신규 2기(EDU II) 쪽 발주가 열리는 국면에서도 기존 호기 계측제어 정비는 I&C Energo가 단독으로 가져가는 구도가 재확인됐다(12월 상순 8750 SKŘE-ED·8553 RNVS 설계+일괄공급 2억 750만 코루나, 12월 하순 SAMS 신설 공고도 같은 계열). 신규 호기 I&C·전기 패키지에서 현지 파트너를 구할 때 ČEZ 계통 실적을 사실상 독점한 업체가 어디인지 분명해진 만큼, 경쟁보다 제휴 대상으로 보는 편이 현실적이다.",
+   "sales_note_en": "Even as procurement opens for the two new Dukovany units (EDU II), I&C Energo continues to take existing-unit I&C maintenance on its own - it also won the 8750 SKRE-ED and 8553 RNVS design-and-supply package for CZK 207.5 million earlier in December, and the new SAMS tender sits in the same family. For anyone seeking a local partner on new-build I&C and electrical packages, it is now clear which firm effectively monopolises CEZ-system references, making partnership the realistic posture rather than competition.",
+   "related": [
+    "https://ted.europa.eu/en/notice/900720-2026/pdf"
+   ]
+  },
+  {
+   "id": "2026-12-25-08",
+   "title": "Świadczenie usług nadzoru przyrodniczego oraz monitoringu środowiska przyrodniczego w związku z realizacją budowy pierwszej w Polsce Elektrowni Jądrowej w gminie Choczewo",
+   "title_ko": "폴란드 PEJ, 첫 원전 건설현장(호체보군) 자연감리·환경모니터링 용역 공고 — 서식지·식물·균류·동물 모니터링과 저감조치 효과 검증, 참가 마감 2027년 1월 7일",
+   "title_en": "PEJ tenders nature supervision and environmental monitoring for construction of Poland's first nuclear power plant at Choczewo",
+   "language": "pl",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/899703-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "PL"
+   ],
+   "importance": 1,
+   "summary_ko": "폴란드 원전 사업시행사 PEJ(Polskie Elektrownie Jądrowe)가 호체보(Choczewo)군에 짓는 폴란드 첫 원전 건설 과정의 자연감리·환경모니터링 용역을 공고했다. 역무는 자연감리 수행, 자연서식지 및 식물·균류·동물 모니터링, 저감조치 시행과 그 효과 모니터링, 자연 인벤토리 작성으로 구성된다. 세부 역무내용은 입찰서류(계약 예정조항 부속서 A)에 수록된다. 접수 마감은 2027년 1월 7일 12시(중앙유럽시간)이며 추정금액은 공표되지 않았다.",
+   "summary_en": "PEJ (Polskie Elektrownie Jadrowe), developer of Poland's first nuclear power plant, has tendered nature supervision and environmental monitoring services for the construction of the plant in the gmina of Choczewo. Scope covers conducting nature supervision, monitoring natural habitats and plants, fungi and animals, implementing mitigation measures and monitoring their effectiveness, and preparing nature inventories. Detailed requirements sit in Annex A to the planned contract provisions in the tender documents. Tenders are due at noon CET on 7 January 2027; no estimated value is published.",
+   "sales_note": "우리 역무 범위 밖이지만, 발주 시점이 시공 단계 진입의 선행 지표다 — 자연감리는 착공 전·중 상시 의무라 PEJ가 2027년 초 본공사 일정에 맞춰 인접 용역을 채우고 있다는 신호다. 같은 부지에서 12월 22일 상·하수 기반시설 설계+시공 일괄(참가 마감 2027-02-11), 12월 24일 벡텔 앵커볼트까지 나온 것을 함께 보면 부지 선행공사·자재 조달이 동시에 열리는 구간이다.",
+   "sales_note_en": "Outside our scope, but the timing is a leading indicator of entry into the construction phase - nature supervision is a continuous obligation before and during works, so PEJ is filling adjacent services around an early-2027 main works schedule. Read together with the 22 December water and sewage design-and-build tender on the same site (participation closing 11 February 2027) and Bechtel's 24 December anchor bolt tender, site enabling works and material procurement are opening in parallel.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-09",
+   "title": "Framework Agreement for an External Legal Counsel ('Huisadvocaat') for NEO NL",
+   "title_ko": "네덜란드 국영 NEO NL, 외부 법률자문(사내 고문변호사) 기본협약 1,500만 유로 공고 — 최장 8년(2+4+2), 마감 2027년 1월 25일",
+   "title_en": "Dutch state new-build company NEO NL tenders an eight-year, EUR15 million external legal counsel framework",
+   "language": "nl",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/900603-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "NL"
+   ],
+   "importance": 1,
+   "summary_ko": "네덜란드 국영 신규원전 사업시행사 NEO NL(Nucleaire Energie Organisatie Nederland Holding B.V.)이 외부 법률자문 기본협약을 추정금액 1,500만 유로로 공고했다. 역무는 ① 사법·중재 절차에서의 변호사 대리, ② 문서 작성·협상, 사업·프로그램 지원 등 법률지원, ③ 의견서·메모·세컨드 오피니언·전략자문, ④ 경영진·이사회 및 주주·규제기관(ANVS) 등 이해관계자 대상 교육·세션이다. 계약기간은 최초 2년에 1차 4년·2차 2년 연장 옵션을 더해 최장 8년이며, 개별 발주는 담당자·범위·산출물·핵심인력·일정·수수료 상한을 정한 콜오프 계약으로 한다. 최소 발주량 보장은 없고 비독점 계약이어서 이해상충 시 NEO NL이 다른 자문사를 쓸 수 있다. 접수 마감은 2027년 1월 25일 17시(중앙유럽시간)다.",
+   "summary_en": "NEO NL (Nucleaire Energie Organisatie Nederland Holding B.V.), the Dutch state's new-build nuclear company, has tendered a framework agreement for external legal counsel with an estimated value of EUR15 million. Services cover legal representation by an attorney in qualifying judicial or arbitral proceedings; legal support including drafting and negotiating documents and project and programme support; legal advisory work such as opinions, memoranda, second opinions and strategic advice; and training and sessions with management, the board and other stakeholders including the NEO NL shareholder and regulator ANVS. The term is two years initially, extendable once by four years and once by two, for up to eight years in total, with work instructed through call-off contracts setting the responsible contact, scope, deliverables, key personnel, timetable and fee estimate or cap. No minimum spend is guaranteed and the framework is non-exclusive, so NEO NL may engage other advisers for conflicts of interest.",
+   "sales_note": "전일 EPZ 지분 70% 인수를 마친 NEO NL이 곧바로 8년·1,500만 유로짜리 법률자문 체계를 깔았다 — 신규 2기 발주를 끌고 갈 조직·계약 인프라를 구축하는 단계라는 뜻이다. 역무 자체는 우리 범위 밖이지만, 발주처의 계약역량이 외부 로펌 기본협약에 의존하는 구조라면 입찰조건·리스크 배분 협상이 길어지는 경향이 있다. 네덜란드 접근 시 상업조건 협상 일정에 여유를 두는 편이 안전하다.",
+   "sales_note_en": "A day after completing its 70% acquisition of EPZ, NEO NL has put an eight-year, EUR15 million legal advisory structure in place - the organisational and contractual scaffolding for running procurement of the two new units. The scope itself is outside ours, but where a buyer's contracting capability rests on an external law firm framework, negotiation of tender conditions and risk allocation tends to run long. Dutch bids should allow slack in the commercial negotiation schedule.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-10",
+   "title": "HYDROGEOLOGICKÉ MONITOROVÁNÍ A ROZŠÍŘENÍ MONITOROVACÍ SÍTĚ",
+   "title_ko": "체코 SÚRAO, 리하르트·브라트르스트비 방폐장 수리지질 모니터링 10년 및 감시망 확충 공고 — 2개 로트 총 3,166만 코루나, 신규 관측공 2028년 말까지, 마감 2027년 1월 28일",
+   "title_en": "SURAO tenders 10 years of hydrogeological monitoring and new boreholes at the Richard and Bratrstvi repositories",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/902965-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "체코 방사성폐기물처분청(SÚRAO)이 리하르트(ÚRAO Richard)·브라트르스트비(ÚRAO Bratrství) 방폐장의 정기 수리지질 모니터링을 10년간 수행하고 감시망을 확충하는 용역을 2개 로트로 공고했다. 1로트(추정 1,563만 5,000코루나)는 지하수위 연속측정·기록장치, 갱내 환경조건, 기상조건, 지하수 유량 계측장비를 새로 들여 안전성 평가와 수리지질 모델 보완용 장·단기 자료를 모으는 역무다. 2로트(추정 1,602만 7,400코루나)는 리하르트 부지에 신규 관측공을 뚫어 감시망을 넓히는 역무로, 목표는 백악기 전 층서와 수리지질체의 기하 확인, 대수층 A·B와 테플리체층의 지하수 흐름 압력관계 확인, 리토메르지체 단층 북측 지루(地壘) 구간의 신규 자료 확보, 방폐장 인근 지하수 흐름 정보 정밀화다. 시추·검층 작업과 완성된 관측공 인계는 2028년 말까지로 예정돼 있고, 이후 발주처 요구에 따라 연속 모니터링을 개시한다. 총액은 3,166만 2,400코루나, 접수 마감은 2027년 1월 28일 10시다.",
+   "summary_en": "Czech radioactive waste authority SURAO has tendered, in two lots, ten years of regular hydrogeological monitoring at the Richard and Bratrstvi repositories plus an expansion of the monitoring network. Lot 1 (estimated CZK 15,635,000) adds instruments for continuous recording of groundwater levels, underground environmental conditions, meteorological conditions and groundwater flows, gathering data on groundwater and mine water quantity and quality for safety assessment and to refine hydrogeological models. Lot 2 (estimated CZK 16,027,400) drills new monitoring boreholes at Richard to verify the geometry of all Cretaceous formations and hydrogeological bodies, confirm pressure relations of groundwater flow in aquifers A and B and the Teplice formation, obtain new data from the horst north of the Litomerice fault, and sharpen information on groundwater flow near the repository. Drilling and logging and handover of completed, cased boreholes are expected by end-2028, after which continuous monitoring begins. The total is CZK 31,662,400 and tenders are due at 10:00 on 28 January 2027.",
+   "sales_note": "범위 밖 조사용역이지만 체코 방폐물 인프라 발주가 심층처분장 부지선정(2026년 12월 생물조사 낙찰)과 기존 표층처분장 장기 감시로 동시에 벌어지고 있음을 보여준다. 우리 고준위 기본계획(2038년 이전 처분부지 확정)과 비교하면 체코는 처분장 운영·감시 실적을 10년 단위로 쌓아 두는 단계로, 향후 한·체코 협력 의제에서 방폐물 관리 경험 교류가 거론될 여지가 있다.",
+   "sales_note_en": "An out-of-scope survey contract, but it shows Czech waste infrastructure procurement running in parallel on deep repository siting (biological surveys awarded in December 2026) and long-term surveillance of existing near-surface repositories. Set against Korea's high-level waste plan, which fixes a disposal site before 2038, Czechia is already accumulating repository operation and surveillance records in ten-year blocks - a plausible agenda item for future Korea-Czechia cooperation on waste management experience.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-11",
+   "title": "Fourniture, installation et suivi des mesures de contraintes au vérin plat dans les soutènements et revêtements en béton utilisés dans les galeries d'expérimentation du CMHM",
+   "title_ko": "프랑스 Andra, 뫼즈·오트마른 지하연구소(CMHM) 실험갱도 콘크리트 지보·복공 응력계측(플랫잭) 공급·설치·계측 공고 — 기존 약 75개 유지, 신규 약 35개 설치, 마감 2027년 2월 4일",
+   "title_en": "Andra tenders flat-jack stress measurement in the concrete supports and linings of its underground laboratory galleries",
+   "language": "fr",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/902079-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "FR"
+   ],
+   "importance": 1,
+   "summary_ko": "프랑스 방사성폐기물관리청(Andra)이 뫼즈·오트마른 지하연구소(CMHM) 실험갱도의 콘크리트 지보·복공에 설치된 플랫잭(vérin plat) 응력계측 역무를 공고했다. 목적은 구조물의 역학거동을 시간에 따라 추적하는 것으로, 기본역무는 기존 계측단면(플랫잭 약 75개)의 계측 유지·지속, 신규 플랫잭 약 35개 공급·설치, 신규 단면의 정상 작동 확인 계측이다. 두 차례 계측 캠페인 사이에 플랫잭 1개를 일정 압력으로 유지하는 선택역무(가격 별도 제시)도 포함된다. 접수 마감은 2027년 2월 4일 14시(중앙유럽시간)이고 추정금액은 공표되지 않았다.",
+   "summary_en": "France's radioactive waste agency Andra has tendered flat-jack stress measurement work in the concrete supports and linings of the experimental galleries at its Meuse/Haute-Marne underground research laboratory, to track the mechanical behaviour of the structures over time. The base scope covers continuing measurements on existing measurement sections (about 75 flat jacks), supplying and installing about 35 new flat jacks, and taking measurements on the new sections to verify correct operation. An optional priced item covers holding one flat jack at constant pressure between two measurement campaigns. Tenders are due at 14:00 CET on 4 February 2027; no estimated value is published.",
+   "sales_note": "12월 22일 공표된 CIGEO 지하설비 1차분 설계·공사감리 총괄(참가 마감 2027-03-08)과 같은 부지 계열의 후속 계측역무다. 심층처분장 본공사 전에 지하연구소 구조물의 실측 데이터를 계속 확보하는 구조로, 우리 범위 밖이지만 프랑스가 CIGEO 본공사 착수 전 단계에서 어떤 선행 역무를 발주하는지 보여주는 사례로 추적할 가치가 있다.",
+   "sales_note_en": "A follow-on measurement contract in the same site family as the 22 December award of overall design and works supervision for the first tranche of CIGEO underground facilities (participation closing 8 March 2027). It keeps measured data flowing from the underground laboratory structures ahead of repository main works - outside our scope, but worth tracking as an example of the enabling contracts France lets before CIGEO construction starts.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-12",
+   "title": "Servicio coordinación seguridad y salud, PRL y dirección facultativa de las obras para el PDC de la C.N. José Cabrera",
+   "title_ko": "스페인 ENRESA, 호세카브레라 원전 해체·폐쇄계획(PDC) 공사의 안전보건조정·공사감리 용역 27만 2,540유로 낙찰 — APPLUS NORCONTROL",
+   "title_en": "ENRESA awards health and safety coordination and site supervision for the Jose Cabrera decommissioning works to Applus Norcontrol",
+   "language": "es",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/900697-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "ES"
+   ],
+   "importance": 1,
+   "summary_ko": "스페인 방사성폐기물공사 ENRESA가 호세카브레라(José Cabrera) 원전 해체·폐쇄계획(PDC) 공사의 안전보건조정, 산업안전보건(PRL), 공사감리(dirección facultativa) 용역을 APPLUS NORCONTROL, S.L.U.에 27만 2,540유로로 낙찰했다. 역무는 PDC 시행 중 안전보건조정 기능 수행(근로위험예방법 31/1995의 예방조치 원칙을 공사활동 전반에 일관되게 적용하도록 조정), 관련 법령에 따른 공사감리, 산업안전보건 관점의 시공 감시·점검·관리, 계약사에 적용되는 안전요건 관리다.",
+   "summary_en": "Spain's radioactive waste company ENRESA has awarded health and safety coordination, occupational risk prevention and site supervision (direccion facultativa) for the Jose Cabrera decommissioning and closure plan works to Applus Norcontrol, S.L.U. for EUR272,540. The scope covers acting as health and safety coordinator during execution of the plan, so that the preventive action principles of Law 31/1995 on prevention of occupational risks are applied consistently across site activities; carrying out site supervision under applicable rules; monitoring, inspecting and controlling executed work from an occupational risk prevention standpoint; and managing the safety requirements applicable to contractors.",
+   "sales_note": "12월 들어 ENRESA는 가로냐 터빈건물 대형기기 해체·구내수송(191만 4,180유로), 3개 부지 CMD 금속용기 공급(58만 8,000유로), 반데요스 I 해체 공사감리 낙찰에 이어 호세카브레라 공사감리까지 냈다. 스페인은 신규 발주 없이 해체·폐기물 포장·감리로 발주가 수렴하는 시장이어서, 우리 해외사업 관점에서는 신규 수주 대상이 아니라 해체 역무 레퍼런스를 쌓는 협력사(Applus·AFESA 등)를 식별하는 시장으로 보는 편이 맞다.",
+   "sales_note_en": "Through December ENRESA has let dismantling and on-site transport of large components in the Garona turbine hall (EUR1,914,180), CMD metal container supply for three sites (EUR588,000), a Vandellos I decommissioning supervision award and now Jose Cabrera supervision. With no new build, Spanish procurement is converging on decommissioning, waste packaging and supervision, so for our overseas business it reads less as an award market than as a place to identify partners accumulating decommissioning references, such as Applus and AFESA.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-13",
+   "title": "Angažman službe za fizičku zaštitu i sigurnost lokacije Centra za zbrinjavanje RAO",
+   "title_ko": "크로아티아 NEK 해체기금, 방사성폐기물 처분센터 부지 물리적방호·보안 용역 103만 2,000유로 공고 — 마감 2027년 1월 29일",
+   "title_en": "Croatia's Krsko decommissioning fund tenders physical protection and site security for its radioactive waste centre",
+   "language": "hr",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/902459-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "HR"
+   ],
+   "importance": 1,
+   "summary_ko": "크로아티아의 크르슈코 원전 해체 재원조달기금(Fond za financiranje razgradnje NEK)이 방사성폐기물 처분센터(Centar za zbrinjavanje RAO) 부지의 물리적방호·보안 용역을 103만 2,000유로로 공고했다. 접수 마감은 2027년 1월 29일 12시(중앙유럽시간)다. 이 기금은 슬로베니아와 공동 소유·운영하는 크르슈코(Krško) 원전의 크로아티아 측 해체·폐기물 관리 재원을 담당하는 기관이다.",
+   "summary_en": "Croatia's fund for financing the decommissioning of the Krsko nuclear power plant (Fond za financiranje razgradnje NEK) has tendered physical protection and site security services for its radioactive waste management centre for EUR1,032,000, with tenders due at noon CET on 29 January 2027. The fund is the Croatian-side body responsible for financing decommissioning and waste management for the Krsko plant, which Croatia co-owns and co-operates with Slovenia.",
+   "sales_note": "역무 자체는 경비용역으로 범위 밖이지만, 크르슈코 원전의 크로아티아 측 기금이 독자적으로 폐기물 처분센터 발주를 내는 발주처라는 점이 확인됐다. 슬로베니아 NEK(크르슈코 운영사) 발주만 추적해서는 이 축이 빠지므로, 크르슈코 관련 발주는 슬로베니아·크로아티아 양측 기관을 함께 봐야 한다.",
+   "sales_note_en": "The scope is guard services and outside ours, but it confirms that the Croatian-side Krsko fund is itself a buyer, letting contracts for its waste management centre. Tracking only notices from Slovenia's NEK, the plant operator, misses this axis, so Krsko-related procurement needs to be watched on both the Slovenian and Croatian sides.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-14",
+   "title": "Status check: Where are the RPP reactors today?",
+   "title_ko": "미 DOE 원자로 시범사업(RPP) 6개 노형 현황 점검 — 안타레스 Mark-0 해체 후 캘리포니아 비핵 시험대로 전환, 알로 CTR 연료장전 상태 임시보존, 오클로는 그로브스-2 포지로 중심 이동",
+   "title_en": "Status check on the six DOE Reactor Pilot Program reactors that reached criticality in 2026",
+   "language": "en",
+   "source": "ANS Nuclear Newswire",
+   "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+   "published": "2026-12-23",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 1,
+   "summary_ko": "행정명령 14301이 민간기업에 2026년 7월 4일까지 시험로 임계 달성을 요구한 뒤 4개사가 기한 내, 2개사가 기한 후 임계에 도달했고, ANS가 6기의 현재 상태를 정리했다. 안타레스(Antares) Mark-0는 6월 4일 아이들로국립연구소 MFC-973에서 임계 후 8월 중순까지 저출력 물리시험을 마치고 10~11월 연료 제거·해체를 거쳐 캘리포니아 토런스로 옮겨 비핵 시험대로 재조립 중이며, 다음 단계인 전출력 발전로 Mark-1의 핵안전설계협약은 10월 DOE 승인을 받았다. 발라아토믹스 워드 250은 6월 18일 유타 산라파엘에너지랩에서 임계 후 며칠 만에 열출력 10kWt에 도달했고 12월 DOE가 승인된 안전기준 내 무제한 운전을 허가해 현재 엔비디아 언어모델을 현장에서 구동하며, 양사는 유타에 30MW 'AI 팩토리'를 계획한다. 디플로이어블에너지 유니티는 6월 30일 임계 후 INL의 DOME 시험이 다음 차례이나 시험 대상이 임계 달성기와 동일한지는 불확실하다. 알로아토믹스 CTR은 7월 4일 임계 후 연료를 장전한 채 운전하지 않는 임시보존 상태이며 비핵 나트륨 시험루프 Aalo-0와 실증로 Aalo-X를 2027~2028년 기동 목표로 둔다. 오클로의 그로브스 동위원소시험로는 8월 5일 텍사스 록하트에서 임계에 도달했고, 회사는 상업규모 의료용 동위원소 생산로 '그로브스-2 포지'로 중심을 옮기며 그로브스는 시험·운전경험 제공을 계속한다. 레이디언트 칼레이도스(1MWe, 헬륨냉각, TRISO)는 12월 중순 DOME에서 임계에 도달한 최신 참가자로, 고객 납품용과 같은 설계다.",
+   "summary_en": "After Executive Order 14301 challenged private companies to reach criticality with test reactors by 4 July 2026 - four met the deadline and two followed - ANS has reviewed where the six stand. Antares' Mark-0, critical on 4 June at INL's MFC-973, ran low-power physics tests to mid-August, was defuelled and disassembled in October and November and shipped to Torrance, California to be rebuilt as a non-nuclear test stand; DOE approved the nuclear safety design agreement for the next step, the full-power electricity-producing Mark-1, in October. Valar Atomics' Ward 250, critical on 18 June at Utah's San Rafael Energy Lab, reached 10 kWt within days and in December received DOE authorisation for unrestricted operation within its approved safety basis; it now powers an Nvidia language model locally, and the partners plan a 30 MW AI factory in Utah. Deployable Energy's Unity, critical on 30 June, is next for testing at INL's DOME, though it is unclear whether the unit tested will be the one that went critical. Aalo Atomics' Critical Test Reactor, critical on 4 July, is in temporary layup, fuelled but not operating, with the Aalo-0 non-nuclear sodium test loop and the Aalo-X demonstration reactor expected to start up in 2027-2028. Oklo's Groves Isotope Test Reactor reached criticality on 5 August at Lockhart, Texas, and the company is shifting focus to Groves-2 Forge, a commercial-scale medical isotope producer, with Groves continuing to supply testing and operating experience. Radiant's Kaleidos (1 MWe, helium-cooled, TRISO-fuelled), critical in mid-December at DOME, is the newest entrant and the same design Radiant plans to deliver to customers.",
+   "sales_note": "임계 달성 경쟁이 끝나자 6기 중 2기가 해체·임시보존으로, 2기가 상업로 설계로 넘어가고 1기만 실제 부하(엔비디아 모델)를 돌리는 상태로 갈렸다. 전출력·상업배치로 넘어가는 노형(발라, 레이디언트, 오클로 그로브스-2 포지)은 조립·설치 물량이 생기는 구간이므로, 미 마이크로원자로 접근은 '임계 달성 실적'이 아니라 '전출력 실증 단계 진입 여부'로 선별해야 한다.",
+   "sales_note_en": "With the race to criticality over, the six have split: two into disassembly or layup, two into commercial-scale design and only one running a real load (an Nvidia model). The designs moving to full power and commercial deployment - Valar, Radiant and Oklo's Groves-2 Forge - are where assembly and installation volume appears, so US microreactor targeting should be screened on entry into full-power demonstration rather than on having reached criticality.",
+   "related": []
+  },
+  {
+   "id": "2026-12-25-15",
+   "title": "제2026-21회 원자력안전위원회 개최",
+   "title_ko": "원안위 제2026-21회 회의, 원자력이용시설 운영 변경허가 3건 심의·의결 — 한울 3·4호기 맥동완충기 교체, 고리 3·4호기 주제어실 화재 대비 현장제어반 증설, 원자력연구원 조사재시험시설",
+   "title_en": "Korea's NSSC approves three operating licence changes - Hanul 3-4 pulsation dampers, Kori 3-4 local fire control panels, KAERI irradiated materials facility",
+   "language": "ko",
+   "source": "정책브리핑 (원자력안전위원회)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795326",
+   "published": "2026-12-24",
+   "region": "domestic",
+   "category": "policy",
+   "countries": [
+    "KR"
+   ],
+   "importance": 2,
+   "summary_ko": "원자력안전위원회가 12월 17일 서면으로 연 제2026-21회 회의에서 원자력이용시설 운영 변경허가 3건을 심의·의결했고, 결과를 12월 24일 공개했다. 한국수력원자력 신청 2건 가운데 한울 3·4호기는 화학·체적제어계통 충전펌프 후단의 맥동완충기를 플랜지 체결 방식으로 교체하는 건으로, 기존 설비가 용접식 배수캡이어서 정비 때마다 용접부를 절단·재용접해야 해 설비 건전성·내구성 우려가 제기된 데 따른 것이다. 원안위는 교체 설비가 기술기준상 내진검증·구조건전성 허용기준을 충족함을 확인했다. 고리 3·4호기는 2026년 10월 27일 계속운전 허가 시 심의·의결된 사항의 이행으로, 주제어실 화재 시 공조설비와 비상디젤발전기를 현장에서 제어할 수 있도록 호기당 현장제어반 6개를 증설하고 안전정지 필수기기가 설치된 실의 공조 절체·기동 스위치를 추가하며, 과전류·오신호로 인한 오작동을 막기 위해 주제어실과 디젤발전기 현장제어반 사이에 퓨즈·격리스위치를 설치하는 내용이다. 원안위는 추가 설비가 안전등급·기술기준, 내진·구조건전성, 화재방호, 환경영향평가(기기검증) 기준을 충족함을 확인했다. 한국원자력연구원 신청 1건은 조사재시험시설에서 취급할 조사재료와 시험장비 목록 변경을 인허가 문서에 반영하는 건으로, 기존 방사선안전관리 절차와 방사성폐기물 관리계획이 일관되게 적용돼 허가기준을 계속 만족한다고 판단했다. 근거 법령은 원자로시설 등의 기술기준에 관한 규칙과 원자력안전법 제21조·제39조의5다.",
+   "summary_en": "At its 2026-21st meeting, held in writing on 17 December and announced on 24 December, Korea's Nuclear Safety and Security Commission (NSSC) approved three operating licence changes for nuclear facilities. Of two KHNP applications, the Hanul 3 and 4 item replaces the pulsation damper downstream of the charging pumps in the chemical and volume control system with a flange-connected type, because the existing damper's welded drain cap required cutting and re-welding at every maintenance outage, raising concerns about equipment integrity and durability; the NSSC confirmed the replacement meets the seismic qualification and structural integrity criteria in the applicable technical standards. The Kori 3 and 4 item implements a condition decided with the continued operation (life extension) approval of 27 October 2026, adding six local control panels per unit so HVAC systems and emergency diesel generators can be controlled locally during a main control room fire, with transfer and start switches for HVAC in rooms housing essential safe-shutdown equipment, and fuses and isolation switches between the main control room and the diesel generator local panels to prevent malfunction from overcurrent or false signals; the NSSC confirmed the added switches, fuses and cables meet safety classification, seismic and structural integrity, fire protection and environmental qualification criteria. The third, from the Korea Atomic Energy Research Institute, updates licensing documents to reflect changes to the irradiated materials handled and the test equipment list at its irradiated materials examination facility, with existing radiation safety procedures and the radioactive waste management plan continuing to apply. The decisions cite the Regulation on Technical Standards for Nuclear Reactor Facilities and Articles 21 and 39-5 of the Nuclear Safety Act.",
+   "sales_note": "고리 3·4호기 건은 10월 27일 계속운전 허가에 붙은 조건이 두 달 만에 설비 증설 인가로 집행된 사례다 — 해외 입찰에서 우리 계속운전 실적을 설명할 때 '허가 획득'만이 아니라 '허가 조건의 이행 실적'까지 시계열로 제시할 수 있는 근거가 된다. 한울 3·4호기 맥동완충기 건은 정비성을 이유로 설비 체결방식을 바꾸고 내진검증을 다시 받은 사례여서, 개보수·계속운전 시장(핀란드 OL1·2, 루마니아 체르나보다 등)에서 요구되는 '정비성 개선 + 현행 기준 재검증' 역무의 국내 레퍼런스로 쓸 수 있다.",
+   "sales_note_en": "The Kori 3-4 item shows a condition attached to the 27 October continued operation approval being executed as an equipment licence change within two months - useful in overseas bids for presenting Korea's life-extension record as a time series of condition implementation, not just licence acquisition. The Hanul 3-4 pulsation damper item, where a fastening method was changed for maintainability and seismic qualification redone, serves as a domestic reference for the 'improve maintainability and requalify against current codes' scope demanded in refurbishment and long-term operation markets such as Finland's OL1-2 and Romania's Cernavoda.",
+   "related": [
+    "https://www.todayenergy.kr/news/articleView.html?idxno=307525"
+   ]
+  }
+ ]
+}

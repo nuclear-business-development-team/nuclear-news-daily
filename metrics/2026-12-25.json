@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-25",
+ "run_started": "2026-12-25T08:03:53+09:00",
+ "run_finished": "2026-12-25T08:22:19+09:00",
+ "run_minutes": 18,
+ "articles": 15,
+ "by_region": {
+  "overseas": 14,
+  "domestic": 1
+ },
+ "by_importance": {
+  "1": 10,
+  "2": 5
+ },
+ "detection_lag_hours": {
+  "median": 23.06,
+  "max": 47.06,
+  "min": 23.06,
+  "n": 15
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS + 목록 페이지)",
+  "NucNet (RSS, 제목·리드만)",
+  "IAEA Top News (RSS)",
+  "POWER Magazine (RSS)",
+  "UK DESNZ gov.uk (Atom, 기간 내 0건)",
+  "ANS Nuclear Newswire (목록)",
+  "TED 검색 API (발주처명 77 + FT~ 20)",
+  "UK Find a Tender (OCDS API, 8페이지 723건)",
+  "CanadaBuys 개방공고 CSV (944건)",
+  "정책브리핑 korea.kr (원전·SMR·원자력)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "더구루 (RSS)",
+  "더트래커 (RSS, -L 재요청)",
+  "투데이에너지",
+  "Nuclear Engineering International (기사 본문)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed + empty_first_response — 최초 요청 0바이트, /feed/(후행 슬래시) 재요청 시 HTTP 200·14,339바이트 수신되나 기간 내 항목 0건(4회차 연속). sources.yaml 주소 교체 필요"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "301 — www 포함 주소가 리다이렉트(본문 154바이트). curl -L 로 회수 성공했으나 sources.yaml 주소 수정이 3회차째 미반영"
+  },
+  {
+   "name": "TED 공고 PDF (903250·899703·900603·900725-2026)",
+   "reason": "202 — PDF 생성 대기. 25초 후 재시도도 202. 역무·마감·금액은 검색 API description-lot·deadline-receipt-request·estimated-value-lot 로 대체 확인(영향 없음)"
+  },
+  {
+   "name": "UK Find a Tender 공고 본문 페이지",
+   "reason": "403 상시 — OCDS API 단일 축으로 대체(영향 없음)"
+  },
+  {
+   "name": "korea.kr 보도자료 본문(제2026-21회 원안위)",
+   "reason": "본문이 첨부파일(PDF·HWPX)에만 수록돼 WebFetch 로 안건 상세 미확인. 투데이에너지(12-24) 기사로 3건 안건 상세 확인 후 공식 발표를 대표 출처로 수록"
+  },
+  {
+   "name": "MEED (사우디 OE 입찰 마감일)",
+   "reason": "paywall — 검색 스니펫에 \"12월 14일 공고·2월 17일 마감\" 기재가 있으나 본문 확인 불가. 무료 출처(NEI 12-17)는 \"12월 중 마감\"으로 기재해 상충 → 마감일 미확정으로 두고 수치 미기재"
+  }
+ ],
+ "languages": {
+  "en": 5,
+  "fr": 2,
+  "ro": 1,
+  "cs": 2,
+  "pl": 1,
+  "nl": 1,
+  "es": 1,
+  "hr": 1,
+  "ko": 1
+ },
+ "notes": "성탄절(12-25) 연휴 회차 — 전문지 발행 중단으로 뉴스 유입이 사실상 0이다(WNN·NucNet·ANS 모두 12-23자가 최신, 12-24~25자 신규 기사 0건). 국내도 정책브리핑·한수원·한전 게시판에서 12-24자 원자력 신규 발표가 원안위 제2026-21회 1건뿐이었고 나머지 3건은 표창·수상 단신으로 제외했다. 결과적으로 기사 15건 중 9건이 TED 조달 공고에서 나왔다. ★★★ 0건이라 보고서 자동생성(§8-2)은 건너뛰었다. TED 발주처명 축 77개 질의에서 신규 62건(그중 12-24자 27건)을 회수했고, FT~ 보조축 20개 질의에서 1차 축 미회수 신규 원자력 발주처 1곳(크로아티아 Fond za financiranje razgradnje NEK, 902459-2026)을 회수해 ted_buyer_queries 에 등재했다 — 보조축이 제 역할을 한 13번째 사례. FT~ 보조축의 알려진 오탐 유형(SMR→도로·지하철·재활의료, FEED→사료·수액·의약품, CPV 라벨 전력공급)이 금차에도 38건 중 37건으로 재현됐다."
+}

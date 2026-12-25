@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-26",
+ "run_started": "2026-12-26T08:03:58+09:00",
+ "run_finished": "2026-12-26T08:21:19+09:00",
+ "run_minutes": 17,
+ "articles": 8,
+ "by_region": {
+  "overseas": 7,
+  "domestic": 1
+ },
+ "by_importance": {
+  "1": 5,
+  "2": 3
+ },
+ "detection_lag_hours": {
+  "median": 47.07,
+  "max": 119.07,
+  "min": 47.07,
+  "n": 8
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS + 목록 페이지, 기간 내 0건)",
+  "NucNet (RSS, 기간 내 0건)",
+  "IAEA Top News (RSS, 기간 내 0건)",
+  "POWER Magazine (RSS, 12-24자 2건 모두 기수록)",
+  "UK DESNZ gov.uk (Atom, 기간 내 0건)",
+  "ANS Nuclear Newswire (목록, 기간 내 0건)",
+  "TED 검색 API (발주처명 78 + FT~ 18)",
+  "UK Find a Tender (OCDS API, 225건)",
+  "CanadaBuys 개방공고 CSV (968건)",
+  "Federal Register API (문서 조회 + 기간 질의)",
+  "정책브리핑 korea.kr (원전·SMR·원자력)",
+  "한국수력원자력 보도자료 게시판",
+  "한국전력 보도·설명자료 게시판",
+  "더구루 (RSS)",
+  "더트래커 (RSS, -L 재요청)",
+  "VnExpress (베트남어)",
+  "e15.cz · oenergetice.cz (체코어)",
+  "ČT24 (체코어)",
+  "sme.sk · delo.si · nos.nl · nyteknik.se · aa.com.tr · aawsat.com · alarabiya.net · gazeta.uz · kun.uz · kursiv.media (현지어 검색)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — 최초 요청 0바이트, /feed/ 재요청 시 HTTP 200·14,339바이트이나 최신 항목이 2026-06-16자로 6개월 갱신 중단(5회차 연속). 목록 페이지 전환 또는 피드 삭제 필요"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "301 — www 포함 주소 리다이렉트(154바이트). curl -L 로 회수 성공(210,729바이트), sources.yaml 주소 수정 4회차째 미반영"
+  },
+  {
+   "name": "hnonline.sk / di.se / lesechos.fr / lemonde.fr / economictimes.indiatimes.com / thehindubusinessline.com",
+   "reason": "EGRESS_BLOCKED — WebSearch allowed_domains 거부(HTTP 400, 크롤러 차단). SK·SE·FR·IN 현지어 수집은 대체 매체(sme.sk·nyteknik.se)로만 수행, FR·IN 현지어 축은 금차 미수행"
+  },
+  {
+   "name": "kapital.kz",
+   "reason": "403 — 2026-12-25자 발하슈 원전 용수 기사 본문 확인 불가. 대체 출처 검색 결과 수치가 0.04%/0.3%/0.33%로 상충해 게재일·수치 미확정 → 기사 미수록"
+  },
+  {
+   "name": "federalregister.gov 본문·전문 경로",
+   "reason": "302 — /documents/full_text/text|xml, /documents/... 모두 unblock.federalregister.gov CAPTCHA 로 리다이렉트. API(/api/v1/documents/<번호>.json)로 제목·게재일·발효일·초록·사건번호·FR citation 확인하고 역무 상세는 NRC ADAMS 문서로 보완"
+  },
+  {
+   "name": "UK Find a Tender 공고 본문 페이지",
+   "reason": "403 상시 — OCDS API 단일 축으로 대체(영향 없음)"
+  },
+  {
+   "name": "TED (2026-12-25·12-26 공표분)",
+   "reason": "no_publication — 성탄절 연휴로 12-24 이후 신규 공표 0건. 발주처명 축 78개 질의를 today(-2)로 넓혀 12-24자까지 확인"
+  }
+ ],
+ "languages": {
+  "cs": 4,
+  "en": 2,
+  "sl": 1,
+  "vi": 1
+ },
+ "notes": "성탄절 연휴 2회차 — 12-25·12-26 양일 모두 전문지·공고 포털 신규 공표가 0건이어서 SKILL §0-3에 따라 수집기간을 12-24~12-26으로 넓히고 직전 회차 누락분 회수에 비중을 뒀다(8건 중 3건이 [지난 회차 누락 보완]·[새 사실]). TED 1차 축(발주처명 78개 질의, today(-2))에서 공고 33건을 회수했고 19건은 직전 회차 기처리분, 신규 관련은 4건(전량 12-24자 공표)이다. 2차 축(FT~ 18개 용어)은 140건을 반환했으나 1차 축이 놓친 원자력 공고 0건으로 ted_ft_recovered_missed_by_buyer_axis = 0 — 보조축 효용 지표가 0을 기록한 첫 회차다(tender_sources.yaml 주석대로 2회차 연속 0일 때만 호출 축소를 검토하므로 금차는 유지). 반환분은 전량 알려진 오탐 유형(CPV 라벨 'Electricity, heating, solar and nuclear energy' 약 25건, 불가리아 병원 MRI, 루마니아 ELI-NP IT·UPS, IGSU CBRN 분광기)이었다. CanadaBuys CSV 968건 전수 확인 결과 신규 관련 0건이고, SAM.gov·UK Contracts Finder·OPG·e-Zamówienia·TenderNed·NEN·Etimad/SPPC·riigihanked·Hilma·Rolls-Royce SMR 공급망도 전부 0건이다. 금차 신규 차단 도메인 6곳(WebSearch 400)과 federalregister.gov 본문 차단을 확인해 sources.yaml 갱신 대상에 올렸다. ★★★ 0건이라 보고서 자동생성(§8-2)은 건너뛰었다."
+}

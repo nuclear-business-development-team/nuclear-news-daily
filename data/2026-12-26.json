@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:48:00+09:00",
+ "period": {
+  "from": "2026-12-24",
+  "to": "2026-12-26"
+ },
+ "overview_ko": "성탄절 연휴로 전문지·검색 유입이 이틀째 사실상 멈춰(WNN·NucNet·ANS·IAEA 모두 12-23자가 최신, TED·UK FTS는 12-24 이후 신규 공표 0건) 금차는 수집기간을 12-24~12-26으로 넓혀 직전 회차에서 빠진 건을 되짚는 쪽으로 돌렸다. 가장 의미 있는 건은 미 NRC가 에너지노스웨스트 뉴뉴클리어의 11월 17일 신청을 받아들여 10 CFR 2.101(신청서 제출) 일부 적용을 면제, 캐스케이드 선진에너지시설(컬럼비아 원전 인접 부지, Xe-100 최대 12기·960MWe)의 건설허가 신청서를 2단계로 나눠 낼 수 있게 한 것이다(12월 15일 발효, 91 FR 84168). 베트남에서는 방사선·원자력안전청이 12월 23일 '119사업' 1년차 점검회의를 열어 EVN이 닌투언 1호기를 러시아 VVER-1200 2기·총 2,400MW, 부지는 칸호아성 푸옥딘사로 보고했고, 청장이 '홍보가 사업보다 앞서야 한다'며 주민 수용성을 전제조건으로 못 박았다. 유럽 조달은 체코가 연말 정리에 들어가 ČEZ가 2027~2030년 핵연료 피복재 재료시험을 UJP 프라하에 4,920만 코루나로 맡기고, 두코바니 가동 호기의 설계기준 개보수 2건(LOCA 시 SAOZ 열교환기 TVD 유량 교축 4,748만, 반관리구역 기밀시험 전용설비 신설 3,949만 코루나) 계약변경을 함께 공표했다. 영업 관점: 캐스케이드 면제는 '핵심 내용부터 먼저 내고 나머지를 붙이는' 인허가 분할이 미국에서 실제로 승인된 첫 참조사례이므로, 대미 다수 모듈 사업에서 설계·장납기 기자재 발주와 인허가의 선후를 다시 짜 우리 참여 시점을 앞당길 여지가 있는지 노형별로 점검할 필요가 있다.",
+ "overview_en": "With the Christmas break halting trade-press and search inflow for a second day - World Nuclear News, NucNet, ANS and the IAEA all still showing 23 December as their latest, and TED and UK Find a Tender publishing nothing new after 24 December - this round widened the collection window to 24-26 December and turned to picking up items missed in the previous rounds. The most consequential is the US NRC's decision, on an application filed by Energy Northwest New Nuclear on 17 November, to grant an exemption from parts of 10 CFR 2.101 on the filing of applications, letting the company submit the construction permit application for the Cascade Advanced Energy Facility - up to twelve Xe-100 modules totalling 960 MWe on a site next to the Columbia Generating Station - in two parts (issued 15 December, 91 FR 84168). In Vietnam, the Radiation and Nuclear Safety Authority held a conference on 23 December reviewing year one of Project 119, at which EVN confirmed Ninh Thuan 1 as two Russian VVER-1200 units totalling 2,400 MW at Phuoc Dinh commune in Khanh Hoa province, and the authority's director made public acceptance a precondition, saying communication must run ahead of the programme. European procurement saw Czechia closing out the year: CEZ awarded 2027-2030 fuel cladding materials testing to UJP Praha for CZK 49.2 million and published modifications for two design-basis refurbishments at the operating Dukovany units - throttling essential service water flow through the ECCS heat exchanger under a LOCA (CZK 47.48 million) and installing dedicated equipment for semi-controlled-area leak testing (CZK 39.49 million). Sales angle: the Cascade exemption is the first US reference case in which licensing was actually approved to be split so the core content goes in first and the rest follows, so it is worth checking design by design whether US multi-module projects can re-sequence design and long-lead procurement against licensing and bring Korean participation forward.",
+ "domestic_overview_ko": "국내 공식 발표는 연휴로 사실상 멈췄다 — 정책브리핑(원전·SMR·원자력 세 검색어)은 12-23자가, 한수원 보도자료는 12-24자 수상 소식이, 한전은 12-24자 포상 2건이 최신이고 원안위 12-24자는 제2026-21회 회의 개최 알림으로 의결 결과는 전날 브리핑에 이미 담겼다. 실질 동향은 체코 쪽에서 나왔다. 전날 다룬 한수원 두코바니 보조기기(AE&M) 발주 개시에 대해 체코 통신사 ČTK가 약 200개 품목 입찰이 자격요건을 충족하는 체코 기업에 전면 개방된다는 점과, 한수원이 제시해 온 체코 참여 '약 60%'가 사업 계약서상 엄격한 의무는 아니라는 점을 함께 전했다. 영업 관점: 참여 비중이 계약 의무가 아닌 이상 현지화 압력은 정치 쟁점으로 재점화될 수 있으므로, 2030년 3월까지 이어지는 발주 일정표를 품목별 자격등록 캘린더로 환산하고 체코 유자격 업체를 경쟁자가 아닌 컨소시엄·하도급 파트너로 선점하는 작업을 연초 과제로 잡아야 한다.",
+ "domestic_overview_en": "Korean official announcements effectively stopped for the holiday: the government policy briefing portal (searched on 'nuclear plant', 'SMR' and 'atomic energy') shows 23 December as its latest, KHNP's press board a 24 December award notice, and KEPCO two 24 December commendations, while the NSSC's 24 December item is only the convening notice for its 21st 2026 meeting, whose decisions were already covered in the previous briefing. The substantive development came from the Czech side. Covering KHNP's launch of auxiliary equipment and materials procurement for Dukovany, reported here yesterday, Czech news agency CTK added that the tenders for roughly 200 items are fully open to Czech companies meeting the qualification requirements, and that the roughly 60% Czech participation KHNP has pledged is not a strict obligation under the project contract. Sales angle: since the participation share is a pledge rather than a contractual duty, localisation pressure can resurface as a political issue, so converting the procurement timetable running to March 2030 into an item-by-item qualification-registration calendar, and securing qualified Czech firms as consortium and subcontract partners rather than treating them as competitors, belongs on the agenda for early in the new year.",
+ "countries_pulse": [
+  {
+   "country": "US",
+   "name_ko": "미국",
+   "name_en": "United States",
+   "stance": "expanding",
+   "signal": "NRC가 건설허가 신청서 2단계 분할 제출을 면제로 허용 — 다수 모듈 SMR의 인허가 착수를 앞당기는 절차적 통로",
+   "signal_en": "The NRC allowed a construction permit application to be filed in two parts by exemption, a procedural route to start licensing earlier on multi-module SMR projects",
+   "article_ids": [
+    "2026-12-26-01"
+   ]
+  },
+  {
+   "country": "VN",
+   "name_ko": "베트남",
+   "name_en": "Viet Nam",
+   "stance": "expanding",
+   "signal": "닌투언 1호기 노형·용량·부지를 발주처가 공식 확정(VVER-1200 2기·2,400MW)하되, 1년차 최대 과제로 '주민 수용성'을 지목",
+   "signal_en": "The owner formally fixed Ninh Thuan 1's reactor type, capacity and site - two VVER-1200 units, 2,400 MW - while naming public acceptance as the main first-year task",
+   "article_ids": [
+    "2026-12-26-02"
+   ]
+  },
+  {
+   "country": "CZ",
+   "name_ko": "체코",
+   "name_en": "Czechia",
+   "stance": "expanding",
+   "signal": "기조 유지 — 신규 2기 준비와 별개로 가동 호기 설계기준 개보수(8310·8104)와 연료 재료시험 4년치를 연말에 몰아 확정",
+   "signal_en": "Stance unchanged - alongside preparing the two new units, Czechia closed out the year by locking design-basis refurbishments at the operating units (projects 8310 and 8104) and four years of fuel materials testing",
+   "article_ids": [
+    "2026-12-26-03",
+    "2026-12-26-04",
+    "2026-12-26-05",
+    "2026-12-26-08"
+   ]
+  },
+  {
+   "country": "SI",
+   "name_ko": "슬로베니아",
+   "name_en": "Slovenia",
+   "stance": "cautious",
+   "signal": "기조 유지 — JEK2 결정이 2028년으로 밀린 가운데 발주는 기존 크르슈코 호기 소액 정비계약 변경에 집중",
+   "signal_en": "Stance unchanged - with the JEK2 decision pushed to 2028, procurement stays concentrated on small maintenance-contract modifications at the existing Krsko unit",
+   "article_ids": [
+    "2026-12-26-06"
+   ]
+  },
+  {
+   "country": "GB",
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "stance": "expanding",
+   "signal": "기조 유지 — 연휴 기간 신규 정책·발주 없이 해체 부지(둔레이) 소액 수의계약만 공표",
+   "signal_en": "Stance unchanged - no new policy or procurement over the holiday, only a small direct award at the Dounreay decommissioning site",
+   "article_ids": [
+    "2026-12-26-07"
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2026-12-26-01",
+   "title": "Energy Northwest New Nuclear, LLC; Cascade Advanced Energy Generating Station; Exemption",
+   "title_ko": "[지난 회차 누락 보완] 미 NRC, 에너지노스웨스트 '캐스케이드' 건설허가 신청을 2단계로 나눠 제출하도록 면제 승인 — 10 CFR 2.101 일부 적용 면제, 12월 15일 발효",
+   "title_en": "US NRC grants Energy Northwest an exemption to file the Cascade construction permit application in two parts",
+   "language": "en",
+   "source": "Federal Register (US NRC)",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25885/energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station-exemption",
+   "published": "2026-12-21",
+   "region": "overseas",
+   "category": "smr",
+   "countries": [
+    "US"
+   ],
+   "importance": 2,
+   "summary_ko": "미 원자력규제위원회(NRC)가 에너지노스웨스트 뉴뉴클리어(ENNN)의 2026년 11월 17일 신청에 따라 건설허가 신청서 제출 요건의 일부(10 CFR 2.101 '신청서 제출' 중 일부 조항) 적용을 면제했다. 면제는 12월 15일 발효됐고 12월 21일 관보에 게재됐다(91 FR 84168, 사업번호 99902130). ENNN은 이 면제로 건설허가 신청서(CPA)를 2단계로 나눠 제출할 수 있게 됐으며, 대상 사업은 컬럼비아 원전 인접 부지의 '캐스케이드 선진에너지시설'로 Xe-100 최대 12기·총 960MWe 규모다.",
+   "summary_en": "The US Nuclear Regulatory Commission has granted Energy Northwest New Nuclear (ENNN) an exemption, requested on 17 November 2026, from parts of 10 CFR 2.101 governing the filing of a construction permit application. The exemption was issued on 15 December and published on 21 December (91 FR 84168, Project No. 99902130). It lets ENNN submit its construction permit application in two parts for the Cascade Advanced Energy Facility, a site next to the Columbia Generating Station planned for up to twelve X-energy Xe-100 modules totalling 960 MWe.",
+   "sales_note": "건설허가 신청서를 핵심 내용부터 먼저 내고 나머지를 뒤에 붙이는 분할 제출이 허용된 사례로, SMR 다수 모듈 사업에서 인허가 착수 시점을 앞당기는 통로가 열렸다. 미국 내 다수 모듈 배치를 전제로 한 사업에서 설계·기자재 발주와 인허가의 선후 관계를 재설계할 수 있어, 우리 측 EPC·기자재 참여 시점 판단에도 같은 구조를 적용해 볼 만하다.",
+   "sales_note_en": "This is a precedent for splitting a construction permit application so the core content goes in first and the rest follows, opening a route to start licensing earlier on multi-module SMR projects. For US multi-module deployments it lets developers re-sequence design and equipment procurement against licensing, and the same structure is worth testing when judging when Korean EPC and equipment suppliers should engage.",
+   "related": [
+    "https://www.nrc.gov/docs/ML2632/ML26321A753.pdf"
+   ]
+  },
+  {
+   "id": "2026-12-26-02",
+   "title": "'Người dân cần được cung cấp đầy đủ thông tin khi phát triển điện hạt nhân'",
+   "title_ko": "[지난 회차 누락 보완] 베트남 원자력 '119사업' 1년차 점검회의 — EVN, 닌투언 1호기를 러시아 VVER-1200 2기·총 2,400MW로 확정 보고",
+   "title_en": "Vietnam reviews year one of its atomic energy programme; EVN confirms Ninh Thuan 1 as two Russian VVER-1200 units totalling 2,400 MW",
+   "language": "vi",
+   "source": "VnExpress",
+   "url": "https://vnexpress.net/nguoi-dan-can-duoc-cung-cap-day-du-thong-tin-khi-phat-trien-dien-hat-nhan-5159352.html",
+   "published": "2026-12-23",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "VN",
+    "RU"
+   ],
+   "importance": 2,
+   "summary_ko": "베트남 과학기술부 방사선·원자력안전청이 12월 23일 하노이에서 '119사업'(원자력 이용·응용 촉진 사업) 시행 1년차 점검회의를 열었다. 회의에서 베트남전력공사(EVN)는 닌투언 1호기를 3세대+ 러시아 VVER-1200 노형 2기·총 설비용량 2,400MW로, 부지는 칸호아성(옛 투언남현) 푸옥딘사 빈쯔엉 마을로 보고했다. 응우옌 호앙 린 청장은 홍보가 사업보다 앞서야 한다며 주민 수용성을 전제조건으로 들었고, EVN은 2027년 칸호아성과 공동으로 설명회·전시를 열겠다고 밝혔다. 119사업은 올해 1월 총리 승인으로 2035년까지 시행되며 2030년까지 원자력 정보관·전시관 복원(연 1만 명 관람), 2028년까지 AI 기반 원자력 지식베이스·질의응답 채널 시범 운영, 2027년 전국 인식조사 기반 홍보효과 지표 공표를 목표로 담았다.",
+   "summary_en": "Vietnam's Radiation and Nuclear Safety Authority (Ministry of Science and Technology) held a conference in Hanoi on 23 December reviewing the first year of Project 119 on the development and application of atomic energy. EVN told the meeting that Ninh Thuan 1 will comprise two Russian Generation III+ VVER-1200 units with a combined capacity of 2,400 MW at Vinh Truong village, Phuoc Dinh commune, in what is now Khanh Hoa province. Authority director Nguyen Hoang Linh said communication must run ahead of the programme and treated public acceptance as a precondition, while EVN said it will hold briefings and exhibitions jointly with Khanh Hoa province in 2027. Project 119, approved by the Prime Minister in January and running to 2035, targets restoring nuclear information centres and museums by 2030 for about 10,000 visitors a year, piloting an AI-based nuclear knowledge base and Q&A channel by 2028, and publishing communication-effectiveness indicators in 2027 based on nationwide awareness surveys.",
+   "sales_note": "닌투언 1호기의 노형·용량·부지가 발주처 공식 발표로 고정된 만큼, 베트남 시장에서 우리 측이 겨냥할 지점은 1호기 본체가 아니라 2호기 트랙과 1호기의 비(非)핵섬 패키지·현지 공급망이다. 회의가 '주민 수용성'을 1년차 최대 과제로 잡은 것은 부지 조성·이주 보상 일정이 아직 유동적이라는 뜻이어서, 착공 시점 가정을 보수적으로 잡고 접촉 창구는 EVN과 칸호아성 양쪽으로 열어 두는 편이 안전하다.",
+   "sales_note_en": "With the reactor type, capacity and site for Ninh Thuan 1 now fixed by the owner's own statement, the opening for Korean suppliers in Vietnam lies not in unit 1's nuclear island but in the unit 2 track and unit 1's non-nuclear packages and local supply chain. That the conference treated public acceptance as the main first-year task implies site preparation and resettlement schedules remain fluid, so construction-start assumptions should stay conservative and engagement should run through both EVN and Khanh Hoa province.",
+   "related": []
+  },
+  {
+   "id": "2026-12-26-03",
+   "title": "Testování komponent jaderného paliva 2027 – 2030",
+   "title_ko": "체코 ČEZ, 핵연료 부품 재료시험 2027~2030년 용역 낙찰 — UJP 프라하, 4,920만 코루나 (안전등급 2 피복재, 고연소도·노심 6년 체류 모사)",
+   "title_en": "CEZ awards 2027-2030 nuclear fuel component testing to UJP Praha for CZK 49.2 million",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/899612-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "fuel",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "체코 ČEZ가 2027~2030년 핵연료 부품 재료시험 용역을 UJP Praha a.s.에 4,920만 코루나로 낙찰했다(계약 체결일 12월 10일). 대상은 체코 원자력법(263/2016 Sb.)과 SÚJB 시행령 329/2017 Sb.상 안전등급 2로 분류되는 핵연료 피복재다. 역무는 예상 고연소도와 노심 체류기간 6년까지를 모사한 정상운전 조건 시험, 이상운전 모사와 모의 사고조건 거동 모델링, 적용 판정기준 검증과 사고 후 피복 상태 평가, 사고·운전조건 노출 후 물성 측정·평가, 재료물성 데이터베이스 구축을 포함한다.",
+   "summary_en": "CEZ has awarded testing of nuclear fuel component materials for 2027-2030 to UJP Praha a.s. for CZK 49.2 million, with the contract concluded on 10 December. The scope covers fuel cladding classified in safety class 2 under the Czech Atomic Act (263/2016 Sb.) and SUJB decree 329/2017 Sb. Work includes tests under normal operation simulating expected high burnup and up to six years in the core, simulation of abnormal operation and modelling of behaviour under simulated accident conditions, verification of the applied acceptance criteria and assessment of post-accident cladding condition, measurement of material properties after exposure to simulated operating and accident conditions, and building a materials-property database.",
+   "sales_note": "체코가 고연소도·장주기 운전을 전제로 피복재 실증 데이터를 자국 기관에 4년치로 묶어 맡겼다는 점이 핵심이다. 두코바니 신규 2기가 들어오면 연료 성능 판정의 근거 데이터가 현지에 축적돼 있다는 뜻이므로, 연료·노심 관련 설계기준 협의에서 현지 시험기관(UJP)의 데이터가 기준점이 될 가능성을 염두에 둘 필요가 있다.",
+   "sales_note_en": "The point is that Czechia has locked four years of cladding qualification data with a domestic institute on the assumption of high burnup and long cycles. Once the two new Dukovany units arrive, the evidence base for fuel performance judgements will sit locally, so expect UJP's data to serve as the reference point in discussions of fuel and core design criteria.",
+   "related": []
+  },
+  {
+   "id": "2026-12-26-04",
+   "title": "8310 - Odstranění projektové neshody v průtoku TVD přes výměník SAOZ při LOCA s eu51/ESFAS",
+   "title_ko": "체코 ČEZ, 두코바니 LOCA 시 비상노심냉각(SAOZ) 열교환기 중요기술용수(TVD) 유량 설계부적합 해소(사업 8310) 계약변경 공표 — 총액 4,748만 코루나",
+   "title_en": "CEZ publishes a contract modification for Dukovany project 8310, correcting essential service water flow through the ECCS heat exchanger under LOCA, at CZK 47.48 million",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/902927-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "체코 ČEZ가 두코바니 원전 사업 '8310 - eu51/ESFAS 신호 작동을 수반한 냉각재상실사고(LOCA) 시 비상노심냉각계통(SAOZ) 열교환기를 지나는 중요기술용수(TVD) 유량의 설계부적합 해소' 계약변경을 공표했다. 총액은 4,748만 코루나이며 원계약 체결일은 2023년 9월 21일이다. 역무는 설계도서 작성과 기계·설비 일괄공급(vyšší kompletovaná dodávka) 방식의 시공, 영향받는 설비·구조물·계통의 필수 개조를 포함한다. 공고문은 목적을 eu51/ESFAS 신호 작동 시 TQ 열교환기와 병렬로 연결된 모든 수요처의 TVD 유량을 설계기준 허용치로 교축하고, TVD 펌프 공통 토출부의 조절 압력값을 높이며, 디젤발전기 7~12호기 중간회로 판형 냉각기의 전열면적을 키우는 것으로 적었다.",
+   "summary_en": "CEZ has published a contract modification for Dukovany project 8310, which removes a design non-conformity in the flow of essential service water (TVD) through the emergency core cooling system (SAOZ) heat exchanger during a loss-of-coolant accident with an eu51/ESFAS actuation signal. The total value is CZK 47.48 million and the original contract was concluded on 21 September 2023. The scope covers design documentation and execution as a higher completed delivery of machinery and equipment, plus all necessary modifications to affected equipment, structures and systems. The notice states the aim as throttling TVD flow through every consumer connected in parallel with the TQ heat exchanger to design-criteria limits on an eu51/ESFAS signal, raising the regulated TVD pressure at the common pump discharge, and enlarging the heat-transfer area of the intermediate-circuit plate coolers at diesel generators 7 to 12.",
+   "sales_note": "가동 중 호기의 안전계통 설계기준 부적합을 설계·공급·시공 일괄로 묶어 해소하는 전형적인 개보수 발주 유형이다. 같은 VVER 계열 설비를 쓰는 발주처에서 반복 수요가 생기는 영역이므로, 계통 교축·열교환기 증강처럼 '설계기준 재확보'를 명분으로 한 패키지를 개보수 영업의 표준 품목으로 분류해 둘 만하다.",
+   "sales_note_en": "This is a textbook refurbishment package: a design-basis non-conformity in a safety system at an operating unit resolved through a single design-supply-install contract. Demand of this kind recurs at owners running the same VVER-family equipment, so packages justified as restoring the design basis - system throttling, heat-exchanger uprating - are worth classifying as a standard item in refurbishment business development.",
+   "related": []
+  },
+  {
+   "id": "2026-12-26-05",
+   "title": "8104 – Řešení změny provádění zkoušek poloobslužných prostor - ZPOP",
+   "title_ko": "체코 ČEZ, 두코바니 반(半)관리구역 기밀시험 방식 변경(사업 8104) 계약변경 공표 — 총액 3,949만 15코루나, 방사선감시계통 없이 시험 가능하도록 배관·밸브·기밀관통부 신설",
+   "title_en": "CEZ publishes a contract modification for Dukovany project 8104 on changing leak-tightness testing of semi-controlled areas, at CZK 39.49 million",
+   "language": "cs",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/903074-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "CZ"
+   ],
+   "importance": 1,
+   "summary_ko": "체코 ČEZ가 두코바니 원전 사업 '8104 - 반(半)관리구역 기밀시험 수행방식 변경' 계약변경을 공표했다. 총액은 3,949만 15코루나이며 원계약 체결일은 2023년 7월 14일이다. 역무는 문서화 부분 작성과 턴키('na klíč') 방식의 현장 시공, 영향받는 설비·구조물·계통의 필수 개조를 포함하며, 목적은 신규 배관·밸브(armatury)·기밀관통부(hermetické průchodky)를 설치해 방사선감시계통을 쓰지 않고도 반관리구역 기밀시험을 수행할 수 있게 하는 것이다.",
+   "summary_en": "CEZ has published a contract modification for Dukovany project 8104, which changes how leak-tightness tests of the plant's semi-controlled areas are performed. The total value is CZK 39,490,015 and the original contract was concluded on 14 July 2023. The scope covers preparation of the documentation and turnkey execution on site, plus all necessary modifications to affected equipment, structures and systems. The purpose is to install new piping, valves and hermetic penetrations so the semi-controlled-area leak-tightness test can be carried out without using the radiation monitoring system.",
+   "sales_note": "정기 시험을 위해 안전 관련 계통을 빌려 쓰던 구조를 전용 설비로 분리하는 공사로, 운영사가 시험 때문에 감시계통 가용성을 떨어뜨리지 않으려는 흐름을 보여준다. 신규 호기 제안 시 '시험 전용 라인·관통부를 처음부터 설계에 넣어 가동 후 개조비를 없앤다'는 식의 설계 차별화 논거로 쓸 수 있다.",
+   "sales_note_en": "This work separates a periodic test from the safety-related system it had been borrowing, showing owners' drive not to degrade monitoring-system availability for the sake of testing. On new-build proposals it supports a design differentiation argument: build dedicated test lines and penetrations in from the start and the post-commissioning retrofit cost disappears.",
+   "related": []
+  },
+  {
+   "id": "2026-12-26-06",
+   "title": "Storitve vzdrževanja MOV ventilov in remonti/revizije nizkonapetostnih elektromotorjev v letih 2025, 2026 in 2027 ter občasna popravila nizkonapetostnih motorjev",
+   "title_ko": "슬로베니아 크르슈코 원전(NEK), 전동구동밸브(MOV) 정비·저압 전동기 수리/점검 2025~2027년 용역 계약변경 공표 — 총액 43만 9,860.3유로",
+   "title_en": "Slovenia's Krsko plant publishes a contract modification for 2025-2027 MOV maintenance and low-voltage motor overhauls, totalling EUR 439,860.3",
+   "language": "sl",
+   "source": "TED (EU 공공조달)",
+   "url": "https://ted.europa.eu/en/notice/901818-2026/pdf",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "large",
+   "countries": [
+    "SI"
+   ],
+   "importance": 1,
+   "summary_ko": "슬로베니아 크르슈코 원전(NEK)이 2025·2026·2027년 전동구동밸브(MOV) 정비 용역과 저압 전동기 정기 수리/점검, 수시 수리를 묶은 계약의 변경을 공표했다. 총액은 43만 9,860.3유로이며 원계약 체결일은 2024년 11월 26일이다.",
+   "summary_en": "Slovenia's Krsko nuclear power plant (NEK) has published a modification to its contract covering motor-operated valve maintenance for 2025, 2026 and 2027 together with scheduled overhauls and occasional repairs of low-voltage electric motors. The total value is EUR 439,860.3 and the original contract was concluded on 26 November 2024.",
+   "sales_note": "크르슈코는 12월 들어 2차계통 기계정비, PARMS 방사선감시기 교체, 터빈 정비, SSPS 카드 구매에 이어 이번 MOV·전동기 건까지 소액 정비계약 변경을 연속 공표하고 있다. JEK2 의사결정이 2028년으로 밀린 상황에서 발주처의 실제 지출은 기존 호기 유지에 집중돼 있으므로, 슬로베니아 접근은 신규 호기보다 가동 호기 정비 프레임 진입을 우선 겨냥하는 편이 현실적이다.",
+   "sales_note_en": "Through December Krsko has published a run of small maintenance-contract modifications - secondary-side mechanical maintenance, PARMS radiation monitor replacement, turbine outage work, SSPS card purchase, and now this MOV and motor package. With the JEK2 decision pushed to 2028, the owner's actual spending is concentrated on keeping the existing unit running, so the realistic way into Slovenia is the operating-unit maintenance frameworks rather than new build.",
+   "related": []
+  },
+  {
+   "id": "2026-12-26-07",
+   "title": "Servicing of WM2275 Whole Body Monitor",
+   "title_ko": "영국 원자력복원서비스(NRS) 둔레이, WM2275 전신계측기 정비 수의 낙찰 공고 — 금액 미표시",
+   "title_en": "UK Nuclear Restoration Services makes a direct award for servicing the WM2275 whole body monitor at Dounreay",
+   "language": "en",
+   "source": "UK Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122343-2026",
+   "published": "2026-12-24",
+   "region": "overseas",
+   "category": "policy",
+   "countries": [
+    "GB"
+   ],
+   "importance": 1,
+   "summary_ko": "영국 원자력복원서비스(NRS) 둔레이 부지가 WM2275 전신계측기(whole body monitor) 정비 용역을 수의계약으로 발주했다고 공고했다. 공고에는 계약금액이 표시되지 않았다.",
+   "summary_en": "Nuclear Restoration Services (NRS) at Dounreay has published a notice of a direct award for servicing of its WM2275 whole body monitor. The notice does not state a contract value.",
+   "sales_note": "",
+   "sales_note_en": "",
+   "related": []
+  },
+  {
+   "id": "2026-12-26-08",
+   "title": "Korejci rozjedou sérii tendrů na dostavbu Dukovan. O stovky dodávek se mohou ucházet i české firmy",
+   "title_ko": "[새 사실] 한수원 두코바니 보조기기 입찰, 체코측 보도로 자격 충족 체코기업에 전면 개방 확인 — 체코 참여 '약 60%'는 계약상 확정 의무 아님",
+   "title_en": "Czech reporting confirms KHNP's Dukovany auxiliary-equipment tenders are open to qualified Czech firms, and that the roughly 60% Czech share is not a binding contract commitment",
+   "language": "cs",
+   "source": "e15.cz (ČTK)",
+   "url": "https://www.e15.cz/byznys/prumysl-a-energetika/korejci-rozjedou-serii-tendru-na-dostavbu-dukovan-o-stovky-dodavek-se-mohou-uchazet-i-ceske-firmy-1438375",
+   "published": "2026-12-23",
+   "region": "domestic",
+   "category": "large",
+   "countries": [
+    "KR",
+    "CZ"
+   ],
+   "importance": 2,
+   "summary_ko": "한국수력원자력의 두코바니 신규원전 보조기기·자재(AE&M) 발주 개시를 체코 통신사 ČTK가 보도하면서, 전날 국내 발표에 없던 두 가지가 확인됐다. 첫째, 약 200개 품목의 입찰은 자격요건을 충족하는 체코 기업이면 모두 참여할 수 있다고 한수원이 밝혔다. 둘째, 한수원이 제시해 온 체코 산업계 참여 '약 60%'는 사업 계약서에 엄격하게 고정된 의무가 아니다. 첫 입찰 품목은 격납건물 내 수소농도를 측정하는 수소감시계통과 가연성가스 검출설비이며, 후속 발주는 건설공정에 따라 2030년 3월까지 단계적으로 나온다. 기사는 두 기 건설비를 2025년 가격 기준 약 4,070억 코루나로 적었다.",
+   "summary_en": "Czech news agency CTK's coverage of KHNP's launch of auxiliary equipment and materials (AE&M) procurement for the new Dukovany units adds two points absent from the Korean announcement the day before. First, KHNP says the tenders for roughly 200 items are open to any Czech company that meets the qualification requirements. Second, the roughly 60% Czech industry share KHNP has pledged is not strictly fixed as an obligation in the project contract. The first tender covers a hydrogen monitoring system and combustible gas detection equipment measuring hydrogen concentration inside the containment building, with further tenders issued in stages to March 2030 in line with the construction schedule. The article puts the cost of the two units at about CZK 407 billion in 2025 prices.",
+   "sales_note": "체코 현지 보도가 '참여 비중은 약속이지 계약 의무가 아니다'라고 못 박은 것은 현지화 압력이 향후 정치 쟁점으로 재점화될 여지를 남긴다는 뜻이다. 보조기기 200개 품목이 자격심사 통과 체코기업에 열린 이상, 우리 기자재·시공 업체가 노릴 자리는 체코기업과의 경쟁이 아니라 체코 유자격 업체를 하도급·컨소시엄으로 묶어 발주처 자격요건을 함께 충족시키는 구조다. 2030년 3월까지 이어지는 발주 일정표를 품목별 자격등록 캘린더로 환산해 두는 작업을 연초에 끝내야 한다.",
+   "sales_note_en": "Czech coverage spelling out that the participation share is a pledge rather than a contractual obligation signals that localisation pressure could resurface as a political issue. With all 200 auxiliary items open to Czech firms that clear qualification, the opening for Korean equipment and construction companies is not to compete with Czech suppliers but to bind qualified Czech firms into subcontracts and consortia so the owner's qualification requirements are met jointly. Converting the procurement timetable running to March 2030 into an item-by-item qualification-registration calendar is work to finish early in the new year.",
+   "related": [
+    "https://oenergetice.cz/en/nuclear-power/first-major-tenders-for-dukovany-in-czechia-to-launch-in-early-2027-khnp-seeks-technology-suppliers"
+   ]
+  }
+ ]
+}

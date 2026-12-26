@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-27",
+ "run_started": "2026-12-27T08:03:58+09:00",
+ "run_finished": "2026-12-27T08:22:07+09:00",
+ "run_minutes": 18,
+ "articles": 6,
+ "by_region": {
+  "overseas": 2,
+  "domestic": 4
+ },
+ "by_importance": {
+  "2": 5,
+  "1": 1
+ },
+ "detection_lag_hours": {
+  "median": 71.07,
+  "max": 119.07,
+  "min": 47.07,
+  "n": 6
+ },
+ "sources_ok": [
+  "World Nuclear News (RSS 41건, 기간 내 0건 — 최신 12-23)",
+  "NucNet (RSS 15건, 기간 내 0건 — 최신 12-23)",
+  "IAEA Top News (RSS 15건, 기간 내 0건 — 최신 12-23)",
+  "POWER Magazine (RSS, 12-24자 2건 모두 기수록)",
+  "UK DESNZ gov.uk (Atom 20건, 기간 내 원자력 0건)",
+  "ANS Nuclear Newswire (목록 페이지, 최신 12-23)",
+  "Nuclear Engineering International (목록 페이지 — 피드 대체, 게재일 미표시)",
+  "TED 검색 API (발주처명 77개 질의 + 날짜 단독 질의 — 12-25·12-26 공표 0건 확정)",
+  "UK Find a Tender (OCDS API, 릴리스 0건)",
+  "CanadaBuys 개방공고 CSV (968건 전수)",
+  "SAM.gov (검색, 기간 내 0건)",
+  "정책브리핑 korea.kr (원전·SMR·원자력 3개 검색어 — 최신 12-24)",
+  "한국수력원자력 보도자료 게시판 (최신 12-24, 수상 단신)",
+  "한국전력 보도·설명자료 게시판 (최신 12-24, 원자력 무관)",
+  "더구루 (RSS 50건, 원자력 0건)",
+  "더트래커 (RSS 50건, -L 재요청, 원자력 1건=수상 단신)",
+  "전기신문 (목록 + 기사 본문)",
+  "한국원자력신문 (목록 + 기사 본문 3건)",
+  "oenergetice.cz (체코어, 본문)",
+  "wysokienapiecie.pl (폴란드어, 본문)",
+  "energetyka24.com (폴란드어, 본문 — 게재일 확인용)",
+  "vnexpress.net · baochinhphu.vn (베트남어 검색)",
+  "nikkei.com · denkishimbun.com · jaif.or.jp (일본어 검색)",
+  "xinhuanet.com · caixin.com (중국어 검색)",
+  "aa.com.tr · enerjigunlugu.net · trthaber.com (튀르키예어 검색)"
+ ],
+ "sources_failed": [
+  {
+   "name": "Nuclear Engineering International (RSS)",
+   "reason": "stale_feed — 최초 요청 0바이트, -L 재요청 시 HTTP 200·14,339바이트이나 최신 항목이 2026-06-16자로 6개월 갱신 중단(6회차 연속). 금차는 목록 페이지로 대체했으나 게재일 미표시로 날짜 확정 불가. sources.yaml 피드 삭제·교체 필요"
+  },
+  {
+   "name": "더트래커 (RSS)",
+   "reason": "301 — sources.yaml 주소가 리다이렉트. curl -L 로 회수 성공(222,963바이트), 주소 수정 5회차째 미반영"
+  },
+  {
+   "name": "wnp.pl",
+   "reason": "403 — 폴란드 EPC 본계약 지연 보도 본문 확인 불가. 대체 출처(energetyka24.com)는 2026-11-05자로 기간 밖이어서 게재일 미확정 → 기사 미수록"
+  },
+  {
+   "name": "dunya.com",
+   "reason": "403 — 튀르키예 아쿠유 첫 전력 2027년 보도 본문 확인 불가. 대체 검색에서 12월자 장관 발언을 확인하지 못해 게재일 미확정 → 기사 미수록"
+  },
+  {
+   "name": "rolls-royce-smr.com/press",
+   "reason": "403 — 이사회 의장 교체(Frederic Baudry) 보도 원문 확인 불가, 공표일 미확정 → 기사 미수록"
+  },
+  {
+   "name": "asahi.com / nhk.or.jp / yomiuri.co.jp",
+   "reason": "EGRESS_BLOCKED — WebSearch allowed_domains 거부(HTTP 400). 일본어 수집은 nikkei.com·denkishimbun.com·jaif.or.jp 로만 수행"
+  },
+  {
+   "name": "TED (2026-12-25·12-26 공표분)",
+   "reason": "no_publication — 성탄절 연휴로 전체 공표 0건(발주처 조건 없는 날짜 단독 질의로 확정). >= 20261224 로 내리면 정상 회수되므로 질의 오류 아님"
+  },
+  {
+   "name": "UK Find a Tender (2026-12-25~27)",
+   "reason": "no_publication — OCDS API 기간 질의 릴리스 0건"
+  }
+ ],
+ "languages": {
+  "pl": 1,
+  "cs": 1,
+  "ko": 4
+ },
+ "notes": "성탄절 연휴 3회차 — 수집 창(12-26~12-27)이 사실상 비어 SKILL §0-3에 따라 12-22까지 넓혔고, 6건 중 2건이 [지난 회차 누락 보완]이다. 금차의 가장 큰 확인은 TED 공표 자체가 0건이라는 점이다: 발주처명 77개 질의가 전건 0을 반환해 질의 오류를 의심하고 발주처 조건을 뺀 날짜 단독 질의를 던졌으나 역시 전체 0건이었고, `publication-date >= 20261224` 로 내리면 정상 회수(ČEZ 5건)돼 연휴 미공표로 확정했다. 공표가 0건이므로 FT~ 보조축은 금차에 한해 운영 의미가 없어 생략했고 `ted_ft_recovered_missed_by_buyer_axis` 는 집계하지 않았다(직전 회차 0에 이어 2회차 연속 0이 아니라 '미집계'이므로, tender_sources.yaml 의 호출 축소 검토 조건은 충족되지 않는다). 국내는 공식 채널(정책브리핑·한수원·한전)이 전부 12-24에서 멈춰 기업·협회 발표와 전문지 본문으로 4건을 확보했다 — 이 가운데 한전원자력연료-웨스팅하우스 건과 한국선급 FNPP 개념승인 건은 agreement_signals 에 해당해 중요도 2로 올렸다. 본문 403으로 게재일을 확정하지 못한 3건(폴란드 EPC 지연·튀르키예 아쿠유 일정·롤스로이스 SMR 의장 교체)은 SKILL §4 에 따라 싣지 않았다. ★★★ 0건이라 보고서 자동생성(§8-2)은 건너뛰었다."
+}
